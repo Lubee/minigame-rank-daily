@@ -1,0 +1,181 @@
+{
+ "schema_version": 1,
+ "name": "Clicker DIY: ASMR Charm Master",
+ "updated_at": "2026-11-30",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "HIGAME Studio",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜",
+   "android/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 44,
+   "android/美区免费新游榜": 2
+  },
+  "platform_app_ids": {
+   "android": "com.hp.clicker.diy.asmr.charm.master"
+  },
+  "first_seen": "2026-11-18",
+  "appearances": 8,
+  "best_rank": 2,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "3D（挂件与按键为 3D 模型，操作层为 2D UI）",
+  "art_style": "高饱和糖果色 + 拟真材质，键帽/串珠/挂饰以小物件 3D 渲染，主打工整可爱的桌面美学",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 3,
+   "physics": 1,
+   "logic": 2,
+   "data": 2,
+   "server": 2,
+   "audio": 3
+  },
+  "dim_notes": {
+   "art": "4 分：键帽、珠子、挂饰、小玩偶都要独立 3D 模型与材质，且要能自由叠放不出穿模，资产量与适配工作量都大（iOS 包体 513MB 印证）",
+   "audio": "3 分：ASMR 是核心卖点，点击、敲击、开箱、装配各自要有细腻音效，属定制音频设计",
+   "anim": "3 分：装配时的吸附、旋转、成品展示与直播镜头，需要一套完整的表现流程",
+   "logic": "2 分：订单需求 + 组件选择 + 评分，规则简单"
+  },
+  "asset_notes": "重资产：大量 3D 小物件模型 + 材质球 + 定制音效；可用现成资产库打底再统一风格，但「好看」本身就是这类产品的胜负手，压不了预算",
+  "notes": "本质是「DIY 装配 + ASMR 音效 + 订单交付」的组合，技术上不难，难在资产量与美术品控。验收口径：档案基于来源转述和分析，未实机验证。关卡、数值、广告频次及运营细则以所列来源为限。",
+  "cost_score": 2.38,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "在工坊里挑一个键盘底座，再选键帽、串珠、挂饰与各类装饰件，自由搭配颜色与图案拼出一个按键挂件；拼好后交付订单、拿去展示或开直播换取奖励，过程中每次点击、敲击、开箱都有 ASMR 音效。",
+  "highlights": [
+   "装配时部件吸附到位的那一下「咔哒」，配合清脆音效，是纯粹的听觉按摩",
+   "颜色、图案、小挂件自由组合，成品完全属于自己，晒出来有真实的所有权感",
+   "交付订单 + 开直播的流程，把「做完一件东西」包装成被认可的社交时刻",
+   "开箱取件时的塑料摩擦与碰撞声，是这类 ASMR 产品的隐藏爽点"
+  ],
+  "innovations": [
+   "把「DIY 手工」与「ASMR 音效」两条情绪体验绑在一起：做的东西好看，做的过程好听",
+   "把成品接入「接订单 / 直播展示」的轻经营循环，给纯装饰玩法一个目标"
+  ],
+  "target_user": "12–28 岁女性为主，喜欢手工、收纳、解压与 ASMR 内容，社交平台重度用户",
+  "monetization": "混合变现：装饰件与主题包内购为主，配看广告解锁稀有配件与加速订单",
+  "lifecycle": "中短线：靠配件包与主题季更新维持，ASMR 热度是主要变量"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "机制就是「选件—拼装—交付」，逻辑极简，没有物理也没有联网；真正的门槛在 3D 小物件的资产量与 ASMR 音效品控，也就是说瓶颈在题材与美术——这正好是换皮能解决的。换成另一个「可以自由拼装的小物件」即可低成本差异化。",
+  "suggestions": [
+   "把「按键挂件」换成「手机壳 DIY」或「球鞋定制」，装配逻辑不变，受众更广、素材更好卖",
+   "把 ASMR 重心从「点击」换成「撕膜/贴纸/拧螺丝」，用三种不同的声音记忆点做区分",
+   "加入「材料成本 + 定价」一层，把交付订单升级成小经营，给长线一个非收集目标",
+   "把成品生成一张带水印的分享卡，直接适配小红书式晒图场景"
+  ],
+  "risks": [
+   "3D 小物件建模量大，包体容易失控（原作 iOS 版已达 513MB）",
+   "ASMR 音效若直接采样他人素材，存在版权风险；仿制知名品牌键帽还有商标风险"
+  ],
+  "effort": "25–35 人日（1 前端 + 1 美术 + 0.5 音频）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "「自己做的」比「抽到的」更有归属感，加上 ASMR 的听觉按摩，是双重情绪供给；本作上线即进美区免费新游榜 #2、免费榜 #43，说明这套组合在年轻女性端起量很快"
+    },
+    {
+     "lens": "用户",
+     "text": "操作只有点与拖，零教学成本，但去掉 ASMR 音效后体验会塌一半，音频必须是核心投入项"
+    },
+    {
+     "lens": "业务",
+     "text": "我们的产品线若以玩法深度为主，这套「重资产轻玩法」的结构与之不兼容，需要重做资产管线才能用"
+    },
+    {
+     "lens": "业务",
+     "text": "但它的「UGC 成品 + 晒图」链路对私域与内容营销价值极高，值得单独做一个营销向小产品而不是塞进主产品"
+    }
+   ],
+   "how": [
+    "先做一个单场景 Demo（10 个配件 + 3 段音效），投放到社媒看晒图率，两周内判断题材是否成立",
+    "把「装配吸附 + 音效触发」抽成组件，后续换品类（手机壳、球鞋）只换模型库"
+   ],
+   "gain": [
+    "拿到可换模型库的装配组件，后续任何 DIY 类营销互动都能复用",
+    "ASMR 音效库可作为公司级资产，跨项目调用",
+    "验证「成品晒图」对自然量的拉动，为内容营销提供低成本素材源",
+    "规避风险：不碰知名品牌外观，避免商标与外观专利问题"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "开发方 HIGAME Studio 背后为 HICONIC 股份公司，产品自持；Google Play 编辑推荐位已拿到，短期无对外代理需求",
+    "可谈点是其 3D 小物件资产管线与 ASMR 音频制作能力，适合作为美术/音频外包候选"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "手机配件电商",
+     "how": "把「拼挂件」改成「拼手机壳」，成品直接加购下单，做成带货型互动"
+    },
+    {
+     "scene": "美妆品牌私域",
+     "how": "把配件换成口红/眼影盘，拼出一套妆容即领小样券"
+    }
+   ]
+  },
+  "summary": "装配组件可复用，真正价值在成品晒图与音频资产"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "玩法为 DIY 按键挂件：挑选键盘底座、键帽、串珠、挂饰与装饰件，自由组合颜色图案细节，定制每个按键",
+   "level": "confirmed"
+  },
+  {
+   "claim": "完成订单、展示作品、开启直播可获取奖励，每次点击/敲击/开箱/装配均配 ASMR 音效",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Google Play 开发者 HIGAME Studio（App Store 显示 HIGAME Jsc / HICONIC 股份公司），包名 com.hp.clicker.diy.asmr.charm.master",
+   "level": "confirmed"
+  },
+  {
+   "claim": "iOS 版包体 513.2MB，Android 版约 186MB，上线后进入美区免费新游榜 #2、免费榜 #43",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Unity（无官方确认，按 3D 小物件渲染与超休闲主流选型推断）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/pc-store/games/details?hl=en_AU&id=com.hp.clicker.diy.asmr.charm.master",
+  "https://apps.apple.com/cn/app/id6831102344",
+  "https://www.ldplayer.tw/games/clicker-diy-asmr-charm-master-on-pc.html"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：3D（挂件与按键为 3D 模型，操作层为 2D UI）"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Clicker_DIY_ASMR_Charm_Master_b97d02"
+}

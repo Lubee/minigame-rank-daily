@@ -1,0 +1,157 @@
+{
+ "schema_version": 1,
+ "name": "Search It - Hidden Objects",
+ "updated_at": "2026-11-30",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "LEAP BILISIM TEKNOLOJILERI VE YAZILIM TICARET ANONIM SIRKETI",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/日区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 80,
+   "ios/日区免费榜": 58,
+   "android/美区免费榜": 97
+  },
+  "platform_app_ids": {
+   "ios": "6756185760",
+   "android": "com.leap.searchit"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 33,
+  "best_rank": 39,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D插画场景",
+  "art_style": "高分辨率场景、点击热区和目标清单",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 2,
+   "physics": 1,
+   "logic": 2,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "可缩放场景中的目标搜寻需要验证边界局面。",
+   "art": "高分辨率场景、点击热区和目标清单为原型估算范围。",
+   "server": "按可验证的公开模式和原型风险估计。"
+  },
+  "asset_notes": "建议以原创内容验证，资产需求包含高分辨率场景、点击热区和目标清单。",
+  "notes": "身份基准为 Leap Game Studios 对应的应用编号或包名。维度评分属于实现估算。",
+  "cost_score": 2.12,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "在细节丰富的插画中根据目标寻找隐藏物件，放大画面定位并点击命中目标，完成当前场景后换图。商店介绍无倒计时。",
+  "highlights": [
+   "难度来自辨认和分布；放大让玩家可以主动消除视觉压力。"
+  ],
+  "innovations": [
+   "分析角度：可缩放场景中的目标搜寻可提供清晰的局内目标。"
+  ],
+  "target_user": "推断：偏好可缩放场景中的目标搜寻的移动游戏玩家。",
+  "monetization": "Google Play 列广告和内购；频率和提示付费点未知。",
+  "lifecycle": "运营周期与留存未核实。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可拆解的设计点是可缩放场景中的目标搜寻。主要限制：内容供给和小屏可辨性比底层逻辑更影响长期成本。",
+  "suggestions": [
+   "用原创题材做单关验证，聚焦可缩放场景中的目标搜寻。",
+   "减少附加系统，优先记录误触热点与找图停留时间。"
+  ],
+  "risks": [
+   "内容供给和小屏可辨性比底层逻辑更影响长期成本"
+  ],
+  "effort": "按八维相对难度估算。原型完成后再依据关卡产量与资源复用评估工期。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "可用首关验证玩家是否理解可缩放场景中的目标搜寻。"
+    },
+    {
+     "lens": "用户",
+     "text": "主要体验门槛在于内容供给和小屏可辨性比底层逻辑更影响长期成本。"
+    },
+    {
+     "lens": "业务",
+     "text": "可为现有活动验证可缩放场景中的目标搜寻，所需资源首先评估高分辨率场景、点击热区和目标清单。"
+    },
+    {
+     "lens": "业务",
+     "text": "决策应以行为指标为依据，先记录误触热点与找图停留时间。"
+    }
+   ],
+   "how": [
+    "做独立的原创短关，保留可缩放场景中的目标搜寻供对照。",
+    "预先定义成功判据并记录误触热点与找图停留时间。"
+   ],
+   "gain": [
+    "判断可缩放场景中的目标搜寻是否值得进入活动排期。",
+    "获取首关反馈设计素材：高分辨率场景、点击热区和目标清单。",
+    "提前量化关卡与资源的维护量。",
+    "得到记录误触热点与找图停留时间所需的事件口径。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作与授权条件未知，先验证原创玩法原型的业务收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "限时主题挑战",
+     "how": "用原创表现测试可缩放场景中的目标搜寻，按独立活动评估。"
+    }
+   ]
+  },
+  "summary": "验证方向：可缩放场景中的目标搜寻。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "按应用标识核对来源。在细节丰富的插画中根据目标寻找隐藏物件，放大画面定位并点击命中目标，完成当前场景后换图。商店介绍无倒计时。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎未确认，难度与业务收益为推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.leap.searchit&hl=en_US"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：2D插画场景"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Search_It_Hidden_Objects_47f021"
+}

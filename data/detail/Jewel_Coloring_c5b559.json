@@ -1,0 +1,157 @@
+{
+ "schema_version": 1,
+ "name": "Jewel Coloring",
+ "updated_at": "2026-11-30",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Ta Ta Game Technology Limited",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/日区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 99,
+   "ios/日区免费榜": 22,
+   "android/美区免费榜": 90
+  },
+  "platform_app_ids": {
+   "ios": "6759081967",
+   "android": "color.number.paint.pixle.art.sort.jigsaw"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 41,
+  "best_rank": 8,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D像素布局与立体宝石观感",
+  "art_style": "可授权像素图案、色板及宝石归位音效",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 3,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 3
+  },
+  "dim_notes": {
+   "logic": "颜色归位逐步显图需要验证边界局面。",
+   "art": "可授权像素图案、色板及宝石归位音效为原型估算范围。",
+   "server": "按可验证的公开模式和原型风险估计。"
+  },
+  "asset_notes": "建议以原创内容验证，资产需求包含可授权像素图案、色板及宝石归位音效。",
+  "notes": "身份基准为 TaTa Game Technology Limited 对应的应用编号或包名。维度评分属于实现估算。",
+  "cost_score": 2.38,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "点击并按颜色归拢宝石，整理暂存区域，把宝石归到对应颜色位置，随着归位逐步完成像素作品。",
+  "highlights": [
+   "成图既是关卡进度，也是视觉回报；商店评论提到小宝石不易选中。"
+  ],
+  "innovations": [
+   "分析角度：颜色归位逐步显图可提供清晰的局内目标。"
+  ],
+  "target_user": "推断：偏好颜色归位逐步显图的移动游戏玩家。",
+  "monetization": "Google Play 列有广告；评论为个案，广告频率待确认。",
+  "lifecycle": "运营周期与留存未核实。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可拆解的设计点是颜色归位逐步显图。主要限制：近色辨认与小目标误点需在真机上测，图案素材须自制或授权。",
+  "suggestions": [
+   "用原创题材做单关验证，聚焦颜色归位逐步显图。",
+   "减少附加系统，优先对比小屏下误触与放大使用率。"
+  ],
+  "risks": [
+   "近色辨认与小目标误点需在真机上测，图案素材须自制或授权"
+  ],
+  "effort": "按八维相对难度估算。原型完成后再依据关卡产量与资源复用评估工期。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "可用首关验证玩家是否理解颜色归位逐步显图。"
+    },
+    {
+     "lens": "用户",
+     "text": "主要体验门槛在于近色辨认与小目标误点需在真机上测，图案素材须自制或授权。"
+    },
+    {
+     "lens": "业务",
+     "text": "可为现有活动验证颜色归位逐步显图，所需资源首先评估可授权像素图案、色板及宝石归位音效。"
+    },
+    {
+     "lens": "业务",
+     "text": "决策应以行为指标为依据，先对比小屏下误触与放大使用率。"
+    }
+   ],
+   "how": [
+    "做独立的原创短关，保留颜色归位逐步显图供对照。",
+    "预先定义成功判据并对比小屏下误触与放大使用率。"
+   ],
+   "gain": [
+    "判断颜色归位逐步显图是否值得进入活动排期。",
+    "获取首关反馈设计素材：可授权像素图案、色板及宝石归位音效。",
+    "提前量化关卡与资源的维护量。",
+    "得到对比小屏下误触与放大使用率所需的事件口径。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作与授权条件未知，先验证原创玩法原型的业务收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "限时主题挑战",
+     "how": "用原创表现测试颜色归位逐步显图，按独立活动评估。"
+    }
+   ]
+  },
+  "summary": "验证方向：颜色归位逐步显图。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "按应用标识核对来源。点击并按颜色归拢宝石，整理暂存区域，把宝石归到对应颜色位置，随着归位逐步完成像素作品。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎未确认，难度与业务收益为推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?hl=en_US&id=color.number.paint.pixle.art.sort.jigsaw"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：2D像素布局与立体宝石观感"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Jewel_Coloring_c5b559"
+}

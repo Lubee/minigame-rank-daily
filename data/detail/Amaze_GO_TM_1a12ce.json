@@ -1,0 +1,306 @@
+{
+ "schema_version": 1,
+ "name": "Amaze GO!TM",
+ "updated_at": "2026-11-30",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Oakever Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 29,
+   "ios/美区免费榜": 19
+  },
+  "platform_app_ids": {
+   "android": "com.oakever.arrows",
+   "ios": "6758326278"
+  },
+  "first_seen": "2026-10-18",
+  "appearances": 36,
+  "best_rank": 6,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "极简冥想风：纯色底 + 单色箭头 + 细描边网格，几乎无装饰，靠留白与动效建立质感",
+  "dims": {
+   "engine": 1,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 2,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "1 分：网格 + 点击 + 滑出动画，任何 2D 框架都能做",
+   "art": "2 分：只有箭头与网格，素材几乎为零，但配色与留白需要审美把关",
+   "logic": "3 分：关卡要保证存在一条可行清除顺序，需要生成与校验；难度曲线全靠布局设计",
+   "data": "3 分：海量关卡 + 心数（错误扣心）+ 每日限制 + 提示道具，构成标准的体力与道具循环"
+  },
+  "asset_notes": "极轻：无角色无场景，箭头是矢量图形；包体较大（约 290–509MB）主要来自音频与多语言资源，而非美术",
+  "notes": "箭头解谜是 2025–2026 年最卷的休闲品类之一，国内已有《箭了个箭》《挪了个箭》《小小箭头》等多款在榜，产品靠极简冥想定位与规模买量取胜。验收口径：档案基于来源转述和分析，未实机验证。关卡、数值、广告频次及运营细则以所列来源为限。",
+  "cost_score": 2.0,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "方形网格里堆叠着朝向各异的箭头，玩家找出「前方无遮挡、有通路直达边缘」的那一支点掉，它滑出棋盘后为别的箭头让出通道；一支支清到清空即过关，点错扣一颗心。",
+  "highlights": [
+   "清空最后一支箭头、棋盘变干净的那一下，有强烈的「桌面被收拾好」的心理释放",
+   "箭头飞出屏幕的「嗖」声与路径高亮，是纯粹的 ASMR 式反馈",
+   "点错扣心、心用完要等或看广告，把「想清楚再点」变成真实成本",
+   "关卡无倒计时，可以慢慢想，属于解谜里少见的低压力类型"
+  ],
+  "innovations": [
+   "把「顺序推理」压到最低认知负荷：只有一个动作（点击）、一个约束（前方无遮挡），极度适合冥想定位",
+   "用「心数」替代步数，把惩罚做成可见资源而非隐形评分"
+  ],
+  "target_user": "25–50 岁泛休闲用户，通勤/会议间隙/睡前，追求安静与专注，不追求刺激",
+  "monetization": "IAA 为主：补心、提示、跳过设激励视频；另含应用内购买（商店标注含随机项目）",
+  "lifecycle": "长线：海量关卡 + 每日挑战，靠规模与更新维持，衰减慢"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "箭头解谜的规则已被验证到极致（1 亿+ 安装、63 万条评价 4.9 分），说明需求真实且盘子极大；但国内同类产品已经扎堆，直接做第五个箭头游戏基本没有生存空间。必须换掉一层结构——换匹配维度或换棋盘形态——才有机会。",
+  "suggestions": [
+   "把「箭头方向」换成「磁铁极性」或「水流方向」，同极相斥/顺流可出，机制骨架不变、认知全新",
+   "把平面网格换成六边形或环状棋盘，让「无遮挡」的判定变复杂，抬高难度上限",
+   "取消心数、改成「步数预算」，把惩罚从即时扣心改成全局规划，适配更硬核的解谜人群",
+   "把每日挑战做成「一题一天、全网同题」，用统一关卡做社交比拼，补上这类产品普遍缺的传播点"
+  ],
+  "risks": [
+   "箭头解谜在国内已高度饱和，题材与玩法双撞车，买量成本被抬得很高",
+   "极简画风意味着素材辨识度低，广告素材很难做出差异，转化全靠玩法演示"
+  ],
+  "effort": "15–22 人日（1 前端 + 0.5 美术 + 关卡工具）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "一个动作、一个约束，认知负荷被压到最低，1 亿+ 安装与 63 万条 4.9 分评价说明这套「安静动脑」的定位能吃下极大盘子"
+    },
+    {
+     "lens": "用户",
+     "text": "规则半句话讲得清（点能出去的箭头），零教学成本；去掉极简冥想风后仍成立，但氛围是它区别于其他箭头游戏的关键"
+    },
+    {
+     "lens": "业务",
+     "text": "整套是「网格数据 + 通路判定 + 心数」，组件化后可塞进任何活动的轻解谜位，开发量一周内"
+    },
+    {
+     "lens": "业务",
+     "text": "现成活动位缺「可以停下来想」的内容，这类产品能把停留时长拉起来且不制造焦虑"
+    }
+   ],
+   "how": [
+    "把通路判定与网格数据抽成组件，先做 30 关挂活动入口，一周看完成率与补心广告观看率",
+    "按它的心数机制复刻「点错扣心—补心看广告」的闭环，A/B 校准扣心频率对流失的影响"
+   ],
+   "gain": [
+    "拿到可配置的通路判定组件，后续任何顺序解谜类活动都能复用",
+    "心数/步数两种惩罚模型的对照数据，可直接指导自有活动的失败设计",
+    "每日同题关卡的框架可沉淀成固定运营栏目，稳定产出回访",
+    "规避风险：不在国内硬碰箭头红海，换维度后再入场"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "Oakever Games 自研自发，单款已做到亿级安装，体量远超我们，无代理或联运需求",
+    "玩法为公有机制，接触无实际收益"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "停车场疏导宣传",
+     "how": "把「箭头清空」改成「车辆依次驶出」，用同款逻辑做交通疏导科普互动"
+    },
+    {
+     "scene": "企业流程梳理培训",
+     "how": "把箭头当流程节点，只有前置完成的才能推进，做成流程认知小游戏"
+    }
+   ]
+  },
+  "summary": "通路判定组件可复用，进国内需换维度避开箭头红海"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/8c/bf/028cbf5b-76b3-2a4a-50f9-0fddbb1ebf1b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（us）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/52/ff/d252ffba-3999-c60d-35c5-0acde523a1a5/_Uff081242_2688_Uff091.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/40/ef/4340efe0-10dc-cfcd-b264-f47eb88e5649/_Uff081242_2688_Uff092.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/a1/31/71a131ec-a6d2-75f3-4c9e-284c4d5f9981/_Uff081242_2688_Uff093.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/28/f2/c128f2f3-b689-9637-a518-bdaeb27042c7/_Uff081242_2688_Uff094.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/cb/94/a8cb940f-863f-d40c-8546-21881664f635/_Uff081242_2688_Uff09-5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/4a/fb/2c4afbca-e618-c2a5-0998-f5e55095fa19/1242_U002a2688_6.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/18/8c/5a188c1e-e7bb-8c16-bf9b-b4305e50300a/2048_2372_1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/e6/8d/c4e68dfa-adb0-e7ba-e96e-50dbeb3790be/2048_2372_2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/b9/4b/51b94b77-8b52-9251-b7f4-4c134b0c8074/2048_2372_3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/a1/bf/18a1bf1a-3710-3767-d75c-8ce85180a2b2/2048_2372_4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/dc/c7/93dcc739-2aee-a747-f12b-358df8b3e139/2048_2372__5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/56/c4/bc56c40e-2341-edc7-1c09-49672085080b/2048_2372_6.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 12"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "玩法为在箭头网格中找出前方无遮挡、有通路直达边缘的箭头，点击使其滑出棋盘，为后续箭头让路，清空棋盘即过关",
+   "level": "confirmed"
+  },
+  {
+   "claim": "点错会消耗关卡的一颗心；长按可使用指引高亮方向；提供提示功能",
+   "level": "confirmed"
+  },
+  {
+   "claim": "可离线运行，界面极简，主打冥想与专注体验",
+   "level": "confirmed"
+  },
+  {
+   "claim": "开发者 Oakever Games，包名 com.oakever.arrows；Google Play 显示 1 亿+ 安装、63 万条评价、4.9 分",
+   "level": "confirmed"
+  },
+  {
+   "claim": "在美区 Google Play 免费榜 #27、美区 App Store 免费榜 #23",
+   "level": "confirmed"
+  },
+  {
+   "claim": "包体约 290–509MB（不同渠道口径），对极简解谜而言偏大，推断含多语言与音频资源",
+   "level": "inferred"
+  },
+  {
+   "claim": "引擎为 Unity（无官方确认，按发行主体与多端一致表现推断）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?hl=zh&id=com.oakever.arrows",
+  "https://apptidal.com/apps/amaze-go-26278",
+  "https://zh.vgtimes.com/games/amaze-go"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 0.94,
+  "match_name": "Amaze GO!™",
+  "country": "us",
+  "track_id": 6758326278,
+  "seller": "OAKEVER GAMES PTE. LTD.",
+  "genres": [
+   "Games",
+   "Entertainment",
+   "Casual",
+   "Puzzle"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/8c/bf/028cbf5b-76b3-2a4a-50f9-0fddbb1ebf1b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/52/ff/d252ffba-3999-c60d-35c5-0acde523a1a5/_Uff081242_2688_Uff091.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/40/ef/4340efe0-10dc-cfcd-b264-f47eb88e5649/_Uff081242_2688_Uff092.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/a1/31/71a131ec-a6d2-75f3-4c9e-284c4d5f9981/_Uff081242_2688_Uff093.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/28/f2/c128f2f3-b689-9637-a518-bdaeb27042c7/_Uff081242_2688_Uff094.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/cb/94/a8cb940f-863f-d40c-8546-21881664f635/_Uff081242_2688_Uff09-5.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/4a/fb/2c4afbca-e618-c2a5-0998-f5e55095fa19/1242_U002a2688_6.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/18/8c/5a188c1e-e7bb-8c16-bf9b-b4305e50300a/2048_2372_1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/e6/8d/c4e68dfa-adb0-e7ba-e96e-50dbeb3790be/2048_2372_2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/b9/4b/51b94b77-8b52-9251-b7f4-4c134b0c8074/2048_2372_3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/a1/bf/18a1bf1a-3710-3767-d75c-8ce85180a2b2/2048_2372_4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/dc/c7/93dcc739-2aee-a747-f12b-358df8b3e139/2048_2372__5.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/56/c4/bc56c40e-2341-edc7-1c09-49672085080b/2048_2372_6.jpg/626x1112bb.jpg"
+  ],
+  "description": "Welcome to Amaze GO! A clean arrow puzzle game built to calm a busy mind. Every arrow points the way — what you need to do is to choose the right order. The design cuts visual noise, reduces chaos, and helps you organize thoughts as you play. Pick up an arrow. Find its lane. Repeat until the grid is yours. Enjoy the quiet flow offline anywhere and anytime. \n\nWhat makes Amaze GO! great\n1. Simple arrow mechanics, zero visual noise\n2. Works offline with a clean interface that keeps attention on the board\n3. Calm play loop for smart brains: think clearly, move each arrow with strategy\n4. Smooth tap controls, clear path feedback, and satisfying release moments like ASMR\n  \nHow to Play\n- Find an arrow with a free path to the edge\n- Tap to slide that arrow off the grid and open a lane for the next move\n- Plan the order to secure a safe route and a clean board\n- Long-Press to use Guidance to highlight directions when your path is unclear\n- A wrong tap costs a heart for the level\n- Clear the board to finish the level and aim for a perfect run\n- Hints help focus when the grid feels tight\n  \nWhy love this arrow puzzle\n· Simple rules, profound strategy, and a meditative arrow puzzle\n· Short breaks ease stress and sharpen focus\n· The last arrow leaves the board with a satisfying mental reset\n· Cognitive workout for sequencing and brain teasers\n· Quiet visuals, plus a satisfying whoosh as each arrow flies off the grid — feedback that soothes instead of nags\n\nMade for the in-between moments\n- The ten minutes before a meeting starts \n- The metro ride too short for a podcast \n- The flight where your signal drops\n- The wind-down after a noisy workday \n  \nAmaze GO! - Puzzle Games is a calm arrow puzzle made for sharp minds and calm moments. Learn fast, then master timing and order. Send every arrow off the board, untangle the grid, and feel disorder turn into clarity. Amaze GO! is the puzzle you reach for when the rest of the day was too loud — one good move, then another, then a quiet board. Download now, plan smart paths, keep hearts safe, and enjoy pure focus anytime, anywhere!\n\nPrivacy Policy: https://oakevergames.com/pp.html\nTerms of Service: https://oakevergames.com/tos.html\nEULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+  "release_notes": "Optimized user experience and performance!",
+  "file_size_bytes": 494687232,
+  "min_os": "15.0",
+  "version": "1.37.0",
+  "release_date": "2026-02-13",
+  "rating": 4.66022,
+  "rating_count": 254053,
+  "price": "Free",
+  "advisory": "12+",
+  "url": "https://apps.apple.com/us/app/amaze-go/id6758326278?uo=4",
+  "fetched_at": "2026-11-01T12:59:10+08:00"
+ },
+ "slug": "Amaze_GO_TM_1a12ce"
+}

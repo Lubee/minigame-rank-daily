@@ -1,0 +1,158 @@
+{
+ "schema_version": 1,
+ "name": "Arrow Pro 3D",
+ "updated_at": "2026-11-30",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Lumen Studio",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/日区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 91,
+   "ios/日区免费榜": 61,
+   "android/美区免费榜": 67
+  },
+  "platform_app_ids": {
+   "ios": "6762267809",
+   "android": "arrow.cube.escape3d"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 24,
+  "best_rank": 39,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "可旋转3D立方体",
+  "art_style": "可旋转网格、方向标记和选中反馈",
+  "dims": {
+   "engine": 3,
+   "art": 2,
+   "anim": 3,
+   "physics": 1,
+   "logic": 4,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "多面箭头的观察及释放顺序需要验证边界局面。",
+   "art": "可旋转网格、方向标记和选中反馈为原型估算范围。",
+   "server": "按可验证的公开模式和原型风险估计。"
+  },
+  "asset_notes": "建议以原创内容验证，资产需求包含可旋转网格、方向标记和选中反馈。",
+  "notes": "身份基准为 Iridium Mobile Team（Google Play） 对应的应用编号或包名。维度评分属于实现估算。",
+  "cost_score": 2.38,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "转动并放大立方体辨认各面的箭头，依次点击箭头清理表面。当前同包页面描述部分箭头会沿路径触发清除，旧版是否有完全相同的交互未核实。",
+  "highlights": [
+   "观察范围跨多个立方体面，转动视角本身参与解题。"
+  ],
+  "innovations": [
+   "分析角度：多面箭头的观察及释放顺序可提供清晰的局内目标。"
+  ],
+  "target_user": "推断：偏好多面箭头的观察及释放顺序的移动游戏玩家。",
+  "monetization": "Google Play 同包现显示 Cube Topia 3D，并列广告。保留榜单原名；旧版和当前版规则差异待确认。",
+  "lifecycle": "运营周期与留存未核实。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可拆解的设计点是多面箭头的观察及释放顺序。主要限制：旋转与点按需明确区分，颜色及长短变化要保持方向可辨。",
+  "suggestions": [
+   "用原创题材做单关验证，聚焦多面箭头的观察及释放顺序。",
+   "减少附加系统，优先比较旋转被识别为点击的误触比例。"
+  ],
+  "risks": [
+   "旋转与点按需明确区分，颜色及长短变化要保持方向可辨"
+  ],
+  "effort": "按八维相对难度估算。原型完成后再依据关卡产量与资源复用评估工期。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "可用首关验证玩家是否理解多面箭头的观察及释放顺序。"
+    },
+    {
+     "lens": "用户",
+     "text": "主要体验门槛在于旋转与点按需明确区分，颜色及长短变化要保持方向可辨。"
+    },
+    {
+     "lens": "业务",
+     "text": "可为现有活动验证多面箭头的观察及释放顺序，所需资源首先评估可旋转网格、方向标记和选中反馈。"
+    },
+    {
+     "lens": "业务",
+     "text": "决策应以行为指标为依据，先比较旋转被识别为点击的误触比例。"
+    }
+   ],
+   "how": [
+    "做独立的原创短关，保留多面箭头的观察及释放顺序供对照。",
+    "预先定义成功判据并比较旋转被识别为点击的误触比例。"
+   ],
+   "gain": [
+    "判断多面箭头的观察及释放顺序是否值得进入活动排期。",
+    "获取首关反馈设计素材：可旋转网格、方向标记和选中反馈。",
+    "提前量化关卡与资源的维护量。",
+    "得到比较旋转被识别为点击的误触比例所需的事件口径。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作与授权条件未知，先验证原创玩法原型的业务收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "限时主题挑战",
+     "how": "用原创表现测试多面箭头的观察及释放顺序，按独立活动评估。"
+    }
+   ]
+  },
+  "summary": "验证方向：多面箭头的观察及释放顺序。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "按应用标识核对来源。转动并放大立方体辨认各面的箭头，依次点击箭头清理表面。当前同包页面描述部分箭头会沿路径触发清除，旧版是否有完全相同的交互未核实。",
+   "level": "inferred"
+  },
+  {
+   "claim": "引擎未确认，难度与业务收益为推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?hl=en-US&id=arrow.cube.escape3d",
+  "https://gamequant.io/app/ios/6762267809/arrow-pro-3d"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：可旋转3D立方体"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Arrow_Pro_3D_6383b4"
+}

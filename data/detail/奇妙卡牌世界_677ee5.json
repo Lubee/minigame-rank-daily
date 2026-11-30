@@ -1,0 +1,150 @@
+{
+ "schema_version": 1,
+ "name": "奇妙卡牌世界",
+ "updated_at": "2026-11-30",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "武汉聚优量信息科技有限公司",
+  "category_l1": "休闲",
+  "category_l2": "消除",
+  "boards": [
+   "douyin/新游榜",
+   "wx/人气榜",
+   "wx/畅玩榜"
+  ],
+  "ranks": {
+   "wx/人气榜": 90,
+   "wx/畅玩榜": 95,
+   "douyin/新游榜": 95
+  },
+  "platform_app_ids": {},
+  "first_seen": "2026-06-30",
+  "appearances": 6,
+  "best_rank": 45,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原创分类题库、卡牌排布和拖拽反馈",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 1
+  },
+  "dim_notes": {
+   "logic": "归类边界必须清楚，否则错误操作难以区分规则不懂还是词义歧义"
+  },
+  "asset_notes": "原型估算：原创分类题库、卡牌排布和拖拽反馈",
+  "notes": "微信渠道只支持接龙类描述。同名 iOS 官方资料支持主题归类。两端规则未证明完全一致，原稿中的点数相邻、同花色规则缺少可靠依据。。验收口径：档案基于来源转述和分析，未实机验证。关卡、数值、广告频次及运营细则以所列来源为限。",
+  "cost_score": 1.88,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "微信版本的渠道资料将其描述为卡牌接龙挑战，具体出牌及胜负规则资料较少。可作同名参照的 iOS 版本按主题提示拖动卡牌分类归堆，并要求在步数限制内完成。微信端是否采用同一细则待核。",
+  "highlights": [
+   "卡牌归类与有限步数（iOS参照）"
+  ],
+  "innovations": [
+   "归类边界必须清楚，否则错误操作难以区分规则不懂还是词义歧义"
+  ],
+  "target_user": "分析：偏好短局顺序解谜的用户",
+  "monetization": "微信版本的广告和内购未知。",
+  "lifecycle": "未核实"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "归类边界必须清楚，否则错误操作难以区分规则不懂还是词义歧义",
+  "suggestions": [
+   "用原创题材测试卡牌归类与有限步数（iOS参照）",
+   "用无解和近似解布局测试提示能力"
+  ],
+  "risks": [
+   "归类边界必须清楚，否则错误操作难以区分规则不懂还是词义歧义"
+  ],
+  "effort": "相对难度见八维。具体工时待包含真实素材的原型评估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "单关反馈可用来检验玩家是否理解卡牌归类与有限步数（iOS参照）"
+    },
+    {
+     "lens": "用户",
+     "text": "归类边界必须清楚，否则错误操作难以区分规则不懂还是词义歧义"
+    },
+    {
+     "lens": "业务",
+     "text": "先用少量原创关验证预期成本，重点投入原创分类题库、卡牌排布和拖拽反馈"
+    },
+    {
+     "lens": "业务",
+     "text": "迭代判断应记录误分类与步数用尽的比例"
+    }
+   ],
+   "how": [
+    "用活动位做一组原创的短谜题，检验规则教学效果",
+    "记录误分类与步数用尽的比例，决定是否扩大题量"
+   ],
+   "gain": [
+    "验证首关规则理解",
+    "识别误操作来源",
+    "估算关卡制作与验题成本",
+    "保留误分类与步数用尽的比例作为迭代指标"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "授权与合作意向未核实"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "限时挑战",
+     "how": "用原创素材实现少量排布，验证卡牌归类与有限步数（iOS参照）"
+    }
+   ]
+  },
+  "summary": "分析重点为卡牌归类与有限步数（iOS参照）"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "微信渠道只支持接龙类描述。同名 iOS 官方资料支持主题归类。两端规则未证明完全一致，原稿中的点数相邻、同花色规则缺少可靠依据。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://www.17yoo.cn/2345/detail/134201",
+  "https://kelapalab.com/",
+  "https://apps.apple.com/cn/app/id6757834072"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "奇妙卡牌世界_677ee5"
+}

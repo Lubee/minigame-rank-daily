@@ -1,0 +1,147 @@
+{
+ "schema_version": 1,
+ "name": "抓金猪游戏",
+ "updated_at": "2026-11-30",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "南京炫羽网络科技有限公司",
+  "category_l1": "休闲",
+  "category_l2": "消除",
+  "boards": [
+   "wx/人气榜",
+   "wx/畅玩榜"
+  ],
+  "ranks": {
+   "wx/人气榜": 48,
+   "wx/畅玩榜": 36
+  },
+  "platform_app_ids": {},
+  "first_seen": "2026-06-29",
+  "appearances": 26,
+  "best_rank": 5,
+  "profile_value": "abandoned",
+  "profile_abandoned": true,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原创动物素材和方向提示",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "玩家需要在点按之前看清朝向与阻挡关系"
+  },
+  "asset_notes": "原型估算：原创动物素材和方向提示",
+  "notes": "渠道资料对应南京炫羽微信版本，并有挪猪宣传文案线索。旧稿的自由追捕和围堵规则未用于此版，机制未实测。。验收口径：档案基于来源转述和分析，未实机验证。关卡、数值、广告频次及运营细则以所列来源为限。",
+  "cost_score": 2.0,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "据同主体渠道资料，关卡里小猪各有朝向。点击后小猪沿该方向移动，路径受挡时需要先移走挡路对象。按顺序让小猪离场以推进关卡。",
+  "highlights": [
+   "根据朝向和遮挡安排离场顺序"
+  ],
+  "innovations": [
+   "玩家需要在点按之前看清朝向与阻挡关系"
+  ],
+  "target_user": "分析：偏好短局顺序解谜的用户",
+  "monetization": "实际广告、内购和奖励条件未核实。",
+  "lifecycle": "未核实"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "玩家需要在点按之前看清朝向与阻挡关系",
+  "suggestions": [
+   "用原创题材测试根据朝向和遮挡安排离场顺序",
+   "用无解和近似解布局测试提示能力"
+  ],
+  "risks": [
+   "玩家需要在点按之前看清朝向与阻挡关系"
+  ],
+  "effort": "相对难度见八维。具体工时待包含真实素材的原型评估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "单关反馈可用来检验玩家是否理解根据朝向和遮挡安排离场顺序"
+    },
+    {
+     "lens": "用户",
+     "text": "玩家需要在点按之前看清朝向与阻挡关系"
+    },
+    {
+     "lens": "业务",
+     "text": "先用少量原创关验证预期成本，重点投入原创动物素材和方向提示"
+    },
+    {
+     "lens": "业务",
+     "text": "迭代判断应记录误触与受阻次数"
+    }
+   ],
+   "how": [
+    "用活动位做一组原创的短谜题，检验规则教学效果",
+    "记录误触与受阻次数，决定是否扩大题量"
+   ],
+   "gain": [
+    "验证首关规则理解",
+    "识别误操作来源",
+    "估算关卡制作与验题成本",
+    "保留误触与受阻次数作为迭代指标"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "授权与合作意向未核实"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "限时挑战",
+     "how": "用原创素材实现少量排布，验证根据朝向和遮挡安排离场顺序"
+    }
+   ]
+  },
+  "summary": "分析重点为根据朝向和遮挡安排离场顺序"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "渠道资料对应南京炫羽微信版本，并有挪猪宣传文案线索。旧稿的自由追捕和围堵规则未用于此版，机制未实测。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://www.soyobus.com/tool/wxminigame/game/zhuajinzhuyouxi",
+  "https://ai.xianjianwendao.com/kb/tracking/games/d3dc8ff262788f5f"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "抓金猪游戏_5cbe26"
+}
