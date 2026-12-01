@@ -1,0 +1,274 @@
+{
+ "schema_version": 1,
+ "name": "Royal Match",
+ "updated_at": "2026-12-01",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Dream Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 19,
+   "android/美区免费榜": 20
+  },
+  "platform_app_ids": {
+   "ios": "1482155847",
+   "android": "com.dreamgames.royalmatch"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 30,
+  "best_rank": 15,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "推测 Unity（第三方工具扫描）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "欧式宫廷卡通：暖金与宝蓝配色、圆润家具与角色立绘，关卡棋盘高饱和色块、障碍物造型具象化",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 2,
+   "logic": 4,
+   "data": 4,
+   "server": 2,
+   "audio": 3
+  },
+  "dim_notes": {
+   "engine": "第三方工具扫描提示可能使用 Unity。三消框架可复用，内容量主要取决于障碍组合和关卡工具。",
+   "art": "成套的宫廷场景、家具、角色与障碍物，且关卡背景随区域变化，是持续的美术供给",
+   "logic": "上千个手工关卡 + 障碍类型（箱笼、布帘、链条等）+ 道具组合，关卡设计与难度曲线是核心工量",
+   "data": "金币、生命、道具（锤子/火箭/彩虹球）、宝箱、区域解锁与活动赛季并行，属中等复杂度经济",
+   "server": "以关卡进度云存档与活动结算为主，无实时对战"
+  },
+  "asset_notes": "2D 场景与 UI 资产为主，关卡棋盘用统一底图 + 障碍叠加，素材可模块化复用",
+  "notes": "商店确认三消与城堡装修。第三方引擎扫描为线索，营收与下载模型口径分歧较大。。验收说明：本档案根据网络资料整理，未实机验证。衍生设计、成本、商业化建议是分析；未核实的精确数值和版本细节不作定论。",
+  "cost_score": 3.12,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "每关给定步数，在棋盘上交换相邻色块凑三连消除，完成关卡目标（清理障碍、救出角色、收集物品）即过关；过关得金币与星星，用来修复国王的城堡房间、解锁新区域。卡关时可用道具或等生命恢复，也可以买金币续。",
+  "highlights": [
+   "连锁消除时的连击音效与棋盘震动层层叠加，一次五连能触发整屏清场，反馈密度极高",
+   "过关即推进一段城堡修复进度，三消的短期爽感被接上了「把破城堡修好」的长期可视目标",
+   "完全无广告（官方主打卖点），失败不会被插屏打断，这一点在同类里是稀缺体验",
+   "每关目标写法具体（救出国王、清理布帘），比抽象分数更容易理解"
+  ],
+  "innovations": [
+   "把「无广告」做成核心卖点并用纯内购支撑，在 IAA 主导的三消赛道里形成了明确的体验差异",
+   "城堡修复的元游戏与关卡推进强绑定，让每一关的胜利都有叙事落点"
+  ],
+  "target_user": "30-55 岁女性为主的中重度休闲用户，欧美市场占比高，愿意为省时间付费",
+  "monetization": "商店列有内购并宣传无广告体验；实际收入构成未核实。",
+  "lifecycle": "商店可见长期更新与活动；营收及下载量未采用第三方估算。"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "三消本身零壁垒，但 Royal Match 的位置是「用千关内容 + 纯内购无广告」撑起来的中重度市场，这个位置的入场成本是持续的关卡产能与买量预算。跟随者要么做 IAA 版本（与它不在同一竞争层），要么在关卡质量上正面竞争（几乎不可能）。",
+  "suggestions": [
+   "若做三消，走 IAA 路线且不做元游戏，把成本压到 30 关 + 每日挑战，靠广告而非关卡深度变现",
+   "把「无广告」作为可选内购承诺（一次付费去广告），在中度产品里形成体验差异",
+   "题材上避开宫廷装修，改做「老宅翻新」「渔港修复」等同样有空间叙事的场景"
+  ],
+  "risks": [
+   "三消赛道被头部（Royal Match、糖果传奇、梦幻花园系）彻底锁死，买量 CPI 极高",
+   "千关内容与难度曲线需要长期投入，小团队无法维持更新节奏",
+   "纯内购模式要求高 ARPPU，若付费设计不到位会出现「既不赚钱又得罪用户」"
+  ],
+  "effort": "相对难度见八维评分，工期需按原创原型、素材数量及目标设备重新估算。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户买的是「不被打断地玩一局」——本作纯内购零广告，Google Play 4.6 分、1100 万条评价，说明无广告本身就是可感知的溢价点"
+    },
+    {
+     "lens": "用户",
+     "text": "交换三连的规则全人类都懂，零教学；但元游戏（修城堡）是留存的一半，砍掉后玩家通关即走"
+    },
+    {
+     "lens": "业务",
+     "text": "「无广告 + 一次性去广告内购」是我们现有广告策略的直接对照实验，能用来量化「少赚广告费换留存」是否划算"
+    },
+    {
+     "lens": "业务",
+     "text": "三消框架成熟可复用，但千关内容产能跟不上，只能做 30–50 关的活动规模，无法作为主营产品"
+    }
+   ],
+   "how": [
+    "在自己的产品里做一个「去广告内购」实验组，观察付费率与留存变化，两周可出结论",
+    "把三消做成 30 关的小活动（不做元游戏），两个月周期内验证参与率，不投入长线关卡产能"
+   ],
+   "gain": [
+    "拿到「去广告内购」在本用户群的真实付费意愿数据，直接指导广告策略",
+    "以 30 关的小活动验证三消入口的拉新效率，避免投入千关级产能",
+    "沉淀一套「关卡目标具象化」的设计规范（救角色/清障碍优于纯分数）",
+    "明确不做中重度三消的判断，避免与头部正面竞争"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "Dream Games 自研自发（土耳其厂商，仅两款产品），Royal Match 单月全球收入约 第三方估算值，无对外代理动机",
+    "体量与买量能力远超我们，合作不具备现实基础"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "家装品牌私域",
+     "how": "把「修城堡」换成「装修样板间」，过关解锁真实 SKU，点击跳转商品页"
+    },
+    {
+     "scene": "连锁酒店会员成长",
+     "how": "把区域解锁换成会员等级房间，每级一套可视化改造"
+    }
+   ]
+  },
+  "summary": "去广告内购值得做对照实验；三消本体勿跟进"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/9d/83/d99d834a-172e-0962-988c-5c95acc4ce97/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（us）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/18/10/8718109c-4eeb-a3b0-be97-62706c895025/edede7e9-6c2e-401d-804d-32d96e7b4641_iphone-8.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/8b/2a/068b2a83-9836-32fd-582c-be7b71e92c42/8a9faf28-7d4a-4fda-b041-58bb23805549_dining_room.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/3a/77/e13a77a8-7f4b-e90d-1462-2fb97781227f/7e33d9b3-9323-40f8-a631-60d44884338f_bird.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/79/0d/e0790d64-8463-d474-d695-ddb2dc252526/5d092e2d-bf50-423b-bb69-29df18b23542_garden.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/19/93/3b1993b7-92ce-5353-6269-15f942217586/f8ac570a-bb40-467b-8586-7846389a1901_1242x2208_07.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/a4/e5/06a4e5bd-15e2-67e9-2f22-bd14719ac749/628e28fd-2471-467e-a6d8-2b311cec0614_ipad.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/53/fb/2053fbd5-b1ed-6655-40fe-2489d94af24f/45369cdf-c9d9-4f1c-8fac-77a1e20a7f13_ipad_pro_dining_room_adjusted_PS_final.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/a8/e9/d0a8e9d0-856e-6062-a944-d1363c663cf5/aea9595f-ed2a-4381-949f-e45d7f3117b2_ipad_level_bird.jpeg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/9b/12/309b127c-76b1-5ec0-2cac-985033a46d1e/e8088e19-9bca-4975-bd5d-ee6bfb9828a2_ipad_area.jpeg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/aa/18/a9aa18f3-2eeb-bd2e-bedb-01616a3658b1/6ad22f78-2b2e-4eeb-a4c2-6aec2e8196f0_2048x2732_07.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 10"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "Dream Games 的 Google Play 页面介绍三消与装修。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Unity 为第三方扫描推断；不同模型的收入数据未作采用。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.dreamgames.royalmatch",
+  "https://www.appgoblin.info/apps/1482155847",
+  "https://appgazers.com/reports/apps/android-com.dreamgames.royalmatch",
+  "https://appark.ai/cn/blog/mobile-game-revenue-downloads-top30-2026-10",
+  "https://appvulture.com/apps/royal-match-android"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "Royal Match",
+  "country": "us",
+  "track_id": 1482155847,
+  "seller": "Dream Games Dijital Teknolojiler A.S.",
+  "genres": [
+   "Games",
+   "Casual",
+   "Puzzle"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/9d/83/d99d834a-172e-0962-988c-5c95acc4ce97/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/18/10/8718109c-4eeb-a3b0-be97-62706c895025/edede7e9-6c2e-401d-804d-32d96e7b4641_iphone-8.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/8b/2a/068b2a83-9836-32fd-582c-be7b71e92c42/8a9faf28-7d4a-4fda-b041-58bb23805549_dining_room.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/3a/77/e13a77a8-7f4b-e90d-1462-2fb97781227f/7e33d9b3-9323-40f8-a631-60d44884338f_bird.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/79/0d/e0790d64-8463-d474-d695-ddb2dc252526/5d092e2d-bf50-423b-bb69-29df18b23542_garden.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/19/93/3b1993b7-92ce-5353-6269-15f942217586/f8ac570a-bb40-467b-8586-7846389a1901_1242x2208_07.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/a4/e5/06a4e5bd-15e2-67e9-2f22-bd14719ac749/628e28fd-2471-467e-a6d8-2b311cec0614_ipad.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/53/fb/2053fbd5-b1ed-6655-40fe-2489d94af24f/45369cdf-c9d9-4f1c-8fac-77a1e20a7f13_ipad_pro_dining_room_adjusted_PS_final.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/a8/e9/d0a8e9d0-856e-6062-a944-d1363c663cf5/aea9595f-ed2a-4381-949f-e45d7f3117b2_ipad_level_bird.jpeg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/9b/12/309b127c-76b1-5ec0-2cac-985033a46d1e/e8088e19-9bca-4975-bd5d-ee6bfb9828a2_ipad_area.jpeg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/aa/18/a9aa18f3-2eeb-bd2e-bedb-01616a3658b1/6ad22f78-2b2e-4eeb-a4c2-6aec2e8196f0_2048x2732_07.png/626x1112bb.jpg"
+  ],
+  "description": "King Robert needs your help to restore Royal Castle’s former glory. Break the obstacles and combine amazing power-ups to beat joyful and challenging levels! Keep unlocking wonderful areas by playing fun match-3 levels! Come along now and join the fun!\n\nOnce you play, you will come for Royal Match every day!\n\nRoyal Match features:\n• A new unique taste in match-3 levels with amusing obstacles and fun levels!\n• Collect loads of coins in bonus levels!\n• Lots of powerful boosters await for you to unlock them!\n• Open amazing chests to win magnificent rewards!\n• Restore the Royal Castle into an amazing and wonderful place!\n• Explore the new rooms, royal chambers, splendid gardens, and many more exciting areas!",
+  "release_notes": "Are you ready for a fun new update?\n\n• Get ready for amazing 100 NEW LEVELS! Make a splash and bubble up SOAPS with the ROYAL BATHTUB!\n\n• Explore the NEW AREA! Kick up some dust at the MOTOCROSS TRACK!\n\nNew levels are coming in every two weeks! Be sure to update your game to get the latest content!",
+  "file_size_bytes": 331468800,
+  "min_os": "15.0",
+  "version": "38174",
+  "release_date": "2021-02-25",
+  "rating": 4.69082,
+  "rating_count": 3824437,
+  "price": "Free",
+  "advisory": "12+",
+  "url": "https://apps.apple.com/us/app/royal-match/id1482155847?uo=4",
+  "fetched_at": "2026-09-21T01:10:26+08:00"
+ },
+ "slug": "Royal_Match_aefb44"
+}

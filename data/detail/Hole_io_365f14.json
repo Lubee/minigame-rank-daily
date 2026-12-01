@@ -1,0 +1,155 @@
+{
+ "schema_version": 1,
+ "name": "Hole.io",
+ "updated_at": "2026-12-01",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Voodoo",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 69,
+   "android/美区免费榜": 75
+  },
+  "platform_app_ids": {
+   "ios": "1389111413",
+   "android": "io.voodoo.holeio"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 24,
+  "best_rank": 23,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "实现分析参考：原创场景、尺寸判定与吞入反馈",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 4,
+   "physics": 3,
+   "logic": 3,
+   "data": 3,
+   "server": 2,
+   "audio": 3
+  },
+  "dim_notes": {
+   "logic": "地图物体密度失衡会让增长卡住，批量动态物体需要性能验证",
+   "art": "原创场景、尺寸判定与吞入反馈",
+   "data": "难度评分按玩法结构和所需配置估算。"
+  },
+  "asset_notes": "原创验证所需：原创场景、尺寸判定与吞入反馈",
+  "notes": "根据榜单关联包名与 Google Play 正文确认目标；同源商店文案不作为独立实测。引擎及实现成本为未知或分析估算。",
+  "cost_score": 3.12,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "移动黑洞吞下尺寸允许的物体，吃小物件扩大黑洞，再转向更大的目标。商店重点描述吞噬与尺寸增长，各模式的时间和胜负规则待核。",
+  "highlights": [
+   "尺寸门槛把同一地图逐步变成新的路线选择"
+  ],
+  "innovations": [
+   "设计分析：按尺寸吞噬成长"
+  ],
+  "target_user": "推断：偏好按尺寸吞噬成长的移动玩家",
+  "monetization": "Google Play 评论提到去广告，当前版本细则与对手类型未实测。",
+  "lifecycle": "运营周期及留存未实测。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究按尺寸吞噬成长。地图物体密度失衡会让增长卡住，批量动态物体需要性能验证",
+  "suggestions": [
+   "用原创题材验证这一规则。",
+   "先做最小关卡，再针对风险测试。"
+  ],
+  "risks": [
+   "地图物体密度失衡会让增长卡住，批量动态物体需要性能验证"
+  ],
+  "effort": "八维为相对难度。工期根据原创原型及内容产量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "尺寸门槛把同一地图逐步变成新的路线选择是首轮需要验证的体验价值。"
+    },
+    {
+     "lens": "用户",
+     "text": "地图物体密度失衡会让增长卡住，批量动态物体需要性能验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "在现有活动入口用原创原型验证按尺寸吞噬成长。"
+    },
+    {
+     "lens": "业务",
+     "text": "优先评估原创场景、尺寸判定与吞入反馈的复用与维护成本。"
+    }
+   ],
+   "how": [
+    "做独立原型，控制首轮内容投入。",
+    "在体验测试中按成长阶段观察目标选择和空走时间。"
+   ],
+   "gain": [
+    "判断按尺寸吞噬成长是否适合活动入口。",
+    "验证尺寸门槛把同一地图逐步变成新的路线选择能否被理解。",
+    "明确原创场景、尺寸判定与吞入反馈的投入范围。",
+    "获得可复用的测试指标：按成长阶段观察目标选择和空走时间。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "商务条件和授权意向未核实。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "短期原创玩法活动",
+     "how": "在现有入口设计小规模挑战，围绕按尺寸吞噬成长采集行为反馈。"
+    }
+   ]
+  },
+  "summary": "先验证按尺寸吞噬成长及用户对规则的理解。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "核心介绍来自同包名商店页面；未确认的规则已在正文标明。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "成本和适用人群为分析，未进行实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=io.voodoo.holeio"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Hole_io_365f14"
+}

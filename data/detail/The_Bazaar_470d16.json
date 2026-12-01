@@ -1,0 +1,154 @@
+{
+ "schema_version": 1,
+ "name": "The Bazaar",
+ "updated_at": "2026-12-01",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Tempo Games Studio",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜",
+   "android/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 92,
+   "android/美区免费新游榜": 4
+  },
+  "platform_app_ids": {
+   "android": "com.tempogames.thebazaar"
+  },
+  "first_seen": "2026-11-18",
+  "appearances": 8,
+  "best_rank": 3,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "实现分析参考：物品组合调试器与可读的结算面板",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 1,
+   "logic": 5,
+   "data": 5,
+   "server": 4,
+   "audio": 4
+  },
+  "dim_notes": {
+   "logic": "组合数量增长会放大平衡和回归成本",
+   "art": "物品组合调试器与可读的结算面板",
+   "data": "难度评分按玩法结构和所需配置估算。"
+  },
+  "asset_notes": "原创验证所需：物品组合调试器与可读的结算面板",
+  "notes": "根据榜单关联包名与 Google Play 正文确认目标；同源商店文案不作为独立实测。引擎及实现成本为未知或分析估算。",
+  "cost_score": 3.62,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "选定英雄，在一趟随机事件中收集工具、武器等物品并安排到棋盘，利用物品联动处理遭遇和对战；沿途根据新资源调整构筑。",
+  "highlights": [
+   "棋盘位置与物品联动形成构筑选择"
+  ],
+  "innovations": [
+   "设计分析：英雄棋盘构筑"
+  ],
+  "target_user": "推断：偏好英雄棋盘构筑的移动玩家",
+  "monetization": "商店明确有多人玩法，匹配和结算架构未公开。",
+  "lifecycle": "运营周期及留存未实测。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究英雄棋盘构筑。组合数量增长会放大平衡和回归成本",
+  "suggestions": [
+   "用原创题材验证这一规则。",
+   "先做最小关卡，再针对风险测试。"
+  ],
+  "risks": [
+   "组合数量增长会放大平衡和回归成本"
+  ],
+  "effort": "八维为相对难度。工期根据原创原型及内容产量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "棋盘位置与物品联动形成构筑选择是首轮需要验证的体验价值。"
+    },
+    {
+     "lens": "用户",
+     "text": "组合数量增长会放大平衡和回归成本。"
+    },
+    {
+     "lens": "业务",
+     "text": "在现有活动入口用原创原型验证英雄棋盘构筑。"
+    },
+    {
+     "lens": "业务",
+     "text": "优先评估物品组合调试器与可读的结算面板的复用与维护成本。"
+    }
+   ],
+   "how": [
+    "做独立原型，控制首轮内容投入。",
+    "在体验测试中测试不同初始物品下有效构筑的数量。"
+   ],
+   "gain": [
+    "判断英雄棋盘构筑是否适合活动入口。",
+    "验证棋盘位置与物品联动形成构筑选择能否被理解。",
+    "明确物品组合调试器与可读的结算面板的投入范围。",
+    "获得可复用的测试指标：测试不同初始物品下有效构筑的数量。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "商务条件和授权意向未核实。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "短期原创玩法活动",
+     "how": "在现有入口设计小规模挑战，围绕英雄棋盘构筑采集行为反馈。"
+    }
+   ]
+  },
+  "summary": "先验证英雄棋盘构筑及用户对规则的理解。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "核心介绍来自同包名商店页面；未确认的规则已在正文标明。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "成本和适用人群为分析，未进行实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.tempogames.thebazaar"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "The_Bazaar_470d16"
+}

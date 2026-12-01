@@ -1,0 +1,155 @@
+{
+ "schema_version": 1,
+ "name": "Color Block Jam",
+ "updated_at": "2026-12-01",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Rollic Games",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 87,
+   "android/美区免费榜": 55
+  },
+  "platform_app_ids": {
+   "ios": "6504332779",
+   "android": "com.GybeGames.ColorBlockJam"
+  },
+  "first_seen": "2026-08-27",
+  "appearances": 22,
+  "best_rank": 18,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "实现分析参考：可解性检查、色觉友好标记和原创布局",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 4,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "实体尺寸、出口规则和关卡解法必须一致，个别关卡限制需实测",
+   "art": "可解性检查、色觉友好标记和原创布局",
+   "data": "难度评分按玩法结构和所需配置估算。"
+  },
+  "asset_notes": "原创验证所需：可解性检查、色觉友好标记和原创布局",
+  "notes": "根据榜单关联包名与 Google Play 正文确认目标；同源商店文案不作为独立实测。引擎及实现成本为未知或分析估算。",
+  "cost_score": 2.12,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "在有限空间滑动不同形状的色块，把每块引到相同颜色的出口。先移走挡路色块为其他目标腾空间，依次清场。",
+  "highlights": [
+   "出口方向与滑块占位构成解题顺序"
+  ],
+  "innovations": [
+   "设计分析：同色门滑块解谜"
+  ],
+  "target_user": "推断：偏好同色门滑块解谜的移动玩家",
+  "monetization": "查看的是 Rollic Games 对应包名。商业化频次与具体触发点未核实。",
+  "lifecycle": "运营周期及留存未实测。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究同色门滑块解谜。实体尺寸、出口规则和关卡解法必须一致，个别关卡限制需实测",
+  "suggestions": [
+   "用原创题材验证这一规则。",
+   "先做最小关卡，再针对风险测试。"
+  ],
+  "risks": [
+   "实体尺寸、出口规则和关卡解法必须一致，个别关卡限制需实测"
+  ],
+  "effort": "八维为相对难度。工期根据原创原型及内容产量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "出口方向与滑块占位构成解题顺序是首轮需要验证的体验价值。"
+    },
+    {
+     "lens": "用户",
+     "text": "实体尺寸、出口规则和关卡解法必须一致，个别关卡限制需实测。"
+    },
+    {
+     "lens": "业务",
+     "text": "在现有活动入口用原创原型验证同色门滑块解谜。"
+    },
+    {
+     "lens": "业务",
+     "text": "优先评估可解性检查、色觉友好标记和原创布局的复用与维护成本。"
+    }
+   ],
+   "how": [
+    "做独立原型，控制首轮内容投入。",
+    "在体验测试中比较阻塞与误判出口造成的卡关。"
+   ],
+   "gain": [
+    "判断同色门滑块解谜是否适合活动入口。",
+    "验证出口方向与滑块占位构成解题顺序能否被理解。",
+    "明确可解性检查、色觉友好标记和原创布局的投入范围。",
+    "获得可复用的测试指标：比较阻塞与误判出口造成的卡关。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "商务条件和授权意向未核实。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "短期原创玩法活动",
+     "how": "在现有入口设计小规模挑战，围绕同色门滑块解谜采集行为反馈。"
+    }
+   ]
+  },
+  "summary": "先验证同色门滑块解谜及用户对规则的理解。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "核心介绍来自同包名商店页面；未确认的规则已在正文标明。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "成本和适用人群为分析，未进行实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.GybeGames.ColorBlockJam"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Color_Block_Jam_d04af8"
+}

@@ -1,0 +1,154 @@
+{
+ "schema_version": 1,
+ "name": "Fidget Trading: Dumpling Party",
+ "updated_at": "2026-12-01",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Novix Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜",
+   "android/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 88,
+   "android/美区免费新游榜": 14
+  },
+  "platform_app_ids": {
+   "android": "com.fidget.dumplingparty"
+  },
+  "first_seen": "2026-10-23",
+  "appearances": 3,
+  "best_rank": 9,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "实现分析参考：原创道具图鉴、交换动画与触碰反馈",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 2,
+   "data": 3,
+   "server": 1,
+   "audio": 3
+  },
+  "dim_notes": {
+   "logic": "收藏内容若缺少明显差异，交易很容易退化成机械换物",
+   "art": "原创道具图鉴、交换动画与触碰反馈",
+   "data": "难度评分按玩法结构和所需配置估算。"
+  },
+  "asset_notes": "原创验证所需：原创道具图鉴、交换动画与触碰反馈",
+  "notes": "根据榜单关联包名与 Google Play 正文确认目标；同源商店文案不作为独立实测。引擎及实现成本为未知或分析估算。",
+  "cost_score": 2.12,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "在虚拟交易中提出交换要约，把手里的饺子捏捏与其他道具交换，权衡想留下的款式与新收藏。交易对手类型与估价规则未核实。",
+  "highlights": [
+   "通过接受或拒绝决定收藏的进展"
+  ],
+  "innovations": [
+   "设计分析：捏捏道具交易"
+  ],
+  "target_user": "推断：偏好捏捏道具交易的移动玩家",
+  "monetization": "商店说明交换与收集，实际广告和内购点位待核。",
+  "lifecycle": "运营周期及留存未实测。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究捏捏道具交易。收藏内容若缺少明显差异，交易很容易退化成机械换物",
+  "suggestions": [
+   "用原创题材验证这一规则。",
+   "先做最小关卡，再针对风险测试。"
+  ],
+  "risks": [
+   "收藏内容若缺少明显差异，交易很容易退化成机械换物"
+  ],
+  "effort": "八维为相对难度。工期根据原创原型及内容产量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "通过接受或拒绝决定收藏的进展是首轮需要验证的体验价值。"
+    },
+    {
+     "lens": "用户",
+     "text": "收藏内容若缺少明显差异，交易很容易退化成机械换物。"
+    },
+    {
+     "lens": "业务",
+     "text": "在现有活动入口用原创原型验证捏捏道具交易。"
+    },
+    {
+     "lens": "业务",
+     "text": "优先评估原创道具图鉴、交换动画与触碰反馈的复用与维护成本。"
+    }
+   ],
+   "how": [
+    "做独立原型，控制首轮内容投入。",
+    "在体验测试中记录用户接受交换和放弃交换的比例。"
+   ],
+   "gain": [
+    "判断捏捏道具交易是否适合活动入口。",
+    "验证通过接受或拒绝决定收藏的进展能否被理解。",
+    "明确原创道具图鉴、交换动画与触碰反馈的投入范围。",
+    "获得可复用的测试指标：记录用户接受交换和放弃交换的比例。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "商务条件和授权意向未核实。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "短期原创玩法活动",
+     "how": "在现有入口设计小规模挑战，围绕捏捏道具交易采集行为反馈。"
+    }
+   ]
+  },
+  "summary": "先验证捏捏道具交易及用户对规则的理解。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "核心介绍来自同包名商店页面；未确认的规则已在正文标明。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "成本和适用人群为分析，未进行实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.fidget.dumplingparty"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Fidget_Trading_Dumpling_Party_71a810"
+}

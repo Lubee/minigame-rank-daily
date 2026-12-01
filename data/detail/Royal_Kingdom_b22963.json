@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "name": "Royal Kingdom",
+ "updated_at": "2026-12-01",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Dream Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 62,
+   "android/美区免费榜": 96
+  },
+  "platform_app_ids": {
+   "ios": "1606549505",
+   "android": "com.dreamgames.royalkingdom"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 36,
+  "best_rank": 14,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "实现分析参考：原创障碍组件、清除反馈和街区内容",
+  "dims": {
+   "engine": 3,
+   "art": 5,
+   "anim": 4,
+   "physics": 2,
+   "logic": 4,
+   "data": 5,
+   "server": 3,
+   "audio": 4
+  },
+  "dim_notes": {
+   "logic": "美术与关卡持续供给成本高，扩区域前需核算维护成本",
+   "art": "原创障碍组件、清除反馈和街区内容",
+   "data": "难度评分按玩法结构和所需配置估算。"
+  },
+  "asset_notes": "原创验证所需：原创障碍组件、清除反馈和街区内容",
+  "notes": "根据榜单关联包名与 Google Play 正文确认目标；同源商店文案不作为独立实测。引擎及实现成本为未知或分析估算。",
+  "cost_score": 3.75,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "完成三消关卡里的目标，赚取建设资源并推进王国区域解锁。商店将部分关卡包装为抵御进攻及破坏敌方建筑。",
+  "highlights": [
+   "局内解谜奖励转化为可见的区域进度"
+  ],
+  "innovations": [
+   "设计分析：三消与王国建设"
+  ],
+  "target_user": "推断：偏好三消与王国建设的移动玩家",
+  "monetization": "商店可见活动、赛季和收集模块，不能据此推断营收配比。",
+  "lifecycle": "运营周期及留存未实测。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究三消与王国建设。美术与关卡持续供给成本高，扩区域前需核算维护成本",
+  "suggestions": [
+   "用原创题材验证这一规则。",
+   "先做最小关卡，再针对风险测试。"
+  ],
+  "risks": [
+   "美术与关卡持续供给成本高，扩区域前需核算维护成本"
+  ],
+  "effort": "八维为相对难度。工期根据原创原型及内容产量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "局内解谜奖励转化为可见的区域进度是首轮需要验证的体验价值。"
+    },
+    {
+     "lens": "用户",
+     "text": "美术与关卡持续供给成本高，扩区域前需核算维护成本。"
+    },
+    {
+     "lens": "业务",
+     "text": "在现有活动入口用原创原型验证三消与王国建设。"
+    },
+    {
+     "lens": "业务",
+     "text": "优先评估原创障碍组件、清除反馈和街区内容的复用与维护成本。"
+    }
+   ],
+   "how": [
+    "做独立原型，控制首轮内容投入。",
+    "在体验测试中对比建筑目标对下一关启动率的影响。"
+   ],
+   "gain": [
+    "判断三消与王国建设是否适合活动入口。",
+    "验证局内解谜奖励转化为可见的区域进度能否被理解。",
+    "明确原创障碍组件、清除反馈和街区内容的投入范围。",
+    "获得可复用的测试指标：对比建筑目标对下一关启动率的影响。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "商务条件和授权意向未核实。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "短期原创玩法活动",
+     "how": "在现有入口设计小规模挑战，围绕三消与王国建设采集行为反馈。"
+    }
+   ]
+  },
+  "summary": "先验证三消与王国建设及用户对规则的理解。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "核心介绍来自同包名商店页面；未确认的规则已在正文标明。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "成本和适用人群为分析，未进行实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.dreamgames.royalkingdom",
+  "https://apps.apple.com/us/app/royal-kingdom/id1606549505"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Royal_Kingdom_b22963"
+}

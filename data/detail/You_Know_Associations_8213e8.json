@@ -1,0 +1,155 @@
+{
+ "schema_version": 1,
+ "name": "You Know: Associations",
+ "updated_at": "2026-12-01",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Tripledot Studios Limited",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 65,
+   "ios/美区免费榜": 83
+  },
+  "platform_app_ids": {
+   "android": "com.tripledot.cardassociation",
+   "ios": "6756664092"
+  },
+  "first_seen": "2026-08-26",
+  "appearances": 15,
+  "best_rank": 18,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "实现分析参考：原创类别词库、合法提示和回合机制",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 4,
+   "data": 3,
+   "server": 4,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "类别翻译和模糊边界会造成争议，联机实现还需处理断线和超时",
+   "art": "原创类别词库、合法提示和回合机制",
+   "data": "难度评分按玩法结构和所需配置估算。"
+  },
+  "asset_notes": "原创验证所需：原创类别词库、合法提示和回合机制",
+  "notes": "根据榜单关联包名与 Google Play 正文确认目标；同源商店文案不作为独立实测。引擎及实现成本为未知或分析估算。",
+  "cost_score": 2.62,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "轮流用颜色或类别和弃牌堆顶卡匹配，无法出牌时抽牌。反转、跳过、让对方抽牌或更换类别等功能牌会改变本轮节奏。",
+  "highlights": [
+   "类别联想和颜色组成两种合法出牌路径"
+  ],
+  "innovations": [
+   "设计分析：颜色或类别出牌"
+  ],
+  "target_user": "推断：偏好颜色或类别出牌的移动玩家",
+  "monetization": "Google Play 说明有多人出牌，广告和内购点位未核实。",
+  "lifecycle": "运营周期及留存未实测。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究颜色或类别出牌。类别翻译和模糊边界会造成争议，联机实现还需处理断线和超时",
+  "suggestions": [
+   "用原创题材验证这一规则。",
+   "先做最小关卡，再针对风险测试。"
+  ],
+  "risks": [
+   "类别翻译和模糊边界会造成争议，联机实现还需处理断线和超时"
+  ],
+  "effort": "八维为相对难度。工期根据原创原型及内容产量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "类别联想和颜色组成两种合法出牌路径是首轮需要验证的体验价值。"
+    },
+    {
+     "lens": "用户",
+     "text": "类别翻译和模糊边界会造成争议，联机实现还需处理断线和超时。"
+    },
+    {
+     "lens": "业务",
+     "text": "在现有活动入口用原创原型验证颜色或类别出牌。"
+    },
+    {
+     "lens": "业务",
+     "text": "优先评估原创类别词库、合法提示和回合机制的复用与维护成本。"
+    }
+   ],
+   "how": [
+    "做独立原型，控制首轮内容投入。",
+    "在体验测试中分别统计按类别与按颜色成功出牌的比例。"
+   ],
+   "gain": [
+    "判断颜色或类别出牌是否适合活动入口。",
+    "验证类别联想和颜色组成两种合法出牌路径能否被理解。",
+    "明确原创类别词库、合法提示和回合机制的投入范围。",
+    "获得可复用的测试指标：分别统计按类别与按颜色成功出牌的比例。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "商务条件和授权意向未核实。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "短期原创玩法活动",
+     "how": "在现有入口设计小规模挑战，围绕颜色或类别出牌采集行为反馈。"
+    }
+   ]
+  },
+  "summary": "先验证颜色或类别出牌及用户对规则的理解。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "核心介绍来自同包名商店页面；未确认的规则已在正文标明。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "成本和适用人群为分析，未进行实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.tripledot.cardassociation"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "You_Know_Associations_8213e8"
+}
