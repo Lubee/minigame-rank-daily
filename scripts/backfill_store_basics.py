@@ -17,7 +17,7 @@ from store_videos import VIDEO_FIELDS
 
 ROOT = Path(__file__).resolve().parents[1]
 DAY = datetime.now(timezone(timedelta(hours=8))).date().isoformat()
-OUT = ROOT.parent / 'outputs' / ('basic-profile-backfill-' + DAY)
+OUT = ROOT.parent / 'outputs' / ('monthly-basic-metadata-' + DAY[:7])
 FIELDS = ('name', 'publisher', 'description', 'version', 'icon', 'screenshots', 'category',
           'supported_platforms', 'free', 'price', 'currency', 'rating', 'rating_count',
           'review_count', 'installs', 'metrics_checked_at', 'videos', 'video_checked_at',
@@ -29,7 +29,7 @@ def main():
     store_path = ROOT / 'data/base/store-apps.json'
     catalog_path = ROOT / 'data/releases/catalog.json'
     snapshots = sorted((ROOT / 'data/releases').glob('????-??-??.json'))
-    snapshot_path = snapshots[-1] if snapshots else None
+    snapshot_path = next((path for path in snapshots if path.stem == DAY), None)
     paths = [store_path, catalog_path, *([snapshot_path] if snapshot_path else [])]
     for path in paths:
         backup = OUT / ('before-' + path.name)
@@ -48,7 +48,13 @@ def main():
         key = f"ios:us:{record['id']}" if record['platform'] == 'ios' else f"android:{record['id']}"
         targets.setdefault(key, {**record, 'country': 'us'})
 
+    fingerprints = {path: path.read_bytes() for path in paths if path.exists()}
+
     def checkpoint():
+        for path in paths:
+            expected = fingerprints.get(path)
+            if expected is not None and path.read_bytes() != expected:
+                raise RuntimeError(f'Concurrent modification detected: {path}')
         for key, app in store.items():
             if app.get('platform') == 'ios':
                 app.pop('video_error', None)
@@ -73,6 +79,7 @@ def main():
             snapshot['basic_media'] = {'total': len(catalog['apps']), 'complete': sum(r.get('media_status') == 'complete' for r in catalog['apps'].values())}
             save(snapshot_path, snapshot)
         save(progress_path, progress)
+        fingerprints.update({path: path.read_bytes() for path in paths if path.exists()})
 
     def accept(key, detail):
         original = targets[key]
@@ -94,19 +101,24 @@ def main():
         app['media_checked_at'] = now.isoformat()
         app['details_checked_on' if original['platform'] == 'android' else 'checked_on'] = DAY
         raw_fields = ('trackId', 'trackName', 'genreIds', 'primaryGenreId', 'releaseDate', 'currentVersionReleaseDate', 'price', 'currency', 'sellerName', 'artistName', 'artworkUrl512', 'supportedDevices') if original['platform'] == 'ios' else ('appId', 'title', 'genreId', 'released', 'updated', 'developer', 'free', 'price', 'currency', 'icon', *VIDEO_FIELDS)
-        app['release_info'] = {field: detail.get(field) for field in (*raw_fields, *METRIC_FIELDS)}
+        app.setdefault('release_info', {}).update({field: detail[field] for field in (*raw_fields, *METRIC_FIELDS)
+                                                   if field in detail and detail[field] is not None and detail[field] != '' and detail[field] != []})
         if original['platform'] == 'android':
             app['video_error'] = None
         progress[key] = {'status': 'success', 'name': app['name'], 'checked_at': now.isoformat(),
-                         'missing': result['media_missing']}
+                         'missing': [field for field in FIELDS if field not in ('media_missing', 'media_status', 'videos', 'video_checked_at')
+                                     and (result.get(field) is None or result.get(field) == '' or result.get(field) == [])]}
 
     def failure(key, error):
         progress[key] = {'status': 'failed', 'name': targets[key].get('name'),
-                         'error': str(error)[:500], 'checked_at': datetime.now(timezone.utc).isoformat()}
+                         'error': str(error)[:500], 'kind': ('rate_limited' if '429' in str(error) else 'unavailable' if 'unavailable' in str(error) or '404' in str(error) else 'timeout' if 'timeout' in str(error).lower() or 'timed out' in str(error).lower() else 'request_or_validation'), 'checked_at': datetime.now(timezone.utc).isoformat()}
 
     print(f'Targets: {len(targets)}; Apple video paused', flush=True)
     for round_index in range(2):
+        limited_platforms = set()
         for platform, country in (('ios', 'us'), ('ios', 'cn'), ('ios', 'jp'), ('android', 'us')):
+            if platform in limited_platforms:
+                continue
             pending = [key for key, app in targets.items() if app['platform'] == platform
                        and app['country'] == country and progress.get(key, {}).get('status') != 'success']
             size = 25 if platform == 'ios' else 12
@@ -144,6 +156,7 @@ def main():
                 successes = sum(progress.get(key, {}).get('status') == 'success' for key in targets)
                 print(f'Round {round_index + 1} {platform}/{country} {min(start + size, len(pending))}/{len(pending)}; total success={successes}/{len(targets)}', flush=True)
                 if rate_limited:
+                    limited_platforms.add(platform)
                     print('Rate limited; stop this platform until retry round', flush=True)
                     break
                 time.sleep(1)
@@ -165,6 +178,8 @@ def main():
             'success': sum(progress.get(key, {}).get('status') == 'success' for key in keys),
             'failed': sum(progress.get(key, {}).get('status') == 'failed' for key in keys),
             'unattempted': sum(key not in progress for key in keys),
+            'attempted': sum(key in progress for key in keys),
+            'missing_fields': sum(len(progress.get(key, {}).get('missing', [])) for key in keys),
         }
     summary['failed'] = [{'key': key, **progress.get(key, {'status': 'unattempted'})} for key in targets if progress.get(key, {}).get('status') != 'success']
     save(OUT / 'summary.json', summary)
