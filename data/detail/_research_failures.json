@@ -303,5 +303,18 @@
     "recorded_at": "2026-11-23T13:00:40.092411+08:00"
    }
   }
+ },
+ "通关八百关": {
+  "name": "通关八百关",
+  "rounds": {
+   "acceptance:2026-12-02:review1": {
+    "type": "acceptance_rejection",
+    "reason": "可归属的榜单资料只有作品身份，交付转述的应用宝短句仅给出异兽蛋题材；搜索未取得能支撑合成孵化、战斗或800关目标的材料。剔除这些猜测后缺少可用核心循环，按本次验收停止，不记调研不足轮次。",
+    "recorded_at": "2026-12-02T13:26:16+08:00"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_task_id": "workbuddy-2026-12-02-20",
+  "research_insufficient_count": 0
  }
 }

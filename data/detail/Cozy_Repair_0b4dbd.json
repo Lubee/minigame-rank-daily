@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "name": "Cozy Repair",
+ "updated_at": "2026-12-02",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Think Different FC.",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 39
+  },
+  "platform_app_ids": {
+   "android": "com.fc.electronic.repair.shop.simulator"
+  },
+  "first_seen": "2026-11-25",
+  "appearances": 1,
+  "best_rank": 39,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型表现参考：原创设备分层模型、接头、拆装音效",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 4,
+   "physics": 2,
+   "logic": 4,
+   "data": 3,
+   "server": 1,
+   "audio": 4
+  },
+  "dim_notes": {
+   "logic": "故障诊断与翻新前后对照",
+   "art": "原创设备分层模型、接头、拆装音效",
+   "data": "难度为相对估算，待原型核定。"
+  },
+  "asset_notes": "原创原型需要原创设备分层模型、接头、拆装音效。",
+  "notes": "玩家评论提到广告与去广告购买，实际触发规则未核实。",
+  "cost_score": 3.12,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "从客户队列挑选设备，拆开外壳、清理并判断故障，替换或连接部件后组装测试，再把设备还给客户。商店介绍可升级工具并解锁更复杂的工作。",
+  "highlights": [
+   "故障诊断与翻新前后对照"
+  ],
+  "innovations": [
+   "设计分析：故障诊断与翻新前后对照"
+  ],
+  "target_user": "推断：偏好接单拆修与交付的移动玩家。",
+  "monetization": "玩家评论提到广告与去广告购买，实际触发规则未核实。",
+  "lifecycle": "运营周期与留存未核实。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究接单拆修与交付的反馈设计。",
+  "suggestions": [
+   "用原创内容搭建短关，聚焦故障诊断与翻新前后对照。",
+   "验证首关理解后再扩充内容。"
+  ],
+  "risks": [
+   "规则不清会放大误操作，需验证提示和反馈。"
+  ],
+  "effort": "按八维相对难度估算，工期依素材要求与原型另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "体验测试应确认玩家是否理解故障诊断与翻新前后对照。"
+    },
+    {
+     "lens": "用户",
+     "text": "比较可跳过和必须完成的修理步骤对完成率的影响，便于辨别体验问题。"
+    },
+    {
+     "lens": "业务",
+     "text": "用活动原型验证接单拆修与交付是否适合现有入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "估算原创设备分层模型、接头、拆装音效的复用及维护成本。"
+    }
+   ],
+   "how": [
+    "在独立活动入口用原创内容验证。",
+    "比较可跳过和必须完成的修理步骤对完成率的影响。"
+   ],
+   "gain": [
+    "确认接单拆修与交付是否适合活动。",
+    "找到妨碍理解的主要步骤。",
+    "明确原创设备分层模型、接头、拆装音效的制作范围。",
+    "建立可对照的测试指标。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "授权条件及合作意愿未知。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题挑战",
+     "how": "围绕故障诊断与翻新前后对照设计短局并记录反馈。"
+    }
+   ]
+  },
+  "summary": "先验证接单拆修与交付的体验价值。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "核心描述来源为对应包名的商店正文或商店资料镜像。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "技术与成本属于推断，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.fc.electronic.repair.shop.simulator"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Cozy_Repair_0b4dbd"
+}

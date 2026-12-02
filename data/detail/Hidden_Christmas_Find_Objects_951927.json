@@ -1,0 +1,173 @@
+{
+ "schema_version": 1,
+ "name": "Hidden Christmas: Find Objects",
+ "updated_at": "2026-12-02",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "PawPop Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 7
+  },
+  "platform_app_ids": {
+   "android": "com.whgame.find.hidden.objects.christmas"
+  },
+  "first_seen": "2026-11-18",
+  "appearances": 8,
+  "best_rank": 7,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "圣诞主题手绘插画场景（雪村/工坊/客厅），暖光高饱和，物件细密",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 1,
+   "physics": 1,
+   "logic": 1,
+   "data": 1,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "art": "每个场景是一张高分辨率手绘插画，物件需与背景自然融合，绘制成本高但无需拆分动画",
+   "logic": "看清单找物、点中即划掉，无时间限制无失败，规则复杂度接近零",
+   "data": "无成长线，只有场景解锁与提示次数"
+  },
+  "asset_notes": "资产即场景插画 + 物件点击热区；可 AI 生图 + 人工埋物件，产能是唯一瓶颈",
+  "notes": "纯寻物（Hidden Object）品类，靠节日题材与「无计时」的松弛感获客，节令性极强。本档案为网络资料整理，未进行实机验证；实现成本与建议属于分析。",
+  "cost_score": 1.62,
+  "cost_level": "极低"
+ },
+ "play": {
+  "core_loop": "打开一张圣诞场景图，按清单逐个找出物件，双指缩放、拖动画面、点中即勾掉；找齐清单进入下一个场景，全程没有倒计时。",
+  "highlights": [
+   "放大后在壁炉架、窗台、礼物堆里翻找的探索感，越细看越有东西",
+   "找到时清单划掉的清脆反馈，配合场景里的节日细节，情绪是暖的",
+   "没有时间压力，可以随时放下再回来，适合睡前"
+  ],
+  "innovations": [
+   "无实质创新，属于寻物品类的常规执行；差异来自圣诞题材与「零计时」的定位"
+  ],
+  "target_user": "35-60 岁女性与中老年休闲用户，节日氛围型消费",
+  "monetization": "IAA + 轻内购：卡住时看广告拿提示，含去广告内购",
+  "lifecycle": "节令型短爆款，圣诞季走量，节后迅速回落；同类可换节日反复发行"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "寻物是零逻辑、零动画的骨架，代码一天能写完，全部成本在插画与热区埋点。这个品类本质是「题材生意」，同一套框架可换春节/万圣/春节庙会反复发行，是最典型的一图一皮模式。",
+  "suggestions": [
+   "做中国节令版：春节庙会、元宵灯会、中秋夜市，用本土场景替代圣诞，抢占未被覆盖的节日档",
+   "把「找物」与轻叙事结合：每找到一个物件弹出一句年俗解释，把寻物变成文化科普",
+   "加入「找不同/找指定数量」双模式，延长单张图的可玩时长，降低插画产能压力"
+  ],
+  "risks": [
+   "节日题材窗口极短，错过档期即无流量，排期风险高",
+   "寻物品类在商店端存量巨大，同题材竞品多，买量单价被抬高"
+  ],
+  "effort": "八维为相对难度，工期在原创原型和内容量明确后估算。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "节日氛围本身就是购买理由，本作上线一个月即 5 万+ 下载、4.8 分（323 条评价），且评论明确夸「放松、画面漂亮」，说明卖的是情绪不是难度"
+    },
+    {
+     "lens": "用户",
+     "text": "规则零门槛（看图找物），中老年也能玩；但去掉节日这层皮，玩法与市面寻物产品没有区别"
+    },
+    {
+     "lens": "业务",
+     "text": "「一张图 + 一张清单 + 热区」是极低成本的内容载体，可把自有素材（产品图、门店图、年货）变成可玩内容"
+    },
+    {
+     "lens": "业务",
+     "text": "节日营销最怕互动太重没人玩，这种 60 秒可完成、无需学习的玩法，参与门槛最低"
+    }
+   ],
+   "how": [
+    "做一张自有品牌的「年货大集」寻物图：找出指定商品即领券，挂春节活动入口两周看参与与核销",
+    "把热区配置做成运营可编辑的表（物件坐标 + 名称 + 奖励），让市场部自助换图"
+   ],
+   "gain": [
+    "沉淀「图片寻物」活动模板，节日档期换图即上线，边际成本极低",
+    "把商品图/门店图变成互动内容，提升物料复用率",
+    "拿到节日轻互动的参与率基线，用于春节档资源分配",
+    "规避玩法投入：不做独立产品，只做节令活动素材"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "开发者为 PawPop Games（反馈邮箱指向 findcats/pomelotech 体系），属小型自研自发团队，无代理需求",
+    "可谈点仅为其场景插画外包，不构成商务机会"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "年货节电商会场",
+     "how": "在年货堆里找出指定商品，点中即加入购物车或领券，清单即商品清单"
+    },
+    {
+     "scene": "景区导览打卡",
+     "how": "在景区手绘图里找出 10 个打卡点，集齐生成纪念海报"
+    }
+   ]
+  },
+  "summary": "图片寻物模板适合节令营销，成本在插画"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "玩法为在圣诞场景图中按清单寻找隐藏物品，支持捏合缩放与拖动，无时间限制，卡住可用提示",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Google Play 包名 com.whgame.find.hidden.objects.christmas，开发者 PawPop Games，5 万+ 下载、4.8 分 323 条评价，含广告与内购",
+   "level": "confirmed"
+  },
+  {
+   "claim": "场景覆盖雪村、圣诞工坊、礼物房间、灯饰街道与客厅，物品含装饰、礼物、拐杖糖、袜子、铃铛、花环等",
+   "level": "confirmed"
+  },
+  {
+   "claim": "2026-11-20/23 有版本更新，版本 1.0.0；另有聚合站显示 1 万+ 下载，数据口径不一",
+   "level": "inferred"
+  },
+  {
+   "claim": "引擎为 Unity（推断，未见官方技术披露）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.whgame.find.hidden.objects.christmas",
+  "https://www.bluestacks.com/campaign/com.whgame.find.hidden.objects.christmas/en",
+  "https://gamezone.shresult.com/games/hidden-christmas"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Hidden_Christmas_Find_Objects_951927"
+}

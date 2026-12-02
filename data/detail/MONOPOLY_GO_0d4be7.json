@@ -1,0 +1,301 @@
+{
+ "schema_version": 1,
+ "name": "MONOPOLY GO!",
+ "updated_at": "2026-12-02",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Scopely, Inc.",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 20,
+   "android/美区免费榜": 42
+  },
+  "platform_app_ids": {
+   "ios": "1621328561",
+   "android": "com.scopely.monopolygo"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 49,
+  "best_rank": 10,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型表现参考：原创棋盘、地标阶段与资源事件配置",
+  "dims": {
+   "engine": 3,
+   "art": 5,
+   "anim": 4,
+   "physics": 1,
+   "logic": 4,
+   "data": 5,
+   "server": 4,
+   "audio": 3
+  },
+  "dim_notes": {
+   "logic": "随机落点反馈连接长期建设和收集",
+   "art": "原创棋盘、地标阶段与资源事件配置",
+   "data": "难度为相对估算，待原型核定。"
+  },
+  "asset_notes": "原创原型需要原创棋盘、地标阶段与资源事件配置。",
+  "notes": "以 Scopely 同包页面为据，限时联动仅适用于所见活动；内购实际结构待核。",
+  "cost_score": 3.62,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "掷骰在棋盘上移动，按落点收租、取奖励或触发事件，将资源用于升级地标；局外另有贴纸收集交换与阶段性活动。",
+  "highlights": [
+   "随机落点反馈连接长期建设和收集"
+  ],
+  "innovations": [
+   "设计分析：随机落点反馈连接长期建设和收集"
+  ],
+  "target_user": "推断：偏好骰子落点推动地标建造的移动玩家。",
+  "monetization": "以 Scopely 同包页面为据，限时联动仅适用于所见活动；内购实际结构待核。",
+  "lifecycle": "运营周期与留存未核实。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究骰子落点推动地标建造的反馈设计。",
+  "suggestions": [
+   "用原创内容搭建短关，聚焦随机落点反馈连接长期建设和收集。",
+   "验证首关理解后再扩充内容。"
+  ],
+  "risks": [
+   "规则不清会放大误操作，需验证提示和反馈。"
+  ],
+  "effort": "按八维相对难度估算，工期依素材要求与原型另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "体验测试应确认玩家是否理解随机落点反馈连接长期建设和收集。"
+    },
+    {
+     "lens": "用户",
+     "text": "记录升级前后落点选择之外的留存行为，便于辨别体验问题。"
+    },
+    {
+     "lens": "业务",
+     "text": "用活动原型验证骰子落点推动地标建造是否适合现有入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "估算原创棋盘、地标阶段与资源事件配置的复用及维护成本。"
+    }
+   ],
+   "how": [
+    "在独立活动入口用原创内容验证。",
+    "记录升级前后落点选择之外的留存行为。"
+   ],
+   "gain": [
+    "确认骰子落点推动地标建造是否适合活动。",
+    "找到妨碍理解的主要步骤。",
+    "明确原创棋盘、地标阶段与资源事件配置的制作范围。",
+    "建立可对照的测试指标。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "授权条件及合作意愿未知。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题挑战",
+     "how": "围绕随机落点反馈连接长期建设和收集设计短局并记录反馈。"
+    }
+   ]
+  },
+  "summary": "先验证骰子落点推动地标建造的体验价值。"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/64/d6/3564d69f-fdf1-9bf5-ac10-a39c53929533/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（us）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/93/90/9a9390fc-1ddf-b710-16bd-bff0c8e6eac1/MPY-47883_Logo_Update_-_Design_resizes_1320x2868_rxpq0999dc.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/94/c4/5194c45c-73bb-de0a-96a6-f83ad241eb22/d308d14a-efa6-4b6e-b18d-6c6c7c2be160_MPY-36794_Screenshot_UI_Update_1290x2796_C1_v2_2xl04ljkwk.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/5b/1b/ab5b1b02-a1a0-5e5d-f1ff-bc084d1ddc07/beaf80b6-89b7-49b3-9139-fd04f8dcc039_MPY-20973_Monopoly_Gamefeatures_Screenshots_Update_EN_1290x2796_SS3_C3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/93/e7/9893e7c4-a472-ead1-fbdf-955b437e60bb/54e90a2e-da2a-4f1b-9182-73221db77745_MPY-20973_Monopoly_Gamefeatures_Screenshots_Update_EN_1290x2796_SS4_C3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/58/68/675868e9-659d-cf66-4c80-ed9920537d94/c6655bae-f6d3-41ab-8be4-dc1d73e1db31_MPY-20973_Monopoly_Gamefeatures_Screenshots_Update_EN_1290x2796_SS5_C3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/e7/6c/2ee76c35-9cef-69cc-381d-07236b70011d/4037b819-9131-4181-ad24-fa5e8ba1b500_MPY-20973_Monopoly_Gamefeatures_Screenshots_Update_EN_1290x2796_SS6_C3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/f9/7d/91f97dff-cde6-0b4e-007c-aace06739e46/d0c8788c-d776-4f87-b106-cb75d33fca01_MPY-20973_Monopoly_Gamefeatures_Screenshots_Update_EN_1290x2796_SS7_C3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/54/35/1e5435e7-6c88-bbc3-46fa-f17e62a24a5f/f46b9c62-b3f9-4043-9d1a-b9c4d0836194_MPY-20973_Monopoly_Gamefeatures_Screenshots_Update_EN_1290x2796_SS8_C3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/b0/63/88b0630b-14f6-2f36-385c-caf8f1dbc813/MPY-47883_Logo_Update_-_Design_resizes_2064x2752_2j2t1zdyhz.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/38/ca/ba38ca04-1a47-9c7b-6fad-7b5d55f45ad9/1e0dcd13-d982-49f4-a9ee-8adddb733135_MPY-17770_Monopoly_Gamefeature_Screenshots_Resizes_2048x2732_SS2_V2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/fb/7a/0ffb7ad2-df5b-c88a-7de4-21ff19bcc9b8/dddaeb7f-6cf6-4e22-86ac-f888dfa810ae_MPY-17770_Gamefeature_Monopoly_Screenshots_Resizes_2048x2732_SS3_V1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/96/66/369666cc-8572-b02b-7e23-c0b279390e40/54e89eb9-7825-48a8-bde9-287e8bea7d3f_MPY-17770_Gamefeature_Monopoly_Screenshots_Resizes_2048x2732_SS4_V1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 12"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/82/37/8682373d-8722-6bad-677f-80f3d841b370/a9ac4b40-3bce-4538-bf71-e6c8443820b9_MPY-17770_Gamefeature_Monopoly_Screenshots_Resizes_2048x2732_SS5_V1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 13"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/00/95/530095c7-9d23-8877-a17e-7637f460269e/5ac58bf7-36a8-4a40-b445-788d67baa62c_MPY-17770_Monopoly_Gamefeature_Screenshots_Resizes_2048x2732_SS6_V1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 14"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/ef/71/87ef71ef-4907-fca6-baa2-bd9837428181/88a330d3-6a22-4585-b21b-f2ef4495a965_MPY-17770_Gamefeature_Monopoly_Screenshots_Resizes_2048x2732_SS7_V1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 15"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/73/30/fe733022-8468-54c3-dd5c-d01a4421e047/d8fc42ef-1fb0-4ac8-b92e-abc681e3caad_MPY-17770_Gamefeature_Monopoly_Screenshots_Resizes_2048x2732_SS8_V1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 16"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "核心描述来源为对应包名的商店正文或商店资料镜像。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "技术与成本属于推断，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.scopely.monopolygo"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "MONOPOLY GO!",
+  "country": "us",
+  "track_id": 1621328561,
+  "seller": "Scopely, Inc.",
+  "genres": [
+   "Games",
+   "Family",
+   "Board",
+   "Entertainment"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/64/d6/3564d69f-fdf1-9bf5-ac10-a39c53929533/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/93/90/9a9390fc-1ddf-b710-16bd-bff0c8e6eac1/MPY-47883_Logo_Update_-_Design_resizes_1320x2868_rxpq0999dc.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/94/c4/5194c45c-73bb-de0a-96a6-f83ad241eb22/d308d14a-efa6-4b6e-b18d-6c6c7c2be160_MPY-36794_Screenshot_UI_Update_1290x2796_C1_v2_2xl04ljkwk.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/5b/1b/ab5b1b02-a1a0-5e5d-f1ff-bc084d1ddc07/beaf80b6-89b7-49b3-9139-fd04f8dcc039_MPY-20973_Monopoly_Gamefeatures_Screenshots_Update_EN_1290x2796_SS3_C3.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/93/e7/9893e7c4-a472-ead1-fbdf-955b437e60bb/54e90a2e-da2a-4f1b-9182-73221db77745_MPY-20973_Monopoly_Gamefeatures_Screenshots_Update_EN_1290x2796_SS4_C3.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/58/68/675868e9-659d-cf66-4c80-ed9920537d94/c6655bae-f6d3-41ab-8be4-dc1d73e1db31_MPY-20973_Monopoly_Gamefeatures_Screenshots_Update_EN_1290x2796_SS5_C3.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/e7/6c/2ee76c35-9cef-69cc-381d-07236b70011d/4037b819-9131-4181-ad24-fa5e8ba1b500_MPY-20973_Monopoly_Gamefeatures_Screenshots_Update_EN_1290x2796_SS6_C3.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/f9/7d/91f97dff-cde6-0b4e-007c-aace06739e46/d0c8788c-d776-4f87-b106-cb75d33fca01_MPY-20973_Monopoly_Gamefeatures_Screenshots_Update_EN_1290x2796_SS7_C3.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/54/35/1e5435e7-6c88-bbc3-46fa-f17e62a24a5f/f46b9c62-b3f9-4043-9d1a-b9c4d0836194_MPY-20973_Monopoly_Gamefeatures_Screenshots_Update_EN_1290x2796_SS8_C3.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/b0/63/88b0630b-14f6-2f36-385c-caf8f1dbc813/MPY-47883_Logo_Update_-_Design_resizes_2064x2752_2j2t1zdyhz.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/38/ca/ba38ca04-1a47-9c7b-6fad-7b5d55f45ad9/1e0dcd13-d982-49f4-a9ee-8adddb733135_MPY-17770_Monopoly_Gamefeature_Screenshots_Resizes_2048x2732_SS2_V2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/fb/7a/0ffb7ad2-df5b-c88a-7de4-21ff19bcc9b8/dddaeb7f-6cf6-4e22-86ac-f888dfa810ae_MPY-17770_Gamefeature_Monopoly_Screenshots_Resizes_2048x2732_SS3_V1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/96/66/369666cc-8572-b02b-7e23-c0b279390e40/54e89eb9-7825-48a8-bde9-287e8bea7d3f_MPY-17770_Gamefeature_Monopoly_Screenshots_Resizes_2048x2732_SS4_V1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/82/37/8682373d-8722-6bad-677f-80f3d841b370/a9ac4b40-3bce-4538-bf71-e6c8443820b9_MPY-17770_Gamefeature_Monopoly_Screenshots_Resizes_2048x2732_SS5_V1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/00/95/530095c7-9d23-8877-a17e-7637f460269e/5ac58bf7-36a8-4a40-b445-788d67baa62c_MPY-17770_Monopoly_Gamefeature_Screenshots_Resizes_2048x2732_SS6_V1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/ef/71/87ef71ef-4907-fca6-baa2-bd9837428181/88a330d3-6a22-4585-b21b-f2ef4495a965_MPY-17770_Gamefeature_Monopoly_Screenshots_Resizes_2048x2732_SS7_V1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/73/30/fe733022-8468-54c3-dd5c-d01a4421e047/d8fc42ef-1fb0-4ac8-b92e-abc681e3caad_MPY-17770_Gamefeature_Monopoly_Screenshots_Resizes_2048x2732_SS8_V1.jpg/626x1112bb.jpg"
+  ],
+  "description": "Hit GO! Roll the dice! Earn MONOPOLY money, interact with your friends, family members and fellow Tycoons from around the world as you explore the expanding universe of MONOPOLY GO! It’s the new way to play the classic board game - board flipping cleanup not required in these fun board games!\n\nTake a Break!\nEscape, enjoy, dream, scheme, gain rewards and stay in touch with this newly reimagined twist on MONOPOLY online games! Let everyone’s favorite zillionaire, Mr. MONOPOLY, guide you through new boards themed after world-famous cities, fantastical lands and imaginative locales. Each adventure begins with a roll of the dice - whether you're a board game beginner or one of the strategy masters, there's fun to be had for everyone!\n\nSo MONOPOLY GO!\n· Experience classic fun and visuals with gameplay fit for your phone! Collect Properties, build Houses and Hotels, pull Chance Cards, and of course, roll the dice to earn that MONOPOLY Money!\n· Play with your favorite game Tokens such as the Racecar, Top Hat, Battleship, and more. Earn more tokens as you go to keep the win going in these board games!\n· See classic MONOPOLY icons like Mr. M, Scottie and Ms. MONOPOLY come to life, and brand new characters too!\n\nYour Family Table!\n· Help or hinder! - Play dice & pick a card - You and friends can earn easy money with Community Chest and co-op events! Or heist their banks to help yourself get to the top. Don’t feel bad – that’s just how the dice roll!\n· Collect and trade story-filled Stickers with friends and family around the world and in our MONOPOLY GO game! Facebook Trading Groups! Complete gorgeous, sticker albums to win huge rewards! The more Stickers you collect, the closer you get to candy sweet exclusive bonuses and limited-edition collections!\n\nFeatures!\n\nBUY & BUILD YOUR WAY TO THE TOP\nCollect Property Tile Sets to build Houses and upgrade your Houses to Hotels to get even more rent from friends! All you have to do is hit GO and roll the dice! Build your empire and be lord of the board! Whether you're in it for casual fun or to prove you're one of the true masters of the game – the board awaits!\n\nENJOY THAT CLASSIC MONOPOLY ATMOSPHERE\nRoll the dice to enjoy the classic game of MONOPOLY. Featuring familiar faces such as MR. MONOPOLY, familiar spaces such as jail (womp womp!), Railroads, Properties, Tokens, and familiar elements like drawing the perfect lucky card and more!\n\nPLAY WITH FRIENDS AND FAMILY\nGet social! With a variety of fun games, you can play with friends around the world to take full advantage of new multiplayer mini-games such as Community Chest – where you and friends take a break from mischief and work together for fun and rewards!\n\nNEW OPPORTUNITIES EVERY DAY\nPlay Tournaments, the Prize Drop plinko mini-game, the Cash Grab mini-game and follow our Events for big rewards. New Events run every hour, there are new ways to play and win every day! Compete in every tournament to climb the ranks. Keep an eye out for our time-limited games, perfect to challenge even seasoned tournament champions and MONOPOLY masters alike. Every roll of the dice counts - will it land you bonus money, a valuable Sticker, or a big build upgrade in new lands from a candy factory to Martian land?!\n\nMONOPOLY GO! is free to play, though some in-game items can also be purchased for real money. Internet connection is required to play the game.\n\nThe MONOPOLY name and logo, the distinctive design of the game board, the four corner squares, the MR. MONOPOLY name and character, as well as each of the distinctive elements of board and playing pieces are trademarks of Hasbro, Inc. for its property trading game and game equipment. © 1935, 2023 Hasbro.\n\nPrivacy Policy: https://scopely.com/privacy/\n\nTerms of Service: http://scopely.com/tos/\n\nAdditional Information, Rights, and Choices Available to California Players: https:scopely.com/privacy/#additionalinfo-california\n\nBy installing this game you agree to the terms of the license agreements.",
+  "release_notes": "Get spooky with the Monster Mash Album, Tycoon! \n \nTrick or Treat and fill your candy bucket with sweet surprises \nCollect frightfully fun Halloween-themed rewards \nKeep an eye out for some familiar supernatural faces \nEnjoy fresh updates and smoother gameplay across the board \n \nUpdate now and join the Monster Mash!",
+  "file_size_bytes": 295884800,
+  "min_os": "15.0",
+  "version": "1.77.0",
+  "release_date": "2023-04-11",
+  "rating": 4.79783,
+  "rating_count": 3831131,
+  "price": "Free",
+  "advisory": "9+",
+  "url": "https://apps.apple.com/us/app/monopoly-go/id1621328561?uo=4",
+  "fetched_at": "2026-09-21T01:10:10+08:00"
+ },
+ "slug": "MONOPOLY_GO_0d4be7"
+}

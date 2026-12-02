@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "name": "Castlevania: 40th Anniversary",
+ "updated_at": "2026-12-02",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "KONAMI",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 10,
+   "android/美区免费榜": 11
+  },
+  "platform_app_ids": {
+   "ios": "1498019884",
+   "android": "jp.konami.epjCastlevania1"
+  },
+  "first_seen": "2026-09-26",
+  "appearances": 5,
+  "best_rank": 4,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "官方自研移植（含模拟器式封装，推断）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "1986 年 FC 像素美术原样保留，无重绘",
+  "dims": {
+   "engine": 1,
+   "art": 2,
+   "anim": 2,
+   "physics": 3,
+   "logic": 3,
+   "data": 1,
+   "server": 1,
+   "audio": 3
+  },
+  "dim_notes": {
+   "engine": "FC 原版移植，加上触屏虚拟按键与随时存档，工程复杂度极低",
+   "art": "全部为原版像素素材，零新增美术，包体极小",
+   "physics": "原版的跳跃惯性与鞭击判定手感是核心，移植时必须逐帧还原，反而是最难的部分",
+   "audio": "原版 8-bit 配乐与音效，版权自有，属高辨识度资产",
+   "logic": "六大关卡的固定关卡设计，无随机与成长"
+  },
+  "asset_notes": "无新增素材，全部沿用 1986/1993 年原版资产；成本在移植与手感校准而非美术",
+  "notes": "Konami 为 40 周年推出的免费移植版，限时领取（2026-09-25 至 10-24）；领取后永久可玩，不支持外接手柄。验收补注：KONAMI 公告列明限时领取期。榜单留有记录无法证实当前仍可由新用户领取。。本档案为网络资料整理，未进行实机验证；实现成本与建议属于分析。",
+  "cost_score": 2.0,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "在 KONAMI 推出的初代移动纪念版中控制主角前进、跳跃并用鞭子迎战，穿过城堡关卡并击败首领。存档和操作功能以对应移动版本说明为准。",
+  "highlights": [
+   "鞭子挥出的硬直与跳跃惯性，是三十多年前就调好的手感，至今仍紧绷",
+   "关卡节奏极狠：一次失误就退回检查点，通关本身就是成就",
+   "8-bit 配乐（Vampire Killer）一响，老玩家的记忆直接被拉起"
+  ],
+  "innovations": [
+   "无玩法创新，价值在「把 1986 年的原作完整搬到手机上并免费」这件事本身"
+  ],
+  "target_user": "30-45 岁怀旧玩家与系列粉丝，北美/欧洲复古游戏人群",
+  "monetization": "完全免费，无限时内购；本质是 40 周年品牌营销投入",
+  "lifecycle": "限时领取活动。当前新用户能否领取待确认。"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "这是 Konami 自有 IP 的官方纪念移植，玩法与美术均为其版权资产，任何复刻都直接侵权。技术与成本都不是问题，问题在于它是「品牌动作」而不是「产品机会」。",
+  "suggestions": [
+   "若要做复古动作，用原创哥特/东方志怪题材 + 自绘像素美术，只借鉴「硬派鞭击手感」这一设计语言",
+   "把「限时免费领取」作为自有 IP 周年活动的发行策略，制造稀缺与话题",
+   "移植思路可借鉴：老产品加虚拟按键 + 随时存档即可上手机，是我们复用历史资产的低成本路径"
+  ],
+  "risks": [
+   "IP 与美术音乐全部受版权保护，复刻即侵权，无授权空间",
+   "复古硬核手感对当代轻用户不友好，商业上不成立"
+  ],
+  "effort": "八维为相对难度，工期在原创原型和内容量明确后估算。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户买的是 40 年的记忆与「免费领取」的稀缺感，本作上线即进美区双端免费榜前 11，但这份热度完全来自 IP 而非玩法"
+    },
+    {
+     "lens": "用户",
+     "text": "我们的用户没有这份记忆，硬核难度反而会劝退，去掉 IP 后这套体验不成立"
+    },
+    {
+     "lens": "业务",
+     "text": "IP、像素美术、8-bit 配乐均为 Konami 版权资产，搬用即侵权，没有可拆解的技术模块"
+    },
+    {
+     "lens": "业务",
+     "text": "它是品牌营销动作而非营收产品，若照搬会占用团队资源却无回收路径"
+    }
+   ],
+   "how": [
+    "只取「限时免费领取」的发行手法：把自有历史产品在周年节点做限时免费 + 情怀素材，验证拉新效果",
+    "借鉴其移植方式（虚拟按键 + 随时存档），把自有老项目低成本搬上小游戏平台复用"
+   ],
+   "gain": [
+    "规避版权风险，明确不复刻任何受保护的像素与音乐资产",
+    "拿走「限时领取」的稀缺营销手法，可用于自有 IP 周年活动",
+    "获得一条老项目复用的技术路径（虚拟键+存档），延长历史资产寿命",
+    "明确复古硬核不适合作为自有产品方向，省掉一次错误立项"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "版权与发行方均为 KONAMI 自持，属官方纪念发行，不存在代理或授权空间",
+    "唯一可谈点是其复古合集的市场动作参考，不构成合作"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "品牌周年纪念",
+     "how": "把初代产品做成限时免费复刻版，配情怀素材投放，领取期结束即下架"
+    },
+    {
+     "scene": "博物馆互动展项",
+     "how": "把老游戏移植为触屏展项，加随时存档与关卡选择，降低现场试玩门槛"
+    }
+   ]
+  },
+  "summary": "IP 纪念移植，不可复刻，只借限时领取手法"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "为庆祝系列 40 周年，Konami 将初代《恶魔城》以《Castlevania: 40th Anniversary》名义免费上架 App Store 与 Google Play",
+   "level": "confirmed"
+  },
+  {
+   "claim": "领取期为 2026-09-25 至 10-24（JST），领取后永久可玩并可重新下载；之后从商店下架",
+   "level": "confirmed"
+  },
+  {
+   "claim": "移植自 FC 原版（实为 1993 年卡带版，含 Easy 模式），触屏虚拟按键 + 随时存档，不支持外接手柄",
+   "level": "confirmed"
+  },
+  {
+   "claim": "截至 12 月初该作仍出现在美区免费榜（iOS 第 10/Android 第 11），下架计划是否延后未获官方说明",
+   "level": "inferred"
+  },
+  {
+   "claim": "引擎为官方自研移植/模拟器式封装（推断，Konami 未披露技术方案）",
+   "level": "inferred"
+  },
+  {
+   "claim": "KONAMI 公告列明限时领取期。榜单留有记录无法证实当前仍可由新用户领取。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://www.konami.com/games/castlevania/us/en-us/fc_free_app",
+  "https://vgc.news/news/konami-is-celebrating-the-40th-anniversary-of-castlevania-with-a-big-retro-sale-and-a-free-game",
+  "https://gank.fanpiece.com/gamenews/c1507052.html",
+  "https://ixbt.games/en/news/2026/09/27/castlevania-40th-anniversary-dostupna-besplatno-na-ios-i-android-cerez-mesiac-igru-udaliaut-iz-magazinov.amp.html"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Castlevania_40th_Anniversary_a50e83"
+}

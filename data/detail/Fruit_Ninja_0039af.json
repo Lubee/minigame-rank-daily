@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "name": "Fruit Ninja®",
+ "updated_at": "2026-12-02",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Halfbrick Studios",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 34
+  },
+  "platform_app_ids": {
+   "android": "com.halfbrick.fruitninjafree"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 20,
+  "best_rank": 2,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型表现参考：原创目标物体、轨迹和分层切割反馈",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 4,
+   "physics": 4,
+   "logic": 3,
+   "data": 3,
+   "server": 2,
+   "audio": 4
+  },
+  "dim_notes": {
+   "logic": "用同一手势同时表达命中、连击和避险",
+   "art": "原创目标物体、轨迹和分层切割反馈",
+   "data": "难度为相对估算，待原型核定。"
+  },
+  "asset_notes": "原创原型需要原创目标物体、轨迹和分层切割反馈。",
+  "notes": "来源为 Halfbrick 免费版对应包名，商店评论提到广告，不视为统一时长或频率。",
+  "cost_score": 3.25,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "用滑动轨迹切开抛出的水果，通过连续命中获取更高分。经典模式需要避免漏果和炸弹，街机模式有道具与连击，其他模式规则不同。",
+  "highlights": [
+   "用同一手势同时表达命中、连击和避险"
+  ],
+  "innovations": [
+   "设计分析：用同一手势同时表达命中、连击和避险"
+  ],
+  "target_user": "推断：偏好滑动切水果与躲炸弹的移动玩家。",
+  "monetization": "来源为 Halfbrick 免费版对应包名，商店评论提到广告，不视为统一时长或频率。",
+  "lifecycle": "运营周期与留存未核实。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究滑动切水果与躲炸弹的反馈设计。",
+  "suggestions": [
+   "用原创内容搭建短关，聚焦用同一手势同时表达命中、连击和避险。",
+   "验证首关理解后再扩充内容。"
+  ],
+  "risks": [
+   "规则不清会放大误操作，需验证提示和反馈。"
+  ],
+  "effort": "按八维相对难度估算，工期依素材要求与原型另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "体验测试应确认玩家是否理解用同一手势同时表达命中、连击和避险。"
+    },
+    {
+     "lens": "用户",
+     "text": "对比水果密度与组合路径对误触炸弹的影响，便于辨别体验问题。"
+    },
+    {
+     "lens": "业务",
+     "text": "用活动原型验证滑动切水果与躲炸弹是否适合现有入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "估算原创目标物体、轨迹和分层切割反馈的复用及维护成本。"
+    }
+   ],
+   "how": [
+    "在独立活动入口用原创内容验证。",
+    "对比水果密度与组合路径对误触炸弹的影响。"
+   ],
+   "gain": [
+    "确认滑动切水果与躲炸弹是否适合活动。",
+    "找到妨碍理解的主要步骤。",
+    "明确原创目标物体、轨迹和分层切割反馈的制作范围。",
+    "建立可对照的测试指标。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "授权条件及合作意愿未知。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题挑战",
+     "how": "围绕用同一手势同时表达命中、连击和避险设计短局并记录反馈。"
+    }
+   ]
+  },
+  "summary": "先验证滑动切水果与躲炸弹的体验价值。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "核心描述来源为对应包名的商店正文或商店资料镜像。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "技术与成本属于推断，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.halfbrick.fruitninjafree"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Fruit_Ninja_0039af"
+}

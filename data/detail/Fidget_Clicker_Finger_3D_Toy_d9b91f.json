@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "name": "Fidget Clicker: Finger 3D Toy",
+ "updated_at": "2026-12-02",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "HIGAME LTD.",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 7
+  },
+  "platform_app_ids": {
+   "android": "com.hp.fidget.clicker.finger3d.toy"
+  },
+  "first_seen": "2026-11-19",
+  "appearances": 6,
+  "best_rank": 5,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型表现参考：原创配件、材质与可替换抽样音色",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 3,
+   "physics": 1,
+   "logic": 2,
+   "data": 2,
+   "server": 1,
+   "audio": 4
+  },
+  "dim_notes": {
+   "logic": "组装结果可直接成为反馈的触发器",
+   "art": "原创配件、材质与可替换抽样音色",
+   "data": "难度为相对估算，待原型核定。"
+  },
+  "asset_notes": "原创原型需要原创配件、材质与可替换抽样音色。",
+  "notes": "以同包名 IndieTower 收录的商店说明为据。付费和广告点位未实测。",
+  "cost_score": 2.38,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "选择键帽、底座、串珠或挂饰，自由配色和组合成按键挂件，再通过点击或敲击体验声音与触感表现。商店转载未说明关卡胜负。",
+  "highlights": [
+   "组装结果可直接成为反馈的触发器"
+  ],
+  "innovations": [
+   "设计分析：组装结果可直接成为反馈的触发器"
+  ],
+  "target_user": "推断：偏好按键挂件组合与试听的移动玩家。",
+  "monetization": "以同包名 IndieTower 收录的商店说明为据。付费和广告点位未实测。",
+  "lifecycle": "运营周期与留存未核实。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究按键挂件组合与试听的反馈设计。",
+  "suggestions": [
+   "用原创内容搭建短关，聚焦组装结果可直接成为反馈的触发器。",
+   "验证首关理解后再扩充内容。"
+  ],
+  "risks": [
+   "规则不清会放大误操作，需验证提示和反馈。"
+  ],
+  "effort": "按八维相对难度估算，工期依素材要求与原型另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "体验测试应确认玩家是否理解组装结果可直接成为反馈的触发器。"
+    },
+    {
+     "lens": "用户",
+     "text": "衡量试听对继续定制次数的影响，便于辨别体验问题。"
+    },
+    {
+     "lens": "业务",
+     "text": "用活动原型验证按键挂件组合与试听是否适合现有入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "估算原创配件、材质与可替换抽样音色的复用及维护成本。"
+    }
+   ],
+   "how": [
+    "在独立活动入口用原创内容验证。",
+    "衡量试听对继续定制次数的影响。"
+   ],
+   "gain": [
+    "确认按键挂件组合与试听是否适合活动。",
+    "找到妨碍理解的主要步骤。",
+    "明确原创配件、材质与可替换抽样音色的制作范围。",
+    "建立可对照的测试指标。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "授权条件及合作意愿未知。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题挑战",
+     "how": "围绕组装结果可直接成为反馈的触发器设计短局并记录反馈。"
+    }
+   ]
+  },
+  "summary": "先验证按键挂件组合与试听的体验价值。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "核心描述来源为对应包名的商店正文或商店资料镜像。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "技术与成本属于推断，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://indietower.com/apps/android/com.hp.fidget.clicker.finger3d.toy"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Fidget_Clicker_Finger_3D_Toy_d9b91f"
+}

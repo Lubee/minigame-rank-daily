@@ -1,0 +1,186 @@
+{
+ "schema_version": 1,
+ "name": "Transformers: Eternal War",
+ "updated_at": "2026-12-02",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "HOOLAI GAME LIMITED",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜",
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 87,
+   "android/美区免费榜": 82,
+   "android/美区免费新游榜": 13
+  },
+  "platform_app_ids": {
+   "ios": "6772922295",
+   "android": "com.wanda.transformers.gg.am"
+  },
+  "first_seen": "2026-11-13",
+  "appearances": 8,
+  "best_rank": 5,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "写实机甲 3D 模型 + 风格化科幻 UI，电影感光效",
+  "dims": {
+   "engine": 4,
+   "art": 4,
+   "anim": 3,
+   "physics": 1,
+   "logic": 4,
+   "data": 5,
+   "server": 3,
+   "audio": 4
+  },
+  "dim_notes": {
+   "data": "角色招募/升星/装备、职业与特质克制、基地（方舟）产出、放置收益、活动与礼包，标准重度养成经济",
+   "art": "每个变形金刚是独立高模 + 技能特效，IP 方对还原度有硬要求，返修成本高",
+   "server": "账号、排行、活动与内购校验，需服务端与支付合规（含 IP 授权区域限制）",
+   "logic": "自动战斗 + 五人编队 + 职业/特质双克制，策略在配队而非操作，需平衡大量角色"
+  },
+  "asset_notes": "3D 机甲模型为最大成本项，且必须通过 Hasbro 监修；特效与变形动画需逐角色定制",
+  "notes": "IP 授权 + 放置 RPG，研发方 Hoolai，发行万达院线游戏（Wanda Cinemas Games），2026-11-12 起分区域上线。验收补注：以 Wanda Cinemas Games 对应 Google Play 包名为基准。。本档案为网络资料整理，未进行实机验证；实现成本与建议属于分析。",
+  "cost_score": 3.5,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "收集机器人并按职责组织队伍，调整编组与策略投入战斗，再用资源持续养成。Google Play 同包页面将其定位为策略放置 RPG，队伍人数、具体职业数和区域版本差异待核。",
+  "highlights": [
+   "变形与必杀技的 3D 演出：熟悉的变形音效 + 载具形态切换，是 IP 粉唯一的强情绪点",
+   "职业与特质双克制体系，让配队有解谜感，差一点阵容就打不过",
+   "方舟基地离线自动产出，上线一键收菜，节奏极轻"
+  ],
+  "innovations": [
+   "把变形金刚的「载具/机器人双形态」纳入战斗表现，而不只是皮肤切换",
+   "由 Simon Furman（变形金刚资深编剧）撰写原创剧情，用叙事承接 IP 长期粉丝"
+  ],
+  "target_user": "25-45 岁男性 IP 粉丝与放置 RPG 玩家，北美/东南亚先行",
+  "monetization": "免费下载 + 内购：角色招募、成长礼包、月卡；含广告（激励视频）",
+  "lifecycle": "长线服务型，靠新角色与新章节更新，区域发行分批放量"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "核心壁垒是 IP 授权与角色资产，玩法本身是成熟放置 RPG，抄玩法没有意义、抄资产直接侵权。Hasbro 监修 + 区域发行限制也意味着即使拿到类似授权，成本与周期都不适合小团队。",
+  "suggestions": [
+   "若要做机甲题材，用原创机甲设定 + 「变形」这一动作机制（载具/人形切换影响战斗），避开 IP",
+   "把「五人编队 + 职业特质克制」抽成轻量自走棋，做单局 3 分钟的 PvE 挑战，不碰长线养成",
+   "以「基地放置产出 + 上线收菜」为核心做一款纯放置小游戏，用原创机库题材替代方舟"
+  ],
+  "risks": [
+   "变形金刚 IP 授权费用与监修周期对小团队不可行，且区域发行受限",
+   "放置 RPG 赛道被大量 IP 产品占据，无 IP 的同类几乎无法买量"
+  ],
+  "effort": "八维为相对难度，工期在原创原型和内容量明确后估算。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户为 IP 情感付费，本作靠变形演出与 Furman 剧情留住老粉，上线即进美区双端免费榜（iOS 87/Android 82）"
+    },
+    {
+     "lens": "用户",
+     "text": "我们没有同量级 IP，去掉变形金刚这层皮，剩下的五人编队自动战斗对用户毫无吸引力"
+    },
+    {
+     "lens": "业务",
+     "text": "搬它需要 IP 授权 + 高模机甲资产 + 重度养成经济，任何一项都超出小游戏团队的能力边界"
+    },
+    {
+     "lens": "业务",
+     "text": "现有产品线以轻量 IAA 为主，接一套重付费放置 RPG 会把团队带向完全不同的运营节奏"
+    }
+   ],
+   "how": [
+    "只取「形态切换影响战斗」这一条机制：在自有战斗玩法里加一个可切换形态，验证策略深度提升",
+    "把方舟基地的「离线产出 + 一键收菜」做成自有产品的副玩法，两周内可上线验证"
+   ],
+   "gain": [
+    "规避 IP 授权费与监修周期，省掉一笔不可控的前置成本",
+    "拿走「形态切换」这一可迁移的战斗机制，丰富自有玩法的策略层",
+    "明确 IP 改编放置 RPG 不做，避免团队被 IP 热度诱导",
+    "保留其区域分批发行的节奏认知，可用于自有产品的出海排期参考"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "研发方 Hoolai Game Limited、发行万达院线游戏，IP 授权在 Hasbro 手中，链条已闭合",
+    "可谈点至多是美术外包，不构成产品层面的合作机会"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "汽车品牌用户运营",
+     "how": "把「载具/人形切换」改成「油车/电车模式切换」，通关展示车型卖点"
+    },
+    {
+     "scene": "工业设备培训",
+     "how": "把机甲拆装换成设备检修流程，编队克制改成故障与工具匹配"
+    }
+   ]
+  },
+  "summary": "IP 与重养成双壁垒，明确不搬，只取形态切换"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "变形金刚 IP 授权策略 RPG，五职业（先锋/突击/火力/侦察/支援）与五特质，自动战斗 + 五人编队",
+   "level": "confirmed"
+  },
+  {
+   "claim": "发行方 Wanda Cinemas Games（万达院线游戏），安卓登记开发者 Hoolai Game Limited，2026-11-12 起分区域上线（澳新/新菲先行）",
+   "level": "confirmed"
+  },
+  {
+   "claim": "剧情由变形金刚资深编剧 Simon Furman 撰写，含方舟基地管理与离线放置产出",
+   "level": "confirmed"
+  },
+  {
+   "claim": "iOS 包名对应 com.wanda.transformers.gg.am，软启动期 Google Play 为 com.wanda.transformers.gp.oc，属区域/渠道包差异",
+   "level": "inferred"
+  },
+  {
+   "claim": "引擎为 Unity（推断，未见官方技术披露）",
+   "level": "inferred"
+  },
+  {
+   "claim": "以 Wanda Cinemas Games 对应 Google Play 包名为基准。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.wanda.transformers.gg.am",
+  "https://baike.baidu.com/item/变形金刚:永恒之战/68202366",
+  "https://www.enduins.com/news/transformers-eternal-war-soft-launches-in-selected-countries",
+  "https://www.gameforcemobile.com/news/5925-transformers-eternal-war-rolls-out-on-mobile-with-an-original-simon-furman-story",
+  "https://foro3d.com/en/2026/noviembre/transformers-eternal-war-gestion-escuadrones-y-combates-automaticos-en.html"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Transformers_Eternal_War_7e490d"
+}

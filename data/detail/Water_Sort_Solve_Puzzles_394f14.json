@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "name": "Water Sort: Solve Puzzles",
+ "updated_at": "2026-12-02",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "TG Inc.",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 82
+  },
+  "platform_app_ids": {
+   "android": "com.topgamesinc.palacepour"
+  },
+  "first_seen": "2026-12-02",
+  "appearances": 1,
+  "best_rank": 82,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型表现参考：色层与倒液效果",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 3,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "空瓶余量与倾倒顺序",
+   "art": "色层与倒液效果",
+   "data": "难度为相对估算，待原型核定。"
+  },
+  "asset_notes": "原创原型需要色层与倒液效果。",
+  "notes": "按包名匹配，当前 Google Play 标题为 Palace Pour: Bottle Sort。商店说明有可购买的宝石。",
+  "cost_score": 2.12,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "点选两个瓶子倾倒顶层颜色。只允许倒进空瓶或与顶层同色的瓶子，分完所有颜色即可完成关卡。页面描述有倒计时、撤销、重排和加瓶。",
+  "highlights": [
+   "空瓶余量与倾倒顺序"
+  ],
+  "innovations": [
+   "设计分析：空瓶余量与倾倒顺序"
+  ],
+  "target_user": "推断：偏好瓶中液体归色的移动玩家。",
+  "monetization": "按包名匹配，当前 Google Play 标题为 Palace Pour: Bottle Sort。商店说明有可购买的宝石。",
+  "lifecycle": "运营周期与留存未核实。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究瓶中液体归色的反馈设计。",
+  "suggestions": [
+   "用原创内容搭建短关，聚焦空瓶余量与倾倒顺序。",
+   "验证首关理解后再扩充内容。"
+  ],
+  "risks": [
+   "规则不清会放大误操作，需验证提示和反馈。"
+  ],
+  "effort": "按八维相对难度估算，工期依素材要求与原型另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "体验测试应确认玩家是否理解空瓶余量与倾倒顺序。"
+    },
+    {
+     "lens": "用户",
+     "text": "记录无空瓶时的失败分布，便于辨别体验问题。"
+    },
+    {
+     "lens": "业务",
+     "text": "用活动原型验证瓶中液体归色是否适合现有入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "估算色层与倒液效果的复用及维护成本。"
+    }
+   ],
+   "how": [
+    "在独立活动入口用原创内容验证。",
+    "记录无空瓶时的失败分布。"
+   ],
+   "gain": [
+    "确认瓶中液体归色是否适合活动。",
+    "找到妨碍理解的主要步骤。",
+    "明确色层与倒液效果的制作范围。",
+    "建立可对照的测试指标。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "授权条件及合作意愿未知。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题挑战",
+     "how": "围绕空瓶余量与倾倒顺序设计短局并记录反馈。"
+    }
+   ]
+  },
+  "summary": "先验证瓶中液体归色的体验价值。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "核心描述来源为对应包名的商店正文或商店资料镜像。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "技术与成本属于推断，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.topgamesinc.palacepour"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Water_Sort_Solve_Puzzles_394f14"
+}

@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "name": "Brain Teaser 2 Nightmare Story",
+ "updated_at": "2026-12-02",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Asyamnabil Studio",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 53
+  },
+  "platform_app_ids": {
+   "android": "com.brain.teaser.tricky.story.annoying.prankster"
+  },
+  "first_seen": "2026-12-02",
+  "appearances": 1,
+  "best_rank": 53,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型表现参考：原创插画、交互热区、剧情分支反馈",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 3,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 3
+  },
+  "dim_notes": {
+   "logic": "短篇剧情为手势谜题提供上下文",
+   "art": "原创插画、交互热区、剧情分支反馈",
+   "data": "难度为相对估算，待原型核定。"
+  },
+  "asset_notes": "原创原型需要原创插画、交互热区、剧情分支反馈。",
+  "notes": "同包名商店描述支持惊悚剧情与手势解谜。付费提示和具体出现频次待核。",
+  "cost_score": 2.5,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "进入短篇惊悚场景，检查不寻常的细节，用点按、滑动等手势触发线索或机关，解决当前谜题并帮助角色脱险。各关的成功条件因场景而异。",
+  "highlights": [
+   "短篇剧情为手势谜题提供上下文"
+  ],
+  "innovations": [
+   "设计分析：短篇剧情为手势谜题提供上下文"
+  ],
+  "target_user": "推断：偏好场景机关与线索的移动玩家。",
+  "monetization": "同包名商店描述支持惊悚剧情与手势解谜。付费提示和具体出现频次待核。",
+  "lifecycle": "运营周期与留存未核实。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究场景机关与线索的反馈设计。",
+  "suggestions": [
+   "用原创内容搭建短关，聚焦短篇剧情为手势谜题提供上下文。",
+   "验证首关理解后再扩充内容。"
+  ],
+  "risks": [
+   "规则不清会放大误操作，需验证提示和反馈。"
+  ],
+  "effort": "按八维相对难度估算，工期依素材要求与原型另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "体验测试应确认玩家是否理解短篇剧情为手势谜题提供上下文。"
+    },
+    {
+     "lens": "用户",
+     "text": "统计玩家第一手势与正确解法的差异，便于辨别体验问题。"
+    },
+    {
+     "lens": "业务",
+     "text": "用活动原型验证场景机关与线索是否适合现有入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "估算原创插画、交互热区、剧情分支反馈的复用及维护成本。"
+    }
+   ],
+   "how": [
+    "在独立活动入口用原创内容验证。",
+    "统计玩家第一手势与正确解法的差异。"
+   ],
+   "gain": [
+    "确认场景机关与线索是否适合活动。",
+    "找到妨碍理解的主要步骤。",
+    "明确原创插画、交互热区、剧情分支反馈的制作范围。",
+    "建立可对照的测试指标。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "授权条件及合作意愿未知。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题挑战",
+     "how": "围绕短篇剧情为手势谜题提供上下文设计短局并记录反馈。"
+    }
+   ]
+  },
+  "summary": "先验证场景机关与线索的体验价值。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "核心描述来源为对应包名的商店正文或商店资料镜像。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "技术与成本属于推断，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.brain.teaser.tricky.story.annoying.prankster"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Brain_Teaser_2_Nightmare_Story_adfa51"
+}

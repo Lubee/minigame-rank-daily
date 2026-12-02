@@ -1,0 +1,178 @@
+{
+ "schema_version": 1,
+ "name": "Happy Tidy Room",
+ "updated_at": "2026-12-02",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Lumos Play",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 5
+  },
+  "platform_app_ids": {
+   "android": "puzzle.happy.tidy.room"
+  },
+  "first_seen": "2026-11-18",
+  "appearances": 8,
+  "best_rank": 5,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "2D（手绘场景 + 伪 3D 叠层）",
+  "art_style": "温暖柔和的卡通手绘，米色/浅木色居家场景，物品颗粒度高",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 1,
+   "physics": 1,
+   "logic": 2,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "art": "每个房间是一整套手绘场景 + 数十件可拾取小物件（互相遮挡），包体 329-365MB 说明场景图分辨率与物体数量都很高",
+   "logic": "找物 + 按类别归箱 + 箱子填满再出下一个，规则极简，靠物件遮挡层级制造难度",
+   "anim": "物件飞入箱子的缓动与房间清扫完成的闪光，无骨骼动画",
+   "data": "轻成长：关卡解锁、提示道具、内购去广告，无养成线"
+  },
+  "asset_notes": "核心资产是成套居家场景插画与物件图标，可 AI 生成 + 人工修图层；美术量是本作主要成本",
+  "notes": "把「寻物」与「收纳分类」合成一个动作：找到不算完，还要放对箱子，比纯找物多一层判断。本档案为网络资料整理，未进行实机验证；实现成本与建议属于分析。",
+  "cost_score": 1.88,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "走进一个堆满杂物的房间，按箱子上的类别（帽子/玩具车/文具/厨具）把藏在衣物下、枕头后、书本间的物品找出来并丢进对应箱子；箱子填满就换下一个，清空房间即过关。",
+  "highlights": [
+   "物品层层叠压、互相遮挡，掀开一件露出另一件，挖宝式发现感强",
+   "把物品丢进正确箱子的瞬间有清脆吸附音，配合房间逐渐变干净，治愈感直接",
+   "最后一件归位时房间整体闪光，「All Clean」的一刻是明确的情绪奖励"
+  ],
+  "innovations": [
+   "把寻物与分类捆在一起：不只是「找到」，还要判断「属于哪一类」，比同类多一层认知",
+   "用「箱子轮换」控制节奏：一次只给一个类别目标，避免满屏物品带来的选择瘫痪"
+  ],
+  "target_user": "25-50 岁女性为主，收纳/整理内容爱好者，睡前放松型用户",
+  "monetization": "IAA + 轻内购：看广告拿提示、跳过、加倍奖励；含去广告内购",
+  "lifecycle": "中短线，靠新房间包更新；上线两周即进美区免费新游榜第 4"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "交互只有「找 + 拖」，代码量很小，成本全在场景手绘与物件图层。玩法本身无壁垒，题材（居家收纳）也可平移到任何有分类行为的场景，因此换皮即差异化，比拼的是美术质感与音效。",
+  "suggestions": [
+   "把房间换成「五金店/药房/渔具箱」等强分类场景，类别判断更有知识性，也与居家题材错开",
+   "加入「整理后布局评分」：清空后玩家可自由摆放，按整齐度给星，把一次性关卡变可复玩",
+   "把「找物」升级为「按清单任务找」：如「找出三件会过期的东西」，让分类附带生活常识"
+  ],
+  "risks": [
+   "寻物/收纳品类在商店端极度饱和，素材与玩法同质化严重",
+   "场景手绘成本高，AI 生图若图层处理不干净会出现物件与背景粘连"
+  ],
+  "effort": "八维为相对难度，工期在原创原型和内容量明确后估算。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "「把乱的地方弄整齐」是最普世的解压需求，本作上线两周即进美区免费新游榜第 4、Google Play 评分 4.7 左右，说明品类需求稳定"
+    },
+    {
+     "lens": "用户",
+     "text": "规则一句话讲得完（找到、放对箱），不需要教学；但玩家很快会发现「找完就没了」，长线动力不足"
+    },
+    {
+     "lens": "业务",
+     "text": "「按类别归位」本质是一次分类交互，可以套到任何有品类结构的业务（商品、票据、素材库）"
+    },
+    {
+     "lens": "业务",
+     "text": "营销与内部培训都缺「可玩的分辨率」内容，这套机制能把枯燥的分类规则变成 60 秒可完成的小任务"
+    }
+   ],
+   "how": [
+    "做一次「新品分类挑战」活动：把商品图散落在场景里，按品类归箱，完成后发对应品类券，两周看完成率与转化",
+    "把「箱子轮换」改成「按任务单找物」，用于内部素材归档培训，测任务完成时间是否短于文档学习"
+   ],
+   "gain": [
+    "沉淀「找物 + 分类归位」的互动组件，可用于营销活动与内部培训两处",
+    "拿到用户在分类任务上的完成率与错误率，反推自有品类体系是否直观",
+    "省掉 3D 与动画投入：只需平面场景与物件图，成本可控",
+    "规避长线运营压力：只做短周期活动，不做需要持续出房间包的产品"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "Google Play 登记开发者为 Lumos Play，另有 Brave Labs 以同名 4.7 分版本出现在部分聚合站，主体关系未明",
+    "可谈点仅为其场景美术产能的外包，需先厘清真实主体后再接触"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "药房用药安全",
+     "how": "把物品换成药品，按「处方/非处方/外用」归箱，错放给出用药提醒"
+    },
+    {
+     "scene": "二手平台质检",
+     "how": "在杂物场景中找出待检商品并归类到「可回收/需维修/报废」，通关即完成一次质检演练"
+    }
+   ]
+  },
+  "summary": "找物+分类组件可搬，宜做营销与培训"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "玩法为在杂乱房间中寻找物品、按类别放入对应箱子，箱子填满换下一个，清空房间过关",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Google Play 包名 puzzle.happy.tidy.room，开发者 Lumos Play，10K+ 下载、评分 4.7 左右，含广告与内购",
+   "level": "confirmed"
+  },
+  {
+   "claim": "APK 体积约 329MB（v0.9 APKS），iOS 端约 365MB，版本 1.5 于 2026-11-30 更新",
+   "level": "confirmed"
+  },
+  {
+   "claim": "部分聚合站将开发者标为 Brave Labs（bravehk.com），与 Google Play 的 Lumos Play 不一致，主体关系待确认",
+   "level": "inferred"
+  },
+  {
+   "claim": "引擎为 Unity（推断，依据包体结构与常见休闲品类技术选型）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://www.taptap.io/app/34240421",
+  "https://apkcube.com/happy-tidy-room/puzzle.happy.tidy.room",
+  "https://foxdata.com/en/app-marketing-analytics/puzzle.happy.tidy.room/gp/CN/happy-tidy-room",
+  "https://gamezone.shresult.com/games/happy-tidy-room"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：2D（手绘场景 + 伪 3D 叠层）"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Happy_Tidy_Room_1f431b"
+}

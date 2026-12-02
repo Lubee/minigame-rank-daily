@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "name": "Yarn Sort Craze!",
+ "updated_at": "2026-12-02",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "kiwilab",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 5
+  },
+  "platform_app_ids": {
+   "android": "puzzle.yarn.sort.craze"
+  },
+  "first_seen": "2026-11-27",
+  "appearances": 5,
+  "best_rank": 5,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型表现参考：原创线稿、分层关系及抽线反馈",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 4,
+   "physics": 1,
+   "logic": 4,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "拆解顺序与暂存空间互相限制",
+   "art": "原创线稿、分层关系及抽线反馈",
+   "data": "难度为相对估算，待原型核定。"
+  },
+  "asset_notes": "原创原型需要原创线稿、分层关系及抽线反馈。",
+  "notes": "商店正文支持有限空间，槽位数量、失败恢复和广告机制未确认。",
+  "cost_score": 2.62,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "观察彩线构成的图案，挑选线头并抽取对应线段，逐步解开彩线。选取顺序会占用有限位置，需要兼顾可取线段与剩余空间。",
+  "highlights": [
+   "拆解顺序与暂存空间互相限制"
+  ],
+  "innovations": [
+   "设计分析：拆解顺序与暂存空间互相限制"
+  ],
+  "target_user": "推断：偏好按颜色顺序拆线的移动玩家。",
+  "monetization": "商店正文支持有限空间，槽位数量、失败恢复和广告机制未确认。",
+  "lifecycle": "运营周期与留存未核实。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究按颜色顺序拆线的反馈设计。",
+  "suggestions": [
+   "用原创内容搭建短关，聚焦拆解顺序与暂存空间互相限制。",
+   "验证首关理解后再扩充内容。"
+  ],
+  "risks": [
+   "规则不清会放大误操作，需验证提示和反馈。"
+  ],
+  "effort": "按八维相对难度估算，工期依素材要求与原型另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "体验测试应确认玩家是否理解拆解顺序与暂存空间互相限制。"
+    },
+    {
+     "lens": "用户",
+     "text": "记录不同层数导致的误抽与卡住次数，便于辨别体验问题。"
+    },
+    {
+     "lens": "业务",
+     "text": "用活动原型验证按颜色顺序拆线是否适合现有入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "估算原创线稿、分层关系及抽线反馈的复用及维护成本。"
+    }
+   ],
+   "how": [
+    "在独立活动入口用原创内容验证。",
+    "记录不同层数导致的误抽与卡住次数。"
+   ],
+   "gain": [
+    "确认按颜色顺序拆线是否适合活动。",
+    "找到妨碍理解的主要步骤。",
+    "明确原创线稿、分层关系及抽线反馈的制作范围。",
+    "建立可对照的测试指标。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "授权条件及合作意愿未知。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题挑战",
+     "how": "围绕拆解顺序与暂存空间互相限制设计短局并记录反馈。"
+    }
+   ]
+  },
+  "summary": "先验证按颜色顺序拆线的体验价值。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "核心描述来源为对应包名的商店正文或商店资料镜像。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "技术与成本属于推断，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=puzzle.yarn.sort.craze"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Yarn_Sort_Craze_83ce96"
+}

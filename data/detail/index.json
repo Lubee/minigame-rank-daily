@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-01T13:27:43+08:00",
- "total": 4417,
- "collected": 435,
- "with_biz": 435,
+ "updated_at": "2026-12-02T13:26:17+08:00",
+ "total": 4428,
+ "collected": 464,
+ "with_biz": 464,
  "games": {
   "3D Colorful SortTM 魔法の水": {
    "name": "3D Colorful SortTM 魔法の水",
@@ -218,6 +218,31 @@
    "has_shots": false,
    "shot_count": 0,
    "play_brief": "用弹弓把小鸟弹向绿猪的堡垒，飞行中点击屏幕释放技能（加速、分裂、下蛋、俯冲），把结构打塌压死猪；每关分多个阶段，可用卡牌选鸟，用完鸟还没通关就失败。",
+   "biz_internal": "不建议搬",
+   "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
+  "Aniimo": {
+   "name": "Aniimo",
+   "slug": "Aniimo_692844",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "极高",
+   "cost_score": 4.75,
+   "engine": "Unity（推断）",
+   "engine_primary": "Unity",
+   "engine_inferred": true,
+   "dimension": "3D",
+   "verdict": "不建议",
+   "boards": [
+    "android/美区免费榜",
+    "ios/美区免费榜"
+   ],
+   "best_rank": 2,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "在开放世界「艾德尔」里用谜立方投掷捕捉野生伊莫，靠元素反应、潜行或趁其熟睡提高成功率；捕捉后可与伊莫「连结」合体，借用其飞行/钻地/点火等能力解谜与战斗，再用素材推动进化与家园产出。",
    "biz_internal": "不建议搬",
    "biz_opportunity": "不建议接触",
    "has_biz": true,
@@ -566,6 +591,30 @@
    "has_biz": true,
    "collected": true
   },
+  "Brain Teaser 2 Nightmare Story": {
+   "name": "Brain Teaser 2 Nightmare Story",
+   "slug": "Brain_Teaser_2_Nightmare_Story_adfa51",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "低",
+   "cost_score": 2.5,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "未知",
+   "verdict": "变种创意",
+   "boards": [
+    "android/美区免费新游榜"
+   ],
+   "best_rank": 53,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "进入短篇惊悚场景，检查不寻常的细节，用点按、滑动等手势触发线索或机关，解决当前谜题并帮助角色脱险。各关的成功条件因场景而异。",
+   "biz_internal": "需改造",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
   "Brainy Master 2: Tricky Puzzle": {
    "name": "Brainy Master 2: Tricky Puzzle",
    "slug": "Brainy_Master_2_Tricky_Puzzle_9d3d91",
@@ -838,6 +887,31 @@
    "has_biz": true,
    "collected": true
   },
+  "Castlevania: 40th Anniversary": {
+   "name": "Castlevania: 40th Anniversary",
+   "slug": "Castlevania_40th_Anniversary_a50e83",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "低",
+   "cost_score": 2.0,
+   "engine": "官方自研移植（含模拟器式封装，推断）",
+   "engine_primary": "自研",
+   "engine_inferred": true,
+   "dimension": "2D",
+   "verdict": "不建议",
+   "boards": [
+    "android/美区免费榜",
+    "ios/美区免费榜"
+   ],
+   "best_rank": 4,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "在 KONAMI 推出的初代移动纪念版中控制主角前进、跳跃并用鞭子迎战，穿过城堡关卡并击败首领。存档和操作功能以对应移动版本说明为准。",
+   "biz_internal": "不建议搬",
+   "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
   "Clicker DIY: ASMR Charm Master": {
    "name": "Clicker DIY: ASMR Charm Master",
    "slug": "Clicker_DIY_ASMR_Charm_Master_b97d02",
@@ -934,6 +1008,30 @@
    "play_brief": "看棋盘上每格标好的目标颜色→点一颗宝石，所有相连同色宝石被整体拾起飞向对应空位→用托盘暂存暂时无法放置的宝石→清空全部拼成一幅像素画收进画廊，单局 1-3 分钟。",
    "biz_internal": "可复用",
    "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
+  "Cozy Repair": {
+   "name": "Cozy Repair",
+   "slug": "Cozy_Repair_0b4dbd",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "中",
+   "cost_score": 3.12,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "未知",
+   "verdict": "变种创意",
+   "boards": [
+    "android/美区免费新游榜"
+   ],
+   "best_rank": 39,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "从客户队列挑选设备，拆开外壳、清理并判断故障，替换或连接部件后组装测试，再把设备还给客户。商店介绍可升级工具并解锁更复杂的工作。",
+   "biz_internal": "需改造",
+   "biz_opportunity": "可观望",
    "has_biz": true,
    "collected": true
   },
@@ -1180,6 +1278,30 @@
    "has_biz": true,
    "collected": true
   },
+  "Fidget Clicker: Finger 3D Toy": {
+   "name": "Fidget Clicker: Finger 3D Toy",
+   "slug": "Fidget_Clicker_Finger_3D_Toy_d9b91f",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "低",
+   "cost_score": 2.38,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "未知",
+   "verdict": "变种创意",
+   "boards": [
+    "android/美区免费新游榜"
+   ],
+   "best_rank": 5,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "选择键帽、底座、串珠或挂饰，自由配色和组合成按键挂件，再通过点击或敲击体验声音与触感表现。商店转载未说明关卡胜负。",
+   "biz_internal": "需改造",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
   "Fidget Trading: Dumpling Party": {
    "name": "Fidget Trading: Dumpling Party",
    "slug": "Fidget_Trading_Dumpling_Party_71a810",
@@ -1345,6 +1467,30 @@
    "shot_count": 17,
    "play_brief": "看像素食物图上各色块→点对应颜色放出蚁群，蚂蚁爬去吃掉所有同色像素→有限暂存槽调度顺序，避免卡死→清空整幅图即过关，单局 1-3 分钟。",
    "biz_internal": "可复用",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
+  "Fruit Ninja®": {
+   "name": "Fruit Ninja®",
+   "slug": "Fruit_Ninja_0039af",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "中",
+   "cost_score": 3.25,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "未知",
+   "verdict": "变种创意",
+   "boards": [
+    "android/美区免费榜"
+   ],
+   "best_rank": 2,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "用滑动轨迹切开抛出的水果，通过连续命中获取更高分。经典模式需要避免漏果和炸弹，街机模式有道具与连击，其他模式规则不同。",
+   "biz_internal": "需改造",
    "biz_opportunity": "可观望",
    "has_biz": true,
    "collected": true
@@ -1566,6 +1712,54 @@
    "has_biz": true,
    "collected": true
   },
+  "Happy Tidy Room": {
+   "name": "Happy Tidy Room",
+   "slug": "Happy_Tidy_Room_1f431b",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "低",
+   "cost_score": 1.88,
+   "engine": "Unity（推断）",
+   "engine_primary": "Unity",
+   "engine_inferred": true,
+   "dimension": "2D（手绘场景 + 伪 3D 叠层）",
+   "verdict": "换肤",
+   "boards": [
+    "android/美区免费新游榜"
+   ],
+   "best_rank": 5,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "走进一个堆满杂物的房间，按箱子上的类别（帽子/玩具车/文具/厨具）把藏在衣物下、枕头后、书本间的物品找出来并丢进对应箱子；箱子填满就换下一个，清空房间即过关。",
+   "biz_internal": "可复用",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
+  "Hidden Christmas: Find Objects": {
+   "name": "Hidden Christmas: Find Objects",
+   "slug": "Hidden_Christmas_Find_Objects_951927",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "极低",
+   "cost_score": 1.62,
+   "engine": "Unity（推断）",
+   "engine_primary": "Unity",
+   "engine_inferred": true,
+   "dimension": "2D",
+   "verdict": "换肤",
+   "boards": [
+    "android/美区免费新游榜"
+   ],
+   "best_rank": 7,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "打开一张圣诞场景图，按清单逐个找出物件，双指缩放、拖动画面、点中即勾掉；找齐清单进入下一个场景，全程没有倒计时。",
+   "biz_internal": "可复用",
+   "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
   "Hole.io": {
    "name": "Hole.io",
    "slug": "Hole_io_365f14",
@@ -1712,6 +1906,30 @@
    "has_shots": false,
    "shot_count": 0,
    "play_brief": "滑动拼图片卡，翻开背面卡获取新线索，让相配碎片贴合；保留已有连接组并安排移牌顺序，逐步拼出完整高清图。官方说明无计时，可离线。",
+   "biz_internal": "需改造",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
+  "Joystick Makeover: DIY Gamepad": {
+   "name": "Joystick Makeover: DIY Gamepad",
+   "slug": "Joystick_Makeover_DIY_Gamepad_d406f1",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "中",
+   "cost_score": 2.75,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "未知",
+   "verdict": "变种创意",
+   "boards": [
+    "android/美区免费榜"
+   ],
+   "best_rank": 94,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "先清洁手柄，再选择模板、喷涂、贴纸等工具进行装饰，等待成品完成并查看效果。商店也描述了水转印式装饰，其开放规则待核。",
    "biz_internal": "需改造",
    "biz_opportunity": "可观望",
    "has_biz": true,
@@ -2008,6 +2226,31 @@
    "has_shots": false,
    "shot_count": 0,
    "play_brief": "调整发射方向把小兵送入倍率门增加数量，配合冠军单位突破敌群并攻击基地。局外积累奖励，解锁或升级单位和炮台卡牌，继续挑战。",
+   "biz_internal": "需改造",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
+  "MONOPOLY GO!": {
+   "name": "MONOPOLY GO!",
+   "slug": "MONOPOLY_GO_0d4be7",
+   "updated_at": "2026-12-02",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/64/d6/3564d69f-fdf1-9bf5-ac10-a39c53929533/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "cost_level": "高",
+   "cost_score": 3.62,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "未知",
+   "verdict": "变种创意",
+   "boards": [
+    "android/美区免费榜",
+    "ios/美区免费榜"
+   ],
+   "best_rank": 10,
+   "has_shots": true,
+   "shot_count": 17,
+   "play_brief": "掷骰在棋盘上移动，按落点收租、取奖励或触发事件，将资源用于升级地标；局外另有贴纸收集交换与阶段性活动。",
    "biz_internal": "需改造",
    "biz_opportunity": "可观望",
    "has_biz": true,
@@ -3118,6 +3361,30 @@
    "has_biz": true,
    "collected": true
   },
+  "Teddy Push: Lace Arrow": {
+   "name": "Teddy Push: Lace Arrow",
+   "slug": "Teddy_Push_Lace_Arrow_78c07a",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "低",
+   "cost_score": 2.12,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "未知",
+   "verdict": "变种创意",
+   "boards": [
+    "android/美区免费新游榜"
+   ],
+   "best_rank": 43,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "观察各箭头的指向和遮挡，先处理能移除的箭头，逐步为其余箭头腾出通路，直到清空棋盘。具体失败扣减条件未确认。",
+   "biz_internal": "需改造",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
   "The Bazaar": {
    "name": "The Bazaar",
    "slug": "The_Bazaar_470d16",
@@ -3194,6 +3461,30 @@
    "has_biz": true,
    "collected": true
   },
+  "Tidy Rush": {
+   "name": "Tidy Rush",
+   "slug": "Tidy_Rush_7b8bcb",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "低",
+   "cost_score": 2.25,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "未知",
+   "verdict": "变种创意",
+   "boards": [
+    "android/美区免费新游榜"
+   ],
+   "best_rank": 91,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "点选日用品送入匹配的盒子，填满后更换盒子。移开上层物体可露出下层。不匹配的物品先进入有限容量的暂存盘，后续出现匹配盒再归位。",
+   "biz_internal": "需改造",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
   "Township": {
    "name": "Township",
    "slug": "Township_2ac521",
@@ -3213,6 +3504,32 @@
    "has_shots": true,
    "shot_count": 17,
    "play_brief": "种田收作物→工厂加工→完成居民订单/合成道具→扩张并装饰城镇→推进剧情与赛季通行证，一局数分钟但靠每日任务拉回。",
+   "biz_internal": "不建议搬",
+   "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
+  "Transformers: Eternal War": {
+   "name": "Transformers: Eternal War",
+   "slug": "Transformers_Eternal_War_7e490d",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "高",
+   "cost_score": 3.5,
+   "engine": "Unity（推断）",
+   "engine_primary": "Unity",
+   "engine_inferred": true,
+   "dimension": "3D",
+   "verdict": "不建议",
+   "boards": [
+    "android/美区免费新游榜",
+    "android/美区免费榜",
+    "ios/美区免费榜"
+   ],
+   "best_rank": 5,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "收集机器人并按职责组织队伍，调整编组与策略投入战斗，再用资源持续养成。Google Play 同包页面将其定位为策略放置 RPG，队伍人数、具体职业数和区域版本差异待核。",
    "biz_internal": "不建议搬",
    "biz_opportunity": "不建议接触",
    "has_biz": true,
@@ -3285,6 +3602,30 @@
    "has_shots": false,
    "shot_count": 0,
    "play_brief": "选择源瓶再选择目标瓶，将同色液体整理到一起，避免堵死后续移动；卡关可撤销或加管，官方介绍无计时和离线玩法。",
+   "biz_internal": "需改造",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
+  "Water Sort: Solve Puzzles": {
+   "name": "Water Sort: Solve Puzzles",
+   "slug": "Water_Sort_Solve_Puzzles_394f14",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "低",
+   "cost_score": 2.12,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "未知",
+   "verdict": "变种创意",
+   "boards": [
+    "android/美区免费新游榜"
+   ],
+   "best_rank": 82,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "点选两个瓶子倾倒顶层颜色。只允许倒进空瓶或与顶层同色的瓶子，分完所有颜色即可完成关卡。页面描述有倒计时、撤销、重排和加瓶。",
    "biz_internal": "需改造",
    "biz_opportunity": "可观望",
    "has_biz": true,
@@ -3458,6 +3799,30 @@
    "has_shots": false,
    "shot_count": 0,
    "play_brief": "按顺序将线轴送上传送带，线轴吸取同色针脚并消耗标示容量；容量耗尽则消失，有余量则回到架子等待再次使用，安排线轴顺序完成整幅针织图案。",
+   "biz_internal": "需改造",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
+  "Yarn Sort Craze!": {
+   "name": "Yarn Sort Craze!",
+   "slug": "Yarn_Sort_Craze_83ce96",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "中",
+   "cost_score": 2.62,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "未知",
+   "verdict": "变种创意",
+   "boards": [
+    "android/美区免费新游榜"
+   ],
+   "best_rank": 5,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "观察彩线构成的图案，挑选线头并抽取对应线段，逐步解开彩线。选取顺序会占用有限位置，需要兼顾可取线段与剩余空间。",
    "biz_internal": "需改造",
    "biz_opportunity": "可观望",
    "has_biz": true,
@@ -4097,6 +4462,30 @@
    "has_biz": true,
    "collected": true
   },
+  "侏罗纪海底吞噬进化": {
+   "name": "侏罗纪海底吞噬进化",
+   "slug": "侏罗纪海底吞噬进化_6945b0",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "低",
+   "cost_score": 2.38,
+   "engine": "Unity（推断）",
+   "engine_primary": "Unity",
+   "engine_inferred": true,
+   "dimension": "3D",
+   "verdict": "换肤",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "best_rank": 15,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "控制海洋生物移动，吞噬可捕食目标积累成长资源，扩大可捕食范围后进入后续探索。进化幅度及控制细节待核。",
+   "biz_internal": "需改造",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
   "俄罗斯方块拼图": {
    "name": "俄罗斯方块拼图",
    "slug": "俄罗斯方块拼图_e82b51",
@@ -4296,6 +4685,31 @@
    "has_biz": true,
    "collected": true
   },
+  "全境守卫": {
+   "name": "全境守卫",
+   "slug": "全境守卫_bff084",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "高",
+   "cost_score": 3.62,
+   "engine": "Unity（推断）",
+   "engine_primary": "Unity",
+   "engine_inferred": true,
+   "dimension": "3D",
+   "verdict": "不建议",
+   "boards": [
+    "douyin/畅销榜",
+    "wx/畅销榜"
+   ],
+   "best_rank": 14,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "白天用建筑币三选一造箭塔/兵营/陷阱并升级主城，晚上亲自操控英雄带兵迎击魔潮；撑过八个回合并保住主城即胜利，局外用抽卡与天赋把英雄养起来再打下一关。",
+   "biz_internal": "不建议搬",
+   "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
   "全民单挑篮球": {
    "name": "全民单挑篮球",
    "slug": "全民单挑篮球_82f2fe",
@@ -4465,6 +4879,31 @@
    "play_brief": "低置信度：同名果冻人跑酷资料可作为玩法参照，描述角色前进、躲避障碍并收集道具。其与榜单上的微信、抖音条目尚未建立可靠映射，关底合体、实时对战和离线能力都待核。",
    "biz_internal": "可复用",
    "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
+  "几何大作战": {
+   "name": "几何大作战",
+   "slug": "几何大作战_3b41e3",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "极低",
+   "cost_score": 1.62,
+   "engine": "Cocos Creator 或自研 H5（推断）",
+   "engine_primary": "Cocos Creator / Web/H5",
+   "engine_inferred": true,
+   "dimension": "3D（低模球体 + 2D 霓虹 UI 混排）",
+   "verdict": "原样复刻",
+   "boards": [
+    "wx/人气榜",
+    "wx/畅玩榜"
+   ],
+   "best_rank": 19,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "按渠道描述，操控飞船围绕矿星挖掘并积累金币，再升级采掘设备并探索新的矿星。转生开放门槛及细节未核。",
+   "biz_internal": "可复用",
+   "biz_opportunity": "不建议接触",
    "has_biz": true,
    "collected": true
   },
@@ -4861,6 +5300,30 @@
    "play_brief": "开局数字门跑酷射击（左右移动选门吃加成），通关推进主线解锁地块/建筑，逐步解锁模拟经营与赛季SLG大地图，中期转入SLG掠夺。",
    "biz_internal": "不建议搬",
    "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
+  "吸管吸干海水": {
+   "name": "吸管吸干海水",
+   "slug": "吸管吸干海水_9d3d65",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "低",
+   "cost_score": 2.25,
+   "engine": "Unity（推断）",
+   "engine_primary": "Unity",
+   "engine_inferred": true,
+   "dimension": "3D（低多边形场景 + 2D 扁平 UI）",
+   "verdict": "换肤",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "best_rank": 8,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "用吸管吸取海水并寻找露出的物品，处理吸入的海水和收集物后，升级吸取装备，再回到海边继续探索。容量、收益和各升级条件以实际版本为准。",
+   "biz_internal": "可复用",
+   "biz_opportunity": "可观望",
    "has_biz": true,
    "collected": true
   },
@@ -6356,6 +6819,31 @@
    "has_biz": true,
    "collected": true
   },
+  "找个寂寞": {
+   "name": "找个寂寞",
+   "slug": "找个寂寞_2b0d6e",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "极低",
+   "cost_score": 1.5,
+   "engine": "Cocos Creator（推断）",
+   "engine_primary": "Cocos Creator",
+   "engine_inferred": true,
+   "dimension": "2D",
+   "verdict": "换肤",
+   "boards": [
+    "wx/人气榜",
+    "wx/畅玩榜"
+   ],
+   "best_rank": 12,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "公开线索支持以鹅为主题的消除定位。成组移除并达成场景目标为玩法推断，配对条件与胜负规则未核。",
+   "biz_internal": "可复用",
+   "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
   "抓大鹅": {
    "name": "抓大鹅",
    "slug": "抓大鹅_a83b42",
@@ -6548,6 +7036,31 @@
    "shot_count": 17,
    "play_brief": "选择并培养格斗家，以技能、连段和格挡反击完成剧情与PVE挑战，再进入1v1或3v3排位。官方商店还介绍格斗俱乐部及合作内容。",
    "biz_internal": "需改造",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
+  "拼图我最行": {
+   "name": "拼图我最行",
+   "slug": "拼图我最行_c81aea",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "极低",
+   "cost_score": 1.75,
+   "engine": "Cocos Creator（推断）",
+   "engine_primary": "Cocos Creator",
+   "engine_inferred": true,
+   "dimension": "2D",
+   "verdict": "换肤",
+   "boards": [
+    "wx/人气榜",
+    "wx/畅玩榜"
+   ],
+   "best_rank": 11,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "把散落的画面碎片拖到正确位置，拼完整幅画后解锁一段人生剧情；拼完一幕进入下一幕，副本按人生阶段推进。",
+   "biz_internal": "可复用",
    "biz_opportunity": "可观望",
    "has_biz": true,
    "collected": true
@@ -6747,6 +7260,31 @@
    "play_brief": "停车场里堵着一堆车、上方站台按颜色排着等车的乘客；每辆车标着一个方向箭头，只能沿箭头开进空着的发车位，被别的车挡住就开不出来；发车位上停什么颜色，站台才放行什么颜色的乘客，车装满（车身数字是载客量）即发车离场；把乘客全部送走即过关。发车位开",
    "biz_internal": "可复用",
    "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
+  "捞个菜": {
+   "name": "捞个菜",
+   "slug": "捞个菜_f077fc",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "低",
+   "cost_score": 2.25,
+   "engine": "Cocos Creator（推断）",
+   "engine_primary": "Cocos Creator",
+   "engine_inferred": true,
+   "dimension": "2D",
+   "verdict": "换肤",
+   "boards": [
+    "wx/人气榜",
+    "wx/畅玩榜"
+   ],
+   "best_rank": 12,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "滑动漏勺从沸腾的锅里捞出食材丢进下方碟位，两个相同食材自动合成更高级菜品，凑齐顶部顾客订单即出餐得分；临时槽位只有 5 格，满了就失败。",
+   "biz_internal": "可复用",
+   "biz_opportunity": "可观望",
    "has_biz": true,
    "collected": true
   },
@@ -7395,6 +7933,30 @@
    "has_biz": true,
    "collected": true
   },
+  "欢乐水杯排序": {
+   "name": "欢乐水杯排序",
+   "slug": "欢乐水杯排序_ad1b54",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "极低",
+   "cost_score": 1.75,
+   "engine": "Cocos Creator（推断）",
+   "engine_primary": "Cocos Creator",
+   "engine_inferred": true,
+   "dimension": "2D",
+   "verdict": "换肤",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "best_rank": 94,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "桌上摆着若干玻璃杯，杯中分层装着不同颜色的液体；点一个杯子再点另一个杯子把上层液体倒过去，同色才能叠加，把每杯倒成单色即过关。",
+   "biz_internal": "可复用",
+   "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
   "欢乐麻将": {
    "name": "欢乐麻将",
    "slug": "欢乐麻将_70317d",
@@ -7695,6 +8257,31 @@
    "has_biz": true,
    "collected": true
   },
+  "洁癖达人": {
+   "name": "洁癖达人",
+   "slug": "洁癖达人_d09399",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "极低",
+   "cost_score": 1.75,
+   "engine": "Cocos Creator（推断）",
+   "engine_primary": "Cocos Creator",
+   "engine_inferred": true,
+   "dimension": "2D（含伪 3D 场景贴图）",
+   "verdict": "换肤",
+   "boards": [
+    "douyin/新游榜",
+    "wx/人气榜"
+   ],
+   "best_rank": 14,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "低置信度推断：按交付的聚合站和同类分析，玩法可能围绕点击或滑动清洁场景。工具类型、清洁阈值、过关条件及实际变现待确认。",
+   "biz_internal": "可复用",
+   "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
   "浪漫花都": {
    "name": "浪漫花都",
    "slug": "浪漫花都_b5c6d7",
@@ -7815,6 +8402,31 @@
    "play_brief": "滑动连接三个以上相同饮料瓶消除→触发连锁与特殊道具→完成关卡目标（清指定瓶/限步达分），一局数十秒，靠数百关续玩（据同类推断）。",
    "biz_internal": "可复用",
    "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
+  "消了个球": {
+   "name": "消了个球",
+   "slug": "消了个球_ee9ec2",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "低",
+   "cost_score": 1.88,
+   "engine": "Cocos Creator（推断）",
+   "engine_primary": "Cocos Creator",
+   "engine_inferred": true,
+   "dimension": "2D",
+   "verdict": "变种创意",
+   "boards": [
+    "wx/人气榜",
+    "wx/畅玩榜"
+   ],
+   "best_rank": 23,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "据同名渠道的环形消除描述，玩家安排彩色小球在环形区域落下和排列，满足条件时消除并腾出空间。该渠道版本与榜单微信版的对应关系仍待核。",
+   "biz_internal": "可复用",
+   "biz_opportunity": "不建议接触",
    "has_biz": true,
    "collected": true
   },
@@ -8110,6 +8722,30 @@
    "has_shots": false,
    "shot_count": 0,
    "play_brief": "网络资料转述/分析推断，未实测：从锅里捞出串串，把相同的串串配对消除（或点相连同款成串），完成顾客订单拿金币；金币升级锅底与店铺，解锁更多食材。一局 1-2 分钟。",
+   "biz_internal": "可复用",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
+  "灵瑞集猫咪树屋": {
+   "name": "灵瑞集猫咪树屋",
+   "slug": "灵瑞集猫咪树屋_58b6e0",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "低",
+   "cost_score": 2.25,
+   "engine": "Cocos Creator（推断）",
+   "engine_primary": "Cocos Creator",
+   "engine_inferred": true,
+   "dimension": "2D",
+   "verdict": "换肤",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "best_rank": 10,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "从玩具箱抽出玩具摆到猫爬架上，猫咪自己跑上来玩、触碰玩具产出金币和爱心；爱心用来发现新猫，金币用来解锁楼层与升级玩具，收进图鉴的猫越多，离线收益越高。",
    "biz_internal": "可复用",
    "biz_opportunity": "可观望",
    "has_biz": true,
@@ -9028,6 +9664,31 @@
    "has_biz": true,
    "collected": true
   },
+  "禁区突围": {
+   "name": "禁区突围",
+   "slug": "禁区突围_525746",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "低",
+   "cost_score": 2.5,
+   "engine": "Cocos Creator（推断）",
+   "engine_primary": "Cocos Creator",
+   "engine_inferred": true,
+   "dimension": "2D",
+   "verdict": "变种创意",
+   "boards": [
+    "douyin/新游榜",
+    "wx/人气榜"
+   ],
+   "best_rank": 10,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "按微信渠道攻略，招募汉字单位并布阵，利用前后排组合防守并向对方基地推进。基地血量、限时和抖音端规则未核。",
+   "biz_internal": "需改造",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
   "种田掌门人": {
    "name": "种田掌门人",
    "slug": "种田掌门人_a68c8e",
@@ -9201,6 +9862,30 @@
    "has_biz": true,
    "collected": true
   },
+  "线索解谜": {
+   "name": "线索解谜",
+   "slug": "线索解谜_6dc05d",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "极低",
+   "cost_score": 1.75,
+   "engine": "Cocos Creator 或 LayaAir（推断）",
+   "engine_primary": "Cocos Creator / LayaAir",
+   "engine_inferred": true,
+   "dimension": "2D",
+   "verdict": "变种创意",
+   "boards": [
+    "wx/畅玩榜"
+   ],
+   "best_rank": 95,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "进入一个案发现场，先读现场的线索陈述，再点击可疑物品收集证据，最后从几个结论里选出唯一成立的答案；答对进入下一案。",
+   "biz_internal": "需改造",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
   "给你打个折": {
    "name": "给你打个折",
    "slug": "给你打个折_ea004a",
@@ -9272,6 +9957,30 @@
    "play_brief": "在多层堆叠的牌堆里点选可见牌移入下方7格槽位，集齐3个同图案即消除；牌堆越深越易卡死，靠道具与复活续命，一局1–3分钟，每日0点重置、省队排名驱动重复挑战。",
    "biz_internal": "可复用",
    "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
+  "老司机花式停车": {
+   "name": "老司机花式停车",
+   "slug": "老司机花式停车_9b6779",
+   "updated_at": "2026-12-02",
+   "icon": "",
+   "cost_level": "低",
+   "cost_score": 2.0,
+   "engine": "Cocos Creator（推断）",
+   "engine_primary": "Cocos Creator",
+   "engine_inferred": true,
+   "dimension": "2D",
+   "verdict": "换肤",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "best_rank": 42,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "停车场里横七竖八停满车，玩家点选一辆车让它沿箭头方向驶出车道，被挡住的车要先挪开；把所有车清出场地即过关，一关几十秒到两分钟。",
+   "biz_internal": "可复用",
+   "biz_opportunity": "可观望",
    "has_biz": true,
    "collected": true
   },
@@ -11011,32 +11720,6 @@
    "biz_opportunity": "",
    "has_biz": false
   },
-  "Transformers: Eternal War": {
-   "name": "Transformers: Eternal War",
-   "slug": "Transformers_Eternal_War_7e490d",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "android/美区免费新游榜",
-    "android/美区免费榜",
-    "ios/美区免费榜"
-   ],
-   "best_rank": 5,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
   "王国大作战:前线": {
    "name": "王国大作战:前线",
    "slug": "王国大作战_前线_626b0f",
@@ -11879,31 +12562,6 @@
    "biz_opportunity": "",
    "has_biz": false
   },
-  "Aniimo": {
-   "name": "Aniimo",
-   "slug": "Aniimo_692844",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "android/美区免费榜",
-    "ios/美区免费榜"
-   ],
-   "best_rank": 2,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
   "升级武器吧": {
    "name": "升级武器吧",
    "slug": "升级武器吧_3bccc3",
@@ -12363,31 +13021,6 @@
    "boards": [
     "douyin/新游榜",
     "douyin/热门榜"
-   ],
-   "best_rank": 4,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
-  "Castlevania: 40th Anniversary": {
-   "name": "Castlevania: 40th Anniversary",
-   "slug": "Castlevania_40th_Anniversary_a50e83",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "android/美区免费榜",
-    "ios/美区免费榜"
    ],
    "best_rank": 4,
    "engine": "",
@@ -13354,56 +13987,6 @@
    "biz_opportunity": "",
    "has_biz": false
   },
-  "MONOPOLY GO!": {
-   "name": "MONOPOLY GO!",
-   "slug": "MONOPOLY_GO_0d4be7",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "android/美区免费榜",
-    "ios/美区免费榜"
-   ],
-   "best_rank": 10,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
-  "禁区突围": {
-   "name": "禁区突围",
-   "slug": "禁区突围_525746",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "douyin/新游榜",
-    "wx/人气榜"
-   ],
-   "best_rank": 10,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
   "赚钱之路": {
    "name": "赚钱之路",
    "slug": "赚钱之路_df4c9e",
@@ -13604,31 +14187,6 @@
    "biz_opportunity": "",
    "has_biz": false
   },
-  "捞个菜": {
-   "name": "捞个菜",
-   "slug": "捞个菜_f077fc",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "wx/人气榜",
-    "wx/畅玩榜"
-   ],
-   "best_rank": 12,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
   "故事叙述者": {
    "name": "故事叙述者",
    "slug": "故事叙述者_3265e3",
@@ -13663,31 +14221,6 @@
    "boards": [
     "douyin/新游榜",
     "douyin/热门榜"
-   ],
-   "best_rank": 12,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
-  "找个寂寞": {
-   "name": "找个寂寞",
-   "slug": "找个寂寞_2b0d6e",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "wx/人气榜",
-    "wx/畅玩榜"
    ],
    "best_rank": 12,
    "engine": "",
@@ -13929,31 +14462,6 @@
    "biz_opportunity": "",
    "has_biz": false
   },
-  "全境守卫": {
-   "name": "全境守卫",
-   "slug": "全境守卫_bff084",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "douyin/畅销榜",
-    "wx/畅销榜"
-   ],
-   "best_rank": 14,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
   "女神国度": {
    "name": "女神国度",
    "slug": "女神国度_5803aa",
@@ -14013,31 +14521,6 @@
    "boards": [
     "android/美区免费榜",
     "ios/美区免费榜"
-   ],
-   "best_rank": 14,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
-  "洁癖达人": {
-   "name": "洁癖达人",
-   "slug": "洁癖达人_d09399",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "douyin/新游榜",
-    "wx/人气榜"
    ],
    "best_rank": 14,
    "engine": "",
@@ -14779,31 +15262,6 @@
    "biz_opportunity": "",
    "has_biz": false
   },
-  "几何大作战": {
-   "name": "几何大作战",
-   "slug": "几何大作战_3b41e3",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "wx/人气榜",
-    "wx/畅玩榜"
-   ],
-   "best_rank": 19,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
   "解压大师赛": {
    "name": "解压大师赛",
    "slug": "解压大师赛_57ee96",
@@ -15188,31 +15646,6 @@
    "boards": [
     "douyin/新游榜",
     "douyin/热门榜"
-   ],
-   "best_rank": 23,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
-  "消了个球": {
-   "name": "消了个球",
-   "slug": "消了个球_ee9ec2",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "wx/人气榜",
-    "wx/畅玩榜"
    ],
    "best_rank": 23,
    "engine": "",
@@ -21726,30 +22159,6 @@
    "biz_opportunity": "",
    "has_biz": false
   },
-  "Fruit Ninja®": {
-   "name": "Fruit Ninja®",
-   "slug": "Fruit_Ninja_0039af",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "android/美区免费榜"
-   ],
-   "best_rank": 2,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
   "纸牌蜘蛛": {
    "name": "纸牌蜘蛛",
    "slug": "纸牌蜘蛛_03ce60",
@@ -25518,54 +25927,6 @@
    "biz_opportunity": "",
    "has_biz": false
   },
-  "Happy Tidy Room": {
-   "name": "Happy Tidy Room",
-   "slug": "Happy_Tidy_Room_1f431b",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "android/美区免费新游榜"
-   ],
-   "best_rank": 5,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
-  "Fidget Clicker: Finger 3D Toy": {
-   "name": "Fidget Clicker: Finger 3D Toy",
-   "slug": "Fidget_Clicker_Finger_3D_Toy_d9b91f",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "android/美区免费新游榜"
-   ],
-   "best_rank": 5,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
   "脑瓜转的快": {
    "name": "脑瓜转的快",
    "slug": "脑瓜转的快_1878fd",
@@ -27494,30 +27855,6 @@
    "icon": "",
    "boards": [
     "douyin/热门榜"
-   ],
-   "best_rank": 7,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
-  "Hidden Christmas: Find Objects": {
-   "name": "Hidden Christmas: Find Objects",
-   "slug": "Hidden_Christmas_Find_Objects_951927",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "android/美区免费新游榜"
    ],
    "best_rank": 7,
    "engine": "",
@@ -30638,30 +30975,6 @@
    "icon": "",
    "boards": [
     "douyin/新游榜"
-   ],
-   "best_rank": 10,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
-  "灵瑞集猫咪树屋": {
-   "name": "灵瑞集猫咪树屋",
-   "slug": "灵瑞集猫咪树屋_58b6e0",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "wx/人气榜"
    ],
    "best_rank": 10,
    "engine": "",
@@ -37545,30 +37858,6 @@
   "开商店真实模拟": {
    "name": "开商店真实模拟",
    "slug": "开商店真实模拟_dfa426",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "wx/人气榜"
-   ],
-   "best_rank": 15,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
-  "侏罗纪海底吞噬进化": {
-   "name": "侏罗纪海底吞噬进化",
-   "slug": "侏罗纪海底吞噬进化_6945b0",
    "updated_at": "",
    "collected": false,
    "icon": "",
@@ -58598,30 +58887,6 @@
    "icon": "",
    "boards": [
     "douyin/热门榜"
-   ],
-   "best_rank": 39,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
-  "Cozy Repair": {
-   "name": "Cozy Repair",
-   "slug": "Cozy_Repair_0b4dbd",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "android/美区免费新游榜"
    ],
    "best_rank": 39,
    "engine": "",
