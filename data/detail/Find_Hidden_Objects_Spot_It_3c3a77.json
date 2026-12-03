@@ -1,0 +1,155 @@
+{
+ "schema_version": 1,
+ "name": "Find Hidden Objects - Spot It!",
+ "updated_at": "2026-12-03",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Yolo Game Studios",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 82,
+   "android/美区免费榜": 100
+  },
+  "platform_app_ids": {
+   "ios": "6474133872",
+   "android": "com.yolo.hiddenobjects"
+  },
+  "first_seen": "2026-11-17",
+  "appearances": 9,
+  "best_rank": 41,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型参考：高分辨率原创插画、目标清单和点击热区",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 2,
+   "physics": 1,
+   "logic": 2,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "藏点可辨性与场景复杂度控制难度",
+   "art": "高分辨率原创插画、目标清单和点击热区",
+   "data": "评分为实现成本估计。"
+  },
+  "asset_notes": "原创原型涉及高分辨率原创插画、目标清单和点击热区。",
+  "notes": "按榜单关联包名核对商店描述，版本细节以当前页面为限。",
+  "cost_score": 2.12,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "查看目标清单，在细节密集的场景中找到并点选对应物件，逐项清单并更换场景。提示价格和时间规则以当前版本为准。",
+  "highlights": [
+   "藏点可辨性与场景复杂度控制难度"
+  ],
+  "innovations": [
+   "分析：可研究藏点可辨性与场景复杂度控制难度。"
+  ],
+  "target_user": "推断：偏好场景隐藏物查找的移动游戏玩家。",
+  "monetization": "广告、内购和实际触发规则未核实。",
+  "lifecycle": "未核实。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可借鉴场景隐藏物查找的通用规则，验证藏点可辨性与场景复杂度控制难度。",
+  "suggestions": [
+   "用原创内容制作可测试的短关。",
+   "追踪目标大小与查找耗时的关系。"
+  ],
+  "risks": [
+   "如果规则和操作反馈不匹配，玩家可能无法定位失败原因。"
+  ],
+  "effort": "八维为相对估算，工期按原创原型结果另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "首关应验证玩家能否理解藏点可辨性与场景复杂度控制难度。"
+    },
+    {
+     "lens": "用户",
+     "text": "追踪目标大小与查找耗时的关系，借此定位体验摩擦。"
+    },
+    {
+     "lens": "业务",
+     "text": "先以低成本原创原型验证场景隐藏物查找是否适合现有入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "量化高分辨率原创插画、目标清单和点击热区的制作和维护成本。"
+    }
+   ],
+   "how": [
+    "在独立入口测试短关并记录解题行为。",
+    "追踪目标大小与查找耗时的关系。"
+   ],
+   "gain": [
+    "判断场景隐藏物查找是否适合当前活动。",
+    "找出阻碍规则理解的首个环节。",
+    "明确高分辨率原创插画、目标清单和点击热区的投入范围。",
+    "沉淀一套能比较迭代前后差异的指标。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作与授权意愿未核实。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题挑战",
+     "how": "用少量试验关验证藏点可辨性与场景复杂度控制难度。"
+    }
+   ]
+  },
+  "summary": "验证场景隐藏物查找的体验价值。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "依据该包名的商店说明；未确认机制在正文标明。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎、成本和建议均为推断，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.yolo.hiddenobjects"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Find_Hidden_Objects_Spot_It_3c3a77"
+}

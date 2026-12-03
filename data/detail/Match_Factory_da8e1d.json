@@ -1,0 +1,155 @@
+{
+ "schema_version": 1,
+ "name": "Match Factory!",
+ "updated_at": "2026-12-03",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Peak Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 99,
+   "android/美区免费榜": 96
+  },
+  "platform_app_ids": {
+   "ios": "6449094229",
+   "android": "net.peakgames.match"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 25,
+  "best_rank": 34,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型参考：原创三维物件库、选择反馈和构图规则",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 2,
+   "logic": 4,
+   "data": 4,
+   "server": 2,
+   "audio": 3
+  },
+  "dim_notes": {
+   "logic": "物件相似度与空间遮挡共同影响识别",
+   "art": "原创三维物件库、选择反馈和构图规则",
+   "data": "评分为实现成本估计。"
+  },
+  "asset_notes": "原创原型涉及原创三维物件库、选择反馈和构图规则。",
+  "notes": "按榜单关联包名核对商店描述，版本细节以当前页面为限。",
+  "cost_score": 3.12,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "在堆放的三维物体里找相同物件并凑组清除，持续整理直到完成关卡目标；计时和可暂存空间随关卡规则变化。",
+  "highlights": [
+   "物件相似度与空间遮挡共同影响识别"
+  ],
+  "innovations": [
+   "分析：可研究物件相似度与空间遮挡共同影响识别。"
+  ],
+  "target_user": "推断：偏好三件物品匹配的移动游戏玩家。",
+  "monetization": "广告、内购和实际触发规则未核实。",
+  "lifecycle": "未核实。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可借鉴三件物品匹配的通用规则，验证物件相似度与空间遮挡共同影响识别。",
+  "suggestions": [
+   "用原创内容制作可测试的短关。",
+   "测量小物件和近似物件的误选率。"
+  ],
+  "risks": [
+   "如果规则和操作反馈不匹配，玩家可能无法定位失败原因。"
+  ],
+  "effort": "八维为相对估算，工期按原创原型结果另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "首关应验证玩家能否理解物件相似度与空间遮挡共同影响识别。"
+    },
+    {
+     "lens": "用户",
+     "text": "测量小物件和近似物件的误选率，借此定位体验摩擦。"
+    },
+    {
+     "lens": "业务",
+     "text": "先以低成本原创原型验证三件物品匹配是否适合现有入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "量化原创三维物件库、选择反馈和构图规则的制作和维护成本。"
+    }
+   ],
+   "how": [
+    "在独立入口测试短关并记录解题行为。",
+    "测量小物件和近似物件的误选率。"
+   ],
+   "gain": [
+    "判断三件物品匹配是否适合当前活动。",
+    "找出阻碍规则理解的首个环节。",
+    "明确原创三维物件库、选择反馈和构图规则的投入范围。",
+    "沉淀一套能比较迭代前后差异的指标。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作与授权意愿未核实。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题挑战",
+     "how": "用少量试验关验证物件相似度与空间遮挡共同影响识别。"
+    }
+   ]
+  },
+  "summary": "验证三件物品匹配的体验价值。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "依据该包名的商店说明；未确认机制在正文标明。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎、成本和建议均为推断，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=net.peakgames.match"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Match_Factory_da8e1d"
+}

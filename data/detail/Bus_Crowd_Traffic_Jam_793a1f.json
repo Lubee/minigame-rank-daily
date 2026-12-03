@@ -1,0 +1,155 @@
+{
+ "schema_version": 1,
+ "name": "Bus Crowd - Traffic Jam",
+ "updated_at": "2026-12-03",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Hyper Surfer Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 44,
+   "android/美区免费榜": 40
+  },
+  "platform_app_ids": {
+   "ios": "6754059516",
+   "android": "busflow.traffic.puzzle"
+  },
+  "first_seen": "2026-11-17",
+  "appearances": 9,
+  "best_rank": 40,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型参考：原创车辆、座位提示与上客动画",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 3,
+   "physics": 1,
+   "logic": 4,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "乘客颜色与座位数形成两层选择",
+   "art": "原创车辆、座位提示与上客动画",
+   "data": "评分为实现成本估计。"
+  },
+  "asset_notes": "原创原型涉及原创车辆、座位提示与上客动画。",
+  "notes": "按榜单关联包名核对商店描述，版本细节以当前页面为限。",
+  "cost_score": 2.38,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "观察等待的乘客颜色和各辆公交车的容量，安排车辆驶入有限的上客车位。同色乘客填满车才释放车位，逐步疏通站场。",
+  "highlights": [
+   "乘客颜色与座位数形成两层选择"
+  ],
+  "innovations": [
+   "分析：可研究乘客颜色与座位数形成两层选择。"
+  ],
+  "target_user": "推断：偏好公交乘客匹配的移动游戏玩家。",
+  "monetization": "广告、内购和实际触发规则未核实。",
+  "lifecycle": "未核实。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可借鉴公交乘客匹配的通用规则，验证乘客颜色与座位数形成两层选择。",
+  "suggestions": [
+   "用原创内容制作可测试的短关。",
+   "区分颜色误判、座位不足和车位占满。"
+  ],
+  "risks": [
+   "如果规则和操作反馈不匹配，玩家可能无法定位失败原因。"
+  ],
+  "effort": "八维为相对估算，工期按原创原型结果另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "首关应验证玩家能否理解乘客颜色与座位数形成两层选择。"
+    },
+    {
+     "lens": "用户",
+     "text": "区分颜色误判、座位不足和车位占满，借此定位体验摩擦。"
+    },
+    {
+     "lens": "业务",
+     "text": "先以低成本原创原型验证公交乘客匹配是否适合现有入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "量化原创车辆、座位提示与上客动画的制作和维护成本。"
+    }
+   ],
+   "how": [
+    "在独立入口测试短关并记录解题行为。",
+    "区分颜色误判、座位不足和车位占满。"
+   ],
+   "gain": [
+    "判断公交乘客匹配是否适合当前活动。",
+    "找出阻碍规则理解的首个环节。",
+    "明确原创车辆、座位提示与上客动画的投入范围。",
+    "沉淀一套能比较迭代前后差异的指标。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作与授权意愿未核实。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题挑战",
+     "how": "用少量试验关验证乘客颜色与座位数形成两层选择。"
+    }
+   ]
+  },
+  "summary": "验证公交乘客匹配的体验价值。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "依据该包名的商店说明；未确认机制在正文标明。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎、成本和建议均为推断，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=busflow.traffic.puzzle"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Bus_Crowd_Traffic_Jam_793a1f"
+}

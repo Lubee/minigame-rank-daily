@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "name": "Mahjong Lite",
+ "updated_at": "2026-12-03",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Nebula  Studio",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 45
+  },
+  "platform_app_ids": {
+   "android": "com.nebula.mahjonglite"
+  },
+  "first_seen": "2026-12-03",
+  "appearances": 1,
+  "best_rank": 45,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型参考：原创符号、牌堆与选择提示",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "层叠遮挡和配对顺序",
+   "art": "原创符号、牌堆与选择提示",
+   "data": "评分为实现成本估计。"
+  },
+  "asset_notes": "原创原型涉及原创符号、牌堆与选择提示。",
+  "notes": "按榜单关联包名核对商店描述，版本细节以当前页面为限。",
+  "cost_score": 2.0,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "从层叠牌面选择可用的同图案牌配对移除，逐步露出下层并清空牌面。选牌开放条件按传统麻将接龙推断，道具与失败判定待核。",
+  "highlights": [
+   "层叠遮挡和配对顺序"
+  ],
+  "innovations": [
+   "分析：可研究层叠遮挡和配对顺序。"
+  ],
+  "target_user": "推断：偏好麻将牌配对的移动游戏玩家。",
+  "monetization": "广告、内购和实际触发规则未核实。",
+  "lifecycle": "未核实。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可借鉴麻将牌配对的通用规则，验证层叠遮挡和配对顺序。",
+  "suggestions": [
+   "用原创内容制作可测试的短关。",
+   "记录因未理解遮挡而产生的无效点按。"
+  ],
+  "risks": [
+   "如果规则和操作反馈不匹配，玩家可能无法定位失败原因。"
+  ],
+  "effort": "八维为相对估算，工期按原创原型结果另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "首关应验证玩家能否理解层叠遮挡和配对顺序。"
+    },
+    {
+     "lens": "用户",
+     "text": "记录因未理解遮挡而产生的无效点按，借此定位体验摩擦。"
+    },
+    {
+     "lens": "业务",
+     "text": "先以低成本原创原型验证麻将牌配对是否适合现有入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "量化原创符号、牌堆与选择提示的制作和维护成本。"
+    }
+   ],
+   "how": [
+    "在独立入口测试短关并记录解题行为。",
+    "记录因未理解遮挡而产生的无效点按。"
+   ],
+   "gain": [
+    "判断麻将牌配对是否适合当前活动。",
+    "找出阻碍规则理解的首个环节。",
+    "明确原创符号、牌堆与选择提示的投入范围。",
+    "沉淀一套能比较迭代前后差异的指标。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作与授权意愿未核实。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题挑战",
+     "how": "用少量试验关验证层叠遮挡和配对顺序。"
+    }
+   ]
+  },
+  "summary": "验证麻将牌配对的体验价值。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "依据该包名的商店说明；未确认机制在正文标明。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎、成本和建议均为推断，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.nebula.mahjonglite"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Mahjong_Lite_9fe08a"
+}

@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "name": "FashionscapesTM: Makeover Story",
+ "updated_at": "2026-12-03",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Airo Puzzle Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 73
+  },
+  "platform_app_ids": {
+   "android": "com.airo.fashionscapes.clothes.sort.makeover.story.puzzle.game"
+  },
+  "first_seen": "2026-12-03",
+  "appearances": 1,
+  "best_rank": 73,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型参考：原创服装图鉴、分类反馈与章节插画",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 3,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "将三件配对结果用作剧情进度",
+   "art": "原创服装图鉴、分类反馈与章节插画",
+   "data": "评分为实现成本估计。"
+  },
+  "asset_notes": "原创原型涉及原创服装图鉴、分类反馈与章节插画。",
+  "notes": "按榜单关联包名核对商店描述，版本细节以当前页面为限。",
+  "cost_score": 2.38,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "接到服装订单后在衣柜中找出三件同类衣物配成一组。订单推进角色开办精品店的故事。暂存位和失败限制未核实。",
+  "highlights": [
+   "将三件配对结果用作剧情进度"
+  ],
+  "innovations": [
+   "分析：可研究将三件配对结果用作剧情进度。"
+  ],
+  "target_user": "推断：偏好服装三件配对的移动游戏玩家。",
+  "monetization": "广告、内购和实际触发规则未核实。",
+  "lifecycle": "未核实。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可借鉴服装三件配对的通用规则，验证将三件配对结果用作剧情进度。",
+  "suggestions": [
+   "用原创内容制作可测试的短关。",
+   "比较剧情推进前后的下一关启动率。"
+  ],
+  "risks": [
+   "如果规则和操作反馈不匹配，玩家可能无法定位失败原因。"
+  ],
+  "effort": "八维为相对估算，工期按原创原型结果另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "首关应验证玩家能否理解将三件配对结果用作剧情进度。"
+    },
+    {
+     "lens": "用户",
+     "text": "比较剧情推进前后的下一关启动率，借此定位体验摩擦。"
+    },
+    {
+     "lens": "业务",
+     "text": "先以低成本原创原型验证服装三件配对是否适合现有入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "量化原创服装图鉴、分类反馈与章节插画的制作和维护成本。"
+    }
+   ],
+   "how": [
+    "在独立入口测试短关并记录解题行为。",
+    "比较剧情推进前后的下一关启动率。"
+   ],
+   "gain": [
+    "判断服装三件配对是否适合当前活动。",
+    "找出阻碍规则理解的首个环节。",
+    "明确原创服装图鉴、分类反馈与章节插画的投入范围。",
+    "沉淀一套能比较迭代前后差异的指标。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作与授权意愿未核实。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题挑战",
+     "how": "用少量试验关验证将三件配对结果用作剧情进度。"
+    }
+   ]
+  },
+  "summary": "验证服装三件配对的体验价值。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "依据该包名的商店说明；未确认机制在正文标明。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎、成本和建议均为推断，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.airo.fashionscapes.clothes.sort.makeover.story.puzzle.game"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "FashionscapesTM_Makeover_Story_95d43d"
+}
