@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "name": "Mahjong Pop",
+ "updated_at": "2026-12-03",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "JC Puzzle Games Studio",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 76
+  },
+  "platform_app_ids": {
+   "android": "com.jc.mahjongpop"
+  },
+  "first_seen": "2026-12-03",
+  "appearances": 1,
+  "best_rank": 76,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "极简东方庭院：超大麻将牌 + 柔和低饱和配色，无强对比、无眩光，专门做「久看不累」",
+  "dims": {
+   "engine": 1,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "麻将配对的基础规则简单，但牌面压叠与可点判定（左右至少一侧空）决定关卡是否可解，需要关卡与洗牌逻辑配合",
+   "art": "牌面放大 + 低饱和背景，资产量小，重点在可读性而非华丽",
+   "audio": "轻柔配乐 + 单次「啪」的消除音，是本作情绪价值的主要来源之一"
+  },
+  "asset_notes": "一套麻将牌面 + 庭院背景即可支撑全部关卡；无角色、无特效堆叠，属最低成本档",
+  "notes": "定位非常明确：给中老年与休闲玩家做「无压力麻将配对」，明确写不 grinding、不 pay-to-win；目前仅安卓端",
+  "cost_score": 1.75,
+  "cost_level": "极低"
+ },
+ "play": {
+  "core_loop": "在一桌放大的麻将牌里找两张相同的牌点掉，被压住或两侧都堵住的牌点不动；优先拆顶层与边缘把下面的牌露出来，一步步清空整桌即过关，卡住就用提示或洗牌。",
+  "highlights": [
+   "牌做得特别大、配色柔和，老花眼也能看清，长时间玩不累眼——这是它最实在的差异化",
+   "没有倒计时、没有体力逼迫，想停就停，消除时那一声「啪」就是全部反馈",
+   "提示与洗牌不限量地用，卡住不会变成死局，挫败感被系统性削掉"
+  ],
+  "innovations": [
+   "无实质创新，属于经典麻将接龙的「适老化」执行优化：放大牌面、降饱和、去掉时间压力与付费墙"
+  ],
+  "target_user": "45 岁以上中老年与休闲玩家，睡前与午后长时段，欧美市场为主",
+  "monetization": "IAA 为主（提示/洗牌/撤销），明确不设 pay-to-win；内购仅为去广告（推断）",
+  "lifecycle": "长线偏稳：关卡可无限追加，用户群更换成本低，适合长期挂着做自然量"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "麻将配对是没有版权壁垒的公共玩法，代码量小、素材极轻，一个人两周可出；真正的门槛是适老化设计（牌面大小、对比度、去压力）而不是机制。换题材（花卉、文物、菜品）即可差异化。",
+  "suggestions": [
+   "把牌面换成「中药材」或「地方小吃」，同样的大牌面 + 低饱和，天然适配中老年审美",
+   "加一个「今日一局」：每天固定一副牌局、全局排行，给无压力玩法一个轻目标",
+   "把提示做成教学：第一次卡住时演示「先拆顶层」的思路，而不是直接高亮一对牌"
+  ],
+  "risks": [
+   "麻将接龙同款极多，独立立项无竞争力",
+   "中老年用户的变现能力弱，纯 IAA 的 LTV 偏低",
+   "牌面若使用真实文物或品牌图案，存在素材授权问题"
+  ],
+  "effort": "10–15 人日（1 前端 + 0.5 美术）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "中老年用户要的是「不催我、看得清、不会卡死」，本作把这三件事做到位，属于需求明确且供给稀薄的位置"
+    },
+    {
+     "lens": "用户",
+     "text": "规则一句话讲得完（两张一样的点掉），不需要教学；去掉时间压力后，用户不会因为手慢而放弃，这是它与年轻向消除最大的差别"
+    },
+    {
+     "lens": "业务",
+     "text": "牌面 + 压叠 + 洗牌是一套完全解耦的骨架，换成任何「成对」的题材都成立，可整块搬进活动位或独立小产品"
+    },
+    {
+     "lens": "业务",
+     "text": "我们的用户结构里中老年占比在上升，但缺一款真正为它做的产品；这是低成本补位的机会，且不占主美术资源"
+    }
+   ],
+   "how": [
+    "先做「适老化版配对」：大牌面、低饱和、去倒计时、提示不限量，两周出可玩版，投中老年渠道看次留与人均时长",
+    "把「不限量提示」做成默认，用插屏而非激励视频变现，避免把老年用户挡在广告墙前"
+   ],
+   "gain": [
+    "补一个中老年入口，延长产品矩阵的用户年龄覆盖，且开发成本极低",
+    "拿到一套适老化 UI 规范（字号、对比度、点击热区），可复用到所有面向中老年的产品",
+    "验证「去压力 + 去付费墙」的留存模型，为后续适老产品定基调",
+    "组件沉淀：压叠判定 + 洗牌 + 无限提示，抽成模块后换题材即用"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "JC Puzzle Games Studio 为小型工作室，产品仅安卓端、上线时间极短，无对外授权记录",
+    "玩法为公共品类，接触拿不到独家资源"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "社区老年大学",
+     "how": "把配对牌面换成「防诈骗话术—应对方式」成对卡，边玩边记，用于社区反诈课"
+    }
+   ]
+  },
+  "summary": "适老化麻将配对可低成本补中老年入口"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "经典麻将配对消除：点两张相同且可点的牌移除，清空整桌过关；提供提示与洗牌，无倒计时、无 grinding、无 pay-to-win",
+   "level": "confirmed"
+  },
+  {
+   "claim": "牌面刻意做大、配色柔和低饱和，定位中老年与休闲玩家；仅安卓端上架，2026 年 12 月初新上线",
+   "level": "confirmed"
+  },
+  {
+   "claim": "发行方 JC Puzzle Games Studio，包名 com.jc.mahjongpop",
+   "level": "confirmed"
+  },
+  {
+   "claim": "变现以激励视频/插屏为主，内购仅去广告",
+   "level": "inferred"
+  },
+  {
+   "claim": "同名 Mahjong Pop 存在多款不同产品（如 com.liming.mjddx 的合成消除、com.ameng.mahjongpop），本档仅取 com.jc.mahjongpop",
+   "level": "confirmed"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.jc.mahjongpop&hl=da",
+  "https://besttopgames.net/g/mahjong-pop",
+  "https://play.google.com/store/apps/details?id=com.liming.mjddx"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Mahjong_Pop_dae17a"
+}

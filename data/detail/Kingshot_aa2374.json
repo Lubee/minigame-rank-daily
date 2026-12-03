@@ -1,0 +1,178 @@
+{
+ "schema_version": 1,
+ "name": "Kingshot",
+ "updated_at": "2026-12-03",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Century Games Pte. Ltd.",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 92,
+   "android/美区免费榜": 74
+  },
+  "platform_app_ids": {
+   "ios": "6739554056",
+   "android": "com.run.tower.defense"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 33,
+  "best_rank": 22,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（同为 Century Games 的 Whiteout Survival 使用 Unity，本作未获官方确认）",
+  "engine_evidence": "inferred",
+  "dimension": "3D（中世纪城镇）+ 2D UI",
+  "art_style": "写实偏卡通的中世纪城镇：木石建筑、雪原与城墙，角色为 Q 版英雄；地图与战斗为俯视 3D",
+  "dims": {
+   "engine": 4,
+   "art": 4,
+   "anim": 3,
+   "physics": 3,
+   "logic": 5,
+   "data": 5,
+   "server": 5,
+   "audio": 4
+  },
+  "dim_notes": {
+   "logic": "表层塔防只是十分钟的钩子，真正的结构是建城 + 训兵 + 联盟 + 大地图 PvP 的 4X，系统复杂度属最高档",
+   "data": "幸存者角色（工人/猎人/厨师）、法令、英雄、装备、宠物、加速器、VIP、赛季，多线养成且互相咬合",
+   "server": "跨王国赛季（Kingdom of Power）、精英对决、联盟实时集结，全程强联网，无单机战役",
+   "art": "中世纪城镇细节被一星差评也认可，iPhone 安装包约 1.1GB，属重资产"
+  },
+  "asset_notes": "3D 城镇建筑与英雄模型可复用前作管线；包体从 600MB 一路涨到 1.1GB，说明持续在加内容而非一次性投放",
+  "notes": "买量素材卖塔防、进游戏是 4X 建城，是玩家最主要差评点；本质是 Whiteout Survival 的中世纪轻量化换皮，靠 LiveOps 模板平移",
+  "cost_score": 4.12,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "开局十分钟是塔防：把幸存者按工人/猎人/厨师分工、看健康度、摆英雄挡几波来袭，给你一次快速首胜；之后转到真正的循环——建城、训兵、加联盟、在大地图上抢资源与打其他总督，跨王国赛季按联盟与王国结算排名。",
+  "highlights": [
+   "开局十分钟的塔防钩子做得极顺，第一波守住就有明确的「我行了」",
+   "城镇管理有真实取舍：幸存者角色、健康度、法令三条线互相牵制，不是纯点升级",
+   "联盟是社交引擎：增援、集结、抢王座，跨服赛季给了长期目标，氪金差距在这里显形"
+  ],
+  "innovations": [
+   "用塔防广告与十分钟塔防开局，把硬核 4X 的用户门槛砍到最低，属「品类破圈」而非机制创新",
+   "把前作的雪原生存换成中世纪王国，靠题材错位而非玩法差异做出第二款同量级产品"
+  ],
+  "target_user": "25–45 岁男性 SLG 玩家与轻策略用户，欧美为主（美国贡献约四成收入）",
+  "monetization": "IAP 重氪为主：0.99–99.99 美元礼包、抽卡（Apple 标注开箱）、4.99 美元通行证、加速与 VIP；Google Play 无广告标记",
+  "lifecycle": "长线运营：月度版本更新 + 赛季轮转，靠联盟与跨服战维持，属典型的 LiveOps 产品"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "这是 5 亿美元级别的工业化产品：一个月流水 6600 万美元、装机 5000 万+、1.1GB 包体、跨服赛季与实时联盟战，全都不是小团队能复制的。玩法上也没有可拆的轻模块——塔防只是钩子，值钱的是 4X 的长线数值与运营。",
+  "suggestions": [
+   "若只借钩子：把「十分钟塔防首胜」做成自有产品的开局体验，用一次小胜换用户留下来看后面的系统",
+   "若要做防守题材，做「单局 3 分钟、无城建、无联盟」的纯塔防，把它的钩子留下、把重系统砍掉",
+   "把「幸存者角色分工 + 健康度」抽成一个轻管理小模块，放进自有经营产品做活动关"
+  ],
+  "risks": [
+   "买量素材与真实玩法不符已成公开差评点，跟随这套打法会继承同样的口碑风险",
+   "重氪与开箱机制在部分地区面临合规审查",
+   "4X 赛道被头部锁死，同题材新产品获客成本极高"
+  ],
+  "effort": "不建议估算（4X 完整产品为百人年级别投入）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户被锁在「联盟与跨服赛季」这一环：个人的城建进度最终要靠联盟排名兑现，社交压力是留存与付费的真正来源，单机玩家在两周内就会流失"
+    },
+    {
+     "lens": "用户",
+     "text": "我们的用户并不需要这套：它服务的是愿意每天上线打卡、接受长线养成的硬核 SLG 人群，与泛休闲用户几乎不重叠"
+    },
+    {
+     "lens": "业务",
+     "text": "需要跨服实时服务端、赛季运营、百人级数值与美术产能，属重资本基建，与现有产品架构不在一个量级"
+    },
+    {
+     "lens": "业务",
+     "text": "跟做只会变成「小号 Kingshot」，而获客成本已被头部抬高，投入产出比最差；这笔预算放在自有产品的留存改造上回报更高"
+    }
+   ],
+   "how": [
+    "只取钩子层：把「开局十分钟塔防首胜」做成自有新品的前 3 分钟体验，用一次可控的小胜降低首日流失",
+    "把「幸存者分工 + 健康度」抽成轻管理模块，接到自有经营活动的第 2 关，验证玩家是否愿意做取舍"
+   ],
+   "gain": [
+    "规避掉 4X 整条产品线的重资本投入（跨服、赛季、百人产能）",
+    "拿到「十分钟首胜」的开局设计方法，可直接用于降低自有新品首日流失",
+    "明确一条选品红线：重 SLG 不做，避免团队被高流水样本带偏",
+    "沉淀一个轻管理模块（角色分工 + 状态值），可复用到经营类活动"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "研发发行均为 Century Games 自持，产品线自给自足，无代理或联运需求",
+    "体量与买量规模远超我们，接触无实际意义"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "园区物业管理",
+     "how": "把「幸存者分工」换成保洁/维修/安保排班，健康度换成设备状态，做物业培训沙盘"
+    }
+   ]
+  },
+  "summary": "重氪 4X 不搬；只取十分钟塔防首胜的钩子"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "表层为十分钟塔防（幸存者角色分工、健康度、英雄挡波次），内核为建城/训兵/联盟/大地图 PvP 的 4X；含 Kingdom of Power 跨王国赛季与精英对决",
+   "level": "confirmed"
+  },
+  {
+   "claim": "2025-02 全球上线，11 个月净收入超 5 亿美元，2025 年 12 月单月约 6600 万美元，美国贡献约四成；Google Play 下载 5000 万+、4.4 星",
+   "level": "confirmed"
+  },
+  {
+   "claim": "IAP 0.99–99.99 美元、含抽卡（Apple 标注开箱）、4.99 美元通行证；iPhone 安装包约 1.1GB，需 Android 7+/iOS 12+",
+   "level": "confirmed"
+  },
+  {
+   "claim": "买量素材主打塔防与实际玩法不符，为最高赞差评的主要指控",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Unity 属推断（同厂 Whiteout Survival 用 Unity，本作无官方确认）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://scoredapps.com/games/kingshot",
+  "https://www.lightgame.cc/game/ios-4974ecd7d4.html",
+  "https://apkapex.com/en/details/kingshot/49210",
+  "https://www.malavida.com/en/soft/kingshot/android"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：3D（中世纪城镇）+ 2D UI"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Kingshot_aa2374"
+}

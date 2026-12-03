@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-02T13:26:17+08:00",
- "total": 4428,
- "collected": 464,
- "with_biz": 464,
+ "updated_at": "2026-12-03T13:30:41+08:00",
+ "total": 4432,
+ "collected": 479,
+ "with_biz": 479,
  "games": {
   "3D Colorful SortTM 魔法の水": {
    "name": "3D Colorful SortTM 魔法の水",
@@ -1785,6 +1785,31 @@
    "has_biz": true,
    "collected": true
   },
+  "Hollywood Merge": {
+   "name": "Hollywood Merge",
+   "slug": "Hollywood_Merge_aef63e",
+   "updated_at": "2026-12-03",
+   "icon": "",
+   "cost_level": "中",
+   "cost_score": 3.12,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "2D（合成棋盘 + 2.5D 场景立绘）",
+   "verdict": "变种创意",
+   "boards": [
+    "android/美区免费榜",
+    "ios/美区免费榜"
+   ],
+   "best_rank": 39,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "在合成棋盘上把化妆品、裙装、鞋子两两合并，一步步合出高阶礼服；用产出物交付订单，完成红毯、片场、游艇派对等造型任务，推进「我是影星私生女」的分章剧情，通关拿钻石与体力继续合。",
+   "biz_internal": "需改造",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
   "Idle Cat Gunner: Shooter RPG": {
    "name": "Idle Cat Gunner: Shooter RPG",
    "slug": "Idle_Cat_Gunner_Shooter_RPG_17d2b8",
@@ -1961,6 +1986,31 @@
    "has_biz": true,
    "collected": true
   },
+  "Kingshot": {
+   "name": "Kingshot",
+   "slug": "Kingshot_aa2374",
+   "updated_at": "2026-12-03",
+   "icon": "",
+   "cost_level": "高",
+   "cost_score": 4.12,
+   "engine": "未知（同为 Century Games 的 Whiteout Survival 使用 Unity，本作未获官方确认）",
+   "engine_primary": "Unity",
+   "engine_inferred": true,
+   "dimension": "3D（中世纪城镇）+ 2D UI",
+   "verdict": "不建议",
+   "boards": [
+    "android/美区免费榜",
+    "ios/美区免费榜"
+   ],
+   "best_rank": 22,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "开局十分钟是塔防：把幸存者按工人/猎人/厨师分工、看健康度、摆英雄挡几波来袭，给你一次快速首胜；之后转到真正的循环——建城、训兵、加联盟、在大地图上抢资源与打其他总督，跨王国赛季按联盟与王国结算排名。",
+   "biz_internal": "不建议搬",
+   "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
   "Line Tangle: Untangle Puzzle": {
    "name": "Line Tangle: Untangle Puzzle",
    "slug": "Line_Tangle_Untangle_Puzzle_993931",
@@ -2079,6 +2129,30 @@
    "has_shots": true,
    "shot_count": 13,
    "play_brief": "在立体麻将牌堆里点选两张相同且未被压住的牌配对消除，清空整盘即过关，一局 1-3 分钟，纯离线、无计时压力。",
+   "biz_internal": "可复用",
+   "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
+  "Mahjong Pop": {
+   "name": "Mahjong Pop",
+   "slug": "Mahjong_Pop_dae17a",
+   "updated_at": "2026-12-03",
+   "icon": "",
+   "cost_level": "极低",
+   "cost_score": 1.75,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "2D",
+   "verdict": "换肤",
+   "boards": [
+    "android/美区免费新游榜"
+   ],
+   "best_rank": 76,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "在一桌放大的麻将牌里找两张相同的牌点掉，被压住或两侧都堵住的牌点不动；优先拆顶层与边缘把下面的牌露出来，一步步清空整桌即过关，卡住就用提示或洗牌。",
    "biz_internal": "可复用",
    "biz_opportunity": "不建议接触",
    "has_biz": true,
@@ -2399,6 +2473,31 @@
    "play_brief": "根据关卡摆放找出可以先移动的对象，安排移除顺序并逐步清空堆叠布局。商店只说明需要按顺序清场，具体对象和出口规则未确认。",
    "biz_internal": "需改造",
    "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
+  "Petit Planet": {
+   "name": "Petit Planet",
+   "slug": "Petit_Planet_f11fd9",
+   "updated_at": "2026-12-03",
+   "icon": "",
+   "cost_level": "高",
+   "cost_score": 3.75,
+   "engine": "Unity（推断，米哈游全系自研管线的既有技术栈）",
+   "engine_primary": "Unity",
+   "engine_inferred": true,
+   "dimension": "3D",
+   "verdict": "不建议",
+   "boards": [
+    "android/美区免费新游榜",
+    "ios/美区免费榜"
+   ],
+   "best_rank": 11,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "在一颗荒星上种下露卡种子，每天翻土播种、浇水施肥、赶海捕虫钓鱼采矿，把露卡活力灌进露卡树推动星球升级、解锁新地块与季节；攒够素材做家具装家、接星订单换货币，闲下来驾船去星海里的星屿采集，或去星空街市和别的玩家喝咖啡、打牌、玩音游。",
+   "biz_internal": "不建议搬",
+   "biz_opportunity": "不建议接触",
    "has_biz": true,
    "collected": true
   },
@@ -3259,6 +3358,31 @@
    "play_brief": "瞄准并发射炮弹，在有限射击次数内击倒由木箱、罐子、桶、果蔬等搭出的农场结构；寻找薄弱点和最佳角度，通过倒塌与连锁碰撞完成物理解谜关卡。",
    "biz_internal": "需改造",
    "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
+  "Street League Football": {
+   "name": "Street League Football",
+   "slug": "Street_League_Football_49b02c",
+   "updated_at": "2026-12-03",
+   "icon": "",
+   "cost_level": "中",
+   "cost_score": 3.12,
+   "engine": "未知（3D 物理驱动，疑 Unity）",
+   "engine_primary": "Unity",
+   "engine_inferred": true,
+   "dimension": "3D",
+   "verdict": "变种创意",
+   "boards": [
+    "android/美区免费新游榜",
+    "ios/美区免费榜"
+   ],
+   "best_rank": 31,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "在街头水泥场上打橄榄球：跑、跳、变向都带物理惯性，接球与擒抱靠真实碰撞判定；无尽模式一轮比一轮难、三次失误出局，擒抱巷要抱着球冲过一排防守者，1v1 路线战是接球员对角卫的八回合对决，赢下爬天梯。",
+   "biz_internal": "需改造",
+   "biz_opportunity": "不建议接触",
    "has_biz": true,
    "collected": true
   },
@@ -5427,6 +5551,30 @@
    "has_biz": true,
    "collected": true
   },
+  "噩梦防卫战": {
+   "name": "噩梦防卫战",
+   "slug": "噩梦防卫战_df4229",
+   "updated_at": "2026-12-03",
+   "icon": "",
+   "cost_level": "中",
+   "cost_score": 3.25,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "2D（立绘 + 弹球）",
+   "verdict": "变种创意",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "best_rank": 11,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "进关先把英叔、猴哥、唐僧这些「神魂」摆到战场边缘，发光弹球在它们之间来回弹，每撞一次算一次攻击；把神魂围成一圈、中间留空让球高频反弹，连击冲到 50 就触发元神暴走全屏清怪，撑过所有波次过关。",
+   "biz_internal": "可复用",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
   "四季合合": {
    "name": "四季合合",
    "slug": "四季合合_9823ff",
@@ -6244,6 +6392,30 @@
    "play_brief": "出海捕鱼，获取资源并提升渔村经营进度，逐步解锁鱼种和区域。渠道介绍还包含领地经营与社交玩法。第三方交易及提现说法未经证实，无法据此判断游戏内存在现金兑换。",
    "biz_internal": "不建议搬",
    "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
+  "开商店真实模拟": {
+   "name": "开商店真实模拟",
+   "slug": "开商店真实模拟_dfa426",
+   "updated_at": "2026-12-03",
+   "icon": "",
+   "cost_level": "中",
+   "cost_score": 3.38,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "3D",
+   "verdict": "变种创意",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "best_rank": 15,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "接下一间落了三个月灰的超市，按左上角的待办列表一步步来：拆货架箱、把货一格一格摆上架、对着价签改售价、翻营业牌开门、站到收银台一件件扫码收款、营业到打烊；每完成一步拿一点钱，攒够再进下一批货。",
+   "biz_internal": "需改造",
+   "biz_opportunity": "可观望",
    "has_biz": true,
    "collected": true
   },
@@ -7412,6 +7584,30 @@
    "has_biz": true,
    "collected": true
   },
+  "数字连连": {
+   "name": "数字连连",
+   "slug": "数字连连_d1276f",
+   "updated_at": "2026-12-03",
+   "icon": "",
+   "cost_level": "极低",
+   "cost_score": 1.62,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "2D",
+   "verdict": "原样复刻",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "best_rank": 12,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "棋盘上散着不同数字，找到两个相同的数字，用手指从一个拖到另一个连成一条线，路径不能压到别的数字，连上就一起消除；连线越长、连击越多分越高，清空或达成目标即过关。",
+   "biz_internal": "可复用",
+   "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
   "整理师竞争": {
    "name": "整理师竞争",
    "slug": "整理师竞争_329623",
@@ -7658,6 +7854,30 @@
    "has_biz": true,
    "collected": true
   },
+  "最强解环王": {
+   "name": "最强解环王",
+   "slug": "最强解环王_e773a0",
+   "updated_at": "2026-12-03",
+   "icon": "",
+   "cost_level": "低",
+   "cost_score": 2.5,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "3D",
+   "verdict": "换肤",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "best_rank": 96,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "把套在木架或铁杆上的环、销、扣按正确顺序抽出、旋转、错位，被别的构件挡住就完全动不了；把整组构件拆散即过关，步数越少、用时越短星级越高。",
+   "biz_internal": "需改造",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
   "未眠野": {
    "name": "未眠野",
    "slug": "未眠野_0ad69d",
@@ -7881,6 +8101,30 @@
    "shot_count": 0,
    "play_brief": "选择钓场后抛竿和收线，通过操作削减鱼的气力。按渠道攻略，钓鱼时可遇到随机强化选择，收获用于推进图鉴和升级鱼具。具体计时、体力和强化数值可能随版本变化。",
    "biz_internal": "需改造",
+   "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
+  "欢乐小摩托": {
+   "name": "欢乐小摩托",
+   "slug": "欢乐小摩托_436e5b",
+   "updated_at": "2026-12-03",
+   "icon": "",
+   "cost_level": "中",
+   "cost_score": 2.62,
+   "engine": "Unity",
+   "engine_primary": "Unity",
+   "engine_inferred": false,
+   "dimension": "3D",
+   "verdict": "变种创意",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "best_rank": 14,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "第一人称骑在摩托上，左下方向键转向、右下分区控制油门与刹车，在公路车流里超车拿分、躲车保命，30 秒左右跑到终点；四个模式（职业/无尽/计时赛/自由驾驶）换着刷，攒货币升级车辆三维属性。",
+   "biz_internal": "可复用",
    "biz_opportunity": "不建议接触",
    "has_biz": true,
    "collected": true
@@ -9640,6 +9884,30 @@
    "has_biz": true,
    "collected": true
   },
+  "碰碰对对消": {
+   "name": "碰碰对对消",
+   "slug": "碰碰对对消_8a0ee5",
+   "updated_at": "2026-12-03",
+   "icon": "",
+   "cost_level": "低",
+   "cost_score": 1.88,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "2D",
+   "verdict": "换肤",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "best_rank": 52,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "根据推广材料推断，玩家点选相同麻将牌进行配对消除。是否受压层、两侧阻挡或锁牌顺序约束，以及清场与续关条件，均待实际核对。",
+   "biz_internal": "可复用",
+   "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
   "神器传说": {
    "name": "神器传说",
    "slug": "神器传说_9f5640",
@@ -9929,6 +10197,30 @@
    "has_shots": false,
    "shot_count": 0,
    "play_brief": "每轮随机给出 3 个方块，拖到棋盘空格里摆放，填满一整行或一整列即消除得分，连消触发连击加成；盘面放不下新方块就结束。经典、解谜、残局三种模式，关卡进度不清零，回来接着玩。",
+   "biz_internal": "可复用",
+   "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
+  "罗布自行车跑酷": {
+   "name": "罗布自行车跑酷",
+   "slug": "罗布自行车跑酷_786a5e",
+   "updated_at": "2026-12-03",
+   "icon": "",
+   "cost_level": "中",
+   "cost_score": 2.88,
+   "engine": "未知（3D 渲染，疑 3D 引擎方案）",
+   "engine_primary": "未知(3D 渲染,疑 3D 引擎方案)",
+   "engine_inferred": true,
+   "dimension": "3D",
+   "verdict": "变种创意",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "best_rank": 13,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "骑车沿赛道一直往前，左下轮盘控制左右变道、拖屏幕转视角看路，路上浮着 X1/X12/X20/X50 的倍率牌，踩中就拿金币或看视频翻倍；一路攒经验升级、解锁皮肤，失败了立刻重开，一局很短。",
    "biz_internal": "可复用",
    "biz_opportunity": "可观望",
    "has_biz": true,
@@ -10280,6 +10572,31 @@
    "has_biz": true,
    "collected": true
   },
+  "解压小火锅": {
+   "name": "解压小火锅",
+   "slug": "解压小火锅_77e781",
+   "updated_at": "2026-12-03",
+   "icon": "",
+   "cost_level": "低",
+   "cost_score": 2.12,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "2D",
+   "verdict": "换肤",
+   "boards": [
+    "wx/人气榜",
+    "wx/畅玩榜"
+   ],
+   "best_rank": 16,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "锅里浮着一层食材，底部一排盘子；点锅里与盘子里同款的食材把它收进去，凑满三个即消除、腾出盘位；盘位满了又消不掉就算失败，靠「打包」等道具救场，一锅一锅往下推。",
+   "biz_internal": "可复用",
+   "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
   "解压打毛线": {
    "name": "解压打毛线",
    "slug": "解压打毛线_fc67ac",
@@ -10449,6 +10766,31 @@
    "play_brief": "完整复刻中国象棋规则，单人 vs 七档 AI、残局闯关、联网排位与好友开房，落子指引清晰，棋谱库支持复盘研习。",
    "biz_internal": "可复用",
    "biz_opportunity": "可观望",
+   "has_biz": true,
+   "collected": true
+  },
+  "贪吃蛇吃不饱": {
+   "name": "贪吃蛇吃不饱",
+   "slug": "贪吃蛇吃不饱_2f4cd2",
+   "updated_at": "2026-12-03",
+   "icon": "",
+   "cost_level": "极低",
+   "cost_score": 1.75,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "2D（网格）",
+   "verdict": "变种创意",
+   "boards": [
+    "wx/人气榜",
+    "wx/畅玩榜"
+   ],
+   "best_rank": 16,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "操控一条会不断变长的蛇在网格迷宫里吃豆，身体本身变成障碍——撞墙、撞到自己就失败；每一关的正确吃豆顺序几乎唯一，玩家要先看终点在哪、再倒推前一步该朝哪，走错就整条蛇卡死。",
+   "biz_internal": "需改造",
+   "biz_opportunity": "不建议接触",
    "has_biz": true,
    "collected": true
   },
@@ -11253,6 +11595,30 @@
    "has_shots": true,
    "shot_count": 13,
    "play_brief": "轻点屏幕在森林/沙漠/火山间漫步捕捉噜咪，孵化彩色蛋养成进化，组队打属性克制轻策略对战，空闲时家园噜咪自动产出资源，单局几分钟到挂机收菜。",
+   "biz_internal": "可复用",
+   "biz_opportunity": "不建议接触",
+   "has_biz": true,
+   "collected": true
+  },
+  "闯关一直冲": {
+   "name": "闯关一直冲",
+   "slug": "闯关一直冲_140264",
+   "updated_at": "2026-12-03",
+   "icon": "",
+   "cost_level": "低",
+   "cost_score": 2.0,
+   "engine": "未知",
+   "engine_primary": "未知",
+   "engine_inferred": true,
+   "dimension": "2D（推断）",
+   "verdict": "换肤",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "best_rank": 16,
+   "has_shots": false,
+   "shot_count": 0,
+   "play_brief": "公开口号指向以小飞机开场，推断可能是载具主题的轻度闯关。同名聚合资料另有跑酷说法，操作方向、障碍、拾取强化与关底首领均未确认。",
    "biz_internal": "可复用",
    "biz_opportunity": "不建议接触",
    "has_biz": true,
@@ -14762,31 +15128,6 @@
    "biz_opportunity": "",
    "has_biz": false
   },
-  "解压小火锅": {
-   "name": "解压小火锅",
-   "slug": "解压小火锅_77e781",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "wx/人气榜",
-    "wx/畅玩榜"
-   ],
-   "best_rank": 16,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
   "这个好玩": {
    "name": "这个好玩",
    "slug": "这个好玩_c967de",
@@ -14821,31 +15162,6 @@
    "boards": [
     "douyin/热门榜",
     "douyin/畅销榜"
-   ],
-   "best_rank": 16,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
-  "贪吃蛇吃不饱": {
-   "name": "贪吃蛇吃不饱",
-   "slug": "贪吃蛇吃不饱_2f4cd2",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "wx/人气榜",
-    "wx/畅玩榜"
    ],
    "best_rank": 16,
    "engine": "",
@@ -15446,31 +15762,6 @@
    "boards": [
     "douyin/热门榜",
     "douyin/畅销榜"
-   ],
-   "best_rank": 22,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
-  "Kingshot": {
-   "name": "Kingshot",
-   "slug": "Kingshot_aa2374",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "android/美区免费榜",
-    "ios/美区免费榜"
    ],
    "best_rank": 22,
    "engine": "",
@@ -16812,31 +17103,6 @@
    "biz_opportunity": "",
    "has_biz": false
   },
-  "Street League Football": {
-   "name": "Street League Football",
-   "slug": "Street_League_Football_49b02c",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "android/美区免费新游榜",
-    "ios/美区免费榜"
-   ],
-   "best_rank": 31,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
   "最强斗王": {
    "name": "最强斗王",
    "slug": "最强斗王_45bb0e",
@@ -17796,31 +18062,6 @@
    "boards": [
     "douyin/新游榜",
     "douyin/热门榜"
-   ],
-   "best_rank": 39,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
-  "Hollywood Merge": {
-   "name": "Hollywood Merge",
-   "slug": "Hollywood_Merge_aef63e",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "android/美区免费榜",
-    "ios/美区免费榜"
    ],
    "best_rank": 39,
    "engine": "",
@@ -31759,30 +32000,6 @@
    "biz_opportunity": "",
    "has_biz": false
   },
-  "噩梦防卫战": {
-   "name": "噩梦防卫战",
-   "slug": "噩梦防卫战_df4229",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "wx/人气榜"
-   ],
-   "best_rank": 11,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
   "深渊幻影": {
    "name": "深渊幻影",
    "slug": "深渊幻影_c0c515",
@@ -32727,30 +32944,6 @@
    "icon": "",
    "boards": [
     "douyin/热门榜"
-   ],
-   "best_rank": 12,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
-  "数字连连": {
-   "name": "数字连连",
-   "slug": "数字连连_d1276f",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "wx/人气榜"
    ],
    "best_rank": 12,
    "engine": "",
@@ -35287,30 +35480,6 @@
    "biz_opportunity": "",
    "has_biz": false
   },
-  "罗布自行车跑酷": {
-   "name": "罗布自行车跑酷",
-   "slug": "罗布自行车跑酷_786a5e",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "wx/人气榜"
-   ],
-   "best_rank": 13,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
   "小怪往哪逃": {
    "name": "小怪往哪逃",
    "slug": "小怪往哪逃_bfecc6",
@@ -35703,30 +35872,6 @@
    "icon": "",
    "boards": [
     "douyin/新游榜"
-   ],
-   "best_rank": 14,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
-  "欢乐小摩托": {
-   "name": "欢乐小摩托",
-   "slug": "欢乐小摩托_436e5b",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "wx/人气榜"
    ],
    "best_rank": 14,
    "engine": "",
@@ -37855,30 +38000,6 @@
    "biz_opportunity": "",
    "has_biz": false
   },
-  "开商店真实模拟": {
-   "name": "开商店真实模拟",
-   "slug": "开商店真实模拟_dfa426",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "wx/人气榜"
-   ],
-   "best_rank": 15,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
   "益智冒险挑战": {
    "name": "益智冒险挑战",
    "slug": "益智冒险挑战_66d42a",
@@ -38607,30 +38728,6 @@
    "icon": "",
    "boards": [
     "douyin/新游榜"
-   ],
-   "best_rank": 16,
-   "engine": "",
-   "engine_primary": "",
-   "engine_inferred": false,
-   "dimension": "",
-   "verdict": "",
-   "cost_level": "",
-   "cost_score": 0,
-   "has_shots": false,
-   "shot_count": 0,
-   "play_brief": "",
-   "biz_internal": "",
-   "biz_opportunity": "",
-   "has_biz": false
-  },
-  "闯关一直冲": {
-   "name": "闯关一直冲",
-   "slug": "闯关一直冲_140264",
-   "updated_at": "",
-   "collected": false,
-   "icon": "",
-   "boards": [
-    "wx/人气榜"
    ],
    "best_rank": 16,
    "engine": "",
