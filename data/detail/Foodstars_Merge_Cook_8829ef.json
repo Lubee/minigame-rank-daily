@@ -1,0 +1,181 @@
+{
+ "schema_version": 1,
+ "name": "Foodstars: Merge & Cook",
+ "updated_at": "2026-12-04",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Happibits",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 74,
+   "android/美区免费榜": 99
+  },
+  "platform_app_ids": {
+   "ios": "6753862216",
+   "android": "com.merge.game.foodstars"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 23,
+  "best_rank": 56,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（merge-2 品类通用技术栈，推断）",
+  "engine_evidence": "inferred",
+  "dimension": "2D（棋盘合成 + 场景装修）",
+  "art_style": "欧美卡通，食物插画精细，餐厅场景明亮",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 4,
+   "server": 2,
+   "audio": 3
+  },
+  "dim_notes": {
+   "art": "500+ 食谱对应的大量食材与成品插画、多国餐厅场景，是主要资产投入，432MB 包体印证",
+   "data": "食材合成树 + 订单难度曲线 + 体力经济 + 装修进度 + 主厨试炼，多线数值咬合",
+   "logic": "合成链与订单需求要严密匹配，否则会出现「合成不出订单要的东西」的死锁",
+   "audio": "烹饪音效与餐厅环境音需覆盖多国场景，属定制的氛围层"
+  },
+  "asset_notes": "2D 食材与场景插画量大但可流水线生产（AI 生图 + 修图），无 3D 与骨骼动画，资产可控",
+  "notes": "Happibits 的第二款「合成 + 烹饪」产品，沿用前作《Merge Cooking: Theme Restaurant》验证过的公式。验收说明：网络来源转述，未实机验证。成本、人群、商业化和设计建议为分析。",
+  "cost_score": 2.75,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "点带闪电标记的生成器产出基础食材，把两个相同食材拖到一起合成更高级的，再投进煎锅、烤箱做成菜品交付订单；赚到的钱用来翻新餐厅、解锁纽约到东京的新城市，一路攒菜谱与主厨星级。",
+  "highlights": [
+   "两个番茄合成酱、酱加罗勒成意面，合成链看得见摸得着，每次合并都有「更高级了」的确定感",
+   "订单制造缺口、合成填补缺口，形成「差一样东西」的持续牵引，是 merge-2 最强的留存机制",
+   "餐厅从破旧到精致的翻新过程，给纯棋盘玩法一个可视化的长期成果"
+  ],
+  "innovations": [
+   "把烹饪从美术外壳推进为可操作机制：食材 → 厨具 → 菜品三段式，比单纯「剧情 + 合成」耐玩",
+   "无结构性创新，属 merge-2 成熟框架的执行优化"
+  ],
+  "target_user": "25-45 岁女性用户为主，前作女性受众占九成",
+  "monetization": "IAP 为主 + IAA：体力、钻石、加速礼包，加激励视频；玩家评价集中抱怨体力恢复慢、升级不回满",
+  "lifecycle": "长线运营，2025-12 上线，靠节日活动（感恩节、黑五、赛博）与城市解锁持续更新"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "merge-2 是成熟红海，Happibits 自己就有前作在跑同一套公式；照抄只能抢残量，但它「合成—订单—装修」的三段咬合值得借，需要换掉其中一环才成立。",
+  "suggestions": [
+   "换掉「订单」这一环：改成「客人现场点单 + 限时上菜」，把静态订单变成实时压力，节奏与同类拉开",
+   "题材换成中式场景（夜市小吃摊、老字号点心铺），用地域食材做合成链，避开西餐红海",
+   "降低体力压迫：改成「每日固定次数 + 完成成就回补」，针对同类最大的差评点做差异化"
+  ],
+  "risks": [
+   "merge-2 赛道头部（Merge Mansion、Gossip Harbor）已锁死买量成本",
+   "体力经济设计稍有偏差就会引发大量差评（本作已被玩家点名）",
+   "500+ 食谱与多国场景的内容产能是长期负担"
+  ],
+  "effort": "相对难度参见八维评分，工期需以原创原型与内容量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "merge-2 的「两个一样就能变高级」是零教学的正反馈，女性用户接受度极高，本作 500 万+ 下载印证了基本盘"
+    },
+    {
+     "lens": "用户",
+     "text": "用户抱怨最集中的是体力恢复慢与升级不回满——这是可被改进的具体缺口，而不是玩法本身的问题"
+    },
+    {
+     "lens": "业务",
+     "text": "「合成链 + 订单缺口」是一套与题材无关的循环，可嫁接到自有产品的收集或经营系统"
+    },
+    {
+     "lens": "业务",
+     "text": "它的体力经济是一份现成的反面教材：直接给出「哪些设计会引发差评」的清单，省掉一轮试错"
+    }
+   ],
+   "how": [
+    "把「合成链」抽成组件接到自有收集线，用合成替代纯数量累积，两周看该线完成率",
+    "先做一版「体力宽松」的对照版本，与现有产品的体力设计做 A/B，验证体力压迫与留存的关系"
+   ],
+   "gain": [
+    "拿到一套合成链组件，可复用到自有收集与经营玩法",
+    "省掉一轮体力经济试错：本作的差评已指出具体雷区",
+    "验证「订单缺口」对回访的拉动，可用于提升日常任务完成率",
+    "明确 merge-2 的买量成本已高，避免在主赛道硬碰"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "Happibits 是 merge-2 赛道成熟厂商，自研自发且前作已验证月流水破百万美元，无代理需求",
+    "体量与买量规模（近 30 天 7341 条广告计划）远超我们，无对等合作空间"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "生鲜电商凑单",
+     "how": "把「合成食材」改成「食材搭配成菜谱」，凑齐一道菜的原料即推荐加购组合"
+    }
+   ]
+  },
+  "summary": "合成链可借用，体力经济需反向设计"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "Google Play：4.1 星、2.35 万条评价、500 万+ 下载，开发方 Happibits Game，更新于 2026-12-01",
+   "level": "confirmed"
+  },
+  {
+   "claim": "官方玩法：合并食材解锁秘方、翻新全球餐厅（纽约/巴黎/东京/马赛/泰国）、完成名厨试炼收集 500+ 食谱",
+   "level": "confirmed"
+  },
+  {
+   "claim": "包体 432.58MB、v1.58.0、厂商 Happibits Game",
+   "level": "confirmed"
+  },
+  {
+   "claim": "2025-12 上线，八个月做到 Google Play 下载 100 万+、1.4 万评分；前作 Merge Cooking 2022-10 上线、2023-05 月流水破百万美元，女性受众约九成",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩家差评集中在体力恢复慢、升级不回满，以及广告与实际玩法不符",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Unity（merge-2 品类通用技术栈推断，未见官方披露）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.merge.game.foodstars",
+  "https://www.lightgame.cc/game/gplay-7d05153d29.html",
+  "https://m.87g.com/youxi/217727.html"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：2D（棋盘合成 + 场景装修）"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Foodstars_Merge_Cook_8829ef"
+}

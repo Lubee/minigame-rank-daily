@@ -1,0 +1,177 @@
+{
+ "schema_version": 1,
+ "name": "Apex Hunter: Animal Shooting",
+ "updated_at": "2026-12-04",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "CozyCraft",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 85,
+   "ios/美区免费榜": 70
+  },
+  "platform_app_ids": {
+   "android": "com.animal.hunter.shooting.apex",
+   "ios": "6761614488"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 20,
+  "best_rank": 30,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（3D 第一人称，推断）",
+  "engine_evidence": "inferred",
+  "dimension": "3D（第一人称）",
+  "art_style": "写实自然场景，草原/森林/苔原多生物群系",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 3,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 3
+  },
+  "dim_notes": {
+   "art": "30+ 种动物模型与多套写实地形场景，是主要资产投入",
+   "physics": "弹道要模拟距离、风偏与下坠，命中判定与动物受击反应需要专门调校",
+   "logic": "任务结构（追踪、远距狙杀、营地防守）＋枪械升级树，属中等复杂度",
+   "server": "完全单机离线，服务端成本几乎为零，这是它成本结构上最大的优点"
+  },
+  "asset_notes": "写实动物与地形资产需采购或定制，可复用商业素材库；无联网、无社交，节省大量后端成本",
+  "notes": "完全离线的单人狩猎模拟，靠高频广告与枪械内购变现；商店分级 18+，含频繁写实暴力与武器内容。同包名现显示Apex Sniper: Animal Hunt，保留榜单名；当前版本变化待核。。验收说明：网络来源转述，未实机验证。成本、人群、商业化和设计建议为分析。",
+  "cost_score": 2.88,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "进入一片荒野，用无人机侦察定位猎物，沿足迹追踪到位后开镜，根据距离与风向修正准心，一枪命中；任务在远距狙杀、营地防守、保护平民之间切换，收益用来解锁与升级步枪、购买陷阱。",
+  "highlights": [
+   "开镜后屏息、等风向、扣扳机，一枪命中的成就感来自「算对了」而不是手速",
+   "30+ 种动物各有行动习性，同一张图打不同猎物要用不同策略，重复度被摊薄",
+   "无人机先侦察再布陷阱的长线打法，给耐心型玩家留了另一条路"
+  ],
+  "innovations": [
+   "把狩猎做成「弹道解谜」：距离、风偏、时机三变量构成每枪都要解的小问题",
+   "无结构性创新，属于移动端狩猎模拟的成熟执行"
+  ],
+  "target_user": "25-45 岁男性，狩猎与军事模拟爱好者，北美与欧洲为主",
+  "monetization": "IAA 为主 + IAP：局间与任务间高频插屏/激励视频，步枪与装备内购绑进成长线，玩家评价中对广告密度抱怨集中",
+  "lifecycle": "短平快偏中，靠新地图与新物种更新，无社交与赛季结构"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "写实 3D 动物与地形是重资产，且商店 18+ 分级、以写实枪械猎杀动物为核心，在国内外平台审核与投放素材上都有明确障碍；这类产品的收入结构也高度依赖高频广告。",
+  "suggestions": [
+   "若要做「瞄准判定」，把猎物换成靶标、飞碟或气球，保留弹道与风向计算，避开猎杀题材",
+   "把「无人机侦察 + 陷阱布局」这套战前准备做成独立玩法，枪法退化为其中一个环节",
+   "改用 2D 剪影或低多边形风格，把 3D 写实资产成本砍掉一个数量级"
+  ],
+  "risks": [
+   "写实猎杀动物题材在国内平台审核风险高，海外也有 18+ 分级限制",
+   "3D 动物与地形资产成本高，小团队难以覆盖多生物群系",
+   "高频插屏广告会显著拉低评分与留存，商业模式本身脆弱"
+  ],
+  "effort": "相对难度参见八维评分，工期需以原创原型与内容量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户被锁在「一枪命中的计算快感」这一环，需要写实弹道与动物行为支撑，换成靶标后情绪强度会明显下降"
+    },
+    {
+     "lens": "用户",
+     "text": "本作完全离线单人、无社交无赛季，用户规模靠买量堆，缺少自发传播的机制"
+    },
+    {
+     "lens": "业务",
+     "text": "3D 写实资产与多生物群系场景是重投入，与轻量产品线的成本结构不兼容"
+    },
+    {
+     "lens": "业务",
+     "text": "猎杀题材在审核与素材投放上都有硬约束，搬进来会连带影响整条产品线的合规"
+    }
+   ],
+   "how": [
+    "只取「三变量瞄准」这一层：在自有射击或投掷类玩法里加入距离、风力、时机三个修正项",
+    "做一个 2D 打靶小活动验证：只保留弹道与风向，看用户是否愿意为「算对了」反复尝试"
+   ],
+   "gain": [
+    "规避掉 3D 写实资产的重投入（80–120 人日）",
+    "拿走「多变量瞄准」这个可迁移的判定设计，能显著提升投掷/射击类玩法的深度",
+    "明确不做猎杀题材，避免整条产品线受审核牵连",
+    "用低成本打靶实验判断「计算型爽点」在自有用户群的接受度"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "CozyCraft 为新加坡小型发行商，自研自发、以广告变现为主，本作无对外授权或代理迹象",
+    "题材与分级限制使其不适合引入国内产品线，无合作价值"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "户外摄影 App 玩法",
+     "how": "把「瞄准猎物」换成「取景拍摄」，同一套距离与光线计算用于判断最佳拍摄参数"
+    }
+   ]
+  },
+  "summary": "写实狩猎重资产且审核受限，不建议搬"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "Google Play 官方描述：第一人称狩猎模拟，30+ 种野生动物、真实弹道（距离/风向/时机）、无人机侦察与陷阱、步枪升级，任务含营地防守与保护平民",
+   "level": "inferred"
+  },
+  {
+   "claim": "开发方 CozyCraft，免费游玩，含频繁广告与枪械/装备内购；商店分级 18+（频繁写实暴力与武器）",
+   "level": "confirmed"
+  },
+  {
+   "claim": "完全离线单人，无合作或社交玩法；被指出会与第三方共享位置、应用活动与设备标识",
+   "level": "confirmed"
+  },
+  {
+   "claim": "v1.2.1（2026-10 更新），安卓包名 com.animal.hunter.shooting.apex",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Unity（3D 第一人称表现推断，未见官方披露）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/pc-store/games/details?hl=zh_CN&id=com.animal.hunter.shooting.apex",
+  "https://www.gamecompass.co/games/apex-hunter-animal-shooting",
+  "https://filehippo.com/zh/android/download_apex-hunter-animal-shooting/"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：3D（第一人称）"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Apex_Hunter_Animal_Shooting_7c9917"
+}

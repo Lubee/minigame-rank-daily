@@ -1,0 +1,155 @@
+{
+ "schema_version": 1,
+ "name": "Coin Master",
+ "updated_at": "2026-12-04",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Moon Active",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 71,
+   "android/美区免费榜": 99
+  },
+  "platform_app_ids": {
+   "ios": "406889139",
+   "android": "com.moonactive.coinmaster"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 33,
+  "best_rank": 31,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型表现参考：原创村庄阶段、事件反馈和经济配置",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 1,
+   "logic": 4,
+   "data": 5,
+   "server": 4,
+   "audio": 3
+  },
+  "dim_notes": {
+   "logic": "短期随机收益推动持续建设",
+   "art": "原创村庄阶段、事件反馈和经济配置",
+   "data": "评分依据实现结构推断。"
+  },
+  "asset_notes": "原创验证需要原创村庄阶段、事件反馈和经济配置。",
+  "notes": "以输入关联包名的商店正文为依据，版本规则可能变化。Day Arrow 仅取得简略商店镜像，已标低置信推断。",
+  "cost_score": 3.38,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "转动奖励轮获得金币、护盾或攻掠机会，用资源建造和升级村庄。完成建设后推进到下一处，并通过活动和收集交换增加目标。",
+  "highlights": [
+   "短期随机收益推动持续建设"
+  ],
+  "innovations": [
+   "设计分析：短期随机收益推动持续建设"
+  ],
+  "target_user": "推断：偏好转盘收益与村庄建设的移动玩家。",
+  "monetization": "广告和内购的实际触发、频次及收入比例未核。",
+  "lifecycle": "运营周期及留存待验证。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究转盘收益与村庄建设的通用机制。",
+  "suggestions": [
+   "用原创表现和少量关卡验证理解。",
+   "记录错误操作，检查玩家能否理解反馈。"
+  ],
+  "risks": [
+   "内容产量与规则清晰度需通过原型评估。"
+  ],
+  "effort": "八维为相对难度，工期依原创原型与内容量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "先验证玩家能否理解短期随机收益推动持续建设。"
+    },
+    {
+     "lens": "用户",
+     "text": "记录首关受阻和退出位置，评估学习成本。"
+    },
+    {
+     "lens": "业务",
+     "text": "在原创小规模活动中验证转盘收益与村庄建设是否适合入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "评估原创村庄阶段、事件反馈和经济配置的制作与维护成本。"
+    }
+   ],
+   "how": [
+    "以原创短关原型开展规则理解测试。",
+    "用完成率、误操作与重复尝试记录调整反馈。"
+   ],
+   "gain": [
+    "确认转盘收益与村庄建设是否适合活动。",
+    "明确原创村庄阶段、事件反馈和经济配置的投入范围。",
+    "定位最影响首关理解的步骤。",
+    "建立能比较版本改进的事件口径。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "商务与授权意愿未核实。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题活动",
+     "how": "保留短期随机收益推动持续建设的通用机制做短局验证。"
+    }
+   ]
+  },
+  "summary": "验证转盘收益与村庄建设的体验价值。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "核心依据为同包名商店正文，未实机测试。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎、成本与业务建议为分析，未经实测。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.moonactive.coinmaster"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Coin_Master_54fbbd"
+}

@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "name": "Screw Maid: Girl's Service",
+ "updated_at": "2026-12-04",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "BHTM Capital",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 67
+  },
+  "platform_app_ids": {
+   "android": "com.screwheal.maid"
+  },
+  "first_seen": "2026-12-04",
+  "appearances": 1,
+  "best_rank": 67,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型表现参考：原创板件、螺丝和拆解反馈",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 3,
+   "physics": 2,
+   "logic": 4,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "分层拆解把局部决策影响到后续可见区域",
+   "art": "原创板件、螺丝和拆解反馈",
+   "data": "评分依据实现结构推断。"
+  },
+  "asset_notes": "原创验证需要原创板件、螺丝和拆解反馈。",
+  "notes": "以输入关联包名的商店正文为依据，版本规则可能变化。Day Arrow 仅取得简略商店镜像，已标低置信推断。",
+  "cost_score": 2.62,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "观察重叠板材及螺丝位置，按颜色挑选并取出螺丝，逐层拆清布局。关卡进度还关联角色画像收藏。暂存和失败条件待核。",
+  "highlights": [
+   "分层拆解把局部决策影响到后续可见区域"
+  ],
+  "innovations": [
+   "设计分析：分层拆解把局部决策影响到后续可见区域"
+  ],
+  "target_user": "推断：偏好彩色螺丝分层拆解的移动玩家。",
+  "monetization": "广告和内购的实际触发、频次及收入比例未核。",
+  "lifecycle": "运营周期及留存待验证。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究彩色螺丝分层拆解的通用机制。",
+  "suggestions": [
+   "用原创表现和少量关卡验证理解。",
+   "记录错误操作，检查玩家能否理解反馈。"
+  ],
+  "risks": [
+   "内容产量与规则清晰度需通过原型评估。"
+  ],
+  "effort": "八维为相对难度，工期依原创原型与内容量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "先验证玩家能否理解分层拆解把局部决策影响到后续可见区域。"
+    },
+    {
+     "lens": "用户",
+     "text": "记录首关受阻和退出位置，评估学习成本。"
+    },
+    {
+     "lens": "业务",
+     "text": "在原创小规模活动中验证彩色螺丝分层拆解是否适合入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "评估原创板件、螺丝和拆解反馈的制作与维护成本。"
+    }
+   ],
+   "how": [
+    "以原创短关原型开展规则理解测试。",
+    "用完成率、误操作与重复尝试记录调整反馈。"
+   ],
+   "gain": [
+    "确认彩色螺丝分层拆解是否适合活动。",
+    "明确原创板件、螺丝和拆解反馈的投入范围。",
+    "定位最影响首关理解的步骤。",
+    "建立能比较版本改进的事件口径。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "商务与授权意愿未核实。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题活动",
+     "how": "保留分层拆解把局部决策影响到后续可见区域的通用机制做短局验证。"
+    }
+   ]
+  },
+  "summary": "验证彩色螺丝分层拆解的体验价值。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "核心依据为同包名商店正文，未实机测试。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎、成本与业务建议为分析，未经实测。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.screwheal.maid"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Screw_Maid_Girl_s_Service_a9b3b8"
+}

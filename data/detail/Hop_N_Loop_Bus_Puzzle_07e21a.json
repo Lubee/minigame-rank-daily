@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "name": "Hop N Loop: Bus Puzzle",
+ "updated_at": "2026-12-04",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Unico Games Studio",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 89
+  },
+  "platform_app_ids": {
+   "android": "com.unicogames.hopnloop"
+  },
+  "first_seen": "2026-12-04",
+  "appearances": 1,
+  "best_rank": 89,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型表现参考：原创车辆、循环队列和座位状态",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 3,
+   "physics": 1,
+   "logic": 4,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "循环乘客队列和车位容量互相制约",
+   "art": "原创车辆、循环队列和座位状态",
+   "data": "评分依据实现结构推断。"
+  },
+  "asset_notes": "原创验证需要原创车辆、循环队列和座位状态。",
+  "notes": "以输入关联包名的商店正文为依据，版本规则可能变化。Day Arrow 仅取得简略商店镜像，已标低置信推断。",
+  "cost_score": 2.38,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "按车辆允许方向把公交车驶出拥堵区，停入有限的上客位。绕圈乘客遇到同色公交上车，满座后腾出位置，规划顺序疏通全场。",
+  "highlights": [
+   "循环乘客队列和车位容量互相制约"
+  ],
+  "innovations": [
+   "设计分析：循环乘客队列和车位容量互相制约"
+  ],
+  "target_user": "推断：偏好环形乘客与公交调度的移动玩家。",
+  "monetization": "广告和内购的实际触发、频次及收入比例未核。",
+  "lifecycle": "运营周期及留存待验证。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究环形乘客与公交调度的通用机制。",
+  "suggestions": [
+   "用原创表现和少量关卡验证理解。",
+   "记录错误操作，检查玩家能否理解反馈。"
+  ],
+  "risks": [
+   "内容产量与规则清晰度需通过原型评估。"
+  ],
+  "effort": "八维为相对难度，工期依原创原型与内容量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "先验证玩家能否理解循环乘客队列和车位容量互相制约。"
+    },
+    {
+     "lens": "用户",
+     "text": "记录首关受阻和退出位置，评估学习成本。"
+    },
+    {
+     "lens": "业务",
+     "text": "在原创小规模活动中验证环形乘客与公交调度是否适合入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "评估原创车辆、循环队列和座位状态的制作与维护成本。"
+    }
+   ],
+   "how": [
+    "以原创短关原型开展规则理解测试。",
+    "用完成率、误操作与重复尝试记录调整反馈。"
+   ],
+   "gain": [
+    "确认环形乘客与公交调度是否适合活动。",
+    "明确原创车辆、循环队列和座位状态的投入范围。",
+    "定位最影响首关理解的步骤。",
+    "建立能比较版本改进的事件口径。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "商务与授权意愿未核实。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题活动",
+     "how": "保留循环乘客队列和车位容量互相制约的通用机制做短局验证。"
+    }
+   ]
+  },
+  "summary": "验证环形乘客与公交调度的体验价值。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "核心依据为同包名商店正文，未实机测试。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎、成本与业务建议为分析，未经实测。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.unicogames.hopnloop"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Hop_N_Loop_Bus_Puzzle_07e21a"
+}

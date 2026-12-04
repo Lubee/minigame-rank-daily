@@ -1,0 +1,178 @@
+{
+ "schema_version": 1,
+ "name": "Police Chief",
+ "updated_at": "2026-12-04",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "VoyagerOne",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 87,
+   "android/美区免费榜": 64
+  },
+  "platform_app_ids": {
+   "ios": "6757350661",
+   "android": "com.slg.policewar"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 26,
+  "best_rank": 30,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（3D，寒霜-like 框架，推断）",
+  "engine_evidence": "inferred",
+  "dimension": "3D（等距俯视 + 卡通透视建筑）",
+  "art_style": "明亮欧美卡通 3D，警局以「玩具屋」等距剖面呈现",
+  "dims": {
+   "engine": 4,
+   "art": 4,
+   "anim": 3,
+   "physics": 2,
+   "logic": 5,
+   "data": 5,
+   "server": 4,
+   "audio": 3
+  },
+  "dim_notes": {
+   "logic": "警局经营（报案-侦查-抓捕-收押-补贴）＋卡牌战斗＋审讯＋大地图行军＋联盟，多套系统咬合，是标准 SLG 复杂度",
+   "data": "R/SR/SSR 英雄卡、等级星级技能碎片故事页、建筑等级、合金与补贴双资源，数值表规模极大",
+   "art": "3D 卡通建筑与全身立绘 + 战斗小人两套表现，资产成体系",
+   "server": "大地图行军、联盟协作与跨服竞争都需要强联网服务端"
+  },
+  "asset_notes": "3D 卡通资产 + 大量角色立绘，属重资产；但卡通化降低了单件精度要求，比写实军事 SLG 略轻",
+  "notes": "友塔（VoyagerOne）的寒霜-like 新作，把黑帮叙事的身份反转成警察局长，题材更正向、买量解释成本更低。验收说明：网络来源转述，未实机验证。成本、人群、商业化和设计建议为分析。",
+  "cost_score": 3.75,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "接手一座破败警局，先修接待处、侦查处、巡逻队、拘留室、军械库把「报案—侦查—抓捕—收押—领补贴」这条链跑通；赚的钱升级部门与容量，再招英雄处理武装冲突，最后派部队进州地图打据点、加入联盟。",
+  "highlights": [
+   "把办案流程拆成一条可视化生产线：每个部门都是瓶颈，扩哪个部门立刻看到效率提升",
+   "审讯用对话 + 证据 + 压力条推进嫌疑人认罪，把「抓坏人」做成有过程的反馈而不是数字结算",
+   "囚犯越多联邦拨款越多，但暴动风险同步上升，扩张与稳定之间始终有张力"
+  ],
+  "innovations": [
+   "把监狱/黑帮题材的身份反转成警察局长，叙事更正向，素材解释成本几乎为零",
+   "用「警务生产链」替代传统 SLG 的资源建筑，让经营部分自带叙事"
+  ],
+  "target_user": "25-45 岁男性 SLG 用户，欧美与韩国市场为主",
+  "monetization": "IAP 为主：资源、加速、英雄抽卡与礼包，标准 SLG 长线付费结构，另有随机道具内购",
+  "lifecycle": "商店提供经营养成描述，第三方营收数字未核实。"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "这是标准的寒霜-like SLG，前期经营只是钩子，真正的收入来自联盟与跨服竞争；复刻它等于要建一整套 SLG 基建与长周期买量模型，远超小游戏团队的能力边界。",
+  "suggestions": [
+   "只取「警务生产链」这一层：做一个纯经营的「派出所模拟」轻量版，砍掉卡牌与大地图",
+   "把「部门即瓶颈」的设计搬到自有经营玩法：每个环节独立升级、互相制约，比线性升级更有决策感",
+   "用「审讯压力条」这类小交互做差异化：在经营玩法里插入可操作的判定环节，避免纯数值排队"
+  ],
+  "risks": [
+   "SLG 基建与买量投入是重资本，回收周期以年计",
+   "警局题材在国内外都有审查敏感点（暴力、执法形象）",
+   "头部 SLG 已锁死用户与联盟生态，新进入者几乎无法撬动"
+  ],
+  "effort": "相对难度参见八维评分，工期需以原创原型与内容量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户被锁在「联盟与跨服竞争」这一环，真正的长线动力来自社交与排名，而不是经营本身"
+    },
+    {
+     "lens": "用户",
+     "text": "前期经营只覆盖约一小时，之后完全回到 SLG 成长线，用户若不喜欢 SLG 会在一小时后流失"
+    },
+    {
+     "lens": "业务",
+     "text": "完整 SLG 需要卡牌、行军、联盟、跨服四套基建，与轻量产品线的成本结构不兼容"
+    },
+    {
+     "lens": "业务",
+     "text": "其月流水已达 631 万美元量级、由成熟发行体系支撑，我们不具备同量级的买量能力"
+    }
+   ],
+   "how": [
+    "只迁移「生产链即玩法」这一层：把自有经营系统拆成互相制约的环节，每个环节单独升级",
+    "在现有经营玩法里插入一个可操作的判定小环节（类似审讯压力条），一周看该环节的完成率与停留时长"
+   ],
+   "gain": [
+    "规避掉 SLG 全套基建与长周期买量投入（600 人日以上）",
+    "拿走「生产链瓶颈」这条设计，可用于提升自有经营玩法的决策深度",
+    "用「插入可操作判定」这条手法，解决自有经营玩法纯数值排队的枯燥感",
+    "明确不进入重度 SLG，避免团队被长周期项目锁死"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "VoyagerOne 即友塔网络，自研自发且已有 Mafia City、The Grand Mafia 等成熟产品，本作 10 月双端收入约 631 万美元，无代理需求",
+    "体量与发行体系远超我们量级，唯一可谈的是题材参考，公开信息即可获得"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "物业安保培训",
+     "how": "把「警局部门链」换成「小区安保响应链」，接警-出勤-处置-回访，用于安保流程演练"
+    }
+   ]
+  },
+  "summary": "重度 SLG 不建议复刻，只取生产链设计"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "Google Play 官方描述：设计并建造警察总部、招募警员升级装备、策略性调查案件、管理囚犯、平息监狱暴动，发行方 VoyagerOne IE，16+ 分级",
+   "level": "confirmed"
+  },
+  {
+   "claim": "2026 年 10 月双端收入约 631 万美元、下载约 319 万，创上线以来月度新高",
+   "level": "inferred"
+  },
+  {
+   "claim": "2026 年 5 月起分区上线，7 月全球下载突破 200 万；9 月中旬登陆韩国并冲到当地策略榜第五",
+   "level": "confirmed"
+  },
+  {
+   "claim": "采用寒霜-like 框架：警局经营前端 + 案件处理 + 英雄卡牌战斗 + 大地图 SLG 的复合结构",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Unity（3D 卡通表现推断，未见官方披露）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.slg.policewar",
+  "https://play.google.com/store/apps/details?id=com.slg.policewar",
+  "https://m.10jqka.com.cn/20261130/c682377669.shtml",
+  "https://enjoyglobal.net/detail/news/2026101401"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：3D（等距俯视 + 卡通透视建筑）"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Police_Chief_4bff4c"
+}

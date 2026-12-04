@@ -1,0 +1,181 @@
+{
+ "schema_version": 1,
+ "name": "Warline: Sniper Squad",
+ "updated_at": "2026-12-04",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Powerfantasy",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 27,
+   "android/美区免费榜": 59
+  },
+  "platform_app_ids": {
+   "ios": "6742809194",
+   "android": "com.farlightgames.warline.gp.global"
+  },
+  "first_seen": "2026-11-08",
+  "appearances": 12,
+  "best_rank": 11,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（3D，Farlight 系产品通用技术栈，推断）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "现代军事写实，硬朗金属与战场灰调",
+  "dims": {
+   "engine": 4,
+   "art": 5,
+   "anim": 4,
+   "physics": 3,
+   "logic": 5,
+   "data": 5,
+   "server": 4,
+   "audio": 4
+  },
+  "dim_notes": {
+   "art": "3D 枪械、角色、城市场景与基地建筑全套，839MB 包体印证资产体量，是全档案最重的一档",
+   "logic": "射击关卡 + 基地建造 + 兵种训练 + 军官养成 + 科研 + 大地图行军 + 联盟 PvP，系统层级远超常规项目",
+   "data": "多线养成加经济循环加赛季内容，数值表规模是 SLG 级",
+   "server": "联盟、跨服、行军战报与结算都需要强联网服务端支撑",
+   "anim": "狙击开镜、慢镜头击杀特写与兵种战斗动画，需要成体系的 3D 动画资源"
+  },
+  "asset_notes": "3D 军事资产 + 长线内容产能，单是美术团队规模就不是小游戏团队能覆盖",
+  "notes": "本作即《战线狙击突袭》：竖屏狙击小关卡做前端钩子，后端是完整现代军事 SLG，属「前置爽感层 + 后置留存层」双层结构。验收说明：网络来源转述，未实机验证。成本、人群、商业化和设计建议为分析。",
+  "cost_score": 4.25,
+  "cost_level": "极高"
+ },
+ "play": {
+  "core_loop": "进关卡后竖屏单指开镜，算上距离与风向瞄准，一枪爆头完成人质营救、拆弹或狙杀军官等短任务；关卡外回到基地造兵、升军官、开科研、编坦克与战机，再到大地图派兵打据点。",
+  "highlights": [
+   "开镜—屏息—扣扳机—慢镜头爆头的组合，是移动端最容易做成短视频素材的爽点",
+   "「一发子弹改写战局」的叙事包装，让每次击杀都有仪式感",
+   "关卡外的基地与军团成长给了长线目标，射击只是入口"
+  ],
+  "innovations": [
+   "把狙击关卡当引流皮、SLG 当变现骨的双层结构，是近年出海产品验证过的组合打法",
+   "无玩法层面的实质创新，属成熟框架的题材重组"
+  ],
+  "target_user": "军事题材男性用户，25-45 岁，高 ARPU 市场为主",
+  "monetization": "IAP 为主：十档内购 $0.99–$99.99，资源、加速、军官抽卡全套 SLG 付费曲线",
+  "lifecycle": "长线运营，2025-07 起小范围软启动，2026 年 3 月与 6 月两次扩量，预计下半年全球公测"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "这是重资本 SLG，不是小游戏：839MB 包体、16 种语言、完整基地与联盟系统，投入量级远超我们的产品线；且前期靠狙击关卡吸量、后期靠 SLG 变现的模型需要长周期买量预算支撑。",
+  "suggestions": [
+   "若要做射击钩子，只做「狙击关卡 + 排行榜」的轻量版，砍掉基地与联盟，把成本压到十分之一",
+   "把「前置爽感层 + 后置留存层」这个结构借到自有品类：先用 3 分钟高爽点关卡吸量，再落到轻养成",
+   "题材改成非军事（消防、救援、考古挖掘），保留「精准操作 + 慢镜头」的表现而不碰枪械"
+  ],
+  "risks": [
+   "SLG 需要长周期买量与联盟生态，单款回收周期以年计",
+   "军事写实题材在国内外审核与投放素材上都有约束",
+   "累计流水与下载的比例显示其变现仍在测试期，模型尚未跑通"
+  ],
+  "effort": "相对难度参见八维评分，工期需以原创原型与内容量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户被锁在「开镜爆头」这一环，而这一环需要 3D 枪械与场景支撑，是我们最不具备的部分"
+    },
+    {
+     "lens": "用户",
+     "text": "海外评测指出实时狙击集中在预告与新手期，中后期回落为战报式挂机，用户长期留存的并不是射击体验"
+    },
+    {
+     "lens": "业务",
+     "text": "完整 SLG 需要基地、兵种、联盟、跨服整套基建，投入量级与轻量产品线差一个数量级"
+    },
+    {
+     "lens": "业务",
+     "text": "若自有产品线不含 SLG，搬进来等于新开一条需要长周期买量的业务线，回收风险不可控"
+    }
+   ],
+   "how": [
+    "只迁移「前置爽感层 + 后置留存层」这个结构：给自有产品做一个 3 分钟高爽点的入口关，再落到轻养成，不引入 3D 与枪械",
+    "在现有产品做一次入口改造实验：新用户先玩一局高爽点关卡再进主界面，一周看首日流失与次日留存的变化"
+   ],
+   "gain": [
+    "规避掉 3D 军事资产与 SLG 基建的巨额投入（600 人日以上）",
+    "拿走「两层结构」这条可复用设计，可用于改善自有产品的新手转化",
+    "省掉一轮 SLG 可行性论证：公开数据已显示其变现模型尚未跑通",
+    "明确不进入重度 SLG 赛道，避免团队资源被长周期项目锁死"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "Powerfantasy HK 为 App Store 主体、发行由莉莉丝旗下 Farlight Games 承担，自研自发体系完整，无代理入口",
+    "体量与发行体系远超我们的量级，唯一可谈的是素材参考，公开信息即可获得"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "户外装备品牌内容营销",
+     "how": "把「狙击瞄准」换成「望远镜/瞄准镜选品对比」，用同一套开镜交互做产品演示"
+    }
+   ]
+  },
+  "summary": "重资本 SLG，不建议复刻，只借两层结构"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "iOS 主体为 Powerfantasy HK Limited，安卓包名 com.farlightgames.warline.gp.global，发行方为莉莉丝旗下 Farlight Games",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩法为竖屏狙击关卡（人质营救、拆弹、狙杀军官）叠加基地建造、兵种、军官、科研、坦克战机与联盟 PvP 的 SLG",
+   "level": "confirmed"
+  },
+  {
+   "claim": "累计下载约 165 万（2026 年 6 月单月破 100 万），累计流水约 49 万美元；iOS 4.9 星、2.2K 评、全球榜 #20",
+   "level": "confirmed"
+  },
+  {
+   "claim": "包体 839MB、支持 16 种语言、13+ 分级；iOS 内购十档 $0.99–$99.99",
+   "level": "confirmed"
+  },
+  {
+   "claim": "lightgame 标题写作《Warline: Sniper Strike》，与本作《Sniper Squad》为同一产品的不同命名，未按不同作品处理",
+   "level": "inferred"
+  },
+  {
+   "claim": "引擎为 Unity（Farlight 系产品技术栈推断，未见官方披露）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.farlightgames.warline.gp.global",
+  "https://www.lightgame.cc/game/ios-3c4d12b884.html",
+  "http://m.kkx.net/azyx/294855.html",
+  "https://down.xyzs.com/az/10746/"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Warline_Sniper_Squad_bd42bc"
+}
