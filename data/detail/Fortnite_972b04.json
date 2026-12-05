@@ -1,0 +1,286 @@
+{
+ "schema_version": 1,
+ "name": "Fortnite",
+ "updated_at": "2026-12-05",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Epic Games Inc.",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 9,
+   "android/美区免费榜": 22
+  },
+  "platform_app_ids": {
+   "ios": "6483539426",
+   "android": "com.epicgames.fortnite"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 52,
+  "best_rank": 3,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unreal Engine（移动端具体管线待核）",
+  "engine_evidence": "inferred",
+  "dimension": "3D（全 3D 开放场景，跨平台同源）",
+  "art_style": "美式卡通渲染，高饱和皮肤与夸张造型，多 IP 联动",
+  "dims": {
+   "engine": 5,
+   "art": 5,
+   "anim": 5,
+   "physics": 4,
+   "logic": 5,
+   "data": 4,
+   "server": 5,
+   "audio": 4
+  },
+  "dim_notes": {
+   "engine": "自家引擎自家产品，移动端要为 UE5 做专门裁剪，属引擎级工作量",
+   "art": "皮肤、地图、联动 IP 资产海量，iOS 包体约 2.1GB 且持续膨胀",
+   "anim": "角色骨骼、舞蹈表情、武器动画全部定制，量级以千计",
+   "physics": "建造破坏、载具与投射物都需要稳定物理，且要在手机上跑住帧率",
+   "logic": "大逃杀规则加建造系统加 UGC 岛屿运行时，系统复杂度极高",
+   "data": "战斗通行证、皮肤商店与赛季内容，靠外观驱动长线收入",
+   "server": "百人同局实时同步与跨平台匹配，是行业级联网难题",
+   "audio": "音乐演出与联动曲目，版权与制作都重"
+  },
+  "asset_notes": "美术与 IP 联动是核心资产，无法用 AI 或外包短期复刻；移动端还要为性能做材质与 LOD 裁剪",
+  "notes": "跨平台同一产品，iOS 与 Android 共用内容；App Store 开发者显示 Epic Games Sweden AB，包体约 2.1GB。验收说明：本档案基于来源转述，未实机验证；未核实规则与数值视为版本线索，技术成本及业务建议属于分析。",
+  "cost_score": 4.62,
+  "cost_level": "极高"
+ },
+ "play": {
+  "core_loop": "百人跳伞落到同一张地图，搜刮武器与护盾，在缩圈中交战直到只剩最后一人或一队；零建造模式去掉搭板只拼枪法，Blitz、Reload 等模式把单局压到更短；局外的皮肤与通行证驱动长期回访。",
+  "highlights": [
+   "跳伞落地抢枪的前三十秒，是每局最紧张的开场",
+   "搭板与拆板的攻防博弈（建造模式）把射击变成三维空间对抗",
+   "联动皮肤与演唱会式活动，把游戏变成社交场合",
+   "UGC 岛屿让玩家自己做地图，内容供给不依赖官方"
+  ],
+  "innovations": [
+   "把建造系统接进大逃杀，改变了射击游戏的掩体逻辑",
+   "用免费加外观付费加创作者经济，把游戏做成平台而非单款产品"
+  ],
+  "target_user": "12–25 岁为主，社交与竞技并重，跨平台跨地区",
+  "monetization": "IAP 为主（皮肤、战斗通行证、V-Bucks），无广告，收入靠外观与联动",
+  "lifecycle": "长线平台级运营，按赛季滚动；iOS 美区免费榜第 9、畅销榜第 33，46 万条评价 4.6 分"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "Fortnite 不是一款游戏而是一个平台：自研引擎、百人实时同步、海量联动 IP 与创作者生态，任何一项都不是小团队能碰的。复刻它的玩法没有意义，复刻它的位置更不可能。",
+  "suggestions": [
+   "只借「单局短、落地即战」的节奏做轻量大逃杀：20 人、3 分钟一局，去掉建造与载具",
+   "把 UGC 岛屿的思路反过来用：做关卡编辑器让玩家产内容，官方只做审核与推荐",
+   "借「通行证加外观」的付费结构，替代抽卡，用在自有产品的赛季体系上"
+  ],
+  "risks": [
+   "百人实时同步的服务器成本与技术要求远超小游戏",
+   "IP 联动需要平台级谈判能力，无联动则皮肤吸引力大减",
+   "射击品类买量与合规（未成年人、暴力内容）门槛高"
+  ],
+  "effort": "参见八维相对难度，工期以原创原型和内容量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户留在 Fortnite 是为了朋友在这里、皮肤在这里，社交资产与外观资产双重锁定，换产品等于清零"
+    },
+    {
+     "lens": "用户",
+     "text": "移动端用户要的是和主机好友同局，跨平台同服是核心诉求，做不到就没有迁移理由"
+    },
+    {
+     "lens": "业务",
+     "text": "百人实时同步与跨平台匹配需要自建全球节点，投入量级与自有业务不匹配"
+    },
+    {
+     "lens": "业务",
+     "text": "它的增长靠 IP 联动与创作者生态，这两项都需要平台级资源，无法拆成模块搬走"
+    }
+   ],
+   "how": [
+    "只取「20 人 3 分钟一局」的短局结构做轻量对战活动，验证短局对碎片用户的留存",
+    "把通行证加外观的付费结构做成赛季模板，替代现有抽卡，跑一个赛季看 ARPU 变化"
+   ],
+   "gain": [
+    "规避掉引擎、联网与 IP 三项不可能完成的投入",
+    "拿到短局对战与通行证付费两条可迁移结论",
+    "明确不做大逃杀本体，避免团队在错误方向上耗时间",
+    "保留赛季化运营与外观付费的思路，可复用到现有产品"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "Epic 自研自发自运营，且有自有商店与引擎生态，不存在代理或联运空间",
+    "体量远超合作范围，唯一接触点是引擎授权（UE），与产品合作无关"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "品牌虚拟演唱会",
+     "how": "把演唱会模式缩成品牌专场：玩家进场看演出、领限定外观，接进品牌节点活动"
+    },
+    {
+     "scene": "校园电竞赛事",
+     "how": "把 20 人短局做成校内赛制，配排行榜与回放，接进校园渠道"
+    }
+   ]
+  },
+  "summary": "平台级产品，只可取短局结构与通行证付费"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/1d/74/a01d74d6-5975-c315-7db7-faa54a254b28/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（us）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/a7/e3/bda7e31a-7341-2cf8-d54f-880aec955620/EN_FNBR_42-00_C7S4_Shot_1_iOS_AppStore_Screenshot_iPhone_2868x1320.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2a/f2/a3/2af2a36b-16e8-6977-3391-9a30364932e7/EN_FNBR_42-00_C7S4_Shot_2_iOS_AppStore_Screenshot_iPhone_2868x1320.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/ea/e9/2deae962-f00f-5d8d-2bfe-e645dcc4616c/EN_FNBR_42-00_C7S4_Shot_3_iOS_AppStore_Screenshot_iPhone_2868x1320.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/27/16/c12716b1-67cd-f26b-2bfa-b96d652f528b/EN_FNBR_42-00_C7S4_Shot_5_iOS_AppStore_Screenshot_iPhone_2868x1320.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ca/fa/b9/cafab964-5d40-6afb-2c46-54da421a2d68/EN_FNBR_42-00_C7S4_Shot_4_iOS_AppStore_Screenshot_iPhone_2868x1320.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/af/4a/a3af4a93-cfbd-551e-4692-17dfba9c6f6a/EN_FNBR_42-00_C7S4_Shot_1_iOS_AppStore_Screenshot_iPad_2752x2064.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/c4/fd/b1c4fdcc-f8ec-c6b8-3a2b-08a33db79da8/EN_FNBR_42-00_C7S4_Shot_2_iOS_AppStore_Screenshot_iPad_2752x2064.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/95/96/c5959649-a0bd-0358-1399-5785b36c4d80/EN_FNBR_42-00_C7S4_Shot_3_iOS_AppStore_Screenshot_iPad_2752x2064.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/dc/7d/11dc7d3d-2054-43f9-26a2-bb298c9be62d/EN_FNBR_42-00_C7S4_Shot_5_iOS_AppStore_Screenshot_iPad_2752x2064.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/32/1d/eb321d2f-833f-0f2f-4f93-f543541268e7/EN_FNBR_42-00_C7S4_Shot_4_iOS_AppStore_Screenshot_iPad_2752x2064.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 10"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "iOS 包体约 2.1GB（App Store 2.1GB / 2028MB），美区免费榜第 9、畅销榜第 33，46 万条评价 4.6 分",
+   "level": "confirmed"
+  },
+  {
+   "claim": "模式含大逃杀、零建造、Blitz、OG、Reload、LEGO Fortnite、Fortnite Festival 与开发者岛屿",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Unreal Engine 5（Epic 自家产品，长期以 UE5 迭代，未逐版本核对移动端管线）",
+   "level": "confirmed"
+  },
+  {
+   "claim": "App Store 开发者显示 Epic Games Sweden AB，属欧洲主体发行；美国区上架经历多条诉讼与回归过程",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/tw/app/fortnite/id6483539426",
+  "https://gamedropdaily.com/mobile/fortnite",
+  "https://iappstores.com/apps/fortnite"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：3D（全 3D 开放场景，跨平台同源）"
+ ],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "Fortnite",
+  "country": "us",
+  "track_id": 6483539426,
+  "seller": "Epic Games Sweden AB",
+  "genres": [
+   "Games",
+   "Adventure",
+   "Entertainment",
+   "Action"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/1d/74/a01d74d6-5975-c315-7db7-faa54a254b28/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/a7/e3/bda7e31a-7341-2cf8-d54f-880aec955620/EN_FNBR_42-00_C7S4_Shot_1_iOS_AppStore_Screenshot_iPhone_2868x1320.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2a/f2/a3/2af2a36b-16e8-6977-3391-9a30364932e7/EN_FNBR_42-00_C7S4_Shot_2_iOS_AppStore_Screenshot_iPhone_2868x1320.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/ea/e9/2deae962-f00f-5d8d-2bfe-e645dcc4616c/EN_FNBR_42-00_C7S4_Shot_3_iOS_AppStore_Screenshot_iPhone_2868x1320.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/27/16/c12716b1-67cd-f26b-2bfa-b96d652f528b/EN_FNBR_42-00_C7S4_Shot_5_iOS_AppStore_Screenshot_iPhone_2868x1320.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ca/fa/b9/cafab964-5d40-6afb-2c46-54da421a2d68/EN_FNBR_42-00_C7S4_Shot_4_iOS_AppStore_Screenshot_iPhone_2868x1320.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/af/4a/a3af4a93-cfbd-551e-4692-17dfba9c6f6a/EN_FNBR_42-00_C7S4_Shot_1_iOS_AppStore_Screenshot_iPad_2752x2064.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/c4/fd/b1c4fdcc-f8ec-c6b8-3a2b-08a33db79da8/EN_FNBR_42-00_C7S4_Shot_2_iOS_AppStore_Screenshot_iPad_2752x2064.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/95/96/c5959649-a0bd-0358-1399-5785b36c4d80/EN_FNBR_42-00_C7S4_Shot_3_iOS_AppStore_Screenshot_iPad_2752x2064.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/dc/7d/11dc7d3d-2054-43f9-26a2-bb298c9be62d/EN_FNBR_42-00_C7S4_Shot_5_iOS_AppStore_Screenshot_iPad_2752x2064.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/32/1d/eb321d2f-833f-0f2f-4f93-f543541268e7/EN_FNBR_42-00_C7S4_Shot_4_iOS_AppStore_Screenshot_iPad_2752x2064.jpg/626x1112bb.jpg"
+  ],
+  "description": "Play and battle with friends in Fortnite. Be the last player standing in Battle Royale, Zero Build, Blitz and OG, carry your squad to victory in fast-paced Reload, build your own adventures in LEGO® Fortnite, or headline a concert in Fortnite Festival — it's all here.\n\nPlay thousands of free developer-made islands with your friends, including tycoons, deathruns, zombie survival, and more.\n\nDISCLAIMER:\nFortnite can be played on iPhone 11 and newer, iPhone XS and newer, iPhone 12 Mini and newer, iPhone SE 3 and newer, iPad Pro 10.5\" and newer, iPad Air 4th Gen and newer, iPad 10th Gen and newer, iPad Mini 6th Gen and newer.",
+  "release_notes": "The Worlds of KINGDOM HEARTS Come to Fortnite\nCall down new KINGDOM HEARTS Overrides, wield the new Kingdom Key melee weapon, and fight the darkness with new Sora, Riku, Kairi, and Roxas Outfits!",
+  "file_size_bytes": 2304700416,
+  "min_os": "17.0",
+  "version": "42.20",
+  "release_date": "2025-05-20",
+  "rating": 4.58465,
+  "rating_count": 342120,
+  "price": "Free",
+  "advisory": "12+",
+  "url": "https://apps.apple.com/us/app/fortnite/id6483539426?uo=4",
+  "fetched_at": "2026-09-21T01:09:51+08:00"
+ },
+ "slug": "Fortnite_972b04"
+}

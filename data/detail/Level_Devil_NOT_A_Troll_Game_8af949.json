@@ -1,0 +1,155 @@
+{
+ "schema_version": 1,
+ "name": "Level Devil - NOT A Troll Game",
+ "updated_at": "2026-12-05",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "WebVentures B.V.",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 95,
+   "android/美区免费榜": 91
+  },
+  "platform_app_ids": {
+   "ios": "6477413486",
+   "android": "com.unept.leveldevil"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 19,
+  "best_rank": 44,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型参考：原创关卡、触发器及快速复位",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 3,
+   "physics": 3,
+   "logic": 4,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "出乎预期的陷阱引导短周期重试",
+   "art": "原创关卡、触发器及快速复位",
+   "data": "难度为实现结构推断。"
+  },
+  "asset_notes": "原创原型涉及原创关卡、触发器及快速复位。",
+  "notes": "以输入关联包名的商店正文核对身份，技术与成本均为分析估算。",
+  "cost_score": 2.38,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "操控角色奔跑和跳跃寻找出口，过程中地板、障碍和陷阱会出现意外变化，失败后重新尝试并记住关卡触发条件。",
+  "highlights": [
+   "出乎预期的陷阱引导短周期重试"
+  ],
+  "innovations": [
+   "设计分析：出乎预期的陷阱引导短周期重试"
+  ],
+  "target_user": "推断：偏好反转陷阱平台跳跃的移动玩家。",
+  "monetization": "实际广告、内购和触发频次未核。",
+  "lifecycle": "运营周期和留存未验证。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究反转陷阱平台跳跃的通用机制。",
+  "suggestions": [
+   "用原创素材搭建短关验证规则理解。",
+   "优先测试失败反馈与重试成本。"
+  ],
+  "risks": [
+   "关卡和反馈若不一致，会增加误操作与理解成本。"
+  ],
+  "effort": "八维为相对难度，工期按原创原型及内容产量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "通过首关验证玩家是否理解出乎预期的陷阱引导短周期重试。"
+    },
+    {
+     "lens": "用户",
+     "text": "记录误操作和退出步骤来发现学习门槛。"
+    },
+    {
+     "lens": "业务",
+     "text": "以小规模活动验证反转陷阱平台跳跃是否适合入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "量化原创关卡、触发器及快速复位的制作及维护投入。"
+    }
+   ],
+   "how": [
+    "用原创短关开展规则理解测试。",
+    "对比不同提示下的完成率、错误与重试次数。"
+   ],
+   "gain": [
+    "判断反转陷阱平台跳跃是否适合当前活动。",
+    "识别影响首关理解的环节。",
+    "明确原创关卡、触发器及快速复位的制作范围。",
+    "形成可比较迭代前后差异的指标。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作意愿和授权条件未知。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题挑战",
+     "how": "围绕出乎预期的陷阱引导短周期重试制作少量可测关卡。"
+    }
+   ]
+  },
+  "summary": "验证反转陷阱平台跳跃的体验价值。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "对应包名商店正文支持核心介绍，待核细则已在正文标注。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎、成本与业务建议为分析，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.unept.leveldevil"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Level_Devil_NOT_A_Troll_Game_8af949"
+}

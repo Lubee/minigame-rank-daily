@@ -1,0 +1,155 @@
+{
+ "schema_version": 1,
+ "name": "Hidden Object Games: Seek It",
+ "updated_at": "2026-12-05",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "NimbleMind",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 100,
+   "android/美区免费榜": 96
+  },
+  "platform_app_ids": {
+   "ios": "6751270213",
+   "android": "hidden.object.find.seek.search.mystery.puzzle.games.free"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 13,
+  "best_rank": 50,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型参考：原创高清插画、热区和目标清单",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 2,
+   "physics": 1,
+   "logic": 2,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "目标可辨性与藏点密度控制难度",
+   "art": "原创高清插画、热区和目标清单",
+   "data": "难度为实现结构推断。"
+  },
+  "asset_notes": "原创原型涉及原创高清插画、热区和目标清单。",
+  "notes": "以输入关联包名的商店正文核对身份，技术与成本均为分析估算。",
+  "cost_score": 2.12,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "按照目标在插画中搜寻隐藏物件，用缩放检查细节并点选命中目标，完成当前场景继续下一张，必要时使用提示。",
+  "highlights": [
+   "目标可辨性与藏点密度控制难度"
+  ],
+  "innovations": [
+   "设计分析：目标可辨性与藏点密度控制难度"
+  ],
+  "target_user": "推断：偏好插画场景找物的移动玩家。",
+  "monetization": "实际广告、内购和触发频次未核。",
+  "lifecycle": "运营周期和留存未验证。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究插画场景找物的通用机制。",
+  "suggestions": [
+   "用原创素材搭建短关验证规则理解。",
+   "优先测试失败反馈与重试成本。"
+  ],
+  "risks": [
+   "关卡和反馈若不一致，会增加误操作与理解成本。"
+  ],
+  "effort": "八维为相对难度，工期按原创原型及内容产量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "通过首关验证玩家是否理解目标可辨性与藏点密度控制难度。"
+    },
+    {
+     "lens": "用户",
+     "text": "记录误操作和退出步骤来发现学习门槛。"
+    },
+    {
+     "lens": "业务",
+     "text": "以小规模活动验证插画场景找物是否适合入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "量化原创高清插画、热区和目标清单的制作及维护投入。"
+    }
+   ],
+   "how": [
+    "用原创短关开展规则理解测试。",
+    "对比不同提示下的完成率、错误与重试次数。"
+   ],
+   "gain": [
+    "判断插画场景找物是否适合当前活动。",
+    "识别影响首关理解的环节。",
+    "明确原创高清插画、热区和目标清单的制作范围。",
+    "形成可比较迭代前后差异的指标。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作意愿和授权条件未知。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题挑战",
+     "how": "围绕目标可辨性与藏点密度控制难度制作少量可测关卡。"
+    }
+   ]
+  },
+  "summary": "验证插画场景找物的体验价值。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "对应包名商店正文支持核心介绍，待核细则已在正文标注。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎、成本与业务建议为分析，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=hidden.object.find.seek.search.mystery.puzzle.games.free"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Hidden_Object_Games_Seek_It_f29031"
+}

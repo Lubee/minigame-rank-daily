@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "name": "Squishy Trade: Dumpling Master",
+ "updated_at": "2026-12-05",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "HIGAME Jsc",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 6
+  },
+  "platform_app_ids": {
+   "android": "com.hp.squishy.trade.dumpling.master"
+  },
+  "first_seen": "2026-11-18",
+  "appearances": 8,
+  "best_rank": 5,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型参考：原创捏捏造型与交易反馈",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 2,
+   "data": 3,
+   "server": 1,
+   "audio": 3
+  },
+  "dim_notes": {
+   "logic": "收藏差异推动交换决策",
+   "art": "原创捏捏造型与交易反馈",
+   "data": "难度为实现结构推断。"
+  },
+  "asset_notes": "原创原型涉及原创捏捏造型与交易反馈。",
+  "notes": "以输入关联包名的商店正文核对身份，技术与成本均为分析估算。",
+  "cost_score": 2.12,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "向虚拟交易方提出捏捏道具交换，通过接受或调整报价换取喜欢的款式，逐步丰富收藏。对手是否真人以及估价细则未核。",
+  "highlights": [
+   "收藏差异推动交换决策"
+  ],
+  "innovations": [
+   "设计分析：收藏差异推动交换决策"
+  ],
+  "target_user": "推断：偏好捏捏收藏交换的移动玩家。",
+  "monetization": "实际广告、内购和触发频次未核。",
+  "lifecycle": "运营周期和留存未验证。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究捏捏收藏交换的通用机制。",
+  "suggestions": [
+   "用原创素材搭建短关验证规则理解。",
+   "优先测试失败反馈与重试成本。"
+  ],
+  "risks": [
+   "关卡和反馈若不一致，会增加误操作与理解成本。"
+  ],
+  "effort": "八维为相对难度，工期按原创原型及内容产量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "通过首关验证玩家是否理解收藏差异推动交换决策。"
+    },
+    {
+     "lens": "用户",
+     "text": "记录误操作和退出步骤来发现学习门槛。"
+    },
+    {
+     "lens": "业务",
+     "text": "以小规模活动验证捏捏收藏交换是否适合入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "量化原创捏捏造型与交易反馈的制作及维护投入。"
+    }
+   ],
+   "how": [
+    "用原创短关开展规则理解测试。",
+    "对比不同提示下的完成率、错误与重试次数。"
+   ],
+   "gain": [
+    "判断捏捏收藏交换是否适合当前活动。",
+    "识别影响首关理解的环节。",
+    "明确原创捏捏造型与交易反馈的制作范围。",
+    "形成可比较迭代前后差异的指标。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作意愿和授权条件未知。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题挑战",
+     "how": "围绕收藏差异推动交换决策制作少量可测关卡。"
+    }
+   ]
+  },
+  "summary": "验证捏捏收藏交换的体验价值。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "对应包名商店正文支持核心介绍，待核细则已在正文标注。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎、成本与业务建议为分析，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.hp.squishy.trade.dumpling.master"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Squishy_Trade_Dumpling_Master_26a843"
+}

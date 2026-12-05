@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "name": "Dino Dig Tycoon",
+ "updated_at": "2026-12-05",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "SFungames",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 8
+  },
+  "platform_app_ids": {
+   "android": "com.pdd.sfungames"
+  },
+  "first_seen": "2026-11-18",
+  "appearances": 4,
+  "best_rank": 8,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "未知",
+  "art_style": "原型参考：原创化石、挖掘层及收集展示",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 3,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "掩埋目标与挖掘效率形成进展",
+   "art": "原创化石、挖掘层及收集展示",
+   "data": "难度为实现结构推断。"
+  },
+  "asset_notes": "原创原型涉及原创化石、挖掘层及收集展示。",
+  "notes": "以输入关联包名的商店正文核对身份，技术与成本均为分析估算。",
+  "cost_score": 2.25,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "使用工具挖开砂土和岩层，找到恐龙化石，再升级挖掘工具提高效率，解锁新发现并将收集物放入博物馆。",
+  "highlights": [
+   "掩埋目标与挖掘效率形成进展"
+  ],
+  "innovations": [
+   "设计分析：掩埋目标与挖掘效率形成进展"
+  ],
+  "target_user": "推断：偏好挖掘化石并升级的移动玩家。",
+  "monetization": "实际广告、内购和触发频次未核。",
+  "lifecycle": "运营周期和留存未验证。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究挖掘化石并升级的通用机制。",
+  "suggestions": [
+   "用原创素材搭建短关验证规则理解。",
+   "优先测试失败反馈与重试成本。"
+  ],
+  "risks": [
+   "关卡和反馈若不一致，会增加误操作与理解成本。"
+  ],
+  "effort": "八维为相对难度，工期按原创原型及内容产量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "通过首关验证玩家是否理解掩埋目标与挖掘效率形成进展。"
+    },
+    {
+     "lens": "用户",
+     "text": "记录误操作和退出步骤来发现学习门槛。"
+    },
+    {
+     "lens": "业务",
+     "text": "以小规模活动验证挖掘化石并升级是否适合入口。"
+    },
+    {
+     "lens": "业务",
+     "text": "量化原创化石、挖掘层及收集展示的制作及维护投入。"
+    }
+   ],
+   "how": [
+    "用原创短关开展规则理解测试。",
+    "对比不同提示下的完成率、错误与重试次数。"
+   ],
+   "gain": [
+    "判断挖掘化石并升级是否适合当前活动。",
+    "识别影响首关理解的环节。",
+    "明确原创化石、挖掘层及收集展示的制作范围。",
+    "形成可比较迭代前后差异的指标。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作意愿和授权条件未知。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创主题挑战",
+     "how": "围绕掩埋目标与挖掘效率形成进展制作少量可测关卡。"
+    }
+   ]
+  },
+  "summary": "验证挖掘化石并升级的体验价值。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "对应包名商店正文支持核心介绍，待核细则已在正文标注。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎、成本与业务建议为分析，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.pdd.sfungames"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：未知"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Dino_Dig_Tycoon_b42cd5"
+}

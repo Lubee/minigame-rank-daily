@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "name": "Call of Duty®: Mobile",
+ "updated_at": "2026-12-05",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Activision Publishing, Inc.",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 41,
+   "android/美区免费榜": 18
+  },
+  "platform_app_ids": {
+   "ios": "1287282214",
+   "android": "com.activision.callofduty.shooter"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 33,
+  "best_rank": 17,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity",
+  "engine_evidence": "inferred",
+  "dimension": "3D（全 3D 第一人称，含大地图战场）",
+  "art_style": "军事写实，枪械与地图高度还原主机系列",
+  "dims": {
+   "engine": 4,
+   "art": 5,
+   "anim": 4,
+   "physics": 3,
+   "logic": 4,
+   "data": 5,
+   "server": 5,
+   "audio": 4
+  },
+  "dim_notes": {
+   "engine": "要在手机上跑住主机级 FPS 帧率与画质，引擎层要做大量裁剪与优化",
+   "art": "数十张复刻地图、上百把枪械与皮肤，iOS 包体约 3GB，属海量 3D 资产",
+   "anim": "第一人称手臂动画、换弹与处决动作全部定制",
+   "physics": "弹道与命中判定需精细，但无复杂刚体模拟",
+   "logic": "5v5 多模式加大战场加僵尸模式，规则与地图组合复杂",
+   "data": "枪匠配件、迷彩、通行证、赛季等级、货币包，养成线极长",
+   "server": "所有模式都要在线，强联网加反作弊是硬门槛",
+   "audio": "枪声与脚步定位是竞技体验核心，需专门处理"
+  },
+  "asset_notes": "地图与枪械资产是最大成本，且必须与主机系列保持视觉一致；皮肤是持续产出项",
+  "notes": "动视授权加天美研发的手游化移植，iOS 与 Android 同源；所有模式均需联网，无离线。验收说明：本档案基于来源转述，未实机验证；未核实规则与数值视为版本线索，技术成本及业务建议属于分析。",
+  "cost_score": 4.25,
+  "cost_level": "极高"
+ },
+ "play": {
+  "core_loop": "进入 5v5 团队竞技或百人大战场，选枪与配件、带技能进场，靠枪法与走位拿分；局外用通行证与枪匠养成解锁新武器与皮肤，再进下一局。",
+  "highlights": [
+   "复刻自 Nuketown、Standoff 等经典地图，主机玩家的肌肉记忆可直接迁移",
+   "枪匠系统把配件组合做成深度养成，同一把枪能配出完全不同的手感",
+   "单局时长压到通勤可承受，5v5 一局十来分钟就能收",
+   "赛季更新节奏固定，新地图新模式按期上线"
+  ],
+  "innovations": [
+   "把主机 FPS 的枪械手感与地图记忆完整搬到触屏，并用技能与自动开火降低操作门槛"
+  ],
+  "target_user": "射击游戏核心玩家，16–35 岁男性为主",
+  "monetization": "IAP 为主（货币包 0.99–99.99 美元、通行证、皮肤），含战利品箱，无广告",
+  "lifecycle": "长线运营，按赛季滚动；Google Play 1 亿+ 装机、4.3 分（1650 万条），iOS 4.7 分（200 万条），美区畅销榜 42"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "FPS 手游的门槛不在玩法创意而在资产、手感与联网：要复刻经典地图与枪械才有认知，要有稳定的射击手感与反作弊才能留住竞技用户，两项都是资本级投入，且 IP 授权拿不到。",
+  "suggestions": [
+   "若做射击，绕开竞技本体：做靶场挑战、枪械改装模拟或单人闯关，用玩法替代对战基建",
+   "把「枪匠配件组合」单独做成养成玩法，接在自有产品的装备系统上",
+   "用低多边形或卡通风格规避写实资产成本，把差异化放在玩法规则而非画质"
+  ],
+  "risks": [
+   "使命召唤 IP 授权不可得，写实军事题材还涉及内容审核",
+   "实时对战需要全球节点与反作弊，运维成本极高",
+   "3GB 级包体与高性能要求把大量低端机挡在门外"
+  ],
+  "effort": "参见八维相对难度，工期以原创原型和内容量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "竞技用户要的是公平对枪与稳定帧率，任何缩水都会被立刻识破并弃游"
+    },
+    {
+     "lens": "用户",
+     "text": "老玩家迁移的动力来自经典地图与枪械记忆，没有 IP 就没有这层情感迁移"
+    },
+    {
+     "lens": "业务",
+     "text": "实时对战加反作弊的基建投入与自有产品线不匹配，属于另一个量级的工程"
+    },
+    {
+     "lens": "业务",
+     "text": "写实军事题材在内容审核与买量素材上都受限，会把产品带向高风险的品类"
+    }
+   ],
+   "how": [
+    "只取「枪械改装」这一层：把配件组合做成装备养成模块，接在自有产品的收集线上",
+    "用单人靶场挑战做七天活动，验证射击手感型玩法对留存的拉动，不碰对战"
+   ],
+   "gain": [
+    "规避掉 IP、联网与反作弊三项不可能完成的投入",
+    "拿到枪械改装养成的可复用结构，可迁移到任何装备系统",
+    "明确不做竞技射击本体，避免团队陷入长周期工程",
+    "获得射击手感在触屏上的调优经验，可用于轻量射击玩法"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "IP 在动视、研发在天美，发行由动视主导，合作链条已闭合",
+    "体量与授权结构都不存在小团队可介入的空间"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "军迷社群枪械科普",
+     "how": "把枪匠配件换成真实枪械知识，配装正确即解锁一条科普，接进社群内容"
+    },
+    {
+     "scene": "真人 CS 场馆引流",
+     "how": "把靶场挑战做成场馆线上练习，成绩达标发体验券，导流到线下场次"
+    }
+   ]
+  },
+  "summary": "IP 与联网双门槛，只可取枪械改装这一层"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "iOS 包体约 3.09GB、4.67 分（200 万条评价）、美区免费榜 58、畅销榜 42；Android 约 2.2GB、4.3 分（1650 万条）、1 亿+ 装机",
+   "level": "confirmed"
+  },
+  {
+   "claim": "内容含 5v5 复刻地图（Nuketown、Raid、Standoff）、百人大战场、僵尸模式与狙击对决，货币包 0.99–99.99 美元，含战利品箱",
+   "level": "confirmed"
+  },
+  {
+   "claim": "iOS 美区近 30 天（10-18 至 11-17）估算内购收入 810 万–4980 万美元，属模型估算非官方披露",
+   "level": "inferred"
+  },
+  {
+   "claim": "引擎为 Unity（业界普遍口径，未见官方逐版本确认）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.activision.callofduty.shooter",
+  "https://gamedropdaily.com/mobile/call-of-duty-mobile/",
+  "https://scoredapps.com/games/call-of-duty-mobile",
+  "https://appgazers.com/reports/apps/ios-1287282214"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：3D（全 3D 第一人称，含大地图战场）"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "Call_of_Duty_Mobile_cadbbb"
+}

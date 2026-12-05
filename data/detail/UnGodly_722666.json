@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "name": "UnGodly",
+ "updated_at": "2026-12-05",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Azra Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 20,
+   "android/美区免费新游榜": 56
+  },
+  "platform_app_ids": {
+   "ios": "6740617332",
+   "android": "com.azragames.ungodly"
+  },
+  "first_seen": "2026-11-11",
+  "appearances": 8,
+  "best_rank": 20,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity",
+  "engine_evidence": "confirmed",
+  "dimension": "3D（全 3D 动作战斗与开放区域）",
+  "art_style": "暗黑奇幻写实，血腥表现强，弗兰克·弗雷泽塔式画风",
+  "dims": {
+   "engine": 4,
+   "art": 5,
+   "anim": 4,
+   "physics": 3,
+   "logic": 4,
+   "data": 4,
+   "server": 4,
+   "audio": 4
+  },
+  "dim_notes": {
+   "engine": "要在手机上做出主机级打击感，需对渲染与动作混合做深度定制",
+   "art": "英雄、BOSS、场景全部高模定制，包体已近 290MB 且仍在扩内容",
+   "anim": "四人切换的动作衔接与处决动画是核心卖点，工作量以月计",
+   "physics": "命中判定与受击反馈需精细，但非物理模拟型玩法",
+   "logic": "元素连携、四人切换、开放 PvE 与排行榜挑战，系统层复杂",
+   "data": "升级、装备、觉醒、技能自定义、队伍搭配，多线养成",
+   "server": "排行榜、活动与账号体系需联网，无实时 PvP",
+   "audio": "暗黑氛围配乐与战斗音效全定制"
+  },
+  "asset_notes": "写实 3D 角色与场景是绝对主体，无法用 AI 生成替代；动作与打击感靠制作而非素材堆量",
+  "notes": "官方新闻稿明确写明「made with Unity」；由《星球大战：银河英雄传》创作者 Mark Otero 创办的 Azra Games 研发。验收说明：本档案基于来源转述，未实机验证；未核实规则与数值视为版本线索，技术成本及业务建议属于分析。",
+  "cost_score": 4.0,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "带四人小队进入关卡，每人绑定一种元素，战斗中用闪避与切换英雄串元素技能触发反应，打完 BOSS 拿装备与资源；局外升级、觉醒、配装再挑战更高难度的开放区域与排行榜。",
+  "highlights": [
+   "战斗中实时切人，元素技能连携叠出越来越大的爆发",
+   "闪避与处决的即时反馈做出主机级厚重打击感，斩断肢体有明确表现",
+   "四人队伍元素互补，配队本身就有策略空间",
+   "Nethermaw Descent 排行榜把 PvE 变成可比较的竞争"
+  ],
+  "innovations": [
+   "把「创伤即力量」的叙事设定落成机制：英雄越残破越强，与常规抽卡养成的正向数值形成反差",
+   "明确避开放置 RPG，坚持全手动实时战斗"
+  ],
+  "target_user": "硬核动作 RPG 玩家，17 岁以上，男性为主",
+  "monetization": "F2P 加 IAP：英雄收集、装备与资源包；官方强调「成长靠打不靠买」，但商店结构仍是长线付费",
+  "lifecycle": "长线运营，2026-11-11 全球上线，12 月上线柯南联动与 Galaxy/ONE Store 版本"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "这款的全部价值在主机级打击感与四人元素连携，背后是写实 3D 资产、动作设计与长期打磨。小团队复刻只能做出手感稀薄的空壳，且「主机级」这个承诺本身就是最贵的部分。",
+  "suggestions": [
+   "只取「四人元素切换连携」这一层，做成 2D 或低模的轻量战斗玩法，用规则替代打击感",
+   "把「创伤即力量」的设定做成资源规则：血量越低伤害越高，用风险收益替代数值堆叠",
+   "把开放区域缩成关卡选择，去掉探索，专攻单场 BOSS 战"
+  ],
+  "risks": [
+   "写实 3D 与动作制作成本远超小游戏预算",
+   "17+ 血腥表现会在国内渠道遭遇审核限制",
+   "新工作室首作，长线留存与付费模型尚未验证"
+  ],
+  "effort": "参见八维相对难度，工期以原创原型和内容量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户被「主机级手感」吸引，这个体验靠动作与渲染堆出来，任何简化都会被立刻感知"
+    },
+    {
+     "lens": "用户",
+     "text": "硬核动作玩家对数值付费敏感，官方主打「成长靠打」，说明付费设计必须极度克制"
+    },
+    {
+     "lens": "业务",
+     "text": "写实 3D 资产加动作设计是资本级投入，与自有产品线的产能结构不匹配"
+    },
+    {
+     "lens": "业务",
+     "text": "17+ 血腥内容在国内渠道审核风险高，会把产品带向不可控的合规地带"
+    }
+   ],
+   "how": [
+    "只搬「元素切换连携」的规则设计，用现有 2D 战斗框架做四人小队活动关卡",
+    "把「低血高伤」的风险收益规则做成一个小玩法，验证用户对反向数值的接受度"
+   ],
+   "gain": [
+    "规避掉写实 3D 与动作制作两项不可能完成的投入",
+    "拿到元素连携与风险收益两条可复用的规则设计",
+    "明确不做写实动作 RPG，避开审核与成本双重风险",
+    "保留四人小队切换这一结构，可迁移到任何战斗类活动"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "Azra Games 为 a16z 等投资的新工作室，首作刚上线，海外发行与区域联运仍可能开放",
+    "可谈点是区域代理或 IP 联动，但需等其留存与付费数据落地后再判断"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "暗黑主题密室联动",
+     "how": "把 BOSS 战做成密室机关关，玩家解元素顺序开门，通关发门店优惠"
+    },
+    {
+     "scene": "硬核玩家社群挑战赛",
+     "how": "把排行榜做成社群周赛，按通关时长排名，接进社群运营"
+    }
+   ]
+  },
+  "summary": "主机级手感无法复刻，只可取元素连携规则"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "官方新闻稿写明 UnGodly 使用 Unity 引擎制作",
+   "level": "confirmed"
+  },
+  {
+   "claim": "2026-11-11 全球上线 iOS 与 Android，12 月上线 Galaxy Store、ONE Store 与柯南联动英雄",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩法为四人小队实时战斗、每名英雄绑定元素、可战斗中切换并串元素反应，含开放世界 PvE、分支剧情、BOSS 与排行榜挑战",
+   "level": "confirmed"
+  },
+  {
+   "claim": "APKPure 包体约 290.1MB、评级 Mature 17+（含血腥表现）",
+   "level": "confirmed"
+  }
+ ],
+ "sources": [
+  "https://www.gamespress.com/en-US/CONSOLE-GRADE-CARNAGE-IN-YOUR-POCKET-AZRA-GAMES-DARK-FANTASY-RPG-UNGOD",
+  "https://apkpure.net/cn/ungodly/com.azragames.ungodly",
+  "https://www.7taogame.com/ungodly-mobile-launch-date-november"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：3D（全 3D 动作战斗与开放区域）"
+ ],
+ "media": {
+  "matched": false
+ },
+ "slug": "UnGodly_722666"
+}
