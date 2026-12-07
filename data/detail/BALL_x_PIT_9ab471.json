@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "name": "BALL x PIT",
+ "updated_at": "2026-12-07",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Devolver",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 12,
+   "ios/日区免费榜": 19
+  },
+  "platform_app_ids": {
+   "ios": "6738703497"
+  },
+  "first_seen": "2026-12-04",
+  "appearances": 3,
+  "best_rank": 12,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "像素角色、弹球弹幕与聚落建筑，表现分类为简介分析",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 4,
+   "physics": 3,
+   "logic": 5,
+   "data": 4,
+   "server": 1,
+   "audio": 3
+  },
+  "cost_score": 3.38,
+  "cost_level": "中",
+  "asset_notes": "大量球种协同、建筑及角色增加内容测试成本；商店列举数量属版本描述，此处不固定为验收承诺。",
+  "notes": "以iOS 6738703497及Devolver Digital移动版为基准，Google Play com.devolverdigital.ballxpit交叉核对；PC评测只作机制参考，移动参数不直接套用。 本轮实际读取网页正文，未下载或运行游戏、未观看视频。画面分类及八维成本为资料分析；引擎、收入与留存未验证。",
+  "dim_notes": {
+   "engine": "成熟引擎可实现核心原型，原作引擎未知。",
+   "art": "大量球种协同、建筑及角色增加内容测试成本；商店列举数量属版本描述，此处不固定为验收承诺。",
+   "anim": "反馈、动画与界面状态需共同设计。",
+   "physics": "根据核心交互估算判定与手感成本，非确认原作物理方案。",
+   "logic": "反弹构筑与局外解锁衔接决定关卡和逻辑复杂度。",
+   "data": "只按已描述成长内容估算，不代表已掌握原作数值。",
+   "server": "按核心玩法和已述联网功能估算，生产服务架构未核。",
+   "audio": "按表现需求估算音效成本，未试听原作音频。"
+  }
+ },
+ "play": {
+  "core_loop": "用反弹弹球打击怪物，在探索中组合升级球种形成协同；收集资源扩建聚落、解锁英雄，再以新组合挑战更深区域。",
+  "highlights": [
+   "反弹与球种协同让少量操作演变成密集输出。",
+   "局内构筑和局外聚落形成两层成长回报。"
+  ],
+  "innovations": [
+   "设计分析：将打砖块、球种融合与城镇生产连成循环。"
+  ],
+  "target_user": "推断：偏好反弹构筑与局外解锁衔接的玩家，真实年龄和地区分布未核。",
+  "monetization": "移动发行说明为免费试玩后一次性解锁完整游戏、无广告；当前地区价格需以当地购买页为准，不套用首发美元价。",
+  "lifecycle": "判断：可通过关卡或内容扩展延续体验，实际留存与运营寿命未核。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究反弹构筑与局外解锁衔接的通用结构，内容和验证成本见八维；以下为原创原型建议，不代表商业回报已经证实。",
+  "suggestions": [
+   "做三种原创弹球和一个敌人波次，验证组合差异及性能峰值。",
+   "只接一条局外解锁线，对比纯局内模式的重复开局意愿。"
+  ],
+  "risks": [
+   "协同组合测试量和弹幕可读性会显著增加内容成本。",
+   "角色、美术、音频和关卡须原创或取得授权。"
+  ],
+  "effort": "估算90–150人日，限原创小型反弹构筑原型，完整同量级内容不在此范围。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "弹球协同提供尝试新组合的动力。"
+    },
+    {
+     "lens": "用户",
+     "text": "需说明一次升级改变了什么，避免视觉密度掩盖策略。"
+    },
+    {
+     "lens": "业务",
+     "text": "若自有产品线包含相近玩法，可先验证反弹构筑与局外解锁衔接，再决定是否接入。"
+    },
+    {
+     "lens": "业务",
+     "text": "先限定原创原型的内容规模，可核算资产与关卡成本，避免直接按原作规模立项。"
+    }
+   ],
+   "how": [
+    "做三种原创弹球和一个敌人波次，验证组合差异及性能峰值。",
+    "只接一条局外解锁线，对比纯局内模式的重复开局意愿。"
+   ],
+   "gain": [
+    "检验反弹动作与随机构筑是否相容。",
+    "获得技能组合冲突测试清单。",
+    "测出粒子和弹体密集时的设备预算。",
+    "避免过早投入完整城建与海量球种。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作诉求、授权和渠道条件未知，不能由榜单或商店主体推定开放代理。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创短期玩法活动",
+     "how": "保留反弹构筑与局外解锁衔接的决策关系，改用原创题材并测试理解成本。"
+    }
+   ]
+  },
+  "summary": "判断建议：小规模验证反弹构筑与局外解锁衔接，再评估资源投入。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "身份基准：以iOS 6738703497及Devolver Digital移动版为基准，Google Play com.devolverdigital.ballxpit交叉核对；PC评测只作机制参考，移动参数不直接套用。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "核心循环及变现按上述来源有限陈述转述；聚合页可能同源，不当作独立实测。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎未知，技术维度、成本、用户与业务建议均为综合推断；未测性能、留存、收入或广告频次。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/us/app/id6738703497",
+  "https://play.google.com/store/apps/details?id=com.devolverdigital.ballxpit",
+  "https://www.gematsu.com/2026/03/ball-x-pit-now-available-for-ios-android"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "BALL_x_PIT_9ab471"
+}

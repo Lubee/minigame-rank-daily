@@ -316,5 +316,70 @@
   "acceptance_stopped": true,
   "acceptance_task_id": "workbuddy-2026-12-02-20",
   "research_insufficient_count": 0
+ },
+ "这局有点秀": {
+  "name": "这局有点秀",
+  "rounds": {
+   "acceptance:2026-12-07:review1": {
+    "type": "acceptance_rejection",
+    "reason": "来源为同厂《这可太秀了》《解个毛线》，未证明同作；本作仅榜单身份，尚无具体可用玩法依据。",
+    "recorded_at": "2026-12-07"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "来源为同厂《这可太秀了》《解个毛线》，未证明同作；本作仅榜单身份，尚无具体可用玩法依据。",
+  "acceptance_task_id": "workbuddy-2026-12-07-20"
+ },
+ "玩到秀翻天": {
+  "name": "玩到秀翻天",
+  "rounds": {
+   "acceptance:2026-12-07:review1": {
+    "type": "acceptance_rejection",
+    "reason": "交付及所引拆解均明确没有本作玩法披露，仅凭命名填入手速挑战、评分和复活，剔除后无可用核心循环。",
+    "recorded_at": "2026-12-07"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "交付及所引拆解均明确没有本作玩法披露，仅凭命名填入手速挑战、评分和复活，剔除后无可用核心循环。",
+  "acceptance_task_id": "workbuddy-2026-12-07-20"
+ },
+ "大神也破防": {
+  "name": "大神也破防",
+  "rounds": {
+   "acceptance:2026-12-07:review1": {
+    "type": "acceptance_rejection",
+    "reason": "交付自己明确核心循环无法确认，仅名称和榜位，无法形成具体玩法分析。",
+    "recorded_at": "2026-12-07"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "交付自己明确核心循环无法确认，仅名称和榜位，无法形成具体玩法分析。",
+  "acceptance_task_id": "workbuddy-2026-12-07-20"
+ },
+ "脑洞叠叠乐解谜": {
+  "name": "脑洞叠叠乐解谜",
+  "rounds": {
+   "acceptance:2026-12-07:review1": {
+    "type": "acceptance_rejection",
+    "reason": "主要玩法来自近名《脑洞叠叠乐》等微信/安卓作品，存在火柴人格斗与杂物平衡不同版本；无本作归属证据，不能选其中规则冒充当前抖音目标。",
+    "recorded_at": "2026-12-07"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "主要玩法来自近名《脑洞叠叠乐》等微信/安卓作品，存在火柴人格斗与杂物平衡不同版本；无本作归属证据，不能选其中规则冒充当前抖音目标。",
+  "acceptance_task_id": "workbuddy-2026-12-07-20"
+ },
+ "盒子解谜": {
+  "name": "盒子解谜",
+  "rounds": {
+   "acceptance:2026-12-07:review1": {
+    "type": "acceptance_rejection",
+    "reason": "主要规则来自安卓包com.tavintsev.insidethebox.bnn；本作抖音主体上海阳笙、AppID对应另一脑洞题条目，旋转3D盒与陀螺仪等不可归属本作。",
+    "recorded_at": "2026-12-07"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "主要规则来自安卓包com.tavintsev.insidethebox.bnn；本作抖音主体上海阳笙、AppID对应另一脑洞题条目，旋转3D盒与陀螺仪等不可归属本作。",
+  "acceptance_task_id": "workbuddy-2026-12-07-20"
  }
 }

@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "name": "Merge Cooking®",
+ "updated_at": "2026-12-07",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Happibits",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 92,
+   "android/美区免费榜": 97
+  },
+  "platform_app_ids": {
+   "ios": "1643509748",
+   "android": "com.merge.cooking.theme.restaurant.food"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 11,
+  "best_rank": 63,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "食材图标、料理设备、餐厅装饰和角色",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 1,
+   "logic": 4,
+   "data": 4,
+   "server": 2,
+   "audio": 3
+  },
+  "cost_score": 3.0,
+  "cost_level": "中",
+  "asset_notes": "图标合成链、设备配方、餐厅主题与活动版本共同增加内容规模；商店声称支持离线，活动和存档是否全离线未实测。",
+  "notes": "以Google Play com.merge.cooking.theme.restaurant.food、Happibits Game为基准，iOS 1643509748为清单渠道；攻略旧名Theme Restaurant与该主体对应，不混同其他烹饪合成游戏。 本轮实际读取网页正文，未下载或运行游戏、未观看视频。画面分类及八维成本为资料分析；引擎、收入与留存未验证。",
+  "dim_notes": {
+   "engine": "成熟引擎可实现核心原型，原作引擎未知。",
+   "art": "图标合成链、设备配方、餐厅主题与活动版本共同增加内容规模；商店声称支持离线，活动和存档是否全离线未实测。",
+   "anim": "反馈、动画与界面状态需共同设计。",
+   "physics": "根据核心交互估算判定与手感成本，非确认原作物理方案。",
+   "logic": "食材合成与设备加工依赖决定关卡和逻辑复杂度。",
+   "data": "只按已描述成长内容估算，不代表已掌握原作数值。",
+   "server": "按核心玩法和已述联网功能估算，生产服务架构未核。",
+   "audio": "按表现需求估算音效成本，未试听原作音频。"
+  }
+ },
+ "play": {
+  "core_loop": "点击、拖动并合成食材，结合料理设备加工菜品，满足顾客需求；解锁配方与不同餐厅主题，再把新内容带回合成制作。",
+  "highlights": [
+   "合成结果直接成为可识别食物，升级链条有主题意义。",
+   "设备加工和餐厅装修让棋盘产出连接较长目标。"
+  ],
+  "innovations": [
+   "设计分析：在食材合成链之间插入不同设备加工关系。"
+  ],
+  "target_user": "推断：偏好食材合成与设备加工依赖的玩家，真实年龄和地区分布未核。",
+  "monetization": "Google Play标注广告与内购；玩家提及能量、产出等待和礼包属于个体反馈，未核实统一的生成冷却或定价。",
+  "lifecycle": "判断：可通过关卡或内容扩展延续体验，实际留存与运营寿命未核。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究食材合成与设备加工依赖的通用结构，内容和验证成本见八维；以下为原创原型建议，不代表商业回报已经证实。",
+  "suggestions": [
+   "制作两条原创食材链及一个加工设备，测订单完成时间和棋盘拥堵。",
+   "对比配方预览与逐步发现方式，记录理解成本、弃单与回访意愿。"
+  ],
+  "risks": [
+   "合成空间、生成等待与订单长度耦合，商业化可能放大拥堵。",
+   "角色、美术、音频和关卡须原创或取得授权。"
+  ],
+  "effort": "估算65–110人日，限原创合成烹饪垂直切片，不含完整经济与持续活动。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "熟悉菜品有助于理解合成链的方向和目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "链条过长或设备等待可能盖过合成反馈，需要单独验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "若自有产品线包含相近玩法，可先验证食材合成与设备加工依赖，再决定是否接入。"
+    },
+    {
+     "lens": "业务",
+     "text": "先限定原创原型的内容规模，可核算资产与关卡成本，避免直接按原作规模立项。"
+    }
+   ],
+   "how": [
+    "制作两条原创食材链及一个加工设备，测订单完成时间和棋盘拥堵。",
+    "对比配方预览与逐步发现方式，记录理解成本、弃单与回访意愿。"
+   ],
+   "gain": [
+    "获得合成链和设备配方的数据结构。",
+    "判断棋盘格数与生成节奏的匹配范围。",
+    "明确食材图标和主题装修的产量预算。",
+    "避免未测经济循环就投入完整装修系统。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作诉求、授权和渠道条件未知，不能由榜单或商店主体推定开放代理。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创短期玩法活动",
+     "how": "保留食材合成与设备加工依赖的决策关系，改用原创题材并测试理解成本。"
+    }
+   ]
+  },
+  "summary": "判断建议：小规模验证食材合成与设备加工依赖，再评估资源投入。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "身份基准：以Google Play com.merge.cooking.theme.restaurant.food、Happibits Game为基准，iOS 1643509748为清单渠道；攻略旧名Theme Restaurant与该主体对应，不混同其他烹饪合成游戏。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "核心循环及变现按上述来源有限陈述转述；聚合页可能同源，不当作独立实测。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎未知，技术维度、成本、用户与业务建议均为综合推断；未测性能、留存、收入或广告频次。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.merge.cooking.theme.restaurant.food",
+  "https://apps.apple.com/us/app/id1643509748",
+  "https://appsmenow.com/walkthrough/187693-merge-cooking-theme-restaurant"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Merge_Cooking_8a4cae"
+}

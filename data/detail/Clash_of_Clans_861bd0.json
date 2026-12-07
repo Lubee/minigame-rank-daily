@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "name": "Clash of Clans",
+ "updated_at": "2026-12-07",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Supercell",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 98,
+   "android/美区免费榜": 95
+  },
+  "platform_app_ids": {
+   "ios": "529479190",
+   "android": "com.supercell.clashofclans"
+  },
+  "first_seen": "2026-09-03",
+  "appearances": 4,
+  "best_rank": 66,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2.5D",
+  "art_style": "推断：卡通村庄、建筑、兵种与等距战场表现，渲染管线未知",
+  "dims": {
+   "engine": 4,
+   "art": 5,
+   "anim": 4,
+   "physics": 3,
+   "logic": 5,
+   "data": 5,
+   "server": 5,
+   "audio": 4
+  },
+  "cost_score": 4.38,
+  "cost_level": "极高",
+  "asset_notes": "长期建筑、兵种和主题内容量大；权威服务端、战斗校验与经济安全为成本判断，不宣称已获内部架构。",
+  "notes": "以Google Play com.supercell.clashofclans、Supercell及iOS 529479190国际版为基准；不套用中国渠道主体、付费或版本参数。 本轮实际读取网页正文，未下载或运行游戏、未观看视频。画面分类及八维成本为资料分析；引擎、收入与留存未验证。",
+  "dim_notes": {
+   "engine": "成熟引擎可实现核心原型，原作引擎未知。",
+   "art": "长期建筑、兵种和主题内容量大；权威服务端、战斗校验与经济安全为成本判断，不宣称已获内部架构。",
+   "anim": "反馈、动画与界面状态需共同设计。",
+   "physics": "根据核心交互估算判定与手感成本，非确认原作物理方案。",
+   "logic": "异步攻防与资源建设循环决定关卡和逻辑复杂度。",
+   "data": "只按已描述成长内容估算，不代表已掌握原作数值。",
+   "server": "按核心玩法和已述联网功能估算，生产服务架构未核。",
+   "audio": "按表现需求估算音效成本，未试听原作音频。"
+  }
+ },
+ "play": {
+  "core_loop": "规划并升级村庄防御，组合兵种和法术进攻其他村庄夺取资源，再投入建设与研究；部落战和联赛将个人养成连接到团队目标。",
+  "highlights": [
+   "自己的布阵会成为他人进攻的解题对象。",
+   "资源经营和进攻配兵让局外计划影响战斗选择。"
+  ],
+  "innovations": [
+   "设计分析：成熟的异步攻防、村庄成长与部落协作形成互相支撑的系统。"
+  ],
+  "target_user": "推断：偏好异步攻防与资源建设循环的玩家，真实年龄和地区分布未核。",
+  "monetization": "官方商店说明免费下载、含真实货币购买及随机物品，需网络连接；不确认具体礼包、收益或广告频率。",
+  "lifecycle": "判断：可通过关卡或内容扩展延续体验，实际留存与运营寿命未核。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究异步攻防与资源建设循环的通用结构，内容和验证成本见八维；以下为原创原型建议，不代表商业回报已经证实。",
+  "suggestions": [
+   "只取原创异步布阵挑战，做固定兵种与固定资源的可重复关卡。",
+   "先测试进攻可读性和防守反馈，暂不搭建大规模部落经济。"
+  ],
+  "risks": [
+   "品牌、成熟社群、经济安全与长期内容产能门槛都很高。",
+   "角色、美术、音频和关卡须原创或取得授权。"
+  ],
+  "effort": "估算120–220人日，限原创异步攻防垂直切片，非完整同量级产品。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "布阵和进攻都能展示策略，团队目标给个人成长增加意义。"
+    },
+    {
+     "lens": "用户",
+     "text": "成长门槛与匹配强度不平衡会让新玩家难以参与团队。"
+    },
+    {
+     "lens": "业务",
+     "text": "若自有产品线包含相近玩法，可先验证异步攻防与资源建设循环，再决定是否接入。"
+    },
+    {
+     "lens": "业务",
+     "text": "先限定原创原型的内容规模，可核算资产与关卡成本，避免直接按原作规模立项。"
+    }
+   ],
+   "how": [
+    "只取原创异步布阵挑战，做固定兵种与固定资源的可重复关卡。",
+    "先测试进攻可读性和防守反馈，暂不搭建大规模部落经济。"
+   ],
+   "gain": [
+    "获得异步布局挑战的最小可行边界。",
+    "明确布阵、寻路与结算验证的耦合。",
+    "估算成长系统和内容扩充的持续负担。",
+    "规避直接挑战成熟重运营产品的投入。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作诉求、授权和渠道条件未知，不能由榜单或商店主体推定开放代理。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创短期玩法活动",
+     "how": "保留异步攻防与资源建设循环的决策关系，改用原创题材并测试理解成本。"
+    }
+   ]
+  },
+  "summary": "判断建议：小规模验证异步攻防与资源建设循环，再评估资源投入。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "身份基准：以Google Play com.supercell.clashofclans、Supercell及iOS 529479190国际版为基准；不套用中国渠道主体、付费或版本参数。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "核心循环及变现按上述来源有限陈述转述；聚合页可能同源，不当作独立实测。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎未知，技术维度、成本、用户与业务建议均为综合推断；未测性能、留存、收入或广告频次。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.supercell.clashofclans",
+  "https://supercell.com/en/games/clashofclans/",
+  "https://apps.apple.com/us/app/id529479190"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Clash_of_Clans_861bd0"
+}

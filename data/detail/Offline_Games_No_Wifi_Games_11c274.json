@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "name": "Offline Games - No Wifi Games",
+ "updated_at": "2026-12-07",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Moreno Maio",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 90,
+   "android/美区免费榜": 93
+  },
+  "platform_app_ids": {
+   "ios": "6448104157",
+   "android": "com.JindoBlu.OfflineGames"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 23,
+  "best_rank": 67,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "经典棋盘、数字、纸牌与简洁小游戏界面",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 4,
+   "data": 1,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.0,
+  "cost_level": "低",
+  "asset_notes": "单项目素材不重，但规则差异、AI难度、存档与入口维护会随项目数增加；不按商店泛称固定项目总量。",
+  "notes": "以Google Play com.JindoBlu.OfflineGames、JindoBlu及iOS 6448104157为身份基准；AppBrain同包名是聚合转载，不算独立实机交叉验证。 本轮实际读取网页正文，未下载或运行游戏、未观看视频。画面分类及八维成本为资料分析；引擎、收入与留存未验证。",
+  "dim_notes": {
+   "engine": "成熟引擎可实现核心原型，原作引擎未知。",
+   "art": "单项目素材不重，但规则差异、AI难度、存档与入口维护会随项目数增加；不按商店泛称固定项目总量。",
+   "anim": "反馈、动画与界面状态需共同设计。",
+   "physics": "根据核心交互估算判定与手感成本，非确认原作物理方案。",
+   "logic": "离线小游戏合集入口决定关卡和逻辑复杂度。",
+   "data": "只按已描述成长内容估算，不代表已掌握原作数值。",
+   "server": "按核心玩法和已述联网功能估算，生产服务架构未核。",
+   "audio": "按表现需求估算音效成本，未试听原作音频。"
+  }
+ },
+ "play": {
+  "core_loop": "在合集入口选择数独、纸牌、数字合成、扫雷等规则独立的小游戏，完成一局或刷新分数，再切换其他项目。商店介绍核心项目可离线，不等于支付和广告功能也无需联网。",
+  "highlights": [
+   "多种熟悉规则集中在一个入口，切换负担小。",
+   "离线可用适合网络不稳定时的碎片游玩。"
+  ],
+  "innovations": [
+   "无实质单一规则创新，主要是成熟玩法集合及离线便利性的执行。"
+  ],
+  "target_user": "推断：偏好离线小游戏合集入口的玩家，真实年龄和地区分布未核。",
+  "monetization": "Google Play标注广告与内购；个别评论提及移除广告和额外尝试代币，具体当前付费权益待核。",
+  "lifecycle": "判断：可通过关卡或内容扩展延续体验，实际留存与运营寿命未核。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究离线小游戏合集入口的通用结构，内容和验证成本见八维；以下为原创原型建议，不代表商业回报已经证实。",
+  "suggestions": [
+   "先接三个原创或获许可的规则实现，统一暂停、恢复和新手入口。",
+   "测试飞行模式启动、重启续局与难度切换，并记录各项目使用率。"
+  ],
+  "risks": [
+   "合集维护面广，单项体验差会拖累整个入口口碑。",
+   "角色、美术、音频和关卡须原创或取得授权。"
+  ],
+  "effort": "估算45–85人日，限三个原创规则实现的离线合集原型。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "玩家可按当前心情选择熟悉项目，减少重新找应用的成本。"
+    },
+    {
+     "lens": "用户",
+     "text": "不同项目需要统一返回、存档和教程逻辑，不能只有统一封面。"
+    },
+    {
+     "lens": "业务",
+     "text": "若自有产品线包含相近玩法，可先验证离线小游戏合集入口，再决定是否接入。"
+    },
+    {
+     "lens": "业务",
+     "text": "先限定原创原型的内容规模，可核算资产与关卡成本，避免直接按原作规模立项。"
+    }
+   ],
+   "how": [
+    "先接三个原创或获许可的规则实现，统一暂停、恢复和新手入口。",
+    "测试飞行模式启动、重启续局与难度切换，并记录各项目使用率。"
+   ],
+   "gain": [
+    "沉淀可插拔的小游戏入口约定。",
+    "发现最值得扩充的项目而非盲目堆数量。",
+    "明确跨游戏存档和设置的维护成本。",
+    "验证离线承诺在异常退出时是否成立。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作诉求、授权和渠道条件未知，不能由榜单或商店主体推定开放代理。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创短期玩法活动",
+     "how": "保留离线小游戏合集入口的决策关系，改用原创题材并测试理解成本。"
+    }
+   ]
+  },
+  "summary": "判断建议：小规模验证离线小游戏合集入口，再评估资源投入。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "身份基准：以Google Play com.JindoBlu.OfflineGames、JindoBlu及iOS 6448104157为身份基准；AppBrain同包名是聚合转载，不算独立实机交叉验证。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "核心循环及变现按上述来源有限陈述转述；聚合页可能同源，不当作独立实测。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎未知，技术维度、成本、用户与业务建议均为综合推断；未测性能、留存、收入或广告频次。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.JindoBlu.OfflineGames",
+  "https://apps.apple.com/us/app/id6448104157",
+  "https://www.appbrain.com/app/offline-games-no-wifi-games/com.JindoBlu.OfflineGames"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Offline_Games_No_Wifi_Games_11c274"
+}

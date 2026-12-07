@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "name": "Fidget Dumpling: Trade Master",
+ "updated_at": "2026-12-07",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Isandares",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜",
+   "android/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 12,
+   "android/美区免费榜": 79
+  },
+  "platform_app_ids": {
+   "android": "com.RC80.fidget.dumpling.master"
+  },
+  "first_seen": "2026-11-18",
+  "appearances": 5,
+  "best_rank": 12,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "推断：软萌捏捏角色、包装与树屋装饰",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 3,
+   "physics": 3,
+   "logic": 2,
+   "data": 3,
+   "server": 1,
+   "audio": 3
+  },
+  "cost_score": 2.5,
+  "cost_level": "低",
+  "asset_notes": "需原创角色、包装、形变反馈与ASMR音效；包体和具体软体算法未知，不能将商店的物理描述当作技术实现。",
+  "notes": "以Google Play包名com.RC80.fidget.dumpling.master及Isandares为基准，区别于已归档com.hp.squishy.trade.dumpling.master；标题Trade不等于有真人交易。 本轮实际读取网页正文，未下载或运行游戏、未观看视频。画面分类及八维成本为资料分析；引擎、收入与留存未验证。",
+  "dim_notes": {
+   "engine": "成熟引擎可实现核心原型，原作引擎未知。",
+   "art": "需原创角色、包装、形变反馈与ASMR音效；包体和具体软体算法未知，不能将商店的物理描述当作技术实现。",
+   "anim": "反馈、动画与界面状态需共同设计。",
+   "physics": "根据核心交互估算判定与手感成本，非确认原作物理方案。",
+   "logic": "拆盒揭晓与收藏展示决定关卡和逻辑复杂度。",
+   "data": "只按已描述成长内容估算，不代表已掌握原作数值。",
+   "server": "按核心玩法和已述联网功能估算，生产服务架构未核。",
+   "audio": "按表现需求估算音效成本，未试听原作音频。"
+  }
+ },
+ "play": {
+  "core_loop": "选择盲盒系列、拆包装发现捏捏角色，再点击或拉伸玩具并补齐收藏；商店还介绍树屋装饰。当前可读简介未支持交换报价或真人市场。",
+  "highlights": [
+   "拆包装到揭晓角色形成期待与即时回报。",
+   "按压回弹和轻柔声音提供无计时压力的互动。"
+  ],
+  "innovations": [
+   "设计分析：用盲盒揭晓和树屋展示承接捏捏玩具的短时反馈。"
+  ],
+  "target_user": "推断：偏好拆盒揭晓与收藏展示的玩家，真实年龄和地区分布未核。",
+  "monetization": "Google Play标注包含广告，个别评论反映解锁收藏需看广告；抽取概率、付费抽取与频次未核。",
+  "lifecycle": "判断：可通过关卡或内容扩展延续体验，实际留存与运营寿命未核。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究拆盒揭晓与收藏展示的通用结构，内容和验证成本见八维；以下为原创原型建议，不代表商业回报已经证实。",
+  "suggestions": [
+   "用原创纸艺角色做少量拆盒和收藏页，测试重复获得时的退出行为。",
+   "对比按钮按压与拖动形变的使用时长，并测试静音时反馈是否仍清晰。"
+  ],
+  "risks": [
+   "盲盒预期、重复收藏和广告打断可能抵消放松体验。",
+   "角色、美术、音频和关卡须原创或取得授权。"
+  ],
+  "effort": "估算35–60人日，限原创拆盒、形变近似与小型图鉴原型。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "包装揭晓与柔软触感构成两种不同的短反馈。"
+    },
+    {
+     "lens": "用户",
+     "text": "收藏应有稳定可达目标，不能只依赖重复随机揭晓。"
+    },
+    {
+     "lens": "业务",
+     "text": "若自有产品线包含相近玩法，可先验证拆盒揭晓与收藏展示，再决定是否接入。"
+    },
+    {
+     "lens": "业务",
+     "text": "先限定原创原型的内容规模，可核算资产与关卡成本，避免直接按原作规模立项。"
+    }
+   ],
+   "how": [
+    "用原创纸艺角色做少量拆盒和收藏页，测试重复获得时的退出行为。",
+    "对比按钮按压与拖动形变的使用时长，并测试静音时反馈是否仍清晰。"
+   ],
+   "gain": [
+    "判断收藏目标能否延续一次性解压行为。",
+    "沉淀包装揭晓和图鉴展示组件。",
+    "明确角色差异与音效制作的成本。",
+    "避免把标题误读为需搭建真人交易服务。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作诉求、授权和渠道条件未知，不能由榜单或商店主体推定开放代理。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创短期玩法活动",
+     "how": "保留拆盒揭晓与收藏展示的决策关系，改用原创题材并测试理解成本。"
+    }
+   ]
+  },
+  "summary": "判断建议：小规模验证拆盒揭晓与收藏展示，再评估资源投入。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "身份基准：以Google Play包名com.RC80.fidget.dumpling.master及Isandares为基准，区别于已归档com.hp.squishy.trade.dumpling.master；标题Trade不等于有真人交易。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "核心循环及变现按上述来源有限陈述转述；聚合页可能同源，不当作独立实测。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎未知，技术维度、成本、用户与业务建议均为综合推断；未测性能、留存、收入或广告频次。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.RC80.fidget.dumpling.master",
+  "https://acknosoft.com/games/fidget-dumpling-trade-master/"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Fidget_Dumpling_Trade_Master_b47851"
+}

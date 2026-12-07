@@ -1,0 +1,163 @@
+{
+ "schema_version": 1,
+ "name": "Cookingo: Perfect Meal",
+ "updated_at": "2026-12-07",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Higame Global Limited",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 84,
+   "ios/日区免费榜": 99
+  },
+  "platform_app_ids": {
+   "ios": "6756288168"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 12,
+  "best_rank": 63,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "治愈系高饱和食物插画，柔和光影，ASMR 质感",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 2,
+   "logic": 3,
+   "data": 3,
+   "server": 2,
+   "audio": 4
+  },
+  "dim_notes": {
+   "engine": "相对成本估算：料理操作顺序与视听反馈；本项3分，不代表掌握原作实现。",
+   "art": "相对成本估算：料理操作顺序与视听反馈；本项4分，不代表掌握原作实现。",
+   "anim": "相对成本估算：料理操作顺序与视听反馈；本项3分，不代表掌握原作实现。",
+   "physics": "相对成本估算：料理操作顺序与视听反馈；本项2分，不代表掌握原作实现。",
+   "logic": "相对成本估算：料理操作顺序与视听反馈；本项3分，不代表掌握原作实现。",
+   "data": "相对成本估算：料理操作顺序与视听反馈；本项3分，不代表掌握原作实现。",
+   "server": "相对成本估算：料理操作顺序与视听反馈；本项2分，不代表掌握原作实现。",
+   "audio": "相对成本估算：料理操作顺序与视听反馈；本项4分，不代表掌握原作实现。"
+  },
+  "asset_notes": "成本分析：围绕料理操作顺序与视听反馈估算素材、交互与关卡产能，具体包体构成和原作资源管线未知。",
+  "notes": "以iOS 6756288168、Higame条目与做菜介绍为基准；计时来自评论，不外推每关时限，也不把销量估计当实绩。 引擎无官方确认，八维、工期和业务建议为综合估算；未运行游戏、未看视频或实测广告、收入、留存。",
+  "cost_score": 3.0,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "按照料理步骤点击、拖动完成切配、搅拌、烹制与摆盘，再解锁后续菜谱。商店评论反映部分关卡有计时压力，但顾客耐心条、Perfect连击、小费及厨具升级细则未核。",
+  "highlights": [
+   "食物状态变化和制作音效可让短操作有具体结果。",
+   "设计判断：需让操作结果与目标进度一致，真实手感及用户效果待测。"
+  ],
+  "innovations": [
+   "设计分析：参考料理操作顺序与视听反馈的组合关系，不宣称首创。"
+  ],
+  "target_user": "推断：偏好料理操作顺序与视听反馈的玩家；年龄、性别及地区分布未知。",
+  "monetization": "商店资料包含内购，评论反映广告打断；具体触发频次、关卡复活及限时礼包未确认。",
+  "lifecycle": "判断：内容更新可能延长体验，真实留存和运营周期未知。"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "设计判断：料理操作顺序与视听反馈可作为机制参考，正式立项仍需验证内容成本和用户接受度；不由榜位推定商业成功。",
+  "suggestions": [
+   "用原创素材制作料理操作顺序与视听反馈的小规模关卡，记录首次理解、误操作和完成率。",
+   "对比提示与反馈方案，测重复游玩意愿并核算新增关卡制作工时。"
+  ],
+  "risks": [
+   "本作资料及渠道限制见技术说明，原型假设需实测。",
+   "素材、音效、商标和关卡表达需原创或取得授权。"
+  ],
+  "effort": "八维为相对成本估算；先做小规模原创原型，完整工期按关卡与资源清单另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "分析：食物状态变化和制作音效可让短操作有具体结果。"
+    },
+    {
+     "lens": "用户",
+     "text": "迁移料理操作顺序与视听反馈时需用清晰目标验证理解成本，不能假定零教学。"
+    },
+    {
+     "lens": "业务",
+     "text": "若自有产品线含相近品类，可先验证料理操作顺序与视听反馈的局部价值。"
+    },
+    {
+     "lens": "业务",
+     "text": "先限制原创原型规模，再核算关卡与资源产能，避免按榜位直接立项。"
+    }
+   ],
+   "how": [
+    "用原创素材制作料理操作顺序与视听反馈的小规模关卡，记录首次理解、误操作和完成率。",
+    "对比提示与反馈方案，测重复游玩意愿并核算新增关卡制作工时。"
+   ],
+   "gain": [
+    "获得料理操作顺序与视听反馈的原型评估结果。",
+    "识别影响首次理解和误操作的规则。",
+    "明确原创资源及关卡的制作预算。",
+    "形成下一次迭代可对照的完成率与退出指标。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作意愿、版权和渠道条件未确认，不由publisher差异推断合作关系。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创玩法活动",
+     "how": "保留料理操作顺序与视听反馈的可迁移决策，用原创题材验证。"
+    }
+   ]
+  },
+  "summary": "小规模验证料理操作顺序与视听反馈；不把来源推断当实机结论。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "以iOS 6756288168、Higame条目与做菜介绍为基准；计时来自评论，不外推每关时限，也不把销量估计当实绩。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "核心循环为来源转述或明确标注的有限资料推断；精确规则、技术、成本及商业分析均未实测。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/gb/app/cookingo-perfect-meal/id6756288168?platform=ipad",
+  "https://www.lightgame.cc/game/ios-a6fc96b7ba.html",
+  "https://mwm.ai/apps/cookingo-perfect-meal/6756288168",
+  "https://apptrack.ninja/app/6756288168",
+  "https://peppagame.com/share/p/cookingo-perfect-meal"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Cookingo_Perfect_Meal_5bbe6a"
+}
