@@ -1,6 +1,6 @@
 {
   "date_beijing": "2026-12-07",
-  "scraped_at_utc": "2026-12-07T11:50:17.479914+00:00",
+  "scraped_at_utc": "2026-12-07T14:01:30.020147+00:00",
   "country": "us",
   "coverage": "官方美区榜单与新应用候选，覆盖有限，不保证枚举全部新游戏；发布日期不代表美国区首次开放日期。",
   "verification": {
@@ -14,25 +14,25 @@
   },
   "sources": {
     "apple:newapplications": {
-      "attempted_at": "2026-12-07T11:50:17.479914+00:00",
-      "last_success_at": "2026-12-07T11:50:17.479914+00:00",
-      "source_updated_at": "2026-12-07T03:50:17-07:00",
+      "attempted_at": "2026-12-07T14:01:30.020147+00:00",
+      "last_success_at": "2026-12-07T14:01:30.020147+00:00",
+      "source_updated_at": "2026-12-07T06:01:30-07:00",
       "candidates": 44,
       "error": null,
       "latest_candidate_release_date": "2026-12-03"
     },
     "apple:newfreeapplications": {
-      "attempted_at": "2026-12-07T11:50:17.479914+00:00",
-      "last_success_at": "2026-12-07T11:50:17.479914+00:00",
-      "source_updated_at": "2026-12-07T03:50:18-07:00",
+      "attempted_at": "2026-12-07T14:01:30.020147+00:00",
+      "last_success_at": "2026-12-07T14:01:30.020147+00:00",
+      "source_updated_at": "2026-12-07T06:01:30-07:00",
       "candidates": 39,
       "error": null,
       "latest_candidate_release_date": "2026-12-03"
     },
     "apple:newpaidapplications": {
-      "attempted_at": "2026-12-07T11:50:17.479914+00:00",
-      "last_success_at": "2026-12-07T11:50:17.479914+00:00",
-      "source_updated_at": "2026-12-07T03:50:18-07:00",
+      "attempted_at": "2026-12-07T14:01:30.020147+00:00",
+      "last_success_at": "2026-12-07T14:01:30.020147+00:00",
+      "source_updated_at": "2026-12-07T06:01:31-07:00",
       "candidates": 31,
       "error": null,
       "latest_candidate_release_date": "2026-12-03"
@@ -54,16 +54,16 @@
       "latest_candidate_release_date": null
     },
     "apple:free": {
-      "attempted_at": "2026-12-07T11:50:17.479914+00:00",
-      "last_success_at": "2026-12-07T11:50:17.479914+00:00",
+      "attempted_at": "2026-12-07T14:01:30.020147+00:00",
+      "last_success_at": "2026-12-07T14:01:30.020147+00:00",
       "source_updated_at": "2026-12-07T01:47:52+00:00",
       "candidates": 100,
       "error": null,
       "latest_candidate_release_date": null
     },
     "google:free": {
-      "attempted_at": "2026-12-07T11:50:17.479914+00:00",
-      "last_success_at": "2026-12-07T11:50:17.479914+00:00",
+      "attempted_at": "2026-12-07T14:01:30.020147+00:00",
+      "last_success_at": "2026-12-07T14:01:30.020147+00:00",
       "source_updated_at": "2026-12-07T01:48:03Z",
       "candidates": 100,
       "error": null,
