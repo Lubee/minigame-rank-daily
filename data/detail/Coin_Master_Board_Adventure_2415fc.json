@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "name": "Coin Master - Board Adventure",
+ "updated_at": "2026-12-08",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Moon Active",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 96,
+   "android/美区免费榜": 94
+  },
+  "platform_app_ids": {
+   "ios": "6745761596",
+   "android": "com.moonactive.cmboard"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 14,
+  "best_rank": 49,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "明亮卡通，欧美休闲风，主题村庄与角色立绘",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 3,
+   "physics": 2,
+   "logic": 3,
+   "data": 5,
+   "server": 4,
+   "audio": 4
+  },
+  "dim_notes": {
+   "engine": "围绕骰子事件与村庄卡牌成长的相对成本判断，非原作实现实测。",
+   "art": "围绕骰子事件与村庄卡牌成长的相对成本判断，非原作实现实测。",
+   "anim": "围绕骰子事件与村庄卡牌成长的相对成本判断，非原作实现实测。",
+   "physics": "围绕骰子事件与村庄卡牌成长的相对成本判断，非原作实现实测。",
+   "logic": "围绕骰子事件与村庄卡牌成长的相对成本判断，非原作实现实测。",
+   "data": "围绕骰子事件与村庄卡牌成长的相对成本判断，非原作实现实测。",
+   "server": "围绕骰子事件与村庄卡牌成长的相对成本判断，非原作实现实测。",
+   "audio": "围绕骰子事件与村庄卡牌成长的相对成本判断，非原作实现实测。"
+  },
+  "asset_notes": "成本分析：围绕骰子事件与村庄卡牌成长估算资源和关卡产能；包体组成与原作实现未确认。",
+  "notes": "以com.moonactive.cmboard为基准，与原版Coin Master区分，不套用系列营收或原版转盘规则。 本轮未运行游戏或观看视频；技术、成本、用户、业务效果为分析，不由排名推定收益或留存。",
+  "cost_score": 3.38,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "按对应包名商店介绍掷骰前进，落格获取金币、护盾或攻击、突袭机会，用资源升级村庄、解锁新棋盘，收集并交换卡牌完成套组。这里金币为游戏内数值，不表示现金收益。",
+  "highlights": [
+   "分析：骰子事件与村庄卡牌成长使操作和目标进展形成可见反馈。",
+   "需通过原创原型核对规则可读性、失败归因和重复游玩意愿。"
+  ],
+  "innovations": [
+   "设计分析：参考骰子事件与村庄卡牌成长的组合关系，不宣称首创。"
+  ],
+  "target_user": "推断：偏好骰子事件与村庄卡牌成长的用户，真实人群分布未知。",
+  "monetization": "广告或内购类型可参考原交付来源，但具体渠道档位、权益与频次未独立核实，不能由榜位推定付费占比。",
+  "lifecycle": "内容和系统扩展可能延续体验，真实留存、收入及运营寿命未知。"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "分析：骰子事件与村庄卡牌成长可作机制参考，正式投入仍需核对内容产能和目标用户；不根据排名认定商业成功。",
+  "suggestions": [
+   "用原创资源制作骰子事件与村庄卡牌成长的小规模可玩片段，记录理解、误操作和完成率。",
+   "比较提示与成长方案，测重复游玩意愿并核算关卡制作工时。"
+  ],
+  "risks": [
+   "渠道与来源限制见技术说明，具体规则需验证。",
+   "商标、IP、素材及关卡表达应原创或取得授权。"
+  ],
+  "effort": "八维为相对难度；完整工期依据原创原型、资源清单和内容产量另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "分析：骰子事件与村庄卡牌成长能将重复操作连接到明确的目标变化。"
+    },
+    {
+     "lens": "用户",
+     "text": "迁移时应检验目标、操作和失败反馈是否容易理解。"
+    },
+    {
+     "lens": "业务",
+     "text": "若自有产品线含相近品类，可先验证骰子事件与村庄卡牌成长的局部价值。"
+    },
+    {
+     "lens": "业务",
+     "text": "限制原型规模后可核算关卡与资源成本，避免直接按原作体量立项。"
+    }
+   ],
+   "how": [
+    "用原创资源制作骰子事件与村庄卡牌成长的小规模可玩片段，记录理解、误操作和完成率。",
+    "比较提示与成长方案，测重复游玩意愿并核算关卡制作工时。"
+   ],
+   "gain": [
+    "获得骰子事件与村庄卡牌成长的可行性结果。",
+    "识别新手理解和误操作的主要来源。",
+    "明确原创资源及内容产量预算。",
+    "建立可比较迭代效果的完成与退出指标。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作诉求、授权与渠道条件未确认，不由多个publisher臆造关系。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创玩法活动",
+     "how": "保留骰子事件与村庄卡牌成长的决策关系，用原创题材测试。"
+    }
+   ]
+  },
+  "summary": "小规模验证骰子事件与村庄卡牌成长的体验与成本。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "以com.moonactive.cmboard为基准，与原版Coin Master区分，不套用系列营收或原版转盘规则。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "具体规则和商业参数的局限已在正文注明，技术、成本及业务建议未实测。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.moonactive.cmboard",
+  "https://apkpure.net/cn/coin-master-board-adventure/com.moonactive.cmboard",
+  "https://m.memuplay.com/tw/download-coin-master-board-adventure-apk.html",
+  "https://app.sensortower.com/publisher/android/Moon+Active",
+  "https://www.huxiu.com/article/4893569.html"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Coin_Master_Board_Adventure_2415fc"
+}

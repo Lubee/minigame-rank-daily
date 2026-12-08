@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "name": "Little Tidy Home",
+ "updated_at": "2026-12-08",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Superboost Soft Limited",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 65,
+   "ios/日区免费榜": 54
+  },
+  "platform_app_ids": {
+   "ios": "6833767677"
+  },
+  "first_seen": "2026-12-03",
+  "appearances": 3,
+  "best_rank": 54,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "资料分析：暖色生活房间、重叠杂物和类别收纳箱",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.12,
+  "cost_level": "低",
+  "asset_notes": "当前iOS905.8MB，不能等同纯美术量；房间可读性、物品类别和遮挡层级比基础拖放逻辑更影响内容成本。",
+  "notes": "以输入iOS 6833767677、Superboost Soft Limited为基准；同AppID当前标题Happy Tidy Home，保留榜单名Little Tidy Home并注明更名，不作两款计数。 本轮检索并读取正文，未安装运行、未观看视频；引擎、收入和留存未验证，八维及工期为原创原型估算。",
+  "dim_notes": {
+   "engine": "相对成本判断：遮挡寻物与类别收纳；未确认原作实现或性能。",
+   "art": "相对成本判断：遮挡寻物与类别收纳；主要素材与关卡投入见asset_notes。",
+   "anim": "相对成本判断：遮挡寻物与类别收纳；未确认原作实现或性能。",
+   "physics": "相对成本判断：遮挡寻物与类别收纳；未确认原作实现或性能。",
+   "logic": "相对成本判断：遮挡寻物与类别收纳；主要素材与关卡投入见asset_notes。",
+   "data": "相对成本判断：遮挡寻物与类别收纳；未确认原作实现或性能。",
+   "server": "相对成本判断：遮挡寻物与类别收纳；未确认原作实现或性能。",
+   "audio": "相对成本判断：遮挡寻物与类别收纳；未确认原作实现或性能。"
+  }
+ },
+ "play": {
+  "core_loop": "从杂乱房间中找出物品，按类别放入对应收纳箱；物件互相遮挡，装满一箱后出现新箱，继续搜索分类直到整个房间整理完毕。不是三同图案消除，也不直接等同自由装修。",
+  "highlights": [
+   "房间由乱变整洁，终局变化展示完整进度。",
+   "按物品用途分类与遮挡寻物结合，既考观察也考类别理解。"
+  ],
+  "innovations": [
+   "设计分析：遮挡寻物与类别收纳的组合与执行优化，不宣称首创。"
+  ],
+  "target_user": "推断：偏好遮挡寻物与类别收纳的玩家，真实年龄和地区分布未核。",
+  "monetization": "商店标注内购和广告；评论提及额外箱子与暂存位的激励广告，具体频次和权益未实测。",
+  "lifecycle": "判断：可通过内容和难度扩展维持体验，真实留存与运营寿命未知。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "参考遮挡寻物与类别收纳的通用决策关系；成本与用户效果仍需原创小原型验证，不根据榜位推定商业回报。",
+  "suggestions": [
+   "制作一个原创房间和五类物品，对比文字与图标分类的误放率。",
+   "测试不同屏幕下收纳箱遮挡场景的比例，并记录卡住的目标物。"
+  ],
+  "risks": [
+   "箱子或暂存位覆盖场景、物品分类歧义会把观察挑战变成误解。",
+   "角色、美术、音效与关卡表达应原创或取得授权。"
+  ],
+  "effort": "估算40–70人日，限原创小房间集与收纳交互，长期场景产能另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "收拾完整房间可将抽象进度变成可见环境变化。"
+    },
+    {
+     "lens": "用户",
+     "text": "类别名称和图标必须一致，遮挡不能导致找不到可操作目标。"
+    },
+    {
+     "lens": "业务",
+     "text": "若自有产品线含相近品类，可先验证遮挡寻物与类别收纳再决定投入。"
+    },
+    {
+     "lens": "业务",
+     "text": "先限定原创原型内容规模，可以核算关卡和资源产能，避免直接追求原作体量。"
+    }
+   ],
+   "how": [
+    "制作一个原创房间和五类物品，对比文字与图标分类的误放率。",
+    "测试不同屏幕下收纳箱遮挡场景的比例，并记录卡住的目标物。"
+   ],
+   "gain": [
+    "获得类别词表与素材标签约定。",
+    "明确房间遮挡的内容制作限制。",
+    "识别小屏设备界面遮挡风险。",
+    "形成寻物和分类结合的关卡原型。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作意愿、地区及授权条件未知，不由商店主体推定开放代理。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创短期活动",
+     "how": "围绕遮挡寻物与类别收纳制作少量可比较体验的原创挑战。"
+    }
+   ]
+  },
+  "summary": "判断建议：验证遮挡寻物与类别收纳的理解和成本，再评估立项。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "以输入iOS 6833767677、Superboost Soft Limited为基准；同AppID当前标题Happy Tidy Home，保留榜单名Little Tidy Home并注明更名，不作两款计数。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "核心循环为商店或开发者有限描述转述，渠道和评论差异已在正文保留；聚合转载不算独立实机证据。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "技术、成本、用户与业务建议为分析推断，未做性能、收入、留存或广告频次实测。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/us/app/happy-tidy-home/id6833767677",
+  "https://indietower.com/apps/ios/6833767677"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Little_Tidy_Home_16cfdd"
+}

@@ -1,0 +1,162 @@
+{
+ "schema_version": 1,
+ "name": "Shoot & Hide",
+ "updated_at": "2026-12-08",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "CrazyLabs LTD",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 49
+  },
+  "platform_app_ids": {
+   "android": "com.sniper.shoot.hide.game"
+  },
+  "first_seen": "2026-11-22",
+  "appearances": 4,
+  "best_rank": 49,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "资料分析：推断：掩体、射击角色与命中反应",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 3,
+   "physics": 2,
+   "logic": 3,
+   "data": 2,
+   "server": 1,
+   "audio": 3
+  },
+  "cost_score": 2.38,
+  "cost_level": "低",
+  "asset_notes": "角色动画、掩体状态和敌人攻击预警要统一；具体弹道、镜头视角及物理方案未知，可先用简化判定验证时机。",
+  "notes": "以Google Play com.sniper.shoot.hide.game、CrazyLabs LTD及iOS6747033069为基准；不与同名自由移动射击或其他Hide游戏混用机制。 本轮检索并读取正文，未安装运行、未观看视频；引擎、收入和留存未验证，八维及工期为原创原型估算。",
+  "dim_notes": {
+   "engine": "相对成本判断：暴露窗口与掩体切换；未确认原作实现或性能。",
+   "art": "相对成本判断：暴露窗口与掩体切换；主要素材与关卡投入见asset_notes。",
+   "anim": "相对成本判断：暴露窗口与掩体切换；未确认原作实现或性能。",
+   "physics": "相对成本判断：暴露窗口与掩体切换；未确认原作实现或性能。",
+   "logic": "相对成本判断：暴露窗口与掩体切换；主要素材与关卡投入见asset_notes。",
+   "data": "相对成本判断：暴露窗口与掩体切换；未确认原作实现或性能。",
+   "server": "相对成本判断：暴露窗口与掩体切换；未确认原作实现或性能。",
+   "audio": "相对成本判断：暴露窗口与掩体切换；未确认原作实现或性能。"
+  }
+ },
+ "play": {
+  "core_loop": "判断敌人攻击空档，离开掩体射击后及时躲回，以时机而非自由跑图推进；通过关卡解锁武器、装备和角色，再应对更紧的安全窗口。",
+  "highlights": [
+   "暴露多一刻就增加风险，射击和躲藏形成短节奏。",
+   "命中反馈与立即回掩体让操作结果清楚。"
+  ],
+  "innovations": [
+   "设计分析：暴露窗口与掩体切换的组合与执行优化，不宣称首创。"
+  ],
+  "target_user": "推断：偏好暴露窗口与掩体切换的玩家，真实年龄和地区分布未核。",
+  "monetization": "商店标注广告与游戏内购买；去广告、复活和奖励道具的实际权益和频次未核。",
+  "lifecycle": "判断：可通过内容和难度扩展维持体验，真实留存与运营寿命未知。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "参考暴露窗口与掩体切换的通用决策关系；成本与用户效果仍需原创小原型验证，不根据榜位推定商业回报。",
+  "suggestions": [
+   "做原创摄影躲避主题，固定预警和暴露时间测试节奏理解。",
+   "对比持续按住与点击切换操作，记录反应时间、误触和失败归因。"
+  ],
+  "risks": [
+   "预警、输入延迟和伤害结算不一致会让时机玩法失去信任。",
+   "角色、美术、音效与关卡表达应原创或取得授权。"
+  ],
+  "effort": "估算35–60人日，限原创掩体时机原型与小批关卡。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "射击后回到安全区的节奏可用很少按钮表达。"
+    },
+    {
+     "lens": "用户",
+     "text": "敌人攻击预警应足够明确，避免看不懂的突然失败。"
+    },
+    {
+     "lens": "业务",
+     "text": "若自有产品线含相近品类，可先验证暴露窗口与掩体切换再决定投入。"
+    },
+    {
+     "lens": "业务",
+     "text": "先限定原创原型内容规模，可以核算关卡和资源产能，避免直接追求原作体量。"
+    }
+   ],
+   "how": [
+    "做原创摄影躲避主题，固定预警和暴露时间测试节奏理解。",
+    "对比持续按住与点击切换操作，记录反应时间、误触和失败归因。"
+   ],
+   "gain": [
+    "得到安全窗口和预警长度的调参依据。",
+    "明确角色状态动画的必要投入。",
+    "验证低输入动作挑战的重复游玩意愿。",
+    "避免把延迟或动画不同步误认为高难度。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作意愿、地区及授权条件未知，不由商店主体推定开放代理。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创短期活动",
+     "how": "围绕暴露窗口与掩体切换制作少量可比较体验的原创挑战。"
+    }
+   ]
+  },
+  "summary": "判断建议：验证暴露窗口与掩体切换的理解和成本，再评估立项。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "以Google Play com.sniper.shoot.hide.game、CrazyLabs LTD及iOS6747033069为基准；不与同名自由移动射击或其他Hide游戏混用机制。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "核心循环为商店或开发者有限描述转述，渠道和评论差异已在正文保留；聚合转载不算独立实机证据。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "技术、成本、用户与业务建议为分析推断，未做性能、收入、留存或广告频次实测。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.sniper.shoot.hide.game",
+  "https://appdashboard.app/app/com.sniper.shoot.hide.game"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Shoot_Hide_e8e321"
+}

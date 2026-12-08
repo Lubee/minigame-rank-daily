@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "name": "Double Tile!",
+ "updated_at": "2026-12-08",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "HungryStudio",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 80,
+   "ios/美区免费榜": 100
+  },
+  "platform_app_ids": {
+   "android": "com.hungrystudio.mahjong",
+   "ios": "6754014472"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 3,
+  "best_rank": 80,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "资料分析：大字号麻将牌面、分层牌局与柔和背景",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 1,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 1.75,
+  "cost_level": "极低",
+  "asset_notes": "基础牌面较轻，关卡可解性、遮挡状态、提示和洗牌一致性决定内容成本；不能把商店宣称的经典规则当作完整可选牌算法。",
+  "notes": "以Google Play com.hungrystudio.mahjong、HungryStudio及iOS6754014472为基准；当前安卓标题可带Mahjong Puzzle副名，按同包名视为同作。 本轮检索并读取正文，未安装运行、未观看视频；引擎、收入和留存未验证，八维及工期为原创原型估算。",
+  "dim_notes": {
+   "engine": "相对成本判断：牌面对配与盘面清空；未确认原作实现或性能。",
+   "art": "相对成本判断：牌面对配与盘面清空；主要素材与关卡投入见asset_notes。",
+   "anim": "相对成本判断：牌面对配与盘面清空；未确认原作实现或性能。",
+   "physics": "相对成本判断：牌面对配与盘面清空；未确认原作实现或性能。",
+   "logic": "相对成本判断：牌面对配与盘面清空；主要素材与关卡投入见asset_notes。",
+   "data": "相对成本判断：牌面对配与盘面清空；未确认原作实现或性能。",
+   "server": "相对成本判断：牌面对配与盘面清空；未确认原作实现或性能。",
+   "audio": "相对成本判断：牌面对配与盘面清空；未确认原作实现或性能。"
+  }
+ },
+ "play": {
+  "core_loop": "观察麻将式牌局，点击配对两张相同牌逐步清空盘面；盘面受阻时可用提示或洗牌，再继续新关卡。商店未在本轮文字中明确所有可选牌遮挡限制，不自行固定左右开放细则。",
+  "highlights": [
+   "成对移除让盘面逐步变简洁，剩余目标始终可见。",
+   "清晰大牌面降低识别负担，决策重点落在配对顺序。"
+  ],
+  "innovations": [
+   "设计分析：牌面对配与盘面清空的组合与执行优化，不宣称首创。"
+  ],
+  "target_user": "推断：偏好牌面对配与盘面清空的玩家，真实年龄和地区分布未核。",
+  "monetization": "Google Play标注广告；提示、洗牌的具体广告或付费门槛待核，离线宣称不等于支付和广告都离线可用。",
+  "lifecycle": "判断：可通过内容和难度扩展维持体验，真实留存与运营寿命未知。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "参考牌面对配与盘面清空的通用决策关系；成本与用户效果仍需原创小原型验证，不根据榜位推定商业回报。",
+  "suggestions": [
+   "用原创符号牌制作多层局面，验证可选牌反馈及残局可解性。",
+   "对比提示与洗牌方案，记录卡住原因和工具使用后完成率。"
+  ],
+  "risks": [
+   "同图案牌的选择顺序、遮挡和洗牌算法若不一致，会使玩家怀疑无解。",
+   "角色、美术、音效与关卡表达应原创或取得授权。"
+  ],
+  "effort": "估算25–45人日，限原创牌面与小型可解关卡库。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "两张相同配对是可快速理解的目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "清晰牌面有助于识别，但可选与被挡状态仍需解释。"
+    },
+    {
+     "lens": "业务",
+     "text": "若自有产品线含相近品类，可先验证牌面对配与盘面清空再决定投入。"
+    },
+    {
+     "lens": "业务",
+     "text": "先限定原创原型内容规模，可以核算关卡和资源产能，避免直接追求原作体量。"
+    }
+   ],
+   "how": [
+    "用原创符号牌制作多层局面，验证可选牌反馈及残局可解性。",
+    "对比提示与洗牌方案，记录卡住原因和工具使用后完成率。"
+   ],
+   "gain": [
+    "得到牌局可解性校验要求。",
+    "沉淀可选与遮挡状态的视觉规范。",
+    "确定大牌面和屏幕容量的平衡。",
+    "避免提示指向不可操作牌造成误解。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作意愿、地区及授权条件未知，不由商店主体推定开放代理。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创短期活动",
+     "how": "围绕牌面对配与盘面清空制作少量可比较体验的原创挑战。"
+    }
+   ]
+  },
+  "summary": "判断建议：验证牌面对配与盘面清空的理解和成本，再评估立项。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "以Google Play com.hungrystudio.mahjong、HungryStudio及iOS6754014472为基准；当前安卓标题可带Mahjong Puzzle副名，按同包名视为同作。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "核心循环为商店或开发者有限描述转述，渠道和评论差异已在正文保留；聚合转载不算独立实机证据。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "技术、成本、用户与业务建议为分析推断，未做性能、收入、留存或广告频次实测。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.hungrystudio.mahjong",
+  "https://apps.apple.com/us/app/double-tile/id6754014472"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Double_Tile_03fc1b"
+}

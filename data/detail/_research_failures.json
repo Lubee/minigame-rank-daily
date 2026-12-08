@@ -381,5 +381,57 @@
   "acceptance_stopped": true,
   "acceptance_stop_reason": "主要规则来自安卓包com.tavintsev.insidethebox.bnn；本作抖音主体上海阳笙、AppID对应另一脑洞题条目，旋转3D盒与陀螺仪等不可归属本作。",
   "acceptance_task_id": "workbuddy-2026-12-07-20"
+ },
+ "啤酒饮料矿泉水嘞": {
+  "name": "啤酒饮料矿泉水嘞",
+  "rounds": {
+   "acceptance:2026-12-08:review1": {
+    "type": "acceptance_rejection",
+    "reason": "本作来源只给名称、榜位与饮料配对/推车经营两类猜测，无法选定核心循环；旧安卓火车餐厅不是已证实同作。",
+    "recorded_at": "2026-12-08"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "本作来源只给名称、榜位与饮料配对/推车经营两类猜测，无法选定核心循环；旧安卓火车餐厅不是已证实同作。",
+  "acceptance_task_id": "workbuddy-2026-12-08-20"
+ },
+ "我要考眼力": {
+  "name": "我要考眼力",
+  "rounds": {
+   "acceptance:2026-12-08:review1": {
+    "type": "acceptance_rejection",
+    "reason": "没有本作具体玩法资料；双图找不同、计时扣罚均由标题推演，删除后无可用核心循环。",
+    "recorded_at": "2026-12-08"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "没有本作具体玩法资料；双图找不同、计时扣罚均由标题推演，删除后无可用核心循环。",
+  "acceptance_task_id": "workbuddy-2026-12-08-20"
+ },
+ "这把直接赢": {
+  "name": "这把直接赢",
+  "rounds": {
+   "acceptance:2026-12-08:review1": {
+    "type": "acceptance_rejection",
+    "reason": "本作只有榜单身份与宽泛品类，具体操作、目标及胜负规则无可用来源；并非因publisher差异停止。",
+    "recorded_at": "2026-12-08"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "本作只有榜单身份与宽泛品类，具体操作、目标及胜负规则无可用来源；并非因publisher差异停止。",
+  "acceptance_task_id": "workbuddy-2026-12-08-20"
+ },
+ "炮台一发入魂": {
+  "name": "炮台一发入魂",
+  "rounds": {
+   "acceptance:2026-12-08:review1": {
+    "type": "acceptance_rejection",
+    "reason": "拆解明确只由名称推断炮台射击或塔防；其他来源为近名作品，视频文案未说明规则，缺少可用本作循环。",
+    "recorded_at": "2026-12-08"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "拆解明确只由名称推断炮台射击或塔防；其他来源为近名作品，视频文案未说明规则，缺少可用本作循环。",
+  "acceptance_task_id": "workbuddy-2026-12-08-20"
  }
 }

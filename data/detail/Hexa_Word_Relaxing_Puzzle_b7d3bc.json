@@ -1,0 +1,161 @@
+{
+ "schema_version": 1,
+ "name": "Hexa Word - Relaxing Puzzle",
+ "updated_at": "2026-12-08",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Agave Plus",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 59
+  },
+  "platform_app_ids": {
+   "android": "com.agavegames.hexaword"
+  },
+  "first_seen": "2026-11-18",
+  "appearances": 5,
+  "best_rank": 59,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "资料分析：六边形字母格、文字列表与风景背景",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 1,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 1.75,
+  "cost_level": "极低",
+  "asset_notes": "美术主要是字格、背景与反馈，主要内容成本来自字典、关卡生成、合法词校验和本地化，不等于换背景即可持续供关。",
+  "notes": "以Google Play com.agavegames.hexaword、Agave Plus为基准；不把其他同名Hexa Word的字典、语言或规则归入本作。 本轮检索并读取正文，未安装运行、未观看视频；引擎、收入和留存未验证，八维及工期为原创原型估算。",
+  "dim_notes": {
+   "engine": "相对成本判断：蜂窝字母邻接寻词；未确认原作实现或性能。",
+   "art": "相对成本判断：蜂窝字母邻接寻词；主要素材与关卡投入见asset_notes。",
+   "anim": "相对成本判断：蜂窝字母邻接寻词；未确认原作实现或性能。",
+   "physics": "相对成本判断：蜂窝字母邻接寻词；未确认原作实现或性能。",
+   "logic": "相对成本判断：蜂窝字母邻接寻词；主要素材与关卡投入见asset_notes。",
+   "data": "相对成本判断：蜂窝字母邻接寻词；未确认原作实现或性能。",
+   "server": "相对成本判断：蜂窝字母邻接寻词；未确认原作实现或性能。",
+   "audio": "相对成本判断：蜂窝字母邻接寻词；未确认原作实现或性能。"
+  }
+ },
+ "play": {
+  "core_loop": "在蜂窝字母盘上沿相邻字母连续划线，组成目标词并补齐隐藏词表；利用部分词的首字母提示继续找词，完成后进入新盘面。商店介绍无计时压力，额外奖励词判定未核。",
+  "highlights": [
+   "六边格改变邻接路径，找到词与找到可连路径需要同时成立。",
+   "词表逐项补齐提供清晰的中间目标。"
+  ],
+  "innovations": [
+   "设计分析：蜂窝字母邻接寻词的组合与执行优化，不宣称首创。"
+  ],
+  "target_user": "推断：偏好蜂窝字母邻接寻词的玩家，真实年龄和地区分布未核。",
+  "monetization": "Google Play标注广告与内购；提示付费和广告频次未确认，评论反映词汇不被接受属个体反馈。",
+  "lifecycle": "判断：可通过内容和难度扩展维持体验，真实留存与运营寿命未知。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "参考蜂窝字母邻接寻词的通用决策关系；成本与用户效果仍需原创小原型验证，不根据榜位推定商业回报。",
+  "suggestions": [
+   "用有许可的单一语言词库生成少量原创蜂窝盘，验证目标词可达。",
+   "记录玩家提交的合理未收录词，对比固定词表与额外词提示方式。"
+  ],
+  "risks": [
+   "合法词漏收、拼写差异和目标词不可达都会破坏信任。",
+   "角色、美术、音效与关卡表达应原创或取得授权。"
+  ],
+  "effort": "估算25–45人日，限单语词库与少量原创盘面，不含多语言内容生产。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "连出词语与填入词表的双重反馈能支持安静的短挑战。"
+    },
+    {
+     "lens": "用户",
+     "text": "词库覆盖决定玩家是否认可判定，语言熟练度也影响迁移。"
+    },
+    {
+     "lens": "业务",
+     "text": "若自有产品线含相近品类，可先验证蜂窝字母邻接寻词再决定投入。"
+    },
+    {
+     "lens": "业务",
+     "text": "先限定原创原型内容规模，可以核算关卡和资源产能，避免直接追求原作体量。"
+    }
+   ],
+   "how": [
+    "用有许可的单一语言词库生成少量原创蜂窝盘，验证目标词可达。",
+    "记录玩家提交的合理未收录词，对比固定词表与额外词提示方式。"
+   ],
+   "gain": [
+    "建立字典和路径可解性的校验流程。",
+    "测出有效词被拒时的退出风险。",
+    "估算不同语言的维护成本。",
+    "沉淀字格输入与词表反馈组件。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作意愿、地区及授权条件未知，不由商店主体推定开放代理。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创短期活动",
+     "how": "围绕蜂窝字母邻接寻词制作少量可比较体验的原创挑战。"
+    }
+   ]
+  },
+  "summary": "判断建议：验证蜂窝字母邻接寻词的理解和成本，再评估立项。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "以Google Play com.agavegames.hexaword、Agave Plus为基准；不把其他同名Hexa Word的字典、语言或规则归入本作。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "核心循环为商店或开发者有限描述转述，渠道和评论差异已在正文保留；聚合转载不算独立实机证据。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "技术、成本、用户与业务建议为分析推断，未做性能、收入、留存或广告频次实测。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.agavegames.hexaword"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Hexa_Word_Relaxing_Puzzle_b7d3bc"
+}

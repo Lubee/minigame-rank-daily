@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "name": "Toon Blast",
+ "updated_at": "2026-12-08",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Peak Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 86,
+   "android/美区免费榜": 97
+  },
+  "platform_app_ids": {
+   "ios": "1176027022",
+   "android": "net.peakgames.toonblast"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 9,
+  "best_rank": 79,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "资料分析：卡通角色、彩色方块、障碍与组合道具",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 1,
+   "logic": 4,
+   "data": 3,
+   "server": 3,
+   "audio": 3
+  },
+  "cost_score": 3.0,
+  "cost_level": "中",
+  "asset_notes": "大规模障碍与道具交互、关卡难度和活动内容是持续成本；团队赠送生命与跨设备进度意味着不能把正式产品按纯单机预算估算。",
+  "notes": "以Google Play net.peakgames.toonblast、Peak及iOS1176027022为基准，官方帮助页核对点击同色方块；不与Toy Blast或传统交换式三消混同。 本轮检索并读取正文，未安装运行、未观看视频；引擎、收入和留存未验证，八维及工期为原创原型估算。",
+  "dim_notes": {
+   "engine": "相对成本判断：点击方块与组合道具；未确认原作实现或性能。",
+   "art": "相对成本判断：点击方块与组合道具；主要素材与关卡投入见asset_notes。",
+   "anim": "相对成本判断：点击方块与组合道具；未确认原作实现或性能。",
+   "physics": "相对成本判断：点击方块与组合道具；未确认原作实现或性能。",
+   "logic": "相对成本判断：点击方块与组合道具；主要素材与关卡投入见asset_notes。",
+   "data": "相对成本判断：点击方块与组合道具；未确认原作实现或性能。",
+   "server": "相对成本判断：点击方块与组合道具；未确认原作实现或性能。",
+   "audio": "相对成本判断：点击方块与组合道具；未确认原作实现或性能。"
+  }
+ },
+ "play": {
+  "core_loop": "点击两个及以上同色方块完成关卡目标，较大组合可生成火箭、炸弹和迪斯科球等道具，再组合道具清除障碍；在有限步数内达标解锁后续关卡，并可参与团队和赠送生命。",
+  "highlights": [
+   "道具组合扩大影响范围，让铺垫形成集中反馈。",
+   "有限步数和不同障碍目标让同一种点击规则产生关卡差异。"
+  ],
+  "innovations": [
+   "设计分析：点击方块与组合道具的组合与执行优化，不宣称首创。"
+  ],
+  "target_user": "推断：偏好点击方块与组合道具的玩家，真实年龄和地区分布未核。",
+  "monetization": "商店含广告，购买与金币用途可见官方帮助体系；具体广告频次、礼包和地区价格未核，不估收入。",
+  "lifecycle": "判断：可通过内容和难度扩展维持体验，真实留存与运营寿命未知。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "参考点击方块与组合道具的通用决策关系；成本与用户效果仍需原创小原型验证，不根据榜位推定商业回报。",
+  "suggestions": [
+   "制作原创障碍与三类道具的小盘面，列出所有组合的冲突测试。",
+   "对比相同目标下不同步数和道具生成门槛的完成率及重试。"
+  ],
+  "risks": [
+   "关卡难度、道具经济和持续活动互相影响，单纯换皮难以形成差异。",
+   "角色、美术、音效与关卡表达应原创或取得授权。"
+  ],
+  "effort": "估算60–100人日，限原创小型点击消除原型，不含同体量关卡和团队服务。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "道具组合使一次正确铺垫带来明显的清场回报。"
+    },
+    {
+     "lens": "用户",
+     "text": "玩家需要能预判道具和障碍的相互作用，不能只靠爆炸密度。"
+    },
+    {
+     "lens": "业务",
+     "text": "若自有产品线含相近品类，可先验证点击方块与组合道具再决定投入。"
+    },
+    {
+     "lens": "业务",
+     "text": "先限定原创原型内容规模，可以核算关卡和资源产能，避免直接追求原作体量。"
+    }
+   ],
+   "how": [
+    "制作原创障碍与三类道具的小盘面，列出所有组合的冲突测试。",
+    "对比相同目标下不同步数和道具生成门槛的完成率及重试。"
+   ],
+   "gain": [
+    "形成道具交互和障碍测试矩阵。",
+    "找到难度与步数预算的匹配区间。",
+    "明确持续生产新关卡的策划成本。",
+    "避免把榜位和长运营历史当作新项目回报保证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作意愿、地区及授权条件未知，不由商店主体推定开放代理。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创短期活动",
+     "how": "围绕点击方块与组合道具制作少量可比较体验的原创挑战。"
+    }
+   ]
+  },
+  "summary": "判断建议：验证点击方块与组合道具的理解和成本，再评估立项。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "以Google Play net.peakgames.toonblast、Peak及iOS1176027022为基准，官方帮助页核对点击同色方块；不与Toy Blast或传统交换式三消混同。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "核心循环为商店或开发者有限描述转述，渠道和评论差异已在正文保留；聚合转载不算独立实机证据。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "技术、成本、用户与业务建议为分析推断，未做性能、收入、留存或广告频次实测。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=net.peakgames.toonblast",
+  "https://peakgames.helpshift.com/hc/en/4-toon-blast/faq/5-how-to-play/"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Toon_Blast_e9a94e"
+}

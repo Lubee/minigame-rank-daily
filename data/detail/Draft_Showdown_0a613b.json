@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "name": "Draft Showdown",
+ "updated_at": "2026-12-08",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Voodoo",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 59,
+   "android/美区免费榜": 42
+  },
+  "platform_app_ids": {
+   "ios": "6743368869",
+   "android": "com.QuestLab.DraftWar"
+  },
+  "first_seen": "2026-12-04",
+  "appearances": 4,
+  "best_rank": 42,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "资料分析：推断：卡通战斗单位、技能与阵营战场",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 2,
+   "logic": 4,
+   "data": 4,
+   "server": 4,
+   "audio": 3
+  },
+  "cost_score": 3.38,
+  "cost_level": "中",
+  "asset_notes": "兵种协同、克制和随机抽取带来大量平衡测试；真实对手、机器人比例与同步方案未知，不由商店多人标签假定内部架构。",
+  "notes": "以Google Play com.QuestLab.DraftWar、当前VOODOO发行条目及iOS6743368869为基准；包名含QuestLab不等于当前发行主体必须同名。 本轮检索并读取正文，未安装运行、未观看视频；引擎、收入和留存未验证，八维及工期为原创原型估算。",
+  "dim_notes": {
+   "engine": "相对成本判断：轮次选兵与自动战斗；未确认原作实现或性能。",
+   "art": "相对成本判断：轮次选兵与自动战斗；主要素材与关卡投入见asset_notes。",
+   "anim": "相对成本判断：轮次选兵与自动战斗；未确认原作实现或性能。",
+   "physics": "相对成本判断：轮次选兵与自动战斗；未确认原作实现或性能。",
+   "logic": "相对成本判断：轮次选兵与自动战斗；主要素材与关卡投入见asset_notes。",
+   "data": "相对成本判断：轮次选兵与自动战斗；未确认原作实现或性能。",
+   "server": "相对成本判断：轮次选兵与自动战斗；未确认原作实现或性能。",
+   "audio": "相对成本判断：轮次选兵与自动战斗；未确认原作实现或性能。"
+  }
+ },
+ "play": {
+  "core_loop": "开局和回合间从抽取选项中挑选部队，配置小型卡组并观察自动战斗，再调整组合与克制关系；一方生命耗尽出局。商店介绍含落后时额外抽取机制，具体规则和匹配架构待核。",
+  "highlights": [
+   "有限选项把长期配队缩成短回合取舍。",
+   "自动战斗展示选牌结果，玩家可据失败调整下一轮。"
+  ],
+  "innovations": [
+   "设计分析：轮次选兵与自动战斗的组合与执行优化，不宣称首创。"
+  ],
+  "target_user": "推断：偏好轮次选兵与自动战斗的玩家，真实年龄和地区分布未核。",
+  "monetization": "商店有内购与活动介绍；广告位、卡牌付费强度及数值是否影响竞技公平未核。",
+  "lifecycle": "判断：可通过内容和难度扩展维持体验，真实留存与运营寿命未知。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "参考轮次选兵与自动战斗的通用决策关系；成本与用户效果仍需原创小原型验证，不根据榜位推定商业回报。",
+  "suggestions": [
+   "做六种原创单位与固定抽取池，测试协同、克制和落后补偿。",
+   "先用本地对照阵容验证选择质量，再估算正式匹配和数值验证服务。"
+  ],
+  "risks": [
+   "随机、成长和竞技付费叠加容易让败者失去公平感。",
+   "角色、美术、音效与关卡表达应原创或取得授权。"
+  ],
+  "effort": "估算80–130人日，限原创小型选兵自动战斗原型，不含正式竞技和赛季运营。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "选兵结果迅速进入战斗，可让一次策略尝试很快获得反馈。"
+    },
+    {
+     "lens": "用户",
+     "text": "失败原因需要可读，抽取随机不能掩盖兵种和站位关系。"
+    },
+    {
+     "lens": "业务",
+     "text": "若自有产品线含相近品类，可先验证轮次选兵与自动战斗再决定投入。"
+    },
+    {
+     "lens": "业务",
+     "text": "先限定原创原型内容规模，可以核算关卡和资源产能，避免直接追求原作体量。"
+    }
+   ],
+   "how": [
+    "做六种原创单位与固定抽取池，测试协同、克制和落后补偿。",
+    "先用本地对照阵容验证选择质量，再估算正式匹配和数值验证服务。"
+   ],
+   "gain": [
+    "建立组合平衡和反制关系表。",
+    "识别随机选择是否压过策略。",
+    "量化单位内容与战斗表现成本。",
+    "避免未验证公平性就投入赛季和付费经济。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作意愿、地区及授权条件未知，不由商店主体推定开放代理。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创短期活动",
+     "how": "围绕轮次选兵与自动战斗制作少量可比较体验的原创挑战。"
+    }
+   ]
+  },
+  "summary": "判断建议：验证轮次选兵与自动战斗的理解和成本，再评估立项。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "以Google Play com.QuestLab.DraftWar、当前VOODOO发行条目及iOS6743368869为基准；包名含QuestLab不等于当前发行主体必须同名。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "核心循环为商店或开发者有限描述转述，渠道和评论差异已在正文保留；聚合转载不算独立实机证据。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "技术、成本、用户与业务建议为分析推断，未做性能、收入、留存或广告频次实测。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.QuestLab.DraftWar",
+  "https://apps.apple.com/us/app/draft-showdown/id6743368869"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Draft_Showdown_0a613b"
+}

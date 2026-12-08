@@ -1,0 +1,162 @@
+{
+ "schema_version": 1,
+ "name": "Slice Away! - Physics Puzzle",
+ "updated_at": "2026-12-08",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Pickcel Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 98
+  },
+  "platform_app_ids": {
+   "ios": "6818054527"
+  },
+  "first_seen": "2026-11-24",
+  "appearances": 2,
+  "best_rank": 98,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "资料分析：彩色物体、切面与粉碎机",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 3,
+   "physics": 4,
+   "logic": 3,
+   "data": 1,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.5,
+  "cost_level": "低",
+  "asset_notes": "iOS页面包体会随版本变化，不由包体反推原作资源管线；核心风险在切面生成、碰撞与碎块数量，图形和关卡应原创。",
+  "notes": "以iOS 6818054527、Pickcel Games为基准，Google Play com.pg.slice同名同主体简介支持切割落入粉碎机；不与其他Slice系列混用规则。 本轮检索并读取正文，未安装运行、未观看视频；引擎、收入和留存未验证，八维及工期为原创原型估算。",
+  "dim_notes": {
+   "engine": "相对成本判断：切割支撑与落体清场；未确认原作实现或性能。",
+   "art": "相对成本判断：切割支撑与落体清场；主要素材与关卡投入见asset_notes。",
+   "anim": "相对成本判断：切割支撑与落体清场；未确认原作实现或性能。",
+   "physics": "相对成本判断：切割支撑与落体清场；未确认原作实现或性能。",
+   "logic": "相对成本判断：切割支撑与落体清场；主要素材与关卡投入见asset_notes。",
+   "data": "相对成本判断：切割支撑与落体清场；未确认原作实现或性能。",
+   "server": "相对成本判断：切割支撑与落体清场；未确认原作实现或性能。",
+   "audio": "相对成本判断：切割支撑与落体清场；未确认原作实现或性能。"
+  }
+ },
+ "play": {
+  "core_loop": "滑动切割物体，借落体让碎块进入下方粉碎机；在有限操作次数内绕开障碍并清空关卡，再挑战新的形状与布局。具体切面算法和失败容差未核。",
+  "highlights": [
+   "一次切割同时改变支撑关系和碎块路径，结果能直接显示判断是否成立。",
+   "有限次数让切哪里与先切哪里都成为选择。"
+  ],
+  "innovations": [
+   "设计分析：切割支撑与落体清场的组合与执行优化，不宣称首创。"
+  ],
+  "target_user": "推断：偏好切割支撑与落体清场的玩家，真实年龄和地区分布未核。",
+  "monetization": "商店标注广告与内购；个体评论反映关间广告，不能确认统一频次。",
+  "lifecycle": "判断：可通过内容和难度扩展维持体验，真实留存与运营寿命未知。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "参考切割支撑与落体清场的通用决策关系；成本与用户效果仍需原创小原型验证，不根据榜位推定商业回报。",
+  "suggestions": [
+   "制作原创几何关卡，对比切割预览与直接切割的理解和误操作。",
+   "限制碎块数量，测试小碎块残留、碰撞稳定性与低端设备表现。"
+  ],
+  "risks": [
+   "切割后物体状态难预测或微小残留无法清理，会损害关卡公平感。",
+   "角色、美术、音效与关卡表达应原创或取得授权。"
+  ],
+  "effort": "估算55–90人日，限原创几何切割原型和少量关卡，完整内容另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "切割和落体后果明确，适合从直觉操作进入空间推理。"
+    },
+    {
+     "lens": "用户",
+     "text": "需要解释操作次数和障碍关系，不能把物理随机性当难度。"
+    },
+    {
+     "lens": "业务",
+     "text": "若自有产品线含相近品类，可先验证切割支撑与落体清场再决定投入。"
+    },
+    {
+     "lens": "业务",
+     "text": "先限定原创原型内容规模，可以核算关卡和资源产能，避免直接追求原作体量。"
+    }
+   ],
+   "how": [
+    "制作原创几何关卡，对比切割预览与直接切割的理解和误操作。",
+    "限制碎块数量，测试小碎块残留、碰撞稳定性与低端设备表现。"
+   ],
+   "gain": [
+    "得到切割、碰撞与清场判定的可行边界。",
+    "明确切面和碎片的性能预算。",
+    "识别真正依赖策略的关卡结构。",
+    "减少因边缘碎块无法结算导致的无效重试。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作意愿、地区及授权条件未知，不由商店主体推定开放代理。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创短期活动",
+     "how": "围绕切割支撑与落体清场制作少量可比较体验的原创挑战。"
+    }
+   ]
+  },
+  "summary": "判断建议：验证切割支撑与落体清场的理解和成本，再评估立项。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "以iOS 6818054527、Pickcel Games为基准，Google Play com.pg.slice同名同主体简介支持切割落入粉碎机；不与其他Slice系列混用规则。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "核心循环为商店或开发者有限描述转述，渠道和评论差异已在正文保留；聚合转载不算独立实机证据。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "技术、成本、用户与业务建议为分析推断，未做性能、收入、留存或广告频次实测。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/us/app/slice-away-physics-puzzle/id6818054527",
+  "https://play.google.com/store/apps/details?id=com.pg.slice"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Slice_Away_Physics_Puzzle_72010f"
+}

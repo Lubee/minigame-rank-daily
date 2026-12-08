@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "name": "Idle Missile - Evolve Game",
+ "updated_at": "2026-12-08",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Voodoo",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 24,
+   "ios/日区免费榜": 91
+  },
+  "platform_app_ids": {
+   "ios": "6801607933"
+  },
+  "first_seen": "2026-12-03",
+  "appearances": 5,
+  "best_rank": 23,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "资料分析：导弹、地形、防御设施与命中反馈",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 3,
+   "physics": 4,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 3
+  },
+  "cost_score": 2.88,
+  "cost_level": "中",
+  "asset_notes": "商店当前显示638.7MB，仅为版本下载代理；飞行控制、惯性反馈与地图引导是原型重点，不据此宣称真实空气动力模拟。",
+  "notes": "以iOS 6801607933、Voodoo条目为基准；聚合资料关联com.konsordo.MissileEvolve。标题Idle不代表无需操作，本轮正文描述主动操控飞行。 本轮检索并读取正文，未安装运行、未观看视频；引擎、收入和留存未验证，八维及工期为原创原型估算。",
+  "dim_notes": {
+   "engine": "相对成本判断：飞行轨迹与性能升级；未确认原作实现或性能。",
+   "art": "相对成本判断：飞行轨迹与性能升级；主要素材与关卡投入见asset_notes。",
+   "anim": "相对成本判断：飞行轨迹与性能升级；未确认原作实现或性能。",
+   "physics": "相对成本判断：飞行轨迹与性能升级；未确认原作实现或性能。",
+   "logic": "相对成本判断：飞行轨迹与性能升级；主要素材与关卡投入见asset_notes。",
+   "data": "相对成本判断：飞行轨迹与性能升级；未确认原作实现或性能。",
+   "server": "相对成本判断：飞行轨迹与性能升级；未确认原作实现或性能。",
+   "audio": "相对成本判断：飞行轨迹与性能升级；未确认原作实现或性能。"
+  }
+ },
+ "play": {
+  "core_loop": "发射并操控导弹，管理速度、燃料和轨迹，避开防空抵达地面或海上目标；用任务奖励提升引擎、燃料和操纵属性，再挑战更远或更复杂路线。",
+  "highlights": [
+   "燃料、动量与避障共同约束飞行路线。",
+   "升级让同一路线的可达距离和控制感发生变化。"
+  ],
+  "innovations": [
+   "设计分析：飞行轨迹与性能升级的组合与执行优化，不宣称首创。"
+  ],
+  "target_user": "推断：偏好飞行轨迹与性能升级的玩家，真实年龄和地区分布未核。",
+  "monetization": "App Store标注内购及广告，购买权益和广告触发频次需以当地版本为准；评论的操控抱怨非本轮实测。",
+  "lifecycle": "判断：可通过内容和难度扩展维持体验，真实留存与运营寿命未知。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "参考飞行轨迹与性能升级的通用决策关系；成本与用户效果仍需原创小原型验证，不根据榜位推定商业回报。",
+  "suggestions": [
+   "改为原创救援无人机任务，固定路线比较转向灵敏度和惯性方案。",
+   "先只开放燃料与操纵两条成长线，测无升级和升级后的完成率。"
+  ],
+  "risks": [
+   "飞行物理与玩家预期不一致、隐藏高度限制或燃料后失控都可能造成挫败。",
+   "角色、美术、音效与关卡表达应原创或取得授权。"
+  ],
+  "effort": "估算50–85人日，限原创飞行成长原型，不含完整机型及地图库。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "一次飞行的距离和命中结果可直观展示升级效果。"
+    },
+    {
+     "lens": "用户",
+     "text": "玩家需要可预测的操控响应，性能成长不能掩盖基础手感问题。"
+    },
+    {
+     "lens": "业务",
+     "text": "若自有产品线含相近品类，可先验证飞行轨迹与性能升级再决定投入。"
+    },
+    {
+     "lens": "业务",
+     "text": "先限定原创原型内容规模，可以核算关卡和资源产能，避免直接追求原作体量。"
+    }
+   ],
+   "how": [
+    "改为原创救援无人机任务，固定路线比较转向灵敏度和惯性方案。",
+    "先只开放燃料与操纵两条成长线，测无升级和升级后的完成率。"
+   ],
+   "gain": [
+    "明确可达距离与控制难度的耦合。",
+    "获得飞行输入和镜头的调参依据。",
+    "区分升级带来的改善和关卡引导问题。",
+    "避免先投入大量机型而未解决手感。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作意愿、地区及授权条件未知，不由商店主体推定开放代理。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "原创短期活动",
+     "how": "围绕飞行轨迹与性能升级制作少量可比较体验的原创挑战。"
+    }
+   ]
+  },
+  "summary": "判断建议：验证飞行轨迹与性能升级的理解和成本，再评估立项。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "以iOS 6801607933、Voodoo条目为基准；聚合资料关联com.konsordo.MissileEvolve。标题Idle不代表无需操作，本轮正文描述主动操控飞行。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "核心循环为商店或开发者有限描述转述，渠道和评论差异已在正文保留；聚合转载不算独立实机证据。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "技术、成本、用户与业务建议为分析推断，未做性能、收入、留存或广告频次实测。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/us/app/idle-missile-evolve-game/id6801607933",
+  "https://appmetis.com/apps/app-store/idle-missile-evolve-game--6801607933"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Idle_Missile_Evolve_Game_b81596"
+}
