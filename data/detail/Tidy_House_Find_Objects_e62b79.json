@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "name": "Tidy House: Find Objects",
+ "updated_at": "2026-12-09",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Shycheese",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 24
+  },
+  "platform_app_ids": {
+   "android": "find.tidy.house.sort.puzzle.game"
+  },
+  "first_seen": "2026-11-21",
+  "appearances": 5,
+  "best_rank": 16,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（未见技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "杂乱室内日用品与目标计数界面；表现描述为来源转述或合理推断，未实机观察。",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 1,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 1.88,
+  "cost_level": "低",
+  "asset_notes": "类别标签、计数和物品识别需要形成一致的视觉语言。安装包如有注明，包含代码、运行库和音频，不能直接折算美术工作量。",
+  "notes": "Shycheese；Google Play 包名 find.tidy.house.sort.puzzle.game。以商店正文为基准，不混入其他同名收纳产品。 本档基于公开资料，核心规则为来源转述；工程难度、受众、生命周期和业务建议属于分析估计，未实测。",
+  "dim_notes": {
+   "logic": "类别标签、计数和物品识别需要形成一致的视觉语言",
+   "art": "按上述素材类型估算制作难度，未取得源资产或完整资源清单。",
+   "server": "服务成本为规划估计，未分析实际请求或后端。"
+  }
+ },
+ "play": {
+  "core_loop": "查看目标类别和所需数量，在杂乱房间里点击收集对应物件，优先完成一组以腾出托盘空间；集齐所有类别要求后清空房间。商店明确说明托盘满且无法再加物件时本轮结束，具体槽位数未披露。",
+  "highlights": [
+   "类别计数与有限托盘",
+   "先完成接近满额的类别，避免同时占用过多托盘位置"
+  ],
+  "innovations": [
+   "分析：先完成接近满额的类别，避免同时占用过多托盘位置；不据此宣称本作为该机制首创。"
+  ],
+  "target_user": "推断适合偏好类别计数与有限托盘的碎片时间玩家；没有年龄或留存样本。",
+  "monetization": "商店标注含广告；具体广告位置、频次和内购未核。",
+  "lifecycle": "分析：类别标签、计数和物品识别需要形成一致的视觉语言；持续表现依赖内容更新与体验，不能由榜位推定留存、收益或获客成本。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "建议只评估可抽象的规则与交互：类别计数与有限托盘。类别标签、计数和物品识别需要形成一致的视觉语言；现有数据不能证明直接复制原作能够盈利。",
+  "suggestions": [
+   "把收集目标改成旅客行李清单，测试优先完成一类是否容易理解",
+   "做三种托盘容量的纸面关卡，对比误点与死局"
+  ],
+  "risks": [
+   "来源未披露的失败条件、经济参数与联网要求需要原型前核清。",
+   "名称、角色和界面素材使用原创设计，不直接搬用。"
+  ],
+  "effort": "15–25人日：原创素材的小规模核心原型估计，排除完整商业内容、授权及长期运营。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "推断：类别计数与有限托盘提供明确的短局目标，需验证是否符合现有用户偏好。"
+    },
+    {
+     "lens": "用户",
+     "text": "推断：先完成接近满额的类别，避免同时占用过多托盘位置；增加目标时也需关注理解负担。"
+    },
+    {
+     "lens": "业务",
+     "text": "可评估复用规则原型和配置工具；类别标签、计数和物品识别需要形成一致的视觉语言。"
+    },
+    {
+     "lens": "业务",
+     "text": "先以小样验证类别计数与有限托盘，避免在未确认体验前量产资源。"
+    }
+   ],
+   "how": [
+    "把收集目标改成旅客行李清单，测试优先完成一类是否容易理解；由策划和客户端完成小样，观察理解与误操作。",
+    "做三种托盘容量的纸面关卡，对比误点与死局；记录完成率和失败原因后再决定扩展。"
+   ],
+   "gain": [
+    "沉淀类别计数与有限托盘的可配置规则与边界案例。",
+    "形成杂乱室内日用品与目标计数界面的素材需求表和验收样例。",
+    "获得先完成接近满额的类别，避免同时占用过多托盘位置的体验验证记录，结果未产生前不预报提升幅度。",
+    "提前识别类别标签、计数和物品识别需要形成一致的视觉语言带来的投入风险，决定是否继续。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "仅作产品方向参考；未确认对外授权、合作窗口或发行意愿。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "现有产品的独立休闲活动",
+     "how": "把收集目标改成旅客行李清单，测试优先完成一类是否容易理解，以原创资源验证后再接入主线。"
+    }
+   ]
+  },
+  "summary": "先验证类别计数与有限托盘，再决定内容投入。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "已读取对应商店正文；正文中未披露的细节已标为未知或推断，confirmed仅用于来源有限陈述，不代表实测。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Shycheese；Google Play 包名 find.tidy.house.sort.puzzle.game。以商店正文为基准，不混入其他同名收纳产品。",
+   "level": "inferred"
+  },
+  {
+   "claim": "成本、业务和生命周期为工程及产品判断，不是原作实测或经营数据。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=find.tidy.house.sort.puzzle.game&hl=en_US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Tidy_House_Find_Objects_e62b79"
+}

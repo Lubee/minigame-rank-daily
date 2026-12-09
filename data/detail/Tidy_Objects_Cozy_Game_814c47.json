@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "name": "Tidy Objects-Cozy Game",
+ "updated_at": "2026-12-09",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Brainbuff Club",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 96
+  },
+  "platform_app_ids": {
+   "android": "com.tidy.objects.sort.game.puzzle.hidden.objects"
+  },
+  "first_seen": "2026-12-06",
+  "appearances": 2,
+  "best_rank": 96,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（未见技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "生活杂物与隐藏物品清单；表现描述为来源转述或合理推断，未实机观察。",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 1,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 1.88,
+  "cost_level": "低",
+  "asset_notes": "场景遮挡和目标可辨识度决定找物公平性。安装包如有注明，包含代码、运行库和音频，不能直接折算美术工作量。",
+  "notes": "Brainbuff Club；com.tidy.objects.sort.game.puzzle.hidden.objects。与其他Tidy名称相近但包名不同；按本作Google Play正文建档，单一来源限制保留。 本档基于公开资料，核心规则为来源转述；工程难度、受众、生命周期和业务建议属于分析估计，未实测。",
+  "dim_notes": {
+   "logic": "场景遮挡和目标可辨识度决定找物公平性",
+   "art": "按上述素材类型估算制作难度，未取得源资产或完整资源清单。",
+   "server": "服务成本为规划估计，未分析实际请求或后端。"
+  }
+ },
+ "play": {
+  "core_loop": "查看指定物品清单，在杂乱场景中搜索并点选目标，找到后物件消失，集齐清单进入下一关。正文支持找物清理，不支持把类别订单、三张消除或有限托盘写成本作已确认机制；失败限制未知。",
+  "highlights": [
+   "按清单找物与清理进度",
+   "物品逐个消失使视觉搜索过程产生整洁反馈"
+  ],
+  "innovations": [
+   "分析：物品逐个消失使视觉搜索过程产生整洁反馈；不据此宣称本作为该机制首创。"
+  ],
+  "target_user": "推断适合偏好按清单找物与清理进度的碎片时间玩家；没有年龄或留存样本。",
+  "monetization": "商店标注含广告；具体提示、付费与联网要求未核。",
+  "lifecycle": "分析：场景遮挡和目标可辨识度决定找物公平性；持续表现依赖内容更新与体验，不能由榜位推定留存、收益或获客成本。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "建议只评估可抽象的规则与交互：按清单找物与清理进度。场景遮挡和目标可辨识度决定找物公平性；现有数据不能证明直接复制原作能够盈利。",
+  "suggestions": [
+   "将清单改成帮助邻居准备物品的小任务，测试叙事提示价值",
+   "调整物品密度与遮挡比例，对比查找时间与提示需求"
+  ],
+  "risks": [
+   "来源未披露的失败条件、经济参数与联网要求需要原型前核清。",
+   "名称、角色和界面素材使用原创设计，不直接搬用。"
+  ],
+  "effort": "15–25人日：原创素材的小规模核心原型估计，排除完整商业内容、授权及长期运营。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "推断：按清单找物与清理进度提供明确的短局目标，需验证是否符合现有用户偏好。"
+    },
+    {
+     "lens": "用户",
+     "text": "推断：物品逐个消失使视觉搜索过程产生整洁反馈；增加目标时也需关注理解负担。"
+    },
+    {
+     "lens": "业务",
+     "text": "可评估复用规则原型和配置工具；场景遮挡和目标可辨识度决定找物公平性。"
+    },
+    {
+     "lens": "业务",
+     "text": "先以小样验证按清单找物与清理进度，避免在未确认体验前量产资源。"
+    }
+   ],
+   "how": [
+    "将清单改成帮助邻居准备物品的小任务，测试叙事提示价值；由策划和客户端完成小样，观察理解与误操作。",
+    "调整物品密度与遮挡比例，对比查找时间与提示需求；记录完成率和失败原因后再决定扩展。"
+   ],
+   "gain": [
+    "沉淀按清单找物与清理进度的可配置规则与边界案例。",
+    "形成生活杂物与隐藏物品清单的素材需求表和验收样例。",
+    "获得物品逐个消失使视觉搜索过程产生整洁反馈的体验验证记录，结果未产生前不预报提升幅度。",
+    "提前识别场景遮挡和目标可辨识度决定找物公平性带来的投入风险，决定是否继续。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "仅作产品方向参考；未确认对外授权、合作窗口或发行意愿。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "现有产品的独立休闲活动",
+     "how": "将清单改成帮助邻居准备物品的小任务，测试叙事提示价值，以原创资源验证后再接入主线。"
+    }
+   ]
+  },
+  "summary": "先验证按清单找物与清理进度，再决定内容投入。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "已读取对应商店正文；正文中未披露的细节已标为未知或推断，confirmed仅用于来源有限陈述，不代表实测。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Brainbuff Club；com.tidy.objects.sort.game.puzzle.hidden.objects。与其他Tidy名称相近但包名不同；按本作Google Play正文建档，单一来源限制保留。",
+   "level": "inferred"
+  },
+  {
+   "claim": "成本、业务和生命周期为工程及产品判断，不是原作实测或经营数据。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.tidy.objects.sort.game.puzzle.hidden.objects&hl=en_US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Tidy_Objects_Cozy_Game_814c47"
+}

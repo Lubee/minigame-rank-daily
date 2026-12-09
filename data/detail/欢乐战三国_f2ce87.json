@@ -1,0 +1,266 @@
+{
+ "schema_version": 1,
+ "name": "欢乐战三国",
+ "updated_at": "2026-12-09",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "深圳市奥创互娱科技有限公司",
+  "category_l1": "角色",
+  "category_l2": "卡牌",
+  "boards": [
+   "douyin/热门榜",
+   "douyin/畅销榜",
+   "wx/畅销榜"
+  ],
+  "ranks": {
+   "wx/畅销榜": 36,
+   "douyin/畅销榜": 46,
+   "douyin/热门榜": 92
+  },
+  "platform_app_ids": {
+   "wx": "wxfea7e3014cf95068",
+   "douyin": "ttacb7da0a33bf499507"
+  },
+  "first_seen": "2026-06-30",
+  "appearances": 71,
+  "best_rank": 10,
+  "profile_value": "abandoned",
+  "profile_abandoned": true,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": "深圳市奥创互娱科技有限公司"
+  }
+ },
+ "tech": {
+  "engine": "未知（未见可核实的本作技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "2D+3D混合",
+  "art_style": "写实三国风，武将立绘偏厚重，UI 为金红古典配色",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 1,
+   "logic": 4,
+   "data": 5,
+   "server": 4,
+   "audio": 3
+  },
+  "dim_notes": {
+   "data": "工程估计，非原作技术披露：等级、品质、装备、神器、天赋、符文、兵法、觉醒八条线同时开，是重度卡牌的标准数值工程",
+   "server": "工程估计，非原作技术披露：联盟、跨服争霸、王者争锋、演武排行都需真实时，赛季与合服还要服务端支持",
+   "logic": "工程估计，非原作技术披露：主线战役、兵棋推演、试炼塔、巨石迷阵、神机妙算自走棋多套规则并存",
+   "art": "工程估计，非原作技术披露：上百名写实武将立绘加 3D 战场，是全套美术产能"
+  },
+  "asset_notes": "素材工作量估计：写实三国立绘是最大成本，且数量过百；3D 战场与特效可复用同一套资源，边际成本递减；不同渠道包体不可直接等于纯美术资产量。",
+  "notes": "官网列著作权人厦门维咖，页面版权署名深圳奥创互娱；另来源署名海南哎呦互娱。多主体按来源侧分别保留，具体渠道角色和股权关系待确认，不将其直接认定为马甲矩阵。核心为放置卡牌方向，具体人数与站位未核。",
+  "cost_score": 3.38,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "以官网定位和拆解站转述为基准：挂机获得资源，收集三国武将，培养和配置阵容，推进战役与其他挑战，获得更多养成材料。自动战斗和同盟内容属于来源描述；精确上阵人数、站位编号和各模式解锁待核。",
+  "highlights": [
+   "分析/待验证：25% 阵营克制是白送的增伤，卡关时换一套旗色比充钱更有效，给零氪一条明确的解题路径",
+   "分析/待验证：同阵营光环逼玩家在「凑纯色」与「上强力单卡」之间取舍，配队有真实决策",
+   "分析/待验证：离线收益跟着推图进度涨，推得越远收得越多，形成「推图—变强—再推」的短循环"
+  ],
+  "innovations": [
+   "分析/待验证：无实质创新，属成熟放置卡牌的题材换皮；唯一可提的是把群雄演武做成局内选将的 roguelike 小赛季，与主养成解耦"
+  ],
+  "target_user": "受众推断，未取得人群统计：25-45 岁三国题材男性用户，接受挂机与轻度付费",
+  "monetization": "商业化推断：广告或内购的具体场景、价格与频次未核，畅销榜表现不单独证明存在某项付费。",
+  "lifecycle": "运营判断：内容更新和活动可能影响持续表现；目前没有本作留存、回收或投放归因数据，不能从榜位确定生命周期。"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "产品与工程分析，不能据此保证商业效果：八条养成线加跨服 PVP 是重资本工程，没有 IP 与买量预算的团队做不出同等体量；三国放置赛道同质化严重，素材与 CPI 都被头部抬高。唯一可借鉴的是「群雄演武」这种与主养成解耦的局内小赛季。",
+  "suggestions": [
+   "若要做三国，把战场从「排好队自动打」改成「每回合手动选一个武将出手」，用操作换取差异化",
+   "把八条养成线砍到三条，用「赛季重置 + 保留外观」替代数值膨胀",
+   "把阵营克制做成可视化旗色与天气，让换阵容这件事在画面上就能读出来"
+  ],
+  "risks": [
+   "规划风险（未测得本作CPI或ROI）：三国题材与写实武将立绘极易与现有产品撞脸，存在美术近似风险",
+   "规划风险（未测得本作CPI或ROI）：多主体署名与马甲矩阵在小游戏渠道有合规与口碑风险",
+   "规划风险（未测得本作CPI或ROI）：重 IAP 结构需要长线投放预算，小团队难以支撑"
+  ],
+  "effort": "80–120 人日（不含美术外包），不建议作为小团队立项；原创资源小规模原型估计，非完整商用排期。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "方案判断/待验证：三国认知零成本，挂机离线也涨的即时正反馈天然适配抖音碎片用户，这是它在畅销榜站住 80 多天的原因"
+    },
+    {
+     "lens": "用户",
+     "text": "方案判断/待验证：但八条养成线会把新用户在前七天压垮，社区讨论几乎全在问兑换码和站位，说明留存靠的是攻略而非体验"
+    },
+    {
+     "lens": "业务",
+     "text": "方案判断/待验证：可迁移的是「阵营克制＋站位」这套低成本策略包装，它能给现有卡牌加一层不用改数值的解法"
+    },
+    {
+     "lens": "业务",
+     "text": "方案判断/待验证：不做的话，我们的卡牌仍只有「堆战力」一条路，卡关只能靠付费，用户流失点无法解释"
+    }
+   ],
+   "how": [
+    "在现有卡牌里加一条「阵营克制＋1-6 号位」的规则层，不改养成数值，两周上线看卡关流失率变化",
+    "把「群雄演武」的局内选将做成周末限时活动，武将与外面不互通，验证是否能拉动周末活跃"
+   ],
+   "gain": [
+    "预期收益，尚未验证：拿到一套不改数值就能增加策略深度的规则层，可复用到所有卡牌产品",
+    "预期收益，尚未验证：验证「卡关先换阵容而不是先充钱」是否能降低付费墙前的流失",
+    "预期收益，尚未验证：沉淀一个与主养成解耦的限时活动模板，内容更新不必新增英雄",
+    "预期收益，尚未验证：规避三国重资产立项，把预算留在验证上"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "仅供选品参考；未确认合作意愿、授权范围或投放回报，不由排名直接判断合作窗口。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "企业团建分组对抗",
+     "how": "把魏蜀吴群换成四个部门，站位即岗位分工，克制链换成部门职能相克，做成一局十分钟的破冰游戏"
+    }
+   ]
+  },
+  "summary": "克制与站位值得借，重养成体系不碰"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/25/91/2925910c-955e-a095-695c-bd1575fbe824/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（cn）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/95/1e/d5951e07-f31f-a244-4e39-15dbadbefb18/1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/17/8c/bd178cd1-3fb9-ffae-6d42-313c4abd0f97/5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/70/ee/5470ee0c-9a0b-c217-8fd9-88ff9e163b65/2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/42/f4/cb42f451-815f-d5b0-4fcf-199f703e6ee8/3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/26/2d/e4262d56-4b6d-e18f-25e0-58f6cef1458f/4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/51/69/64516921-f03e-5687-1461-bdc288521d79/1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/fb/86/03fb8604-2aa0-0dac-55e8-f44e550aa099/5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/fc/b6/e7fcb610-0fb7-3aca-77dc-935f58197a75/2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/01/60/9a/01609ab3-ec17-4aea-4780-03e548990a49/3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/b8/9b/83b89b19-c305-dea1-bd7f-012220ec3b18/4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 10"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "已读取本档基准来源，核心循环为来源转述；细节局限和推断见正文，不声称实机测试。",
+   "level": "inferred"
+  },
+  {
+   "claim": "多主体：抖音/微信榜单 publisher 为深圳奥创互娱（运营）；官网公告署名著作权人厦门维咖网络、发行为海南哎呦互娱；官网域名为 3zonegame.com。同一产品在微信、应用宝、抖音多端铺量，属典型马甲/联运矩阵，按渠道并列记录，不视为冲突。 证据边界：核心规则为上述基准来源转述，明确未核部分仅作分析；成本、受众、生命周期、业务判断均为推断，不代表本轮实测。榜位不证明收入、付费、留存或投放因果。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "http://sg.3zonegame.com/noticeDetail.html?rid=38",
+  "https://baike.baidu.com/item/欢乐战三国/61722096",
+  "https://www.lightgame.cc/game/douyin-2357b3da1d.html"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "欢乐战三国",
+  "country": "cn",
+  "track_id": 6472133123,
+  "seller": "Shenzhen Aochuang Mutual Entertainment Technology Co., Ltd.",
+  "genres": [
+   "游戏",
+   "休闲",
+   "卡牌"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/25/91/2925910c-955e-a095-695c-bd1575fbe824/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/95/1e/d5951e07-f31f-a244-4e39-15dbadbefb18/1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/17/8c/bd178cd1-3fb9-ffae-6d42-313c4abd0f97/5.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/70/ee/5470ee0c-9a0b-c217-8fd9-88ff9e163b65/2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/42/f4/cb42f451-815f-d5b0-4fcf-199f703e6ee8/3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/26/2d/e4262d56-4b6d-e18f-25e0-58f6cef1458f/4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/51/69/64516921-f03e-5687-1461-bdc288521d79/1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/fb/86/03fb8604-2aa0-0dac-55e8-f44e550aa099/5.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/fc/b6/e7fcb610-0fb7-3aca-77dc-935f58197a75/2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/01/60/9a/01609ab3-ec17-4aea-4780-03e548990a49/3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/b8/9b/83b89b19-c305-dea1-bd7f-012220ec3b18/4.jpg/626x1112bb.jpg"
+  ],
+  "description": "《欢乐战三国》是一款精美三国历史题材手游。经典复古的写实式画风，独特的写实式战斗表现，招募名将，雄踞一方。每个英雄会释放自己独有的大招，伴随着绚丽的光效和音效。战斗爽感十足！\n***轻松休闲的游玩体验，即便挂机也能获得大量资源\n***近百名武将的历史典故与丰富的技能搭配策略\n***精美独特的武将模型，海量的玩法地图\n\n1）解放双手，打造休闲快乐的游戏体验\n- 放置挂机即可获得海量资源，提升武将等级\n- 通过战役关卡越多，挂机时间越长，获得的收益越高\n- 没有繁重的每日任务，工作游戏两不误\n\n2）海量武将，丰富的搭配策略\n- 六大阵营，不同特色，按照武将属性和技能的特性尽情搭配\n- 多策略维度的可选择的天赋技能\n- 每个武将专属的觉醒技能\n\n3）极具表现力的精美特效\n- 每个S武将使用大招时都有镜头聚焦\n- 聚焦镜头后，衔接极具张力的技能特效表现",
+  "release_notes": "性能优化提升用户体验",
+  "file_size_bytes": 762781696,
+  "min_os": "12.0",
+  "version": "1.0.73",
+  "release_date": "2023-12-29",
+  "rating": 4.41368,
+  "rating_count": 4182,
+  "price": "免费",
+  "advisory": "17+",
+  "url": "https://apps.apple.com/cn/app/%E6%AC%A2%E4%B9%90%E6%88%98%E4%B8%89%E5%9B%BD/id6472133123?uo=4",
+  "fetched_at": "2026-11-01T12:59:43+08:00"
+ },
+ "slug": "欢乐战三国_f2ce87"
+}
