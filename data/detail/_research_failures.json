@@ -433,5 +433,18 @@
   "acceptance_stopped": true,
   "acceptance_stop_reason": "拆解明确只由名称推断炮台射击或塔防；其他来源为近名作品，视频文案未说明规则，缺少可用本作循环。",
   "acceptance_task_id": "workbuddy-2026-12-08-20"
+ },
+ "指尖闲趣": {
+  "name": "指尖闲趣",
+  "rounds": {
+   "acceptance:2026-12-10:review1": {
+    "type": "acceptance_rejection",
+    "reason": "交付只有点按/拖拽、过关、广告等任意短局可套用描述，仍无具体操作对象、目标与规则；本轮扩大检索仅见榜单及按名称猜测的同一拆解，不能形成可识别核心循环。属空壳验收停止，非访问故障、非缺官方资料。",
+    "recorded_at": "2026-12-10"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "交付只有点按/拖拽、过关、广告等任意短局可套用描述，仍无具体操作对象、目标与规则；本轮扩大检索仅见榜单及按名称猜测的同一拆解，不能形成可识别核心循环。属空壳验收停止，非访问故障、非缺官方资料。",
+  "acceptance_task_id": "workbuddy-2026-12-10-20"
  }
 }

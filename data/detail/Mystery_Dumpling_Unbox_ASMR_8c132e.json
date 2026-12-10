@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "name": "Mystery Dumpling: Unbox ASMR",
+ "updated_at": "2026-12-10",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Brocker Bus Studio",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 59
+  },
+  "platform_app_ids": {
+   "android": "com.mystery.dumplings.asmr.unboxing.squishy"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 24,
+  "best_rank": 9,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（未见本作技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "2.5D",
+  "art_style": "蒸笼、包装、软萌饺子玩具与收藏图鉴；来源转述或表现估计，未观察游戏运行。",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 3,
+   "physics": 2,
+   "logic": 2,
+   "data": 3,
+   "server": 1,
+   "audio": 3
+  },
+  "cost_score": 2.5,
+  "cost_level": "低",
+  "asset_notes": "包装展开、揭示动画与大量外观资产决定主要表现成本；如有整包大小，仅作量级线索，包含代码、运行库、音频等。",
+  "notes": "Brocker Bus Studio；com.mystery.dumplings.asmr.unboxing.squishy。同名近似拆箱产品很多，以此包名为基准。2.5D仅为表现估计，ASMR为开发者宣传而非本轮听觉评价。 成本、受众和业务均为推断；没有原作实机、收入或留存实测。",
+  "dim_notes": {
+   "logic": "包装展开、揭示动画与大量外观资产决定主要表现成本",
+   "art": "按已知素材种类估计难度，尚无源资产清单。",
+   "server": "按功能规划估计，并未抓取通信或核实后端。"
+  }
+ },
+ "play": {
+  "core_loop": "商店转述：剥开包装、打开蒸笼，揭示随机外观的饺子玩具，按稀有度积累收藏，完成主题图鉴以解锁隐藏款，再开启下一组收集。具体抽取概率、重复物品处理和领取次数未披露，未听音或试玩。",
+  "highlights": [
+   "机制分析：开箱揭示和图鉴集齐的连续目标",
+   "新外观期待与重复收藏的挫折需要平衡"
+  ],
+  "innovations": [
+   "设计分析：新外观期待与重复收藏的挫折需要平衡；不宣称本作首创。"
+  ],
+  "target_user": "推断适合偏好开箱揭示和图鉴集齐的连续目标的玩家，未取得年龄分布与留存样本。",
+  "monetization": "商店标注含广告；随机收藏不直接等于付费抽取，付费模式和概率未核。",
+  "lifecycle": "分析：包装展开、揭示动画与大量外观资产决定主要表现成本。持续表现取决于体验、内容和运营，不能从榜位推定收益、留存或买量因果。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "只评估可抽象的机制与交互，开箱揭示和图鉴集齐的连续目标可先做原创原型；包装展开、揭示动画与大量外观资产决定主要表现成本，不据此保证商业结果。",
+  "suggestions": [
+   "以原创纸盒种子和植物图鉴代替饺子，测试拆封与集齐节奏",
+   "对比直接揭示和分步拆封的完成率，另记录重复款反馈"
+  ],
+  "risks": [
+   "来源未披露的细则、数值与失败边界需在进一步立项前核实。",
+   "使用原创名称、角色、图案和界面；现有资料不能证明素材可直接复用。"
+  ],
+  "effort": "25–40人日，为原创素材的小规模核心原型估计，排除完整商用内容与长期运营。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "推断：开箱揭示和图鉴集齐的连续目标提供明确目标，是否符合现有用户偏好仍需测试。"
+    },
+    {
+     "lens": "用户",
+     "text": "推断：新外观期待与重复收藏的挫折需要平衡，需要控制学习负担。"
+    },
+    {
+     "lens": "业务",
+     "text": "可复用规则或配置工具；包装展开、揭示动画与大量外观资产决定主要表现成本。"
+    },
+    {
+     "lens": "业务",
+     "text": "先用小样验证开箱揭示和图鉴集齐的连续目标，避免未确认体验就量产。"
+    }
+   ],
+   "how": [
+    "以原创纸盒种子和植物图鉴代替饺子，测试拆封与集齐节奏；由策划和客户端制作小样，观察理解与误操作。",
+    "对比直接揭示和分步拆封的完成率，另记录重复款反馈；记录完成率或失败原因后决定扩展。"
+   ],
+   "gain": [
+    "预期沉淀开箱揭示和图鉴集齐的连续目标的配置与边界案例。",
+    "形成蒸笼、包装、软萌饺子玩具与收藏图鉴的资源需求样例。",
+    "获得新外观期待与重复收藏的挫折需要平衡的验证记录，不预报尚未产生的提升幅度。",
+    "提前识别包装展开、揭示动画与大量外观资产决定主要表现成本的投入风险，帮助决定是否继续。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "未确认合作、授权或素材使用范围；不根据榜位推定发行收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "现有产品独立活动的原创试验",
+     "how": "以原创纸盒种子和植物图鉴代替饺子，测试拆封与集齐节奏；先验证基础交互，再决定是否接入主线。"
+    }
+   ]
+  },
+  "summary": "先验证开箱揭示和图鉴集齐的连续目标，再判断投入。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "已实际读取所列可读来源；核心循环为来源转述，未核细节已在正文注明，非本轮实测。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Brocker Bus Studio；com.mystery.dumplings.asmr.unboxing.squishy。同名近似拆箱产品很多，以此包名为基准。2.5D仅为表现估计，ASMR为开发者宣传而非本轮听觉评价。",
+   "level": "inferred"
+  },
+  {
+   "claim": "工程难度、原型人日、受众及业务收益为判断或预期，不是原作经营数据。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.mystery.dumplings.asmr.unboxing.squishy&hl=en_US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Mystery_Dumpling_Unbox_ASMR_8c132e"
+}

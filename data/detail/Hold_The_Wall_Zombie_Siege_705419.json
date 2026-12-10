@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "name": "Hold The Wall: Zombie Siege",
+ "updated_at": "2026-12-10",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "studioadept.com",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 15
+  },
+  "platform_app_ids": {
+   "android": "com.studioadept.holdthewall"
+  },
+  "first_seen": "2026-11-27",
+  "appearances": 13,
+  "best_rank": 9,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（未见本作技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "城墙、士兵、尸潮与技能反馈；来源转述或表现估计，未观察游戏运行。",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 3,
+   "physics": 2,
+   "logic": 4,
+   "data": 3,
+   "server": 2,
+   "audio": 3
+  },
+  "cost_score": 2.88,
+  "cost_level": "中",
+  "asset_notes": "尸潮堆叠可读性、兵种火力差异和大量单位调度是主要成本；如有整包大小，仅作量级线索，包含代码、运行库、音频等。",
+  "notes": "studioadept.com；com.studioadept.holdthewall。以实际Google Play描述为基准；2D侧视结构来自文本，不代表已检查渲染实现。 成本、受众和业务均为推断；没有原作实机、收入或留存实测。",
+  "dim_notes": {
+   "logic": "尸潮堆叠可读性、兵种火力差异和大量单位调度是主要成本",
+   "art": "按已知素材种类估计难度，尚无源资产清单。",
+   "server": "按功能规划估计，并未抓取通信或核实后端。"
+  }
+ },
+ "play": {
+  "core_loop": "商店转述：士兵在城墙上自动射击，僵尸在墙前堆叠攀高；用击杀收入补充或升级兵种，配置并释放技能，压住尸堆、通过关卡后推进到下一座城市。页面给出的越墙失败阈值、技能数量和最大尸潮均为版本宣传，未经实测，不保证实际并发性能。",
+  "highlights": [
+   "机制分析：尸堆高度与守墙火力形成可读的失败压力",
+   "持续补兵、升级或等技能的决策需要对应尸堆变化"
+  ],
+  "innovations": [
+   "设计分析：持续补兵、升级或等技能的决策需要对应尸堆变化；不宣称本作首创。"
+  ],
+  "target_user": "推断适合偏好尸堆高度与守墙火力形成可读的失败压力的玩家，未取得年龄分布与留存样本。",
+  "monetization": "商店明确含广告及可选内购；技能召唤含随机内容，具体概率与广告频次未核。",
+  "lifecycle": "分析：尸潮堆叠可读性、兵种火力差异和大量单位调度是主要成本。持续表现取决于体验、内容和运营，不能从榜位推定收益、留存或买量因果。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "只评估可抽象的机制与交互，尸堆高度与守墙火力形成可读的失败压力可先做原创原型；尸潮堆叠可读性、兵种火力差异和大量单位调度是主要成本，不据此保证商业结果。",
+  "suggestions": [
+   "以原创机器人守坝替换僵尸，先做三兵种与可视压力条",
+   "比较压力条与实体堆叠两种表现，记录失败理解与帧耗"
+  ],
+  "risks": [
+   "来源未披露的细则、数值与失败边界需在进一步立项前核实。",
+   "使用原创名称、角色、图案和界面；现有资料不能证明素材可直接复用。"
+  ],
+  "effort": "30–50人日，为原创素材的小规模核心原型估计，排除完整商用内容与长期运营。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "推断：尸堆高度与守墙火力形成可读的失败压力提供明确目标，是否符合现有用户偏好仍需测试。"
+    },
+    {
+     "lens": "用户",
+     "text": "推断：持续补兵、升级或等技能的决策需要对应尸堆变化，需要控制学习负担。"
+    },
+    {
+     "lens": "业务",
+     "text": "可复用规则或配置工具；尸潮堆叠可读性、兵种火力差异和大量单位调度是主要成本。"
+    },
+    {
+     "lens": "业务",
+     "text": "先用小样验证尸堆高度与守墙火力形成可读的失败压力，避免未确认体验就量产。"
+    }
+   ],
+   "how": [
+    "以原创机器人守坝替换僵尸，先做三兵种与可视压力条；由策划和客户端制作小样，观察理解与误操作。",
+    "比较压力条与实体堆叠两种表现，记录失败理解与帧耗；记录完成率或失败原因后决定扩展。"
+   ],
+   "gain": [
+    "预期沉淀尸堆高度与守墙火力形成可读的失败压力的配置与边界案例。",
+    "形成城墙、士兵、尸潮与技能反馈的资源需求样例。",
+    "获得持续补兵、升级或等技能的决策需要对应尸堆变化的验证记录，不预报尚未产生的提升幅度。",
+    "提前识别尸潮堆叠可读性、兵种火力差异和大量单位调度是主要成本的投入风险，帮助决定是否继续。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "未确认合作、授权或素材使用范围；不根据榜位推定发行收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "现有产品独立活动的原创试验",
+     "how": "以原创机器人守坝替换僵尸，先做三兵种与可视压力条；先验证基础交互，再决定是否接入主线。"
+    }
+   ]
+  },
+  "summary": "先验证尸堆高度与守墙火力形成可读的失败压力，再判断投入。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "已实际读取所列可读来源；核心循环为来源转述，未核细节已在正文注明，非本轮实测。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "studioadept.com；com.studioadept.holdthewall。以实际Google Play描述为基准；2D侧视结构来自文本，不代表已检查渲染实现。",
+   "level": "inferred"
+  },
+  {
+   "claim": "工程难度、原型人日、受众及业务收益为判断或预期，不是原作经营数据。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.studioadept.holdthewall&hl=en_US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Hold_The_Wall_Zombie_Siege_705419"
+}

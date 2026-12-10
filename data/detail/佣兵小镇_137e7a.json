@@ -1,0 +1,267 @@
+{
+ "schema_version": 1,
+ "name": "佣兵小镇",
+ "updated_at": "2026-12-10",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "成都天象互动文化传播有限公司",
+  "category_l1": "角色",
+  "category_l2": "卡牌",
+  "boards": [
+   "douyin/畅销榜",
+   "wx/畅销榜"
+  ],
+  "ranks": {
+   "wx/畅销榜": 37,
+   "douyin/畅销榜": 12
+  },
+  "platform_app_ids": {
+   "wx": "wx59d849f9c3f1f710",
+   "douyin": "tt368c4031a986d0c002"
+  },
+  "first_seen": "2026-06-30",
+  "appearances": 82,
+  "best_rank": 10,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（本轮未取得技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "卡通＋手绘混合的奇幻小镇风，角色偏萌系厚涂",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 1,
+   "logic": 4,
+   "data": 5,
+   "server": 3,
+   "audio": 3
+  },
+  "dim_notes": {
+   "art": "工程估计：小镇建筑、NPC、英雄立绘与装备图标自成体系，包体 304–542MB 说明是成建制的 UI 与场景美术",
+   "logic": "工程估计：核心是「英雄外出产出材料—玩家打造装备卖给英雄—金币升级设施」的双层经济，建筑布局还会影响客流与刷新率，规则耦合度高",
+   "data": "工程估计：英雄等级、星级、装备词条、设施等级、图纸收集多线并行，属长线数值工程",
+   "server": "工程估计：联盟互通资源与领地收益需要服务端支撑，但无实时对战"
+  },
+  "asset_notes": "工作量估计：美术为 2D 手绘＋卡通，可复用组件较多（建筑按模块拼接、角色换装配色），但仍需成体系的城镇与英雄素材；装备词条为文本与图标组合，产能可控。；整包并不等于纯美术资源。",
+  "notes": "下载页列成都天象开发、成都爱奇艺运营，作为来源侧角色记录；多主体不构成冲突，未知公司关系不推断。 玩法为来源转述，工程难度、受众与业务预期为分析，非本轮实机或经营实测。",
+  "cost_score": 3.25,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "按18183等同名介绍转述：英雄外出战斗取得材料，小镇按图纸生产装备并出售给英雄，赚取金币升级餐厅、医院、旅馆等设施；英雄的战斗与生活需求形成生产和消费循环，再解锁新的探索目标。具体升级门槛未核。",
+  "highlights": [
+   "机制分析：英雄不是纯数值卡，而是会饿、会累、会心情低落的「客户」，看着他们排队进餐厅、进医院，小镇有了活气",
+   "机制分析：招募时一次摆三位英雄任选，不满意可以跳过不花资源，抽卡从赌博变成挑选",
+   "机制分析：装备靠图纸＋词条自己打，同一位英雄可以堆出完全不同流派",
+   "机制分析：建筑位置影响客流：酒馆靠近村口能提升英雄刷新率，布局第一次有了策略意义"
+  ],
+  "innovations": [
+   "设计判断/待验证：把「英雄消费」写进经济循环：玩家不是卖装备给系统，而是卖给自己的英雄，产出与消耗形成闭环",
+   "设计判断/待验证：把模拟经营的建筑布局与卡牌养成绑在同一套数值上，让经营决策直接影响战力成长"
+  ],
+  "target_user": "人群推断，未有统计样本：25-40 岁喜欢经营与养成的中度用户，能接受每日多次上线收菜",
+  "monetization": "商业化分析：具体价格、频次和付费位置未核，不以畅销榜表现证明某项内购；原交付所述广告点只作来源版本转述。",
+  "lifecycle": "运营判断：更新、内容与体验会影响持续表现，缺乏本作留存和投放回收数据，不从排名推算收益或生命周期。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "工程与产品判断：框架成熟（挂机产材料＋装备打造＋设施升级），但「英雄即消费者」的双层经济是它的结构核心，照抄会得到一款形似而空心的小镇；改一处结构才立得住——最省的是把消耗端从英雄换成外部订单或顾客。",
+  "suggestions": [
+   "把「英雄买装备」改成「镇外来客下单」，玩家按订单打造，消耗端从自养角色改为外部需求，天然多一层交易博弈",
+   "精简养成线：只保留英雄等级＋装备词条两条，砍掉设施等级，用建筑布局本身当唯一经营变量",
+   "把第一天的循环压到 5 分钟内可跑完一轮（打怪—打造—卖出—升级），先让玩家看到闭环再谈长线"
+  ],
+  "risks": [
+   "规划风险、非实测结论：双层经济调参极难，产出与消耗一旦失衡就变成挂机空转",
+   "规划风险、非实测结论：经营＋卡牌双线意味着双倍内容量，小团队容易两头都做不透",
+   "规划风险、非实测结论：同名与近名小镇类产品已大量存在，搜索与投放会互相截流"
+  ],
+  "effort": "60–90 人日（1 前端 + 1 后端 + 1 美术 + 1 策划）；为原创资源的小规模原型估计，不是完整商用排期。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "方案判断/待验证：96 个在榜日、微信畅销 24 名说明它的留存不是靠新鲜感，而是靠每天都有「该回去看看小镇」的具体事要做"
+    },
+    {
+     "lens": "用户",
+     "text": "方案判断/待验证：规则不复杂但需要理解成本，直接搬进我们偏轻的产品会让首日流失上升，必须把第一天循环压到 5 分钟内"
+    },
+    {
+     "lens": "业务",
+     "text": "方案判断/待验证：「产出—消耗」闭环可以整块抽成经济模板，套到自有产品的资源系统上，杠杆在数值结构而不在美术"
+    },
+    {
+     "lens": "业务",
+     "text": "方案判断/待验证：不做的话我们的资源系统会一直是「产出即终点」，缺少消耗端，长线只能靠加产出堆时长"
+    }
+   ],
+   "how": [
+    "把「材料→打造→卖回给角色」抽成一套可配置的经济模块，先接进一个现有活动的资源系统，两周内看资源消耗率",
+    "用「三选一招募」替换现有抽卡入口做 A/B，看首日抽卡参与率与次日留存差异"
+   ],
+   "gain": [
+    "预期收益、未实测：拿到一套现成的「产出—消耗」经济模板，之后每个新玩法都能直接接消耗端",
+    "预期收益、未实测：省掉一轮经济调参实验，直接用它的产出/消耗比例当起点",
+    "预期收益、未实测：用三选一招募验证抽卡体验改造，降低首日挫败",
+    "预期收益、未实测：规避「堆产出拉时长」的老路，减少无效内容开发"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "未确认对外合作意愿或授权范围，不由排名判断可获收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "连锁餐饮门店经营",
+     "how": "把英雄换成门店员工，装备换成排班与设备升级，材料由门店产出，玩家在总部调配资源"
+    }
+   ]
+  },
+  "summary": "双层经济可抽成模板，需砍养成线"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/2b/2d/362b2d44-96f6-de93-b6b0-e1bc94b63d20/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（cn）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/6d/0c/846d0c61-a8eb-5d1f-6f33-62ede8639f9f/0a912303-1fe5-4983-8dae-3d92985fc7fd__U5c01_U9762.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/e6/22/d4e6226c-ba3f-99d9-00e3-5bcfecd77c3f/9f1111ed-df38-438d-9917-f7982c2f2244_1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/0e/01/1c0e0106-3961-75a4-9bcd-68bbf549cc20/94b8bea3-ba87-44c0-b8f6-25d7f689c867_2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/0a/38/4e0a381d-2e51-af4d-6cc9-7c72f7c0b7bd/eca2ec9e-954e-4945-80f6-d9768ffe2299_3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/55/08/8455088f-d3b3-b068-30a9-929c6c6b9689/e15004c0-a1fc-40a3-9824-e7edf91b9a9d_4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/15/57/f51557c8-3e5f-4824-587f-3b43e354f938/fe996f0b-d0f6-4aab-9558-006d4c89db10__U5c01_U9762.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/a7/d4/64a7d4e5-07c2-d01d-05fe-8fc631958140/54b34c93-53aa-4095-98a4-b20f2e66143a_1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/84/ff/0f84ff83-fdbf-97b7-229d-bc62b235e1b4/ec59fca4-0007-4309-be26-97cdab408cc8_2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/d4/a0/4fd4a07f-5c2d-7cbe-1800-5cd48bfc8e62/fddb901b-67a3-4a74-9c73-0273409455a0_3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/cd/92/6ccd9270-0b00-de27-e288-e7d6e75d0ee5/5e498ec3-0fc8-47d2-a503-76d5c18c9e85_4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 10"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "下载页列成都天象开发、成都爱奇艺运营，作为来源侧角色记录；多主体不构成冲突，未知公司关系不推断。",
+   "level": "inferred"
+  },
+  {
+   "claim": "已读可访问正文与交付所标有限转述，未知细节在正文注明；无本轮试玩、视频观看或收入实测。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://www.18183.com/down/8839968.html",
+  "https://m.gamedog.cn/android/4019419.html",
+  "https://m.kinghonor.cn/game/21276.html",
+  "https://m.doyo.cn/game/488335.html"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "佣兵小镇",
+  "country": "cn",
+  "track_id": 6478912790,
+  "seller": "Chengdu iQIYI Film Culture Co., Ltd.",
+  "genres": [
+   "游戏",
+   "冒险",
+   "角色扮演"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/2b/2d/362b2d44-96f6-de93-b6b0-e1bc94b63d20/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/6d/0c/846d0c61-a8eb-5d1f-6f33-62ede8639f9f/0a912303-1fe5-4983-8dae-3d92985fc7fd__U5c01_U9762.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/e6/22/d4e6226c-ba3f-99d9-00e3-5bcfecd77c3f/9f1111ed-df38-438d-9917-f7982c2f2244_1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/0e/01/1c0e0106-3961-75a4-9bcd-68bbf549cc20/94b8bea3-ba87-44c0-b8f6-25d7f689c867_2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/0a/38/4e0a381d-2e51-af4d-6cc9-7c72f7c0b7bd/eca2ec9e-954e-4945-80f6-d9768ffe2299_3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/55/08/8455088f-d3b3-b068-30a9-929c6c6b9689/e15004c0-a1fc-40a3-9824-e7edf91b9a9d_4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/15/57/f51557c8-3e5f-4824-587f-3b43e354f938/fe996f0b-d0f6-4aab-9558-006d4c89db10__U5c01_U9762.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/a7/d4/64a7d4e5-07c2-d01d-05fe-8fc631958140/54b34c93-53aa-4095-98a4-b20f2e66143a_1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/84/ff/0f84ff83-fdbf-97b7-229d-bc62b235e1b4/ec59fca4-0007-4309-be26-97cdab408cc8_2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/d4/a0/4fd4a07f-5c2d-7cbe-1800-5cd48bfc8e62/fddb901b-67a3-4a74-9c73-0273409455a0_3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/cd/92/6ccd9270-0b00-de27-e288-e7d6e75d0ee5/5e498ec3-0fc8-47d2-a503-76d5c18c9e85_4.jpg/626x1112bb.jpg"
+  ],
+  "description": "欢迎来到《佣兵小镇》！这是一款结合了卡牌放置和模拟经营的休闲冒险游戏。\n小镇里有着众多为生活奔波的英雄，合理地安排他们将为小镇储备更强战力和不断上涨的金币！\n当然，生活也不可能只为了金币，派遣英雄冒险、收集材料打造装备和英雄们交易、解锁新区域和建筑、丰富小镇生活……\n希望这款游戏能源源不断地为你提供乐趣~\n\n【招募公开透明】\n不同于常规的卡牌游戏，我们的英雄招募不是一锤子买卖：一次刷新三个英雄，看不到满意的可以不进行招募，不浪费资源。\n\n【装备全靠打造】\n我们有海量的图纸，千变万化的词条，只要你想，你完全可以为自己的英雄打造一套独一无二的专属装备!（狠狠地收割英雄们的钱包！）\n\n【英雄的日常生活】\n重建小镇需要利用一切资源，英雄也不光在打打杀杀。饥饿、疲劳、心情都需要得到照顾。\n在镇上建设英雄们生活需要的场所，赚足金币，再通过交易所回收魔物掉落的材料，制作神装刺激英雄们“消费”养成自己。小镇GDP越来越高，英雄们也将越来越强！\n\n【集合！群殴BOSS】\n野外BOSS虽然凶残，但我们的英雄足够多，一键召集自动战斗，轻松又愉快，收获满满还不伤手。打败后期BOSS还有神装图纸掉落，传说装备等待你的收集！\n\n\n欢迎加入我们：《佣兵小镇》手游官方交流群①：696983324\n黑暗领主即将来袭，魔物在各地频繁出现！\n为了抵抗魔物，王国正在大力招募有谋之士担任各地的镇长。\n身为一镇之长，你不仅负担着重建小镇的责任，更需要招募、培养勇士，主动出击保卫家园！",
+  "release_notes": "1、修复若干BUG",
+  "file_size_bytes": 729963520,
+  "min_os": "12.0",
+  "version": "1.0.31",
+  "release_date": "2024-10-24",
+  "rating": 3.73369,
+  "rating_count": 3740,
+  "price": "免费",
+  "advisory": "12+",
+  "url": "https://apps.apple.com/cn/app/%E4%BD%A3%E5%85%B5%E5%B0%8F%E9%95%87/id6478912790?uo=4",
+  "fetched_at": "2026-11-01T12:59:41+08:00"
+ },
+ "slug": "佣兵小镇_137e7a"
+}

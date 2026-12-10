@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "name": "Loop MasterTM: Color Jam Sort",
+ "updated_at": "2026-12-10",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Pleasure City",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 88
+  },
+  "platform_app_ids": {
+   "android": "com.loop.clear.cube.free.card.puzzle.sort.match"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 8,
+  "best_rank": 60,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（未见本作技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "彩色块组、循环传送带和匹配箱；来源转述或表现估计，未观察游戏运行。",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 2,
+   "logic": 4,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.25,
+  "cost_level": "低",
+  "asset_notes": "循环队列、箱子匹配、隐藏层揭示和可解性需共同验证；如有整包大小，仅作量级线索，包含代码、运行库、音频等。",
+  "notes": "Pleasure City；com.loop.clear.cube.free.card.puzzle.sort.match。商店描述凑四个同色，不套用三消；原作渲染未知，本档按2D交互结构估计。 成本、受众和业务均为推断；没有原作实机、收入或留存实测。",
+  "dim_notes": {
+   "logic": "循环队列、箱子匹配、隐藏层揭示和可解性需共同验证",
+   "art": "按已知素材种类估计难度，尚无源资产清单。",
+   "server": "按功能规划估计，并未抓取通信或核实后端。"
+  }
+ },
+ "play": {
+  "core_loop": "商店转述：点击把色块组送入循环传送带，等同色箱空出后收集；一个箱凑齐四个同色块完成一件组合。规划上带顺序和容量，清理目标过关；传送带满且无有效动作则结束，部分关卡下层颜色需逐层揭示。",
+  "highlights": [
+   "机制分析：循环等待与有限容量的颜色整理",
+   "立即上带和等待合适颜色之间存在空间成本"
+  ],
+  "innovations": [
+   "设计分析：立即上带和等待合适颜色之间存在空间成本；不宣称本作首创。"
+  ],
+  "target_user": "推断适合偏好循环等待与有限容量的颜色整理的玩家，未取得年龄分布与留存样本。",
+  "monetization": "商店标注含广告；有撤销、洗牌和扩容道具，具体付费或广告获取方式未核。",
+  "lifecycle": "分析：循环队列、箱子匹配、隐藏层揭示和可解性需共同验证。持续表现取决于体验、内容和运营，不能从榜位推定收益、留存或买量因果。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "只评估可抽象的机制与交互，循环等待与有限容量的颜色整理可先做原创原型；循环队列、箱子匹配、隐藏层揭示和可解性需共同验证，不据此保证商业结果。",
+  "suggestions": [
+   "用仓库分拣包裹替换原皮，保留循环等待但加入明确目的地",
+   "比较提前显示下层颜色与逐层揭示的死局和误操作"
+  ],
+  "risks": [
+   "来源未披露的细则、数值与失败边界需在进一步立项前核实。",
+   "使用原创名称、角色、图案和界面；现有资料不能证明素材可直接复用。"
+  ],
+  "effort": "20–35人日，为原创素材的小规模核心原型估计，排除完整商用内容与长期运营。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "推断：循环等待与有限容量的颜色整理提供明确目标，是否符合现有用户偏好仍需测试。"
+    },
+    {
+     "lens": "用户",
+     "text": "推断：立即上带和等待合适颜色之间存在空间成本，需要控制学习负担。"
+    },
+    {
+     "lens": "业务",
+     "text": "可复用规则或配置工具；循环队列、箱子匹配、隐藏层揭示和可解性需共同验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "先用小样验证循环等待与有限容量的颜色整理，避免未确认体验就量产。"
+    }
+   ],
+   "how": [
+    "用仓库分拣包裹替换原皮，保留循环等待但加入明确目的地；由策划和客户端制作小样，观察理解与误操作。",
+    "比较提前显示下层颜色与逐层揭示的死局和误操作；记录完成率或失败原因后决定扩展。"
+   ],
+   "gain": [
+    "预期沉淀循环等待与有限容量的颜色整理的配置与边界案例。",
+    "形成彩色块组、循环传送带和匹配箱的资源需求样例。",
+    "获得立即上带和等待合适颜色之间存在空间成本的验证记录，不预报尚未产生的提升幅度。",
+    "提前识别循环队列、箱子匹配、隐藏层揭示和可解性需共同验证的投入风险，帮助决定是否继续。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "未确认合作、授权或素材使用范围；不根据榜位推定发行收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "现有产品独立活动的原创试验",
+     "how": "用仓库分拣包裹替换原皮，保留循环等待但加入明确目的地；先验证基础交互，再决定是否接入主线。"
+    }
+   ]
+  },
+  "summary": "先验证循环等待与有限容量的颜色整理，再判断投入。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "已实际读取所列可读来源；核心循环为来源转述，未核细节已在正文注明，非本轮实测。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Pleasure City；com.loop.clear.cube.free.card.puzzle.sort.match。商店描述凑四个同色，不套用三消；原作渲染未知，本档按2D交互结构估计。",
+   "level": "inferred"
+  },
+  {
+   "claim": "工程难度、原型人日、受众及业务收益为判断或预期，不是原作经营数据。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.loop.clear.cube.free.card.puzzle.sort.match&hl=en_US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Loop_MasterTM_Color_Jam_Sort_75932f"
+}

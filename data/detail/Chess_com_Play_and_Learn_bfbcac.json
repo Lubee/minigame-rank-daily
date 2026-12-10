@@ -1,0 +1,308 @@
+{
+ "schema_version": 1,
+ "name": "Chess.com - Play and Learn",
+ "updated_at": "2026-12-10",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Chess.com",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 8
+  },
+  "platform_app_ids": {
+   "ios": "329218549"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 63,
+  "best_rank": 4,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（本轮未取得技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "极简拟物棋盘，UI 以功能优先，皮肤克制",
+  "dims": {
+   "engine": 3,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 5,
+   "data": 4,
+   "server": 5,
+   "audio": 2
+  },
+  "dim_notes": {
+   "server": "工程估计：全球实时匹配、分级对局、断线续赛、反作弊与赛事系统，是本作真正的壁垒",
+   "logic": "工程估计：完整国际象棋规则＋残局题库＋分级谜题＋复盘分析，规则实现不难，难在题库与引擎评估的一致性",
+   "data": "工程估计：评级分（多种时间制）、谜题评级、课程进度、成就多线，属长期账号资产",
+   "art": "工程估计：棋盘与棋子以清晰可辨为第一原则，几乎不做美术投入，皮肤数量少",
+   "engine": "工程估计：需要自研或深度集成棋力引擎做评估与提示，不是通用模板"
+  },
+  "asset_notes": "工作量估计：几乎无美术资产，全部价值在规则实现、题库与对手池；包体 466.8MB 主要来自课程视频与音频资源，而非美术。；整包并不等于纯美术资源。",
+  "notes": "iOS329218549；官方客户端身份由聚合页链接对应。榜位、评分和订阅价格变化较快，本档不固定旧汇总数字，更不以其推出收入规模。 玩法为来源转述，工程难度、受众与业务预期为分析，非本轮实机或经营实测。",
+  "cost_score": 3.0,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "按可读商店信息聚合页转述：与玩家或电脑进行国际象棋对局，赛后分析棋局，再通过谜题与课程训练后继续对弈。不同时间制与订阅功能随版本和地区变化，不能固定成每局自动给出三步最大失误或免费无限课程。",
+  "highlights": [
+   "机制分析：赛后立刻把「你在第 23 手犯的错」摊开并给出替代走法，学习闭环极短",
+   "机制分析：评级分把每一局变成可量化的进步，输棋也有信息可拿",
+   "机制分析：对手池从新手到特级大师全档覆盖，随时能匹配到同水平对手",
+   "机制分析：20 万+ 分级谜题把等车、排队的碎片时间变成可积累的训练"
+  ],
+  "innovations": [
+   "设计判断/待验证：把「对局—复盘—课程」连成一条学习链，让棋类从单纯对弈变成可量化的技能成长",
+   "设计判断/待验证：用统一评级体系串起人对局、谜题与 bot，所有入口的进度都汇到同一个分数上"
+  ],
+  "target_user": "人群推断，未有统计样本：全年龄国际象棋爱好者，从入门到职业；美区与 170+ 国家",
+  "monetization": "商业化分析：具体价格、频次和付费位置未核，不以畅销榜表现证明某项内购；原交付所述广告点只作来源版本转述。",
+  "lifecycle": "运营判断：更新、内容与体验会影响持续表现，缺乏本作留存和投放回收数据，不从排名推算收益或生命周期。"
+ },
+ "clone": {
+  "verdict": "原样复刻",
+  "rationale": "工程与产品判断：国际象棋规则属公有领域，无版权壁垒，规则实现与棋盘 UI 可完全照做，适合作为内部练手或填充位；但它真正的护城河是对手池与题库，照搬代码拿不到用户。",
+  "suggestions": [
+   "做「中国象棋/象棋残局」的同类结构，把复盘分析做成首屏功能，本地化题材比国际象棋更有存量用户",
+   "只做「每日一题＋复盘」的轻量版，不碰实时匹配，用碎片化定位避开头部",
+   "把评级分做成好友间可比，替代全球榜，用熟人关系替代对手池优势"
+  ],
+  "risks": [
+   "规划风险、非实测结论：对手池与题库是长期积累，新客户端冷启动几乎无对局可打",
+   "规划风险、非实测结论：头部品牌认知极强，搜索与投放全被其占据",
+   "规划风险、非实测结论：订阅制需要持续课程内容产出，小团队难维持"
+  ],
+  "effort": "40–60 人日（1 前端 + 1 后端 + 1 棋类规则工程师）；为原创资源的小规模原型估计，不是完整商用排期。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "方案判断/待验证：「下完就知道自己错在哪」是最强的学习反馈，39 天连续前十、94 万条评价说明这条闭环对留存有效"
+    },
+    {
+     "lens": "用户",
+     "text": "方案判断/待验证：规则全球通用、零学习成本；搬到我们产品里用户不会抗拒，但需要本地题材才有理由切换"
+    },
+    {
+     "lens": "业务",
+     "text": "方案判断/待验证：「对局—复盘—评级」三件套可整块搬成一套训练型玩法，接进我们的留存体系，改动量集中在结果页"
+    },
+    {
+     "lens": "业务",
+     "text": "方案判断/待验证：不做的话我们缺少一个「不靠奖励也能天天来」的技能成长型入口，日活仍靠活动驱动"
+    }
+   ],
+   "how": [
+    "把「每日一题＋赛后复盘」搬进自有产品，先做中国象棋残局版，两周上线，看次日回访率",
+    "把评级分换成「好友段位」，做一版熟人榜与原全球榜 A/B，看分享与对战发起率"
+   ],
+   "gain": [
+    "预期收益、未实测：拿到一套训练型留存结构，之后所有技能类玩法都能套用",
+    "预期收益、未实测：验证「复盘反馈」对次日回访的拉动，形成可引用基线",
+    "预期收益、未实测：补齐熟人关系链的玩法入口，提升对战发起率",
+    "预期收益、未实测：省掉棋类规则实现以外的所有设计成本，规则属公有领域可直接用"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "未确认对外合作意愿或授权范围，不由排名判断可获收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "少儿思维训练",
+     "how": "把复盘提示改成「这一步还有别的走法吗」的引导式提问，配套家长可看的进步曲线"
+    }
+   ]
+  },
+  "summary": "复盘＋评级结构可复用，规则无壁垒"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/b8/e0/91b8e01b-bf34-8031-4c01-e38170ea7211/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（us）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/31/77/e831773f-11de-86dc-bcf4-bbb32b73b23c/app_screenshot_1320x2868_1_cover_ribbon.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/3c/7f/563c7fdb-304c-9558-0ce1-da3a8b421927/app_screenshot_1320x2868_2_EN.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/51/b3/9a51b314-fde7-b1c2-0c12-62870ac70c95/app_screenshot_1320x2868_3_EN.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/d4/31/8ad431cf-50b9-8abe-cf3e-1cf625847227/app_screenshot_1320x2868_4_lessons__U00281_U0029.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/a3/5c/17a35cb4-570d-d182-e80a-7ccc936c20db/app_screenshot_1320x2868_5_EN.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/70/02/bd70028b-a0b1-df17-cc88-cc4c854ab567/app_screenshot_1320x2868_6_EN.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/81/82/2b/81822b39-1e19-4765-ee88-f7bc03cbd105/app_screenshot_1320x2868_7_EN.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/2b/50/d12b50f5-de1a-349a-59c8-893dca64f761/app_screenshot_1320x2868_8_EN__U00281_U0029.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/4b/85/744b8599-0b4c-7020-e232-689b8aef5e64/app_screenshot_2732x2048_1_cover_ribbon.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/ae/06/34ae06b4-2945-7789-632e-972b8232425d/app_screenshot_2732x2048_2_play.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/c5/3e/8bc53e78-0a21-aa30-f539-20d282fb57e5/app_screenshot_2732x2048_3_puzzles.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/b2/1f/e7b21f67-f3b2-46f2-c89f-28b695664bc7/app_screenshot_2732x2048_4_lessons.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 12"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/c9/9f/1fc99f7a-6b44-d226-6951-1fcbe1fe284c/app_screenshot_2732x2048_5_review.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 13"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/2c/d9/982cd912-1b07-3f7b-26cf-df3f9e4af445/app_screenshot_2732x2048_6_friends.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 14"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/26/ed/0f26edc9-6222-f73a-fa79-fe0cd402459f/app_screenshot_2732x2048_7_stats.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 15"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/8e/9e/328e9ef4-2215-50ce-0f19-1d334f2eab48/app_screenshot_2732x2048_8_bots.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 16"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "iOS329218549；官方客户端身份由聚合页链接对应。榜位、评分和订阅价格变化较快，本档不固定旧汇总数字，更不以其推出收入规模。",
+   "level": "inferred"
+  },
+  {
+   "claim": "已读可访问正文与交付所标有限转述，未知细节在正文注明；无本轮试玩、视频观看或收入实测。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://gamequant.io/app/ios/329218549/chess-com-play-and-learn",
+  "https://appmarketspy.com/app/chess-com-play-and-learn-329218549",
+  "https://appgazers.com/reports/apps/ios-329218549",
+  "https://www.appstoretracker.com/best/chess-apps"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "Chess.com - Play and Learn",
+  "country": "us",
+  "track_id": 329218549,
+  "seller": "Chess.com, LLC",
+  "genres": [
+   "Games",
+   "Strategy",
+   "Board",
+   "Entertainment"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/b8/e0/91b8e01b-bf34-8031-4c01-e38170ea7211/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/31/77/e831773f-11de-86dc-bcf4-bbb32b73b23c/app_screenshot_1320x2868_1_cover_ribbon.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/3c/7f/563c7fdb-304c-9558-0ce1-da3a8b421927/app_screenshot_1320x2868_2_EN.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/51/b3/9a51b314-fde7-b1c2-0c12-62870ac70c95/app_screenshot_1320x2868_3_EN.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/d4/31/8ad431cf-50b9-8abe-cf3e-1cf625847227/app_screenshot_1320x2868_4_lessons__U00281_U0029.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/a3/5c/17a35cb4-570d-d182-e80a-7ccc936c20db/app_screenshot_1320x2868_5_EN.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/70/02/bd70028b-a0b1-df17-cc88-cc4c854ab567/app_screenshot_1320x2868_6_EN.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/81/82/2b/81822b39-1e19-4765-ee88-f7bc03cbd105/app_screenshot_1320x2868_7_EN.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/2b/50/d12b50f5-de1a-349a-59c8-893dca64f761/app_screenshot_1320x2868_8_EN__U00281_U0029.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/4b/85/744b8599-0b4c-7020-e232-689b8aef5e64/app_screenshot_2732x2048_1_cover_ribbon.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/ae/06/34ae06b4-2945-7789-632e-972b8232425d/app_screenshot_2732x2048_2_play.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/c5/3e/8bc53e78-0a21-aa30-f539-20d282fb57e5/app_screenshot_2732x2048_3_puzzles.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/b2/1f/e7b21f67-f3b2-46f2-c89f-28b695664bc7/app_screenshot_2732x2048_4_lessons.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/c9/9f/1fc99f7a-6b44-d226-6951-1fcbe1fe284c/app_screenshot_2732x2048_5_review.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/2c/d9/982cd912-1b07-3f7b-26cf-df3f9e4af445/app_screenshot_2732x2048_6_friends.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/26/ed/0f26edc9-6222-f73a-fa79-fe0cd402459f/app_screenshot_2732x2048_7_stats.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/8e/9e/328e9ef4-2215-50ce-0f19-1d334f2eab48/app_screenshot_2732x2048_8_bots.png/626x1112bb.jpg"
+  ],
+  "description": "Play chess lessons online with over 265 million players from around the world!\n\nChess is known as the best strategy board game in the world!\n\nEnjoy unlimited 3D offline pocket chess games and improve your chess rating with 500,000+ puzzles, more than 20 million chess games a day, lessons, and over 100 powerful bot opponents. Unlock your inner chess master today!\n\nPLAY CHESS ONLINE:\n- 2 Player online chess mode is entirely free to enjoy with your friends.\n- Join tournaments with players online or friends and become a master.\n- Play games in real-time from one minute per game to 30 minutes or longer with friends.\n- Review your strategy and game lessons and lay out daily correspondence in online chess.\n- Play exciting chess variants in our app: chess960 (Fischer-Random), blitz chess, puzzle rush, bullet chess, puzzle battle, or blindfold.\n\nCHESS PUZZLES:\n- Enjoy 500,000 + unique puzzles.\n- Rated mode automatically adjusts to your skill level to help you improve.\n- Race the clock with a timer to beat your high score in Puzzle Rush.\n- Practice puzzles with specific themes in this strategy board game (checkmate in 1, in 2, in 3, blindfold, endgames, fork, skewer, sacrifice, timer, etc.)\n\nCHESS LESSONS:\n- Hundreds of quality chess lessons and online videos made by masters (Learn and practice your skills with chess problems)\n- Interactive puzzles tutorials with tips and game recommendations.\n- Learn all the chess rules and strategies in a step-by-step lesson plan (opening, endgame...)\n\nCHESS COACHING:\n- Learn from helpful and immersive visual chess coach lessons.\n- Review your games with the coach and learn the strategy of the board game for every move.\n- Play games with the coach, who will guide you through the fundamentals move by move and provide helpful hints as you play.\n\nPLAY CHESS ONLINE AGAINST THE COMPUTER:\n- Choose the level of computer opponent you want to play and set a timer.\n- Analyze your chess games offline and learn to see where you went wrong and how you can improve.\n\nCHESS COMMUNITY:\n- Join a community of more than 200M online chess players. Find friends! \n- More than 20M games played each day.\n- Compete to get your own rating and try to join the best player online chess leaderboards against other players.\n- Watch the most popular superstars: Hikaru, GothamChess, or Magnus!\n\n ... and MUCH MORE:\n- Play chess games offline against the computer and the clock with a timer.\n- Articles by the best coaches and masters.\n- Explore openings like Queen´s Gambit or Sicilian Defense.\n- Challenge and play with your friends in an online chess game.\n- Choose from 20+ board themes and 3D pieces.\n- Get in-depth performance stats about your games, puzzles, and lessons.\n\nPlaying pocket chess online has never been so easy!\nChess.com is the place to play chess games online with your friends and other players!\n\nShare your suggestions and comments. Our support team is happy to help you 24 hours a day, 365 days a year!\n\nABOUT CHESS.COM:\nChess.com was created by chess players and people who love chess! \nTeam: http://www.chess.com/about",
+  "release_notes": "Hi chess fans! Today's new version improves app quality, removing a couple of bugs that could cause the app to crash. We hope you enjoy it! Thank you.",
+  "file_size_bytes": 469049344,
+  "min_os": "17.0",
+  "version": "4.10.35",
+  "release_date": "2009-10-29",
+  "rating": 4.80942,
+  "rating_count": 864424,
+  "price": "Free",
+  "advisory": "4+",
+  "url": "https://apps.apple.com/us/app/chess-com-play-and-learn/id329218549?uo=4",
+  "fetched_at": "2026-11-01T12:58:44+08:00"
+ },
+ "slug": "Chess_com_Play_and_Learn_bfbcac"
+}

@@ -1,0 +1,157 @@
+{
+ "schema_version": 1,
+ "name": "Find Differences: Seek It",
+ "updated_at": "2026-12-10",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Isandares",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 68
+  },
+  "platform_app_ids": {
+   "android": "com.RC77.find.differences.seek.it"
+  },
+  "first_seen": "2026-11-30",
+  "appearances": 2,
+  "best_rank": 68,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（未见本作技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "成对高清场景图与差异标记；来源转述或表现估计，未观察游戏运行。",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 1,
+   "physics": 1,
+   "logic": 3,
+   "data": 1,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 1.88,
+  "cost_level": "低",
+  "asset_notes": "成对图内容量、差异标注工具和多分辨率点击区域是主要投入；如有整包大小，仅作量级线索，包含代码、运行库、音频等。",
+  "notes": "Isandares；com.RC77.find.differences.seek.it。聚合站旧包体与版本口径不代表当前商店实测；不从介绍中的关卡宣传推算实际内容数。 成本、受众和业务均为推断；没有原作实机、收入或留存实测。",
+  "dim_notes": {
+   "logic": "成对图内容量、差异标注工具和多分辨率点击区域是主要投入",
+   "art": "按已知素材种类估计难度，尚无源资产清单。",
+   "server": "按功能规划估计，并未抓取通信或核实后端。"
+  }
+ },
+ "play": {
+  "core_loop": "商店转述：并排观察两张图片，点击缺失物、颜色或细节差异并做标记，找齐差异后进入下一关；可用提示和每日挑战。开发者宣传轻松节奏与离线可玩，具体误点处罚、倒计时及提示额度未知。",
+  "highlights": [
+   "机制分析：双图视觉比较和逐项发现反馈",
+   "差异显著度与误点宽容决定公平性"
+  ],
+  "innovations": [
+   "设计分析：差异显著度与误点宽容决定公平性；不宣称本作首创。"
+  ],
+  "target_user": "推断适合偏好双图视觉比较和逐项发现反馈的玩家，未取得年龄分布与留存样本。",
+  "monetization": "商店标注含广告；免费提示属开发者描述，具体次数与广告绑定未核。",
+  "lifecycle": "分析：成对图内容量、差异标注工具和多分辨率点击区域是主要投入。持续表现取决于体验、内容和运营，不能从榜位推定收益、留存或买量因果。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "只评估可抽象的机制与交互，双图视觉比较和逐项发现反馈可先做原创原型；成对图内容量、差异标注工具和多分辨率点击区域是主要投入，不据此保证商业结果。",
+  "suggestions": [
+   "用原创工作室场景做找茬，将差异与环境叙事相连",
+   "对比不同差异尺寸与对比度，记录查找时间和提示需求"
+  ],
+  "risks": [
+   "来源未披露的细则、数值与失败边界需在进一步立项前核实。",
+   "使用原创名称、角色、图案和界面；现有资料不能证明素材可直接复用。"
+  ],
+  "effort": "20–35人日，为原创素材的小规模核心原型估计，排除完整商用内容与长期运营。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "推断：双图视觉比较和逐项发现反馈提供明确目标，是否符合现有用户偏好仍需测试。"
+    },
+    {
+     "lens": "用户",
+     "text": "推断：差异显著度与误点宽容决定公平性，需要控制学习负担。"
+    },
+    {
+     "lens": "业务",
+     "text": "可复用规则或配置工具；成对图内容量、差异标注工具和多分辨率点击区域是主要投入。"
+    },
+    {
+     "lens": "业务",
+     "text": "先用小样验证双图视觉比较和逐项发现反馈，避免未确认体验就量产。"
+    }
+   ],
+   "how": [
+    "用原创工作室场景做找茬，将差异与环境叙事相连；由策划和客户端制作小样，观察理解与误操作。",
+    "对比不同差异尺寸与对比度，记录查找时间和提示需求；记录完成率或失败原因后决定扩展。"
+   ],
+   "gain": [
+    "预期沉淀双图视觉比较和逐项发现反馈的配置与边界案例。",
+    "形成成对高清场景图与差异标记的资源需求样例。",
+    "获得差异显著度与误点宽容决定公平性的验证记录，不预报尚未产生的提升幅度。",
+    "提前识别成对图内容量、差异标注工具和多分辨率点击区域是主要投入的投入风险，帮助决定是否继续。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "未确认合作、授权或素材使用范围；不根据榜位推定发行收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "现有产品独立活动的原创试验",
+     "how": "用原创工作室场景做找茬，将差异与环境叙事相连；先验证基础交互，再决定是否接入主线。"
+    }
+   ]
+  },
+  "summary": "先验证双图视觉比较和逐项发现反馈，再判断投入。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "已实际读取所列可读来源；核心循环为来源转述，未核细节已在正文注明，非本轮实测。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Isandares；com.RC77.find.differences.seek.it。聚合站旧包体与版本口径不代表当前商店实测；不从介绍中的关卡宣传推算实际内容数。",
+   "level": "inferred"
+  },
+  {
+   "claim": "工程难度、原型人日、受众及业务收益为判断或预期，不是原作经营数据。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.RC77.find.differences.seek.it&hl=en_US",
+  "https://androidpot.net/apps/find-differences-apk"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Find_Differences_Seek_It_803350"
+}
