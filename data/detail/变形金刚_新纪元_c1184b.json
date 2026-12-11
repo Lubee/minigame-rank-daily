@@ -1,0 +1,293 @@
+{
+ "schema_version": 1,
+ "name": "变形金刚:新纪元",
+ "updated_at": "2026-12-11",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Wanda Game",
+  "category_l1": "策略",
+  "category_l2": "剧情、收集",
+  "boards": [
+   "taptap/预约榜"
+  ],
+  "ranks": {
+   "taptap/预约榜": 10
+  },
+  "platform_app_ids": {
+   "taptap": "901325"
+  },
+  "first_seen": "2026-08-14",
+  "appearances": 32,
+  "best_rank": 4,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（本轮未获得直接技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "80 年代 G1 方正装甲与红蓝涂装，百万级多边形 PBR 金属质感",
+  "dims": {
+   "engine": 4,
+   "art": 5,
+   "anim": 4,
+   "physics": 2,
+   "logic": 4,
+   "data": 4,
+   "server": 4,
+   "audio": 5
+  },
+  "dim_notes": {
+   "engine": "工程推断：百万级多边形角色加变形动画，对渲染管线与内存有硬要求，iOS 客户端达 2.8GB",
+   "art": "工程推断：每位金刚双形态建模、G1 装甲切割与金属材质还原，是全项目最大成本",
+   "anim": "工程推断：人形与载具的变形过程需要骨骼与形变混合，技能演出要求电影级",
+   "audio": "工程推断：原版配音加齿轮咬合、金属摩擦的定制音效，音频投入高于常规手游",
+   "logic": "工程推断：五职业分工、性格克制环、站位与行动值管理，战前布阵的策略维度较多"
+  },
+  "asset_notes": "孩之宝对角色形象有审核权，模型不能自由改；美术团队需要按官方设定还原，压缩空间小",
+  "notes": "证据边界：以下为交付方对公开资料的综合转述，具体渠道关系、上线与数字未必已独立核实；按来源角色保留publisher，不臆断股权或马甲关系。授权期与研发成本刚性，产品定位是「重搭配、轻操作」的挂机向策略 RPG 本轮无试玩、视频观看、收入或留存实测，工程难度与业务预期为判断。",
+  "cost_score": 4.0,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "按补读攻略转述：配置五人小队与站位，推进剧情关卡以修复方舟基地设施，基地生产资源用于角色养成，再挑战后续关卡。离线可自动战斗，但高难关仍涉及技能释放顺序与站位操作，不将全部战斗写成无操作挂机。具体职业数值、关卡门槛和概率未核。",
+  "highlights": [
+   "机制判断/待验证：宿敌同队是配队底层而非彩蛋：擎天柱扛前排、威震天打爆发、声波放激光鸟干扰，粉丝争论多年的画面成为合法阵容",
+   "机制判断/待验证：性格克制环（无畏克热情、热情克坚忍、坚忍克无畏）让换一名成员比硬升十级更有效",
+   "机制判断/待验证：每位金刚可切人形与载具，人形打爆发、载具做控场与护盾，形态变化直接影响每一步选择",
+   "机制判断/待验证：G1 原版配音与红蓝涂装还原，老粉点开第一眼就能确认「这是那个变形金刚」"
+  ],
+  "innovations": [
+   "设计分析：把变形形态切换做成回合制里的行动值决策，让 IP 的核心设定真正进入玩法而非只做皮肤"
+  ],
+  "target_user": "人群推断、未有统计样本：30-45 岁 G1 老粉与机甲题材用户，男性为主，碎片时间挂机",
+  "monetization": "来源转述与商业化判断，具体当前售价、概率和广告频次未核：IAP 为主：抽卡（1000 抽预约福利）、改造与模组材料、体力，叠加限定模型抽奖等运营活动",
+  "lifecycle": "运营判断：持续表现依赖内容、体验和运营，未取得实际留存或回收数据，不从榜位断定利润。"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "工程与产品判断：孩之宝授权加百万级模型是重资本门槛，2.8GB 客户端也不适合小游戏形态；去掉 IP 后五人小队加自动作战毫无辨识度。",
+  "suggestions": [
+   "若做小队策略，把「形态切换消耗行动值」这套决策搬到非 IP 题材（如机甲维修工、双形态妖怪），保留双形态的资源取舍",
+   "性格克制环改成三角克制，替代常见的属性克制，制造新的搭配空间",
+   "把基地挂机经营做成与战斗同等权重的第二条线，而不是附属资源点"
+  ],
+  "risks": [
+   "孩之宝授权费用与审核周期，且授权有期限",
+   "2.8GB 客户端对低端机与下载转化不友好",
+   "开服口碑已出现数值崩坏反馈，付费碾压平民会影响长留"
+  ],
+  "effort": "150–220 人日（2 前端 + 4 美术 + 2 策划 + 2 服务端）；小规模原创核心原型估计，不含完整商用内容、授权及长期服务。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "方案判断/待验证：老粉买单的是「擎天柱和威震天同队」这个设定，它只对看过 G1 的人成立，与我们的用户结构不重合"
+    },
+    {
+     "lens": "用户",
+     "text": "方案判断/待验证：我们的用户要的是即点即玩的轻体验，2.8GB 下载与战前布阵的门槛会直接筛掉大部分人"
+    },
+    {
+     "lens": "业务",
+     "text": "方案判断/待验证：百万级模型、原版配音与授权审核是重资本，与常规产品线的资源结构完全不匹配"
+    },
+    {
+     "lens": "业务",
+     "text": "方案判断/待验证：不做不会损失：IP 授权类产品的收益被授权成本吃掉大半，投入产出比不如自建题材"
+    }
+   ],
+   "how": [
+    "只取「性格三角克制」这一条：在自有产品做一组三向克制（如冲劲克稳重、稳重合灵巧、灵巧克冲劲），两周看阵容多样性",
+    "把「形态切换消耗资源」做成可选策略：给角色两种形态，切换要消耗回合，A/B 对比使用率"
+   ],
+   "gain": [
+    "预期收益、尚未验证：规避授权与重资产：不做高模与配音，省下整条 3D 产线",
+    "预期收益、尚未验证：拿到一个非属性向的克制模型，可复用到多款产品制造新搭配",
+    "预期收益、尚未验证：验证双形态决策能否提升策略深度，成本仅一套规则",
+    "预期收益、尚未验证：明确不做 IP 授权类重资产项目，避免团队讨论反复"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作、授权与发行意愿未核，不从排名预报收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "汽车品牌车主运营",
+     "how": "把双形态换成「驾驶模式与休闲模式」，切换影响任务收益，做成车主日常任务"
+    }
+   ]
+  },
+  "summary": "IP 重资产不建议搬；只取性格三角克制模型"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/b3/c6/7cb3c6fe-61d7-962f-373c-b0a471fc0fc5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（cn）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/93/03/b49303fa-4d36-6116-b5a9-cef7c7977575/20260807-175145.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/d7/23/45d723c1-2774-824b-5b08-5fffac02e9df/1242_U00d72688__U4e2d_02.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/ed/88/2eed8890-5173-8834-7263-a2e77234bdf0/1242_U00d72688__U4e2d_03.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/48/21/3e482108-225d-5467-1a90-c0cceef6062d/20260910-162811.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/58/6f/91586f6f-bfad-5a4c-8d9d-77dcde12df56/1242_U00d72688__U4e2d_05.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/28/0a/7b280aba-8962-c214-cb7e-e528939bcbc9/1242_U00d72688__U4e2d_06.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/73/f2/2473f2b6-b3a1-5de4-2778-793943ddefd2/1242_U00d72688__U4e2d_07.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/4e/56/364e562b-bc59-7d6d-58c7-74acf6cb794c/20260807-175137.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/fd/a7/14fda7ca-8d06-2e2f-bedd-35ea553d895c/2064_U00d72752__U4e2d_02.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/99/6d/e2996dce-c44b-1e77-0816-4494fb55af08/2064_U00d72752__U4e2d_03.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/c7/16/a0c716d0-489e-562b-f398-3a7440d513b9/20260910-162819.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3a/cc/e9/3acce9e8-84c4-12c3-bf78-6563063496b8/2064_U00d72752__U4e2d_05.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 12"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/ee/6b/ccee6bb7-9c47-2dde-671e-3eef03e9880c/2064_U00d72752__U4e2d_06.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 13"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/dc/2a/9fdc2afb-ede7-0fae-9f88-386c4e7c6de0/2064_U00d72752__U4e2d_07.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 14"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "本档基于所列公开资料转述；事实、版本与推断局限见正文，不声称本轮试玩或经营实测。",
+   "level": "inferred"
+  },
+  {
+   "claim": "八维评分、人日、受众、业务及生命周期为分析估计，不是原作技术或经营披露。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://mp.weixin.qq.com/s?__biz=MzkwNTY0NTM5MQ==&mid=2247499024&idx=3&sn=9af515afffce3b3167a762d43a5b7f39",
+  "https://mp.weixin.qq.com/s?__biz=Mzg3NzI1NDg5NQ==&mid=2247491008&idx=4&sn=238ed1b65cb2e830899b5fe5fe56398d",
+  "https://m.jiaoyimao.com/news/371693.html",
+  "https://www.k73.com/glzq/719108.html",
+  "https://wap.pp.cn/news/1615207.html"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "变形金刚：新纪元",
+  "country": "cn",
+  "track_id": 6769632040,
+  "seller": "HOOLAI GAME LIMITED",
+  "genres": [
+   "游戏",
+   "策略",
+   "角色扮演"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/b3/c6/7cb3c6fe-61d7-962f-373c-b0a471fc0fc5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/93/03/b49303fa-4d36-6116-b5a9-cef7c7977575/20260807-175145.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/d7/23/45d723c1-2774-824b-5b08-5fffac02e9df/1242_U00d72688__U4e2d_02.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/ed/88/2eed8890-5173-8834-7263-a2e77234bdf0/1242_U00d72688__U4e2d_03.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/48/21/3e482108-225d-5467-1a90-c0cceef6062d/20260910-162811.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/58/6f/91586f6f-bfad-5a4c-8d9d-77dcde12df56/1242_U00d72688__U4e2d_05.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/28/0a/7b280aba-8962-c214-cb7e-e528939bcbc9/1242_U00d72688__U4e2d_06.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/73/f2/2473f2b6-b3a1-5de4-2778-793943ddefd2/1242_U00d72688__U4e2d_07.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/4e/56/364e562b-bc59-7d6d-58c7-74acf6cb794c/20260807-175137.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/fd/a7/14fda7ca-8d06-2e2f-bedd-35ea553d895c/2064_U00d72752__U4e2d_02.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/99/6d/e2996dce-c44b-1e77-0816-4494fb55af08/2064_U00d72752__U4e2d_03.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/c7/16/a0c716d0-489e-562b-f398-3a7440d513b9/20260910-162819.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3a/cc/e9/3acce9e8-84c4-12c3-bf78-6563063496b8/2064_U00d72752__U4e2d_05.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/ee/6b/ccee6bb7-9c47-2dde-671e-3eef03e9880c/2064_U00d72752__U4e2d_06.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/dc/2a/9fdc2afb-ede7-0fae-9f88-386c4e7c6de0/2064_U00d72752__U4e2d_07.jpg/626x1112bb.jpg"
+  ],
+  "description": "集结经典变形金刚角色，汽车人与霸天虎联手迎战暗黑金刚！体验由 Simon Furman 创作的全新史诗策略 RPG。\n地球已被一股源自纯粹混沌能量的神秘力量吞噬，势不可挡的危机正在蔓延，直逼人类最后的防线。数百年来，汽车人与霸天虎始终战火不息。然而，当暗黑军团降临，当英雄与反派共同对抗混沌，昔日的宿敌也不得不放下彼此的仇恨。这场地球之战，早已无关胜负，而是关乎生存。\n\n【与 Simon Furman 一同开启全新传奇】\n《变形金刚：新纪元》原创剧情由传奇编剧 Simon Furman 倾力打造。在这一全新篇章中，玩家将见证暗黑军团的异军突起——这是一支驾驭着狂暴混沌能量的末日势力。随着暗黑军团大军压境，汽车人与霸天虎必须放下昔日恩怨、结为同盟，共同抗击这股危及地球、塞伯坦乃至全宇宙未来的混沌侵蚀。面对前所未有的危机，汽车人与霸天虎必须做出抉择：继续无尽的战争，还是携手守护所有值得守护的未来。\n\n【运筹帷幄，主宰战场】\n《变形金刚：新纪元》以策略为核心，打造轻松却富有深度的队伍养成体验。你可以自由招募众多经典变形金刚角色，培养并升级你的战队，通过职业搭配、阵容协同与战术部署在战场上取得优势。即使离线，你的部队也会持续作战、收集资源、不断成长，让每一次回归都拥有新的进展。每一支队伍都意义非凡，每一位指挥官，都将改变战争的未来。\n\n【建设方舟，持续推进战争】\n除了激烈战斗，你还可以经营围绕方舟号建立的各项基地设施，持续获得丰富资源，为部队提供稳定补给。升级自动化生产系统，优化资源运作，不断强化你的军团。即使离线，基地仍会持续运转，为下一场战斗做好万全准备。无需繁琐的重复操作，让你能更专注于阵容养成与战术规划，全力对抗不断扩张的暗黑军团。\n\n【全新的变形金刚战争时代】\n传奇角色、Simon Furman 全新原创故事，以及专为移动平台打造的策略玩法，共同构筑了《变形金刚：新纪元》的史诗体验。这不仅是对变形金刚经典历史的致敬，更是属于新时代的全新篇章。\n\n_宇宙正在改变。\n_信号已经发出。\n_地球的命运，等待你的回应！",
+  "release_notes": "优化了一些内容",
+  "file_size_bytes": 2673878016,
+  "min_os": "15.6",
+  "version": "1.0.3",
+  "release_date": "2026-12-01",
+  "rating": 0,
+  "rating_count": 0,
+  "price": "",
+  "advisory": "17+",
+  "url": "https://apps.apple.com/cn/app/%E5%8F%98%E5%BD%A2%E9%87%91%E5%88%9A-%E6%96%B0%E7%BA%AA%E5%85%83/id6769632040?uo=4",
+  "fetched_at": "2026-11-01T12:58:39+08:00"
+ },
+ "slug": "变形金刚_新纪元_c1184b"
+}

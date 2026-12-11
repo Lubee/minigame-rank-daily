@@ -1,0 +1,158 @@
+{
+ "schema_version": 1,
+ "name": "失控进化",
+ "updated_at": "2026-12-11",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "腾讯",
+  "category_l1": "PVP",
+  "category_l2": "生存、开放世界、沙盒、建造、动作",
+  "boards": [
+   "ios/国区免费榜",
+   "taptap/预约榜"
+  ],
+  "ranks": {
+   "taptap/预约榜": 1,
+   "ios/国区免费榜": 56
+  },
+  "platform_app_ids": {
+   "ios": "6502749617"
+  },
+  "first_seen": "2026-07-06",
+  "appearances": 24,
+  "best_rank": 1,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（未见技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "孤岛、采集工具、建筑与生存资源；据来源描述，未实机观察。",
+  "dims": {
+   "engine": 5,
+   "art": 5,
+   "anim": 4,
+   "physics": 5,
+   "logic": 5,
+   "data": 5,
+   "server": 5,
+   "audio": 4
+  },
+  "cost_score": 4.75,
+  "cost_level": "极高",
+  "asset_notes": "Shenzhen Tencent Tianyou Technology Ltd；iOS6502749617，约3.52GB整包。Rust授权为官方商店自述，非本轮审阅授权文件。 包体含代码、运行库与音频，不等于纯美术资源。",
+  "notes": "Shenzhen Tencent Tianyou Technology Ltd；iOS6502749617，约3.52GB整包。Rust授权为官方商店自述，非本轮审阅授权文件。 成本、受众与业务为分析，非实机或经营实测。",
+  "dim_notes": {
+   "logic": "工程估计：采集制造建家与生存对抗需要规则边界与目标反馈。",
+   "art": "工程估计：孤岛、采集工具、建筑与生存资源涉及内容制作与适配。",
+   "server": "根据功能估计，不代表已分析实际架构或并发。"
+  }
+ },
+ "play": {
+  "core_loop": "来源转述：从零采集材料，制作工具武器并搭建庇护所，通过狩猎和资源管理应对饥饿、气候、野兽及其他玩家；资源投入防御和探索，再继续生存竞争。赛季规则、掉落损失与服务器重置细则待核。",
+  "highlights": [
+   "采集制造建家与生存对抗",
+   "设计分析：资源不足、食物与建筑耐久的反馈是否清晰"
+  ],
+  "innovations": [
+   "设计分析：采集制造建家与生存对抗可形成差异，但未验证首创性。"
+  ],
+  "target_user": "推断适合偏好采集制造建家与生存对抗的玩家，无年龄或留存样本。",
+  "monetization": "具体付费与赛季通行证未由本次正文确认，不从同类Rust经验补齐。",
+  "lifecycle": "判断：持续表现取决于内容、体验与运营，缺乏原作留存和回收数据，不从榜位推定盈利。"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "完整产品涉及较多内容或服务，先拆出采集制造建家与生存对抗验证，不假定能低成本完整复制。",
+  "suggestions": [
+   "先做离线采集、制造、建家闭环，单独验证资源消耗压力",
+   "资源不足、食物与建筑耐久的反馈是否清晰"
+  ],
+  "risks": [
+   "未披露的规则、网络与经济参数需要进一步确认。",
+   "用原创名称与资源；不将商店宣传或估计收益当成实测。"
+  ],
+  "effort": "60–100人日：原创素材的小规模核心原型估计，排除完整商用内容、授权和长期服务。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "推断：采集制造建家与生存对抗提供可理解的目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "推断：需要控制规则学习和重复操作负担。"
+    },
+    {
+     "lens": "业务",
+     "text": "先拆解采集制造建家与生存对抗的规则与配置工具，不直接复制完整产品。"
+    },
+    {
+     "lens": "业务",
+     "text": "用小样检验理解成本后再决定内容投入。"
+    }
+   ],
+   "how": [
+    "先做离线采集、制造、建家闭环，单独验证资源消耗压力；由策划和客户端完成基础小样。",
+    "资源不足、食物与建筑耐久的反馈是否清晰；记录理解、误操作和完成情况再决定扩展。"
+   ],
+   "gain": [
+    "预期形成采集制造建家与生存对抗的配置模型。",
+    "预期形成孤岛、采集工具、建筑与生存资源的资源需求表。",
+    "取得用户理解与误操作记录，不预报提升幅度。",
+    "识别服务、内容和规则边界的投入风险。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "未确认合作、授权或发行意愿，不能根据榜位预报收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "独立原创玩法小样",
+     "how": "先做离线采集、制造、建家闭环，单独验证资源消耗压力，先验证再接入现有产品。"
+    }
+   ]
+  },
+  "summary": "先验证采集制造建家与生存对抗。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "已读取所列可访问正文；核心描述为来源转述，未知细节在正文标明，不声称本轮试玩。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Shenzhen Tencent Tianyou Technology Ltd；iOS6502749617，约3.52GB整包。Rust授权为官方商店自述，非本轮审阅授权文件。",
+   "level": "inferred"
+  },
+  {
+   "claim": "成本、原型人日与预期业务收益是估计，不是原作经营或性能数据。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6502749617&country=cn"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "失控进化_26093e"
+}

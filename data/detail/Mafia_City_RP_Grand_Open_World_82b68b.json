@@ -1,0 +1,159 @@
+{
+ "schema_version": 1,
+ "name": "Mafia City RP:Grand Open World",
+ "updated_at": "2026-12-11",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Ngoc vinh trading service company limited",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 41,
+   "android/美区免费榜": 63
+  },
+  "platform_app_ids": {
+   "ios": "6803818063",
+   "android": "com.d24.rp.open.world.grand.gangster"
+  },
+  "first_seen": "2026-11-19",
+  "appearances": 3,
+  "best_rank": 41,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（未见技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "城市街区、车辆和步行角色；据来源描述，未实机观察。",
+  "dims": {
+   "engine": 4,
+   "art": 5,
+   "anim": 4,
+   "physics": 4,
+   "logic": 4,
+   "data": 3,
+   "server": 3,
+   "audio": 4
+  },
+  "cost_score": 3.88,
+  "cost_level": "高",
+  "asset_notes": "Google Play com.d24.rp.open.world.grand.gangster为基准；iOS6803818063查询无结果，不据此认定停服。不要混入GTA的Mafia City服务器资料。 包体含代码、运行库与音频，不等于纯美术资源。",
+  "notes": "Google Play com.d24.rp.open.world.grand.gangster为基准；iOS6803818063查询无结果，不据此认定停服。不要混入GTA的Mafia City服务器资料。 成本、受众与业务为分析，非实机或经营实测。",
+  "dim_notes": {
+   "logic": "工程估计：城市任务与自由漫游并存需要规则边界与目标反馈。",
+   "art": "工程估计：城市街区、车辆和步行角色涉及内容制作与适配。",
+   "server": "根据功能估计，不代表已分析实际架构或并发。"
+  }
+ },
+ "play": {
+  "core_loop": "来源转述：在城市自由探索或接取任务，通过驾驶、配送、逃脱及角色互动取得资源，提升角色能力后开放更复杂挑战，也可继续自由漫游。RP标题不直接证明有真人服务器，联机与警察经济系统未知。",
+  "highlights": [
+   "城市任务与自由漫游并存",
+   "设计分析：任务指引能否避免玩家在自由探索中失去目标"
+  ],
+  "innovations": [
+   "设计分析：城市任务与自由漫游并存可形成差异，但未验证首创性。"
+  ],
+  "target_user": "推断适合偏好城市任务与自由漫游并存的玩家，无年龄或留存样本。",
+  "monetization": "读取到的描述未明确商业化位置；广告与内购待核。",
+  "lifecycle": "判断：持续表现取决于内容、体验与运营，缺乏原作留存和回收数据，不从榜位推定盈利。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "完整产品涉及较多内容或服务，先拆出城市任务与自由漫游并存验证，不假定能低成本完整复制。",
+  "suggestions": [
+   "先用原创小街区实现步行、上车与一次配送，不扩展完整城市",
+   "任务指引能否避免玩家在自由探索中失去目标"
+  ],
+  "risks": [
+   "未披露的规则、网络与经济参数需要进一步确认。",
+   "用原创名称与资源；不将商店宣传或估计收益当成实测。"
+  ],
+  "effort": "60–100人日：原创素材的小规模核心原型估计，排除完整商用内容、授权和长期服务。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "推断：城市任务与自由漫游并存提供可理解的目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "推断：需要控制规则学习和重复操作负担。"
+    },
+    {
+     "lens": "业务",
+     "text": "先拆解城市任务与自由漫游并存的规则与配置工具，不直接复制完整产品。"
+    },
+    {
+     "lens": "业务",
+     "text": "用小样检验理解成本后再决定内容投入。"
+    }
+   ],
+   "how": [
+    "先用原创小街区实现步行、上车与一次配送，不扩展完整城市；由策划和客户端完成基础小样。",
+    "任务指引能否避免玩家在自由探索中失去目标；记录理解、误操作和完成情况再决定扩展。"
+   ],
+   "gain": [
+    "预期形成城市任务与自由漫游并存的配置模型。",
+    "预期形成城市街区、车辆和步行角色的资源需求表。",
+    "取得用户理解与误操作记录，不预报提升幅度。",
+    "识别服务、内容和规则边界的投入风险。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "未确认合作、授权或发行意愿，不能根据榜位预报收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "独立原创玩法小样",
+     "how": "先用原创小街区实现步行、上车与一次配送，不扩展完整城市，先验证再接入现有产品。"
+    }
+   ]
+  },
+  "summary": "先验证城市任务与自由漫游并存。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "已读取所列可访问正文；核心描述为来源转述，未知细节在正文标明，不声称本轮试玩。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Google Play com.d24.rp.open.world.grand.gangster为基准；iOS6803818063查询无结果，不据此认定停服。不要混入GTA的Mafia City服务器资料。",
+   "level": "inferred"
+  },
+  {
+   "claim": "成本、原型人日与预期业务收益是估计，不是原作经营或性能数据。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.d24.rp.open.world.grand.gangster&hl=en_US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Mafia_City_RP_Grand_Open_World_82b68b"
+}

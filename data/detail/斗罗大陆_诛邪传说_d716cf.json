@@ -1,0 +1,159 @@
+{
+ "schema_version": 1,
+ "name": "斗罗大陆:诛邪传说",
+ "updated_at": "2026-12-11",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "斗罗诛邪工作室",
+  "category_l1": "多人联机",
+  "category_l2": "冒险、剧情、3D、角色扮演",
+  "boards": [
+   "ios/国区免费榜",
+   "taptap/预约榜"
+  ],
+  "ranks": {
+   "taptap/预约榜": 67,
+   "ios/国区免费榜": 47
+  },
+  "platform_app_ids": {
+   "ios": "6748218382"
+  },
+  "first_seen": "2026-08-08",
+  "appearances": 9,
+  "best_rank": 3,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（未见技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "斗罗大世界、魂师与魂环魂印界面；据来源描述，未实机观察。",
+  "dims": {
+   "engine": 4,
+   "art": 5,
+   "anim": 5,
+   "physics": 4,
+   "logic": 5,
+   "data": 5,
+   "server": 5,
+   "audio": 4
+  },
+  "cost_score": 4.62,
+  "cost_level": "极高",
+  "asset_notes": "Guangzhou Zhongxu Shuke Information Technology Co.,Ltd.；iOS6748218382，约3.59GB整包。与海外Soul Land New World是不同目标，不共用其经济和PVP数值。 包体含代码、运行库与音频，不等于纯美术资源。",
+  "notes": "Guangzhou Zhongxu Shuke Information Technology Co.,Ltd.；iOS6748218382，约3.59GB整包。与海外Soul Land New World是不同目标，不共用其经济和PVP数值。 成本、受众与业务为分析，非实机或经营实测。",
+  "dim_notes": {
+   "logic": "工程估计：魂环与魂印构筑需要规则边界与目标反馈。",
+   "art": "工程估计：斗罗大世界、魂师与魂环魂印界面涉及内容制作与适配。",
+   "server": "根据功能估计，不代表已分析实际架构或并发。"
+  }
+ },
+ "play": {
+  "core_loop": "来源转述：扮演魂师完成探索与战斗，猎取并吸收魂环，利用魂环属性、魂技及魂印搭配形成成长，再挑战副本和多人内容。不同特性构筑与魂印配置可切换，具体吸收概率、交易规则及战力阈值未知。",
+  "highlights": [
+   "魂环与魂印构筑",
+   "设计分析：相同基础职业的两套插槽组合能否形成可理解的战斗差异"
+  ],
+  "innovations": [
+   "设计分析：魂环与魂印构筑可形成差异，但未验证首创性。"
+  ],
+  "target_user": "推断适合偏好魂环与魂印构筑的玩家，无年龄或留存样本。",
+  "monetization": "当前正文与系统介绍未明确全部付费点；成长材料不等于已确认付费售卖。",
+  "lifecycle": "判断：持续表现取决于内容、体验与运营，缺乏原作留存和回收数据，不从榜位推定盈利。"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "完整产品涉及较多内容或服务，先拆出魂环与魂印构筑验证，不假定能低成本完整复制。",
+  "suggestions": [
+   "以原创怪物技能和插槽搭配做小型成长原型，暂不做交易市场",
+   "相同基础职业的两套插槽组合能否形成可理解的战斗差异"
+  ],
+  "risks": [
+   "未披露的规则、网络与经济参数需要进一步确认。",
+   "用原创名称与资源；不将商店宣传或估计收益当成实测。"
+  ],
+  "effort": "60–100人日：原创素材的小规模核心原型估计，排除完整商用内容、授权和长期服务。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "推断：魂环与魂印构筑提供可理解的目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "推断：需要控制规则学习和重复操作负担。"
+    },
+    {
+     "lens": "业务",
+     "text": "先拆解魂环与魂印构筑的规则与配置工具，不直接复制完整产品。"
+    },
+    {
+     "lens": "业务",
+     "text": "用小样检验理解成本后再决定内容投入。"
+    }
+   ],
+   "how": [
+    "以原创怪物技能和插槽搭配做小型成长原型，暂不做交易市场；由策划和客户端完成基础小样。",
+    "相同基础职业的两套插槽组合能否形成可理解的战斗差异；记录理解、误操作和完成情况再决定扩展。"
+   ],
+   "gain": [
+    "预期形成魂环与魂印构筑的配置模型。",
+    "预期形成斗罗大世界、魂师与魂环魂印界面的资源需求表。",
+    "取得用户理解与误操作记录，不预报提升幅度。",
+    "识别服务、内容和规则边界的投入风险。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "未确认合作、授权或发行意愿，不能根据榜位预报收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "独立原创玩法小样",
+     "how": "以原创怪物技能和插槽搭配做小型成长原型，暂不做交易市场，先验证再接入现有产品。"
+    }
+   ]
+  },
+  "summary": "先验证魂环与魂印构筑。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "已读取所列可访问正文；核心描述为来源转述，未知细节在正文标明，不声称本轮试玩。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Guangzhou Zhongxu Shuke Information Technology Co.,Ltd.；iOS6748218382，约3.59GB整包。与海外Soul Land New World是不同目标，不共用其经济和PVP数值。",
+   "level": "inferred"
+  },
+  {
+   "claim": "成本、原型人日与预期业务收益是估计，不是原作经营或性能数据。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6748218382&country=cn",
+  "https://m.tanwan.com/zxcs/news/hj/590541.html"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "斗罗大陆_诛邪传说_d716cf"
+}

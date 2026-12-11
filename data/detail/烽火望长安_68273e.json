@@ -1,0 +1,264 @@
+{
+ "schema_version": 1,
+ "name": "烽火望长安",
+ "updated_at": "2026-12-11",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "星河奇遇",
+  "category_l1": "国风",
+  "category_l2": "历史、策略、卡牌",
+  "boards": [
+   "ios/国区免费榜",
+   "taptap/预约榜"
+  ],
+  "ranks": {
+   "taptap/预约榜": 6,
+   "ios/国区免费榜": 16
+  },
+  "platform_app_ids": {
+   "ios": "6755034452"
+  },
+  "first_seen": "2026-07-16",
+  "appearances": 10,
+  "best_rank": 6,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（本轮未获得直接技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "复古连环画与小人书质感，泛黄旧书页国风立绘",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 2,
+   "physics": 1,
+   "logic": 4,
+   "data": 4,
+   "server": 4,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "工程推断：城池经营、资源建筑、科技树、兵种克制、战法拆解、赛季目标与联盟集结攻城，SLG 骨架完整",
+   "art": "工程推断：上百名历史名将立绘需按典故定制，加上城池与建筑，包体约 591MB",
+   "server": "工程推断：联盟集结攻城、赛季制与跨服势力占领需要服务端"
+  },
+  "asset_notes": "连环画风格对单张立绘精度要求不高，可用 AI 生图加人工统一色调；城池建筑可复用图集",
+  "notes": "证据边界：以下为交付方对公开资料的综合转述，具体渠道关系、上线与数字未必已独立核实；按来源角色保留publisher，不臆断股权或马甲关系。10 人左右初创团队产品，技术栈偏轻，重点在 SLG 规则的减负设计而非表现 本轮无试玩、视频观看、收入或留存实测，工程难度与业务预期为判断。",
+  "cost_score": 3.0,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "来源转述/综合分析：建城池、升资源与军事建筑、走科技树，抽武将组阵容打资源地与城池，攻打用集结模式派人不用在线；赛季以历史战役为目标推进，武将靠特性与战法搭配。 精确关卡时长、收益、数值与操作限制未核，不视为本轮实测。",
+  "highlights": [
+   "机制判断/待验证：取消铺路、武将体力与统御值三大约束，建城短时完成，SLG 的等待与操作负担被砍掉大半",
+   "机制判断/待验证：战法拆解零损耗、武将置换永久免费，配错阵容可以随时重来",
+   "机制判断/待验证：攻城用集结模式，只派部队不用长时间在线盯战",
+   "机制判断/待验证：连环画质感的泛黄立绘配上典故，情怀点直接落在 80、90 后的水浒卡记忆上"
+  ],
+  "innovations": [
+   "设计分析：把 SLG 的三条核心摩擦（铺路、体力、统御）一次拆掉，用「减负」而不是「加玩法」来做差异化"
+  ],
+  "target_user": "人群推断、未有统计样本：28-45 岁男性历史与 SLG 用户，含三国志战略版类的轻中度玩家",
+  "monetization": "来源转述与商业化判断，具体当前售价、概率和广告频次未核：IAP 克制型：月卡加常规运营活动，官方承诺克制弹窗礼包；五连抽 390 元宝，每日 2 次免费加 1 次半价",
+  "lifecycle": "运营判断：持续表现依赖内容、体验和运营，未取得实际留存或回收数据，不从榜位断定利润。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "工程与产品判断：SLG 骨架是成熟模板，减负清单才是它的真正价值；照抄题材会与三国类产品正面撞车，必须换历史阶段或换玩法重心。",
+  "suggestions": [
+   "保留减负清单（零损耗拆战法、免费置换、集结攻城），题材换成「大航海」或「丝路商队」，用商战替代攻城",
+   "把「劝降敌将」扩展成核心循环的一环，用谋略替代纯数值碾压",
+   "赛季目标改成历史事件时间轴，让玩家沿时间推进而非刷同一张地图"
+  ],
+  "risks": [
+   "10 人团队产能有限，赛季与版本延期风险高，玩家已公开投诉",
+   "历史名将立绘涉及人物形象与文化表述，需注意审核",
+   "SLG 买量成本高，初创团队难以持续投放"
+  ],
+  "effort": "55–80 人日（1 前端 + 1.5 美术 + 1 策划 + 1 服务端）；小规模原创核心原型估计，不含完整商用内容、授权及长期服务。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "方案判断/待验证：玩家最买账的是「不用铺路、不用等建筑、不用卡体力」，测评稿直接把这些列为减负亮点，说明摩擦才是 SLG 的真实流失点"
+    },
+    {
+     "lens": "用户",
+     "text": "方案判断/待验证：历史名将加连环画立绘不需要教学，题材认知度极高，首日不会看不懂"
+    },
+    {
+     "lens": "业务",
+     "text": "方案判断/待验证：减负清单是纯规则设计，不依赖美术与 IP，可整块挪进自有产品的策略型活动，一周可验证"
+    },
+    {
+     "lens": "业务",
+     "text": "方案判断/待验证：我们缺的是把重度玩法的摩擦降到轻用户能接受的那一层，这份清单正好是可执行的标准"
+    }
+   ],
+   "how": [
+    "把「零损耗拆战法 + 免费置换 + 集结参与」三条写成规则基线，接进自有产品的策略活动，两周看参与率与流失率",
+    "把「劝降敌将」做成战后小玩法，A/B 对比战后停留时长"
+   ],
+   "gain": [
+    "预期收益、尚未验证：拿到一份可执行的 SLG 减负规则清单，省掉一轮重度玩法轻量化的试错",
+    "预期收益、尚未验证：验证集结模式能否降低在线时长要求而不掉参与率",
+    "预期收益、尚未验证：劝降机制可沉淀为战败后的补救设计，减少挫败流失",
+    "预期收益、尚未验证：规避重资产：不建城池大地图，只取规则"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "合作、授权与发行意愿未核，不从排名预报收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "地方文旅历史线路",
+     "how": "把城池换成城市节点，攻城换成打卡集章，赛季换成节庆主题线路"
+    }
+   ]
+  },
+  "summary": "SLG 减负清单可整块复用；题材需换位避撞车"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/a6/3a/69a63a95-15f7-ee25-8430-3b65abc6dccc/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（cn）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/c9/7a/82c97a60-e8c9-f087-6fa2-310d24afb6f9/0.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/b7/1f/d4b71f18-fca0-41b6-d45e-37297c844298/1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/fa/63/aefa639a-78d4-c6f2-d024-62c39d6b3988/2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/be/4a/18be4a82-8738-698b-956e-085fbd22ac23/3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/3c/7e/6a3c7ee3-a04f-9acb-e32a-2fd6c8fcff99/4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/ff/c6/98ffc68d-1641-48a0-a44c-c5a25030c29f/0.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/41/b9/d641b92e-5c1d-f382-fc3b-fad9d1e6e42e/1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/02/8b/67028b61-2ae9-7bce-25cc-6b28211904cb/2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3f/f1/89/3ff189e8-bf8d-11c4-33f3-2a7ed74a3eb2/3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/34/35/d83435c0-f2ef-5213-af95-572426deda48/4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 10"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "本档基于所列公开资料转述；事实、版本与推断局限见正文，不声称本轮试玩或经营实测。",
+   "level": "inferred"
+  },
+  {
+   "claim": "八维评分、人日、受众、业务及生命周期为分析估计，不是原作技术或经营披露。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://biz.tpp315.com/moment/803195755014652589",
+  "https://www.taptap.cn/app/716232/topic?group_label_id=1836673&page=11",
+  "https://www.bufan.com/games/15084.html",
+  "https://www.duoteyx.com/game/5371.html"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "烽火望长安",
+  "country": "cn",
+  "track_id": 6755034452,
+  "seller": "Yichun Ailetongtec Technology Co., Ltd.",
+  "genres": [
+   "游戏",
+   "策略",
+   "卡牌"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/a6/3a/69a63a95-15f7-ee25-8430-3b65abc6dccc/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/c9/7a/82c97a60-e8c9-f087-6fa2-310d24afb6f9/0.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/b7/1f/d4b71f18-fca0-41b6-d45e-37297c844298/1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/fa/63/aefa639a-78d4-c6f2-d024-62c39d6b3988/2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/be/4a/18be4a82-8738-698b-956e-085fbd22ac23/3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/3c/7e/6a3c7ee3-a04f-9acb-e32a-2fd6c8fcff99/4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/ff/c6/98ffc68d-1641-48a0-a44c-c5a25030c29f/0.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/41/b9/d641b92e-5c1d-f382-fc3b-fad9d1e6e42e/1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/02/8b/67028b61-2ae9-7bce-25cc-6b28211904cb/2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3f/f1/89/3ff189e8-bf8d-11c4-33f3-2a7ed74a3eb2/3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/34/35/d83435c0-f2ef-5213-af95-572426deda48/4.jpg/626x1112bb.jpg"
+  ],
+  "description": "“华夏论英雄”，论的是胸怀天下的豪杰；“奇谋定天下”，定的是靠谋略赢得的万里江山。 \n在《烽火望长安》里，你不再是一个历史的旁观者，而是多朝代的亲历者、创造者，从运筹帷幄到决胜千里。\n摒弃了传统重度策略游戏的框架，游戏以 “轻策略” 为设计理念，降低了操作的门槛，让您能更快速地上手并沉浸于历史的洪流之中！即刻加入，加入这场跨越五千年的智谋对决，在华夏的星空下，以奇谋铸就你的英雄之名。\n\n【横跨历史】\n游戏彻底打破了单一朝代的局限，颠覆性的构建了一个动态演进的多朝代历史长卷。你将不再置身于某个固定的朝代，而是能自由穿梭于华夏五千年的壮阔史诗：亲历秦汉的崛起与统一，感受大帝国的风范、投身三国鼎立的智谋对决，游走于敌友之间的战略周旋；见证大唐的万国来朝，领略其无与伦比的繁华与开放。\n\n【名将现世】\n游戏汇聚了华夏五千年历史的名臣武将。您可以招募并指挥那些耳熟能详的传奇人物：从兵仙韩信到抗倭名将戚继光，从铁血霸王项羽到风尘三侠红拂女，还有沉鱼落雁的西施、王昭君，貂蝉、杨玉环，更有流芳百世的名医扁鹊、华佗、张仲景。游戏以名将真实的背景故事创造出了一套独特技能与战略定位的核心玩法，你可以根据自己的需求，自由搭配不同时代的英雄，组建独一无二的梦幻阵容。\n\n【奇谋妙计】\n游戏拥有兵刃、谋略、辅助和治疗四大战法。一个强大的队伍，需要合理搭配这四类战法，形成【输出+控制+治疗】的黄金组合。你只需要根据武将的特性、兵种克制和敌方阵容，灵活拆解与搭配战法，进而构建出适应不同战场环境的“奇谋妙计”。\n\n【霸业终成】\n游戏主打轻度休闲，卸下重肝枷锁！在降低了策略游戏上手门槛和操作负担的同时，游戏保留了核心的策略博弈乐趣。你可以在任何碎片化的时间里轻松体验运筹帷幄的快感！无需铺路打地、无强制攻城，更无建筑倒计时催命——指尖轻点，轻松探索新的区域，经营自己的领地，纵横天下攻打城池、成就千秋霸业！",
+  "release_notes": "1.修复关卡进度榜进度回退问题，榜单以历史最高进度为准；修复评星榜星级不显示的问题。\n2.调整S2剧情队伍强度：优化范增、刘邦技能效果及刘邦队战法配置。\n3.修复完成订单任务后未正确跳转至委托-订单界面的问题。",
+  "file_size_bytes": 432131072,
+  "min_os": "14.0",
+  "version": "2.5.11",
+  "release_date": "2026-09-20",
+  "rating": 0,
+  "rating_count": 0,
+  "price": "免费",
+  "advisory": "12+",
+  "url": "https://apps.apple.com/cn/app/%E7%83%BD%E7%81%AB%E6%9C%9B%E9%95%BF%E5%AE%89/id6755034452?uo=4",
+  "fetched_at": "2026-09-21T01:09:45+08:00"
+ },
+ "slug": "烽火望长安_68273e"
+}

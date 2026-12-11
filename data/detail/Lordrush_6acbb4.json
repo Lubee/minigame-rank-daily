@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "name": "Lordrush",
+ "updated_at": "2026-12-11",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Century Games Innovation Pte. Ltd.",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 88
+  },
+  "platform_app_ids": {
+   "android": "com.s01.global"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 25,
+  "best_rank": 40,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（未见技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "中世纪城堡、塔与英雄单位；据来源描述，未实机观察。",
+  "dims": {
+   "engine": 4,
+   "art": 5,
+   "anim": 4,
+   "physics": 3,
+   "logic": 4,
+   "data": 5,
+   "server": 5,
+   "audio": 4
+  },
+  "cost_score": 4.25,
+  "cost_level": "极高",
+  "asset_notes": "Century Games Innovation Pte.Ltd.；iOS6759788962；约1.09GB整包。商店定位为塔防经营，不将同厂其他产品机制移入。 包体含代码、运行库与音频，不等于纯美术资源。",
+  "notes": "Century Games Innovation Pte.Ltd.；iOS6759788962；约1.09GB整包。商店定位为塔防经营，不将同厂其他产品机制移入。 成本、受众与业务为分析，非实机或经营实测。",
+  "dim_notes": {
+   "logic": "工程估计：城堡经营与塔防压力相连需要规则边界与目标反馈。",
+   "art": "工程估计：中世纪城堡、塔与英雄单位涉及内容制作与适配。",
+   "server": "根据功能估计，不代表已分析实际架构或并发。"
+  }
+ },
+ "play": {
+  "core_loop": "来源转述：收集木石铁等资源，建设城墙与防御塔、招募英雄并应对敌人波次；根据进攻路线调整部署，胜利后扩张城堡。分配居民工作与食物供给，并参与联盟和其他领主竞争。具体塔位、战斗控制与胜负条件待核。",
+  "highlights": [
+   "城堡经营与塔防压力相连",
+   "设计分析：资源不足时的升级与修墙选择是否容易理解"
+  ],
+  "innovations": [
+   "设计分析：城堡经营与塔防压力相连可形成差异，但未验证首创性。"
+  ],
+  "target_user": "推断适合偏好城堡经营与塔防压力相连的玩家，无年龄或留存样本。",
+  "monetization": "具体广告与内购点未核；成长和联盟竞争的变现空间仅属分析。",
+  "lifecycle": "判断：持续表现取决于内容、体验与运营，缺乏原作留存和回收数据，不从榜位推定盈利。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "完整产品涉及较多内容或服务，先拆出城堡经营与塔防压力相连验证，不假定能低成本完整复制。",
+  "suggestions": [
+   "先做单地图资源分配与两种防御塔，去掉联盟和长线付费",
+   "资源不足时的升级与修墙选择是否容易理解"
+  ],
+  "risks": [
+   "未披露的规则、网络与经济参数需要进一步确认。",
+   "用原创名称与资源；不将商店宣传或估计收益当成实测。"
+  ],
+  "effort": "60–100人日：原创素材的小规模核心原型估计，排除完整商用内容、授权和长期服务。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "推断：城堡经营与塔防压力相连提供可理解的目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "推断：需要控制规则学习和重复操作负担。"
+    },
+    {
+     "lens": "业务",
+     "text": "先拆解城堡经营与塔防压力相连的规则与配置工具，不直接复制完整产品。"
+    },
+    {
+     "lens": "业务",
+     "text": "用小样检验理解成本后再决定内容投入。"
+    }
+   ],
+   "how": [
+    "先做单地图资源分配与两种防御塔，去掉联盟和长线付费；由策划和客户端完成基础小样。",
+    "资源不足时的升级与修墙选择是否容易理解；记录理解、误操作和完成情况再决定扩展。"
+   ],
+   "gain": [
+    "预期形成城堡经营与塔防压力相连的配置模型。",
+    "预期形成中世纪城堡、塔与英雄单位的资源需求表。",
+    "取得用户理解与误操作记录，不预报提升幅度。",
+    "识别服务、内容和规则边界的投入风险。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "未确认合作、授权或发行意愿，不能根据榜位预报收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "独立原创玩法小样",
+     "how": "先做单地图资源分配与两种防御塔，去掉联盟和长线付费，先验证再接入现有产品。"
+    }
+   ]
+  },
+  "summary": "先验证城堡经营与塔防压力相连。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "已读取所列可访问正文；核心描述为来源转述，未知细节在正文标明，不声称本轮试玩。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Century Games Innovation Pte.Ltd.；iOS6759788962；约1.09GB整包。商店定位为塔防经营，不将同厂其他产品机制移入。",
+   "level": "inferred"
+  },
+  {
+   "claim": "成本、原型人日与预期业务收益是估计，不是原作经营或性能数据。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6759788962&country=us"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Lordrush_6acbb4"
+}

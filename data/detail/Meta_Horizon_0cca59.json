@@ -1,0 +1,160 @@
+{
+ "schema_version": 1,
+ "name": "Meta Horizon",
+ "updated_at": "2026-12-11",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Meta Platforms Inc",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 83,
+   "ios/美区免费榜": 94
+  },
+  "platform_app_ids": {
+   "android": "com.oculus.twilight",
+   "ios": "1366478176"
+  },
+  "first_seen": "2026-09-04",
+  "appearances": 4,
+  "best_rank": 81,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（未见技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "多人世界、虚拟形象与社交界面；据来源描述，未实机观察。",
+  "dims": {
+   "engine": 5,
+   "art": 5,
+   "anim": 4,
+   "physics": 4,
+   "logic": 5,
+   "data": 4,
+   "server": 5,
+   "audio": 4
+  },
+  "cost_score": 4.5,
+  "cost_level": "极高",
+  "asset_notes": "Meta Platforms,Inc.；iOS1366478176与com.oculus.twilight。分析手机应用，不把所有Quest或VR端功能当成手机已有能力。 包体含代码、运行库与音频，不等于纯美术资源。",
+  "notes": "Meta Platforms,Inc.；iOS1366478176与com.oculus.twilight。分析手机应用，不把所有Quest或VR端功能当成手机已有能力。 成本、受众与业务为分析，非实机或经营实测。",
+  "dim_notes": {
+   "logic": "工程估计：多人内容发现与社交身份需要规则边界与目标反馈。",
+   "art": "工程估计：多人世界、虚拟形象与社交界面涉及内容制作与适配。",
+   "server": "根据功能估计，不代表已分析实际架构或并发。"
+  }
+ },
+ "play": {
+  "core_loop": "来源转述：选择不同创作者的多人游戏或世界，独自进入或邀请朋友体验任务、奖励与排行榜，再更换世界；通过虚拟形象装扮、聊天和分享形成社交回访。平台中各游戏规则不同，不存在统一的战斗胜负循环。",
+  "highlights": [
+   "多人内容发现与社交身份",
+   "设计分析：好友邀请能否缩短进入共同活动的步骤"
+  ],
+  "innovations": [
+   "设计分析：多人内容发现与社交身份可形成差异，但未验证首创性。"
+  ],
+  "target_user": "推断适合偏好多人内容发现与社交身份的玩家，无年龄或留存样本。",
+  "monetization": "头像装扮和内容生态可能支持变现是判断；本轮未核当前价格或创作者分成。",
+  "lifecycle": "判断：持续表现取决于内容、体验与运营，缺乏原作留存和回收数据，不从榜位推定盈利。"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "完整产品涉及较多内容或服务，先拆出多人内容发现与社交身份验证，不假定能低成本完整复制。",
+  "suggestions": [
+   "只验证小规模房间邀请、个人形象和原创活动入口，不复制整个平台",
+   "好友邀请能否缩短进入共同活动的步骤"
+  ],
+  "risks": [
+   "未披露的规则、网络与经济参数需要进一步确认。",
+   "用原创名称与资源；不将商店宣传或估计收益当成实测。"
+  ],
+  "effort": "60–100人日：原创素材的小规模核心原型估计，排除完整商用内容、授权和长期服务。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "推断：多人内容发现与社交身份提供可理解的目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "推断：需要控制规则学习和重复操作负担。"
+    },
+    {
+     "lens": "业务",
+     "text": "先拆解多人内容发现与社交身份的规则与配置工具，不直接复制完整产品。"
+    },
+    {
+     "lens": "业务",
+     "text": "用小样检验理解成本后再决定内容投入。"
+    }
+   ],
+   "how": [
+    "只验证小规模房间邀请、个人形象和原创活动入口，不复制整个平台；由策划和客户端完成基础小样。",
+    "好友邀请能否缩短进入共同活动的步骤；记录理解、误操作和完成情况再决定扩展。"
+   ],
+   "gain": [
+    "预期形成多人内容发现与社交身份的配置模型。",
+    "预期形成多人世界、虚拟形象与社交界面的资源需求表。",
+    "取得用户理解与误操作记录，不预报提升幅度。",
+    "识别服务、内容和规则边界的投入风险。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "未确认合作、授权或发行意愿，不能根据榜位预报收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "独立原创玩法小样",
+     "how": "只验证小规模房间邀请、个人形象和原创活动入口，不复制整个平台，先验证再接入现有产品。"
+    }
+   ]
+  },
+  "summary": "先验证多人内容发现与社交身份。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "已读取所列可访问正文；核心描述为来源转述，未知细节在正文标明，不声称本轮试玩。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Meta Platforms,Inc.；iOS1366478176与com.oculus.twilight。分析手机应用，不把所有Quest或VR端功能当成手机已有能力。",
+   "level": "inferred"
+  },
+  {
+   "claim": "成本、原型人日与预期业务收益是估计，不是原作经营或性能数据。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=1366478176&country=us",
+  "https://play.google.com/store/apps/details?id=com.oculus.twilight&hl=en_US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Meta_Horizon_0cca59"
+}

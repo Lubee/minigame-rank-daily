@@ -1,0 +1,159 @@
+{
+ "schema_version": 1,
+ "name": "绿梦:时空之声",
+ "updated_at": "2026-12-11",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "绿梦工作室",
+  "category_l1": "二次元",
+  "category_l2": "冒险、3D、策略、美少女、横版、科幻、角色扮演、动作",
+  "boards": [
+   "ios/国区免费榜",
+   "taptap/预约榜"
+  ],
+  "ranks": {
+   "taptap/预约榜": 3,
+   "ios/国区免费榜": 20
+  },
+  "platform_app_ids": {
+   "ios": "6791432398"
+  },
+  "first_seen": "2026-07-06",
+  "appearances": 58,
+  "best_rank": 1,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（未见技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "近未来横版关卡、角色与侵蚀场景；据来源描述，未实机观察。",
+  "dims": {
+   "engine": 4,
+   "art": 5,
+   "anim": 5,
+   "physics": 4,
+   "logic": 5,
+   "data": 4,
+   "server": 3,
+   "audio": 4
+  },
+  "cost_score": 4.25,
+  "cost_level": "极高",
+  "asset_notes": "Shanghai Zhuzi Lvmeng Network Technology Co.,Ltd.；iOS6791432398，约2.32GB整包。横版不等于2D资源，引擎与实际资源管线未披露。 包体含代码、运行库与音频，不等于纯美术资源。",
+  "notes": "Shanghai Zhuzi Lvmeng Network Technology Co.,Ltd.；iOS6791432398，约2.32GB整包。横版不等于2D资源，引擎与实际资源管线未披露。 成本、受众与业务为分析，非实机或经营实测。",
+  "dim_notes": {
+   "logic": "工程估计：横版探索与队伍切换需要规则边界与目标反馈。",
+   "art": "工程估计：近未来横版关卡、角色与侵蚀场景涉及内容制作与适配。",
+   "server": "根据功能估计，不代表已分析实际架构或并发。"
+  }
+ },
+ "play": {
+  "core_loop": "来源转述：在横版关卡探索和战斗，按敌人及环境切换合适角色并组合技能，完成目标推进剧情；通过队伍与装备准备挑战更复杂区域。三人即时切换来自官方论坛介绍，精确削韧、援护和奖励参数需另核。",
+  "highlights": [
+   "横版探索与队伍切换",
+   "设计分析：换人能否同时改善战斗决策和路径探索，而非增加操作负担"
+  ],
+  "innovations": [
+   "设计分析：横版探索与队伍切换可形成差异，但未验证首创性。"
+  ],
+  "target_user": "推断适合偏好横版探索与队伍切换的玩家，无年龄或留存样本。",
+  "monetization": "当前来源未核具体抽取、角色付费或广告方式，保留未知。",
+  "lifecycle": "判断：持续表现取决于内容、体验与运营，缺乏原作留存和回收数据，不从榜位推定盈利。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "完整产品涉及较多内容或服务，先拆出横版探索与队伍切换验证，不假定能低成本完整复制。",
+  "suggestions": [
+   "先做两角色互补能力的小关卡，用原创场景验证战斗和探索协作",
+   "换人能否同时改善战斗决策和路径探索，而非增加操作负担"
+  ],
+  "risks": [
+   "未披露的规则、网络与经济参数需要进一步确认。",
+   "用原创名称与资源；不将商店宣传或估计收益当成实测。"
+  ],
+  "effort": "60–100人日：原创素材的小规模核心原型估计，排除完整商用内容、授权和长期服务。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "推断：横版探索与队伍切换提供可理解的目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "推断：需要控制规则学习和重复操作负担。"
+    },
+    {
+     "lens": "业务",
+     "text": "先拆解横版探索与队伍切换的规则与配置工具，不直接复制完整产品。"
+    },
+    {
+     "lens": "业务",
+     "text": "用小样检验理解成本后再决定内容投入。"
+    }
+   ],
+   "how": [
+    "先做两角色互补能力的小关卡，用原创场景验证战斗和探索协作；由策划和客户端完成基础小样。",
+    "换人能否同时改善战斗决策和路径探索，而非增加操作负担；记录理解、误操作和完成情况再决定扩展。"
+   ],
+   "gain": [
+    "预期形成横版探索与队伍切换的配置模型。",
+    "预期形成近未来横版关卡、角色与侵蚀场景的资源需求表。",
+    "取得用户理解与误操作记录，不预报提升幅度。",
+    "识别服务、内容和规则边界的投入风险。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "未确认合作、授权或发行意愿，不能根据榜位预报收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "独立原创玩法小样",
+     "how": "先做两角色互补能力的小关卡，用原创场景验证战斗和探索协作，先验证再接入现有产品。"
+    }
+   ]
+  },
+  "summary": "先验证横版探索与队伍切换。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "已读取所列可访问正文；核心描述为来源转述，未知细节在正文标明，不声称本轮试玩。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Shanghai Zhuzi Lvmeng Network Technology Co.,Ltd.；iOS6791432398，约2.32GB整包。横版不等于2D资源，引擎与实际资源管线未披露。",
+   "level": "inferred"
+  },
+  {
+   "claim": "成本、原型人日与预期业务收益是估计，不是原作经营或性能数据。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6791432398&country=cn",
+  "https://www.taptap.cn/moment/859801624594350502"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "绿梦_时空之声_3e3be2"
+}
