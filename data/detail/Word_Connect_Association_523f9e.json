@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "name": "Word Connect Association",
+ "updated_at": "2026-12-12",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "PlaySimple Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 85
+  },
+  "platform_app_ids": {
+   "android": "in.playsimple.wordtrip.association"
+  },
+  "first_seen": "2026-08-23",
+  "appearances": 20,
+  "best_rank": 58,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（未见技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "词语卡片、连接路径与类别反馈；据商店描述，未观察实机。",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 1,
+   "physics": 1,
+   "logic": 4,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 1.88,
+  "cost_level": "低",
+  "asset_notes": "素材包括词语卡片、连接路径与类别反馈；没有读取到可靠当前包体，按内容种类估算，不用下载量推算资源大小。",
+  "notes": "PlaySimple Games；in.playsimple.wordtrip.association。商店称离线可玩只是来源陈述，未实际断网验证。 引擎、收入、留存及广告频次未知；工程成本和业务收益属于判断。",
+  "dim_notes": {
+   "logic": "工程估计：语义关联与多解歧义控制的关卡可解性与边界判定需要校验。",
+   "art": "按词语卡片、连接路径与类别反馈估计资产投入，未取得资源清单。",
+   "physics": "碰撞或运动难度为原型实现判断，不代表已知原作算法。"
+  }
+ },
+ "play": {
+  "core_loop": "商店来源转述：观察看似无关的词语，按类别、主题或概念建立关联，拖动连接合适词语完成题目，逐关处理更复杂语义。连接数量、错误扣分和通关步数未披露，不混入同名拼字填格机制。",
+  "highlights": [
+   "机制分析：语义关联与多解歧义控制",
+   "决策分析：对比提示类别与无提示时的多解争议和完成率"
+  ],
+  "innovations": [
+   "设计判断：语义关联与多解歧义控制可作为玩法组合参考，未验证首创性。"
+  ],
+  "target_user": "推断适合喜欢语义关联与多解歧义控制的碎片时间玩家，无人群统计。",
+  "monetization": "商店标注含广告；具体广告点、频次和内购内容未核，不从榜位推断收入。",
+  "lifecycle": "分析：关卡供给、可解性和操作公平性影响复玩；缺少本作留存与回收数据，不预报生命周期。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "建议只拆解语义关联与多解歧义控制，用原创资源验证核心反馈，不假定完整照搬能盈利。",
+  "suggestions": [
+   "先用中文生活词汇做原创关联题库",
+   "对比提示类别与无提示时的多解争议和完成率"
+  ],
+  "risks": [
+   "未披露的规则与失败条件需在立项前补核。",
+   "相似名称产品较多，关卡、图标与素材不能直接挪用。"
+  ],
+  "effort": "15–30人日：原创素材的小规模核心原型估计，不含完整商业内容与长期运营。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "推断：语义关联与多解歧义控制提供明确的短局目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "推断：需要减少误操作和难以理解的失败反馈。"
+    },
+    {
+     "lens": "业务",
+     "text": "先实现语义关联与多解歧义控制的配置与验证工具，避免过早量产内容。"
+    },
+    {
+     "lens": "业务",
+     "text": "小样验证规则与反馈后再决定接入现有产品。"
+    }
+   ],
+   "how": [
+    "先用中文生活词汇做原创关联题库；由策划与客户端共同实现少量关卡。",
+    "对比提示类别与无提示时的多解争议和完成率；记录完成率、误操作和失败原因。"
+   ],
+   "gain": [
+    "预期沉淀语义关联与多解歧义控制的可配置规则。",
+    "形成词语卡片、连接路径与类别反馈的原创资源需求表。",
+    "取得规则理解与失败归因的记录，不预报提升幅度。",
+    "提前识别关卡生产和技术边界的投入风险。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "仅作选品分析；未确认合作、授权或发行意愿。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "现有产品的独立原创活动",
+     "how": "先用中文生活词汇做原创关联题库，验证后再判断是否接入主线。"
+    }
+   ]
+  },
+  "summary": "先验证语义关联与多解歧义控制。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "已读取对应商店正文，核心机制为有限来源转述；未披露细节明确标未知，非本轮试玩。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "PlaySimple Games；in.playsimple.wordtrip.association。商店称离线可玩只是来源陈述，未实际断网验证。",
+   "level": "inferred"
+  },
+  {
+   "claim": "八维分数、人日、受众与收益为估计，单一核心来源存在局限；未看视频、不声称实测。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=in.playsimple.wordtrip.association&hl=en_US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Word_Connect_Association_523f9e"
+}

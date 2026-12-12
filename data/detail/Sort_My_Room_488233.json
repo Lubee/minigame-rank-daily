@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "name": "Sort My Room",
+ "updated_at": "2026-12-12",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Casual Games For Fun",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 41
+  },
+  "platform_app_ids": {
+   "android": "com.hw.sort.my.room"
+  },
+  "first_seen": "2026-12-07",
+  "appearances": 5,
+  "best_rank": 41,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（未见技术披露）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "杂乱房间、日用品与分类篮；据商店描述，未观察实机。",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 1,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.0,
+  "cost_level": "低",
+  "asset_notes": "素材包括杂乱房间、日用品与分类篮；没有读取到可靠当前包体，按内容种类估算，不用下载量推算资源大小。",
+  "notes": "Casual Games For Fun；com.hw.sort.my.room。同题材并非同作，不能套用此前Tidy House等产品槽位和失败参数。 引擎、收入、留存及广告频次未知；工程成本和业务收益属于判断。",
+  "dim_notes": {
+   "logic": "工程估计：按类别清单收纳与有限空间的关卡可解性与边界判定需要校验。",
+   "art": "按杂乱房间、日用品与分类篮估计资产投入，未取得资源清单。",
+   "physics": "碰撞或运动难度为原型实现判断，不代表已知原作算法。"
+  }
+ },
+ "play": {
+  "core_loop": "商店来源转述：查看储物篮的类别要求，在杂乱房间点击匹配物件归类，合理利用有限篮子和暂存空间，逐步清空房间；页面有耗时记录与效率挑战，不等同于倒计时失败。",
+  "highlights": [
+   "机制分析：按类别清单收纳与有限空间",
+   "决策分析：比较接近完成类别优先与随意收集的堵塞次数"
+  ],
+  "innovations": [
+   "设计判断：按类别清单收纳与有限空间可作为玩法组合参考，未验证首创性。"
+  ],
+  "target_user": "推断适合喜欢按类别清单收纳与有限空间的碎片时间玩家，无人群统计。",
+  "monetization": "商店标注含广告；具体广告点、频次和内购内容未核，不从榜位推断收入。",
+  "lifecycle": "分析：关卡供给、可解性和操作公平性影响复玩；缺少本作留存与回收数据，不预报生命周期。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "建议只拆解按类别清单收纳与有限空间，用原创资源验证核心反馈，不假定完整照搬能盈利。",
+  "suggestions": [
+   "用原创搬家物品做分类篮和暂存区",
+   "比较接近完成类别优先与随意收集的堵塞次数"
+  ],
+  "risks": [
+   "未披露的规则与失败条件需在立项前补核。",
+   "相似名称产品较多，关卡、图标与素材不能直接挪用。"
+  ],
+  "effort": "15–30人日：原创素材的小规模核心原型估计，不含完整商业内容与长期运营。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "推断：按类别清单收纳与有限空间提供明确的短局目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "推断：需要减少误操作和难以理解的失败反馈。"
+    },
+    {
+     "lens": "业务",
+     "text": "先实现按类别清单收纳与有限空间的配置与验证工具，避免过早量产内容。"
+    },
+    {
+     "lens": "业务",
+     "text": "小样验证规则与反馈后再决定接入现有产品。"
+    }
+   ],
+   "how": [
+    "用原创搬家物品做分类篮和暂存区；由策划与客户端共同实现少量关卡。",
+    "比较接近完成类别优先与随意收集的堵塞次数；记录完成率、误操作和失败原因。"
+   ],
+   "gain": [
+    "预期沉淀按类别清单收纳与有限空间的可配置规则。",
+    "形成杂乱房间、日用品与分类篮的原创资源需求表。",
+    "取得规则理解与失败归因的记录，不预报提升幅度。",
+    "提前识别关卡生产和技术边界的投入风险。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "仅作选品分析；未确认合作、授权或发行意愿。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "现有产品的独立原创活动",
+     "how": "用原创搬家物品做分类篮和暂存区，验证后再判断是否接入主线。"
+    }
+   ]
+  },
+  "summary": "先验证按类别清单收纳与有限空间。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "已读取对应商店正文，核心机制为有限来源转述；未披露细节明确标未知，非本轮试玩。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Casual Games For Fun；com.hw.sort.my.room。同题材并非同作，不能套用此前Tidy House等产品槽位和失败参数。",
+   "level": "inferred"
+  },
+  {
+   "claim": "八维分数、人日、受众与收益为估计，单一核心来源存在局限；未看视频、不声称实测。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.hw.sort.my.room&hl=en_US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Sort_My_Room_488233"
+}

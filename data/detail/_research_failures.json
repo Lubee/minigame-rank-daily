@@ -454,5 +454,31 @@
   "acceptance_stopped": true,
   "acceptance_stop_reason": "交付只有点按/拖拽、过关、广告等任意短局可套用描述，仍无具体操作对象、目标与规则；本轮扩大检索仅见榜单及按名称猜测的同一拆解，不能形成可识别核心循环。属空壳验收停止，非访问故障、非缺官方资料。",
   "acceptance_task_id": "workbuddy-2026-12-10-20"
+ },
+ "最牛大冒险": {
+  "name": "最牛大冒险",
+  "rounds": {
+   "acceptance:2026-12-12:review1": {
+    "type": "acceptance_rejection",
+    "reason": "扩大检索仍只有榜单与不一致的推图养成/冒险解谜猜测，没有可识别的局内规则，无法形成具体分析；非缺官方资料。",
+    "recorded_at": "2026-12-12"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "扩大检索仍只有榜单与不一致的推图养成/冒险解谜猜测，没有可识别的局内规则，无法形成具体分析；非缺官方资料。",
+  "acceptance_task_id": "workbuddy-2026-12-12-20"
+ },
+ "就你能消": {
+  "name": "就你能消",
+  "rounds": {
+   "acceptance:2026-12-12:review1": {
+    "type": "acceptance_rejection",
+    "reason": "原稿槽位三消来源为近名《就你还能消》，同作关系未建立；扩大检索未取得目标作品可用核心规则。",
+    "recorded_at": "2026-12-12"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "原稿槽位三消来源为近名《就你还能消》，同作关系未建立；扩大检索未取得目标作品可用核心规则。",
+  "acceptance_task_id": "workbuddy-2026-12-12-20"
  }
 }

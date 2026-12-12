@@ -1,0 +1,251 @@
+{
+ "schema_version": 1,
+ "name": "极速赛车向前冲",
+ "updated_at": "2026-12-12",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "深圳市引力乐园科技有限公司",
+  "category_l1": "1",
+  "category_l2": "",
+  "boards": [
+   "douyin/热门榜"
+  ],
+  "ranks": {
+   "douyin/热门榜": 36
+  },
+  "platform_app_ids": {
+   "douyin": "tt122964948d19da2402"
+  },
+  "first_seen": "2026-06-30",
+  "appearances": 75,
+  "best_rank": 15,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "卡通低多边形风，多地形（城市、沙漠、雪地、月球）",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 2,
+   "physics": 4,
+   "logic": 3,
+   "data": 4,
+   "server": 2,
+   "audio": 2
+  },
+  "dim_notes": {
+   "physics": "2D 刚体爬坡是最吃手感的品类：车身平衡、轮胎抓地、翻车判定三者耦合，调不好直接劝退",
+   "data": "引擎/轮胎/悬挂/底盘四条零件线 + 车辆解锁，是典型数值成长闭环，也是内购的落点",
+   "logic": "数十关地形 + 每关地形参数，需要关卡编辑器而不是手摆"
+  },
+  "asset_notes": "安卓包 34–94MB，2D 卡通贴图为主，零件与车辆是主要素材量，可用 3D 低模渲染成 2D 再压缩",
+  "notes": "技术维度与成本是公开玩法基础上的工程估算，未读取源码或包体。",
+  "cost_score": 2.88,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "操控车辆在起伏地形前进，利用加速、后退调整爬坡和平衡，避免翻车，完成路线后取得奖励并强化车辆，再挑战后续路线。依据同名下载站介绍，零件数值和付费点未核实。",
+  "highlights": [
+   "「差一点爬上去」的物理博弈，油门给早一秒就翻车，给晚一秒就溜坡"
+  ],
+  "innovations": [
+   "基于所注明来源分析组合价值，未证明首创机制。"
+  ],
+  "target_user": "对应题材与玩法用户，年龄性别分布未核实。",
+  "monetization": "商业化推断：轻量关卡可评估自愿提示广告，养成内容可评估角色、外观或内容付费；未实测具体广告和内购配置。",
+  "lifecycle": "内容更新与真实留存决定持续性，不凭榜位认定收入、买量或寿命。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "参考注明的基准玩法制作原型，核心规则与目标反馈可研究；不把同名渠道未确认关系当作事实。",
+  "suggestions": [
+   "先实现单个完整循环：操控车辆在起伏地形前进，利用加速、后退调整爬坡和平衡，避免翻车，完成路线后取得奖励并强化车辆，再挑战后续路线",
+   "用自有素材记录理解率、完成率和再玩意愿，再决定内容扩展。"
+  ],
+  "risks": [
+   "同名渠道版本差异需后续样本校正。",
+   "网络描述不能证明实际留存、收益或素材授权。"
+  ],
+  "effort": "按原型、内容和服务端需求拆分估算，不以单关工时承诺完整作品。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "分析建议：明确对象、目标与结果反馈，降低首次理解成本。"
+    },
+    {
+     "lens": "用户",
+     "text": "分析建议：用短阶段反馈观察重复挑战意愿。"
+    },
+    {
+     "lens": "业务",
+     "text": "针对本档案核心循环制作独立样本，验证交互可用性。"
+    },
+    {
+     "lens": "业务",
+     "text": "分开估算规则与内容制作，避免把原型成本等同整作成本。"
+    }
+   ],
+   "how": [
+    "自有资源实现样本：操控车辆在起伏地形前进，利用加速、后退调整爬坡和平衡，避免翻车，完成路线后取得奖励并强化车辆，再挑战后续路线",
+    "记录目标理解、完成率和失败位置，据此决定继续或停止。"
+   ],
+   "gain": [
+    "获得目标理解证据。",
+    "形成可调节规则样本。",
+    "识别内容与技术成本。",
+    "用样本校正网络研究。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "确认题材权利、样本表现与实际成本后评估合作。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部原型评审",
+     "how": "围绕本档案核心循环验证目标反馈并修订研究。"
+    }
+   ]
+  }
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/8a/40/5d8a4067-0a0b-83b2-2e76-55fe534393e8/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（cn）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/32/f4/4d32f4bb-c1b4-e51f-8f96-fe2ff7e3a9e0/cd12823c-a2ff-469c-adce-3d5a1abde04b_5.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/d1/57/0cd1578e-fcb6-3255-cc31-204104ed7ed9/3ccec92d-be01-4497-9fd5-f2baaf886a9d_2.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/bd/f8/80bdf8a7-3d26-bde7-4761-7f0ffddb009c/de59ee75-abf8-4d38-94c3-ec152ceefa7f_3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/bf/1f/c9bf1fce-391b-9a6a-bd47-892c69bcba57/f38c1ec7-8b4f-4187-beb2-665bcdf6d502_4.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/97/b6/5897b69b-1240-5d56-2369-2a623b8012f3/326e5159-c84e-4868-93b8-054c1c772bfc_1.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/db/70/a8db7045-49cc-422b-68b3-5fbc14df7a2d/6aa6291f-1717-4e76-9675-1d866ac7cfca_4.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/16/b0/c416b03f-da10-3282-26e9-d34c70bc4957/5a49876e-fc0c-49bf-be69-498e6901758c_2.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/24/fd/6524fd23-ed70-1a8f-6bb8-227eefb45990/e6802d37-b45c-4ca9-a221-2e1499222e20_3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/04/22/4e04223e-4a14-a356-6df4-5586d35c3606/2f706080-e2c6-41c3-a825-32a14ab48274_5.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/af/6c/0faf6cc2-bcec-60b0-8f1e-dd81cf9d680d/81c55fe2-ef10-4371-abac-cb802c6a78fe_1.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 10"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "操控车辆在起伏地形前进，利用加速、后退调整爬坡和平衡，避免翻车，完成路线后取得奖励并强化车辆，再挑战后续路线。依据同名下载站介绍，零件数值和付费点未核实。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://www.lightgame.cc/game/douyin-a8ff013ee5.html",
+  "https://shouyou.3dmgame.com/android/562653.html",
+  "https://m.itmop.com/downinfo/643047.html"
+ ],
+ "notes": "验收采用网络资料与标注推断，版本边界：操控车辆在起伏地形前进，利用加速、后退调整爬坡和平衡，避免翻车，完成路线后取得奖励并强化车辆，再挑战后续路线。依据同名下载站介绍，零件数值和付费点未核实。",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 0.915,
+  "match_name": "极速赛车向前冲！-太空车3",
+  "country": "cn",
+  "track_id": 6476737962,
+  "seller": "Shenzhen Gravity Park Technology Co., Ltd",
+  "genres": [
+   "游戏",
+   "休闲",
+   "竞速"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/8a/40/5d8a4067-0a0b-83b2-2e76-55fe534393e8/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/32/f4/4d32f4bb-c1b4-e51f-8f96-fe2ff7e3a9e0/cd12823c-a2ff-469c-adce-3d5a1abde04b_5.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/d1/57/0cd1578e-fcb6-3255-cc31-204104ed7ed9/3ccec92d-be01-4497-9fd5-f2baaf886a9d_2.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/bd/f8/80bdf8a7-3d26-bde7-4761-7f0ffddb009c/de59ee75-abf8-4d38-94c3-ec152ceefa7f_3.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/bf/1f/c9bf1fce-391b-9a6a-bd47-892c69bcba57/f38c1ec7-8b4f-4187-beb2-665bcdf6d502_4.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/97/b6/5897b69b-1240-5d56-2369-2a623b8012f3/326e5159-c84e-4868-93b8-054c1c772bfc_1.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/db/70/a8db7045-49cc-422b-68b3-5fbc14df7a2d/6aa6291f-1717-4e76-9675-1d866ac7cfca_4.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/16/b0/c416b03f-da10-3282-26e9-d34c70bc4957/5a49876e-fc0c-49bf-be69-498e6901758c_2.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/24/fd/6524fd23-ed70-1a8f-6bb8-227eefb45990/e6802d37-b45c-4ca9-a221-2e1499222e20_3.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/04/22/4e04223e-4a14-a356-6df4-5586d35c3606/2f706080-e2c6-41c3-a825-32a14ab48274_5.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/af/6c/0faf6cc2-bcec-60b0-8f1e-dd81cf9d680d/81c55fe2-ef10-4371-abac-cb802c6a78fe_1.png/626x1112bb.jpg"
+  ],
+  "description": "《极速赛车向前冲！-太空车3》震撼来袭！作为经典“太空车”系列第三部作品，本作全面升级车辆改装、地形挑战与竞速体验，带你开启更加刺激的越野赛车冒险！\n组装你的赛车，征服十二星座赛道！\n这不只是一场速度竞赛，更是一场关于组装策略、驾驶技术与临场判断的考验。\n\n游戏设有 12 张星座主题竞速地图，每张地图都有独特的地形、障碍与通关难点。面对陡峭山坡、松软沙地、湿滑泥路或连续飞跃，单纯追求最高速度并不一定能获胜。观察赛道特性、调整零件配置，打造真正适合当前挑战的赛车。\n\n自由组装，每个零件都会影响表现\n引擎：决定速度与爬坡能力\n引擎是赛车的动力核心，影响最高速度与爬坡表现。想要征服高低起伏的山地、沙漠及其他复杂地形，强劲动力不可或缺。\n\n轮胎：提升抓地力与操控性\n不同胎面适合不同环境。选择合适的轮胎，可以减少泥地、沙地与湿滑路面造成的打滑，让过弯与加速更加稳定。\n\n悬挂：保持平衡并吸收冲击\n高性能悬挂系统可以吸收崎岖路面与跳跃落地带来的冲击，降低翻车风险，并减少动能损失。\n\n武器／推进器：创造逆转机会\n在特定关卡中获得瞬间爆发力，或在 PVP 对战中干扰对手。抓准使用时机，就有机会改变赛局。\n\n购买、解锁并升级各种零件，根据十二星座赛道、PVP 对战与限时活动的需求，灵活调整你的配置。\n\n这里没有永远最强的赛车，只有最适合当前挑战的组合。\n掌握每个零件、读懂每一条赛道，打造你的终极战车并冲向终点！\n如果您在游戏过程中遇到任何问题，欢迎联系客服：\nQQ：3605292392\n邮箱：yangjielan@xplaymobile.com",
+  "release_notes": "1 部分bug修复\n2 更新sdk",
+  "file_size_bytes": 317814784,
+  "min_os": "17.6",
+  "version": "1.8.2",
+  "release_date": "2024-03-06",
+  "rating": 4.65607,
+  "rating_count": 25386,
+  "price": "免费",
+  "advisory": "17+",
+  "url": "https://apps.apple.com/cn/app/%E6%9E%81%E9%80%9F%E8%B5%9B%E8%BD%A6%E5%90%91%E5%89%8D%E5%86%B2-%E5%A4%AA%E7%A9%BA%E8%BD%A63/id6476737962?uo=4",
+  "fetched_at": "2026-11-03T12:52:53+08:00"
+ },
+ "slug": "极速赛车向前冲_b413bc"
+}
