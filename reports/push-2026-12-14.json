@@ -1,0 +1,1031 @@
+{
+  "meta": {
+    "period": "12.07–12.14",
+    "week_end": "2026-12-14",
+    "baseline_date": "2026-12-07",
+    "site_url": "https://lubee.github.io/minigame-rank-daily/"
+  },
+  "headline": "本周最明显的是《跃动小子》：从第16升到第1；另一款值得单独说的是《镇邪人》。另有 38 款新进榜。",
+  "stories": [
+    {
+      "name": "跃动小子",
+      "type": "休闲·益智",
+      "play": "单指滑动操控骑士横版跳跃闯关，躲避尖刺/激光/移动平台等机关",
+      "happened": "从第16升到第1（↑15 位）；本周新增出现在抖音小游戏，2 个平台同时升温。",
+      "feedback": "",
+      "feedback_n": 0,
+      "feedback_used": [],
+      "events": [
+        "move5",
+        "new_platform"
+      ],
+      "why": [
+        "本周新增上榜平台",
+        "有产品档案与具体玩法"
+      ],
+      "cur_rank": 1,
+      "base_rank": 16,
+      "delta": 15
+    },
+    {
+      "name": "镇邪人",
+      "type": "休闲·益智",
+      "play": "扮演镇邪天师闯地宫，循环「搜物资→打邪祟→撤退回安全区」，小队自动战斗，五条资源线养成角色…",
+      "happened": "连续第二周下跌（3→5→14）。",
+      "feedback": "",
+      "feedback_n": 0,
+      "feedback_used": [],
+      "events": [
+        "move5",
+        "streak2"
+      ],
+      "why": [
+        "连续两周同向变化",
+        "有产品档案与具体玩法"
+      ],
+      "cur_rank": 14,
+      "base_rank": 5,
+      "delta": -9
+    }
+  ],
+  "brief": "《灵画师》从第4降到第17、《最强解环王》从第13升到第2，另有 58 款只是新进榜或小幅变动。",
+  "no_change": false,
+  "diagnostics": {
+    "candidates": [
+      {
+        "name": "跃动小子",
+        "events": [
+          "move5",
+          "new_platform"
+        ],
+        "delta": 15,
+        "cur_rank": 1,
+        "score": 13,
+        "ready": true,
+        "why": [
+          "本周新增上榜平台",
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "镇邪人",
+        "events": [
+          "move5",
+          "streak2"
+        ],
+        "delta": -9,
+        "cur_rank": 14,
+        "score": 10,
+        "ready": true,
+        "why": [
+          "连续两周同向变化",
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "永远的蔚蓝星球",
+        "events": [
+          "move5",
+          "new_platform"
+        ],
+        "delta": -5,
+        "cur_rank": 9,
+        "score": 8,
+        "ready": true,
+        "why": [
+          "本周新增上榜平台",
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "几何大作战",
+        "events": [
+          "streak2"
+        ],
+        "delta": -4,
+        "cur_rank": 17,
+        "score": 8,
+        "ready": true,
+        "why": [
+          "连续两周同向变化",
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "灵画师",
+        "events": [
+          "move5"
+        ],
+        "delta": -13,
+        "cur_rank": 17,
+        "score": 8,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "最强解环王",
+        "events": [
+          "move5"
+        ],
+        "delta": 11,
+        "cur_rank": 2,
+        "score": 7,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "造化仙府",
+        "events": [
+          "new_platform"
+        ],
+        "delta": -3,
+        "cur_rank": 4,
+        "score": 7,
+        "ready": true,
+        "why": [
+          "本周新增上榜平台",
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "夜市消不停",
+        "events": [
+          "move5"
+        ],
+        "delta": 11,
+        "cur_rank": 5,
+        "score": 7,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "腾讯欢乐斗地主",
+        "events": [
+          "streak2"
+        ],
+        "delta": -2,
+        "cur_rank": 7,
+        "score": 7,
+        "ready": true,
+        "why": [
+          "连续两周同向变化",
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "上个了车",
+        "events": [
+          "streak2"
+        ],
+        "delta": 3,
+        "cur_rank": 7,
+        "score": 7,
+        "ready": true,
+        "why": [
+          "连续两周同向变化",
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "我在古代有座城",
+        "events": [
+          "streak2"
+        ],
+        "delta": -2,
+        "cur_rank": 10,
+        "score": 7,
+        "ready": true,
+        "why": [
+          "连续两周同向变化",
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "QQ经典农场",
+        "events": [
+          "streak2"
+        ],
+        "delta": -3,
+        "cur_rank": 12,
+        "score": 7,
+        "ready": true,
+        "why": [
+          "连续两周同向变化",
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "狱国争霸",
+        "events": [
+          "move5"
+        ],
+        "delta": -10,
+        "cur_rank": 19,
+        "score": 7,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "无尽冬日",
+        "events": [
+          "move5"
+        ],
+        "delta": 9,
+        "cur_rank": 8,
+        "score": 6,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "浪漫餐厅",
+        "events": [
+          "move5"
+        ],
+        "delta": -6,
+        "cur_rank": 8,
+        "score": 6,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "贪吃蛇大作战",
+        "events": [
+          "new_platform"
+        ],
+        "delta": 1,
+        "cur_rank": 18,
+        "score": 6,
+        "ready": true,
+        "why": [
+          "本周新增上榜平台",
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "闯了一关",
+        "events": [
+          "move5"
+        ],
+        "delta": 11,
+        "cur_rank": 3,
+        "score": 5,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "老司机花式停车",
+        "events": [
+          "move5"
+        ],
+        "delta": -6,
+        "cur_rank": 10,
+        "score": 5,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "梦幻消除战",
+        "events": [
+          "move5"
+        ],
+        "delta": -5,
+        "cur_rank": 11,
+        "score": 5,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "甄嬛传：归来",
+        "events": [
+          "move5"
+        ],
+        "delta": -5,
+        "cur_rank": 12,
+        "score": 5,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "指尖快消",
+        "events": [
+          "move5"
+        ],
+        "delta": -7,
+        "cur_rank": 20,
+        "score": 5,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "道友来挖宝",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 2,
+        "score": 4,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "无限大",
+        "events": [
+          "move5"
+        ],
+        "delta": 5,
+        "cur_rank": 2,
+        "score": 4,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "花开时见你",
+        "events": [
+          "move5"
+        ],
+        "delta": 5,
+        "cur_rank": 4,
+        "score": 4,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "我的花园世界",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 5,
+        "score": 4,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "三国杀",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 7,
+        "score": 4,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "球你排好序",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 4,
+        "score": 3,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "指尖大挪移",
+        "events": [
+          "new_top20",
+          "first_top10"
+        ],
+        "delta": null,
+        "cur_rank": 5,
+        "score": 3,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "砍竹子模拟器游戏",
+        "events": [
+          "new_top20",
+          "first_top10"
+        ],
+        "delta": null,
+        "cur_rank": 6,
+        "score": 3,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "智商狂飙",
+        "events": [
+          "new_top20",
+          "first_top10"
+        ],
+        "delta": null,
+        "cur_rank": 6,
+        "score": 3,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "一秒进化一点",
+        "events": [
+          "new_top20",
+          "first_top10"
+        ],
+        "delta": null,
+        "cur_rank": 6,
+        "score": 3,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "这关真解压",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 7,
+        "score": 3,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "战盟大乱斗",
+        "events": [
+          "new_top20",
+          "first_top10"
+        ],
+        "delta": null,
+        "cur_rank": 9,
+        "score": 3,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "龙岛异兽起源",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 9,
+        "score": 3,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "约定之日",
+        "events": [
+          "new_top20",
+          "first_top10"
+        ],
+        "delta": null,
+        "cur_rank": 10,
+        "score": 3,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "无尽火线",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 18,
+        "score": 3,
+        "ready": true,
+        "why": [
+          "有产品档案与具体玩法"
+        ],
+        "reviews": 0
+      },
+      {
+        "name": "的确很烧脑",
+        "events": [
+          "move5"
+        ],
+        "delta": 5,
+        "cur_rank": 14,
+        "score": 2,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "思路很不寻常",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 3,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "球球滚滚滚",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 4,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "咸鱼之王",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 5,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "芙娅之魂",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 5,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "我要去修行",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 6,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "三国志：王道天下",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 6,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "代号：Lovania（TapTap测试版）",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 7,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "宗师之上",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 8,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "十万八千里",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 9,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "点点小将",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 11,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "航运大亨模拟器",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 13,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "清洁解压达人",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 14,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "挪了个啥",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 15,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "这关难不难",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 15,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "解压超厉害",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 15,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "解忧游戏铺",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 16,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "光之谜题",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 16,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "解压超解压",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 17,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "脑洞蹦跳闯迷关",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 17,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "疯狂冲就完事",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 17,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "足球明星杯：射门挑战赛",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 18,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "巨兽破城进化",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 19,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "不要点错",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 19,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "猫猫的快乐生活",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 19,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      },
+      {
+        "name": "疯狂卡车司机",
+        "events": [
+          "new_top20"
+        ],
+        "delta": null,
+        "cur_rank": 20,
+        "score": 1,
+        "ready": false,
+        "why": [],
+        "reviews": 0
+      }
+    ],
+    "expanded": [
+      "跃动小子",
+      "镇邪人"
+    ],
+    "compressed": [
+      "永远的蔚蓝星球",
+      "几何大作战",
+      "灵画师",
+      "最强解环王",
+      "造化仙府",
+      "夜市消不停",
+      "腾讯欢乐斗地主",
+      "上个了车",
+      "我在古代有座城",
+      "QQ经典农场",
+      "狱国争霸",
+      "无尽冬日",
+      "浪漫餐厅",
+      "贪吃蛇大作战",
+      "闯了一关",
+      "老司机花式停车",
+      "梦幻消除战",
+      "甄嬛传：归来",
+      "指尖快消",
+      "道友来挖宝",
+      "无限大",
+      "花开时见你",
+      "我的花园世界",
+      "三国杀",
+      "球你排好序",
+      "指尖大挪移",
+      "砍竹子模拟器游戏",
+      "智商狂飙",
+      "一秒进化一点",
+      "这关真解压",
+      "战盟大乱斗",
+      "龙岛异兽起源",
+      "约定之日",
+      "无尽火线",
+      "的确很烧脑",
+      "思路很不寻常",
+      "球球滚滚滚",
+      "咸鱼之王",
+      "芙娅之魂",
+      "我要去修行",
+      "三国志：王道天下",
+      "代号：Lovania（TapTap测试版）",
+      "宗师之上",
+      "十万八千里",
+      "点点小将",
+      "航运大亨模拟器",
+      "清洁解压达人",
+      "挪了个啥",
+      "这关难不难",
+      "解压超厉害",
+      "解忧游戏铺",
+      "光之谜题",
+      "解压超解压",
+      "脑洞蹦跳闯迷关",
+      "疯狂冲就完事",
+      "足球明星杯：射门挑战赛",
+      "巨兽破城进化",
+      "不要点错",
+      "猫猫的快乐生活",
+      "疯狂卡车司机"
+    ],
+    "stable_top": [
+      {
+        "platform": "wx",
+        "label": "微信",
+        "names": [
+          "羊了个羊：星球",
+          "向僵尸开炮"
+        ],
+        "stable": 2,
+        "total": 3
+      },
+      {
+        "platform": "douyin",
+        "label": "抖音",
+        "names": [
+          "羊了个羊：星球"
+        ],
+        "stable": 1,
+        "total": 3
+      },
+      {
+        "platform": "taptap",
+        "label": "TapTap",
+        "names": [
+          "不完全燃烧"
+        ],
+        "stable": 1,
+        "total": 3
+      }
+    ],
+    "dropped_layout": [
+      "微信前三",
+      "抖音前三",
+      "全平台 TOP1（固定版式已取消）"
+    ]
+  },
+  "audit": [
+    {
+      "check": "TOP3 未变化时不重复列出",
+      "ok": true,
+      "detail": "固定版式已取消，正文无「前三」段落"
+    },
+    {
+      "check": "每期最多展开 2 款",
+      "ok": true,
+      "detail": "实际展开 2 款"
+    },
+    {
+      "check": "正文 ≤ 350 汉字",
+      "ok": true,
+      "detail": "实际 202 汉字"
+    },
+    {
+      "check": "无空泛表述",
+      "ok": true,
+      "detail": "未命中禁用词"
+    },
+    {
+      "check": "《跃动小子》有实据可展开",
+      "ok": true,
+      "detail": "本周新增上榜平台、有产品档案与具体玩法"
+    },
+    {
+      "check": "《镇邪人》有实据可展开",
+      "ok": true,
+      "detail": "连续两周同向变化、有产品档案与具体玩法"
+    },
+    {
+      "check": "玩家反馈可追溯到原始评论",
+      "ok": true,
+      "detail": "本期无玩家反馈，无需追溯"
+    },
+    {
+      "check": "无评论时不写玩家态度",
+      "ok": true,
+      "detail": "全文未出现玩家态度表述"
+    },
+    {
+      "check": "只有名次数据的部分 ≤ 2 句",
+      "ok": true,
+      "detail": "实际 1 句"
+    },
+    {
+      "check": "无需提醒时只发一句话",
+      "ok": true,
+      "detail": "本周有变化，正常展开"
+    }
+  ]
+}
