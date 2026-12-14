@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "name": "Hidden Object Games: Search It",
+ "updated_at": "2026-12-14",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "GAME REZORT LLC",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 79
+  },
+  "platform_app_ids": {
+   "android": "com.gr.hidden.object.games.search.find.seek"
+  },
+  "first_seen": "2026-12-14",
+  "appearances": 1,
+  "best_rank": 79,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "以商店描述题材为基准，具体材质与渲染未实机验证",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 1,
+   "physics": 1,
+   "logic": 2,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 1.88,
+  "cost_level": "低",
+  "asset_notes": "场景分层、目标坐标与命中区是主要制作成本，优先保证小屏可辨识性。 未取得可靠包体大小，不作精确素材量推断。",
+  "notes": "8维和工时为工程分析。维度2D除正文明确3D者外为表现推断，不代表引擎确认。基准为派单商店ID对应页面；渠道关系不自行外推。"
+ },
+ "play": {
+  "core_loop": "按目标清单在复杂图片中寻找指定物件，辨别与背景相似的形状或藏在角落的细节，找齐当前目标后继续下一幅场景；具体计时、误点惩罚和提示次数未确认。",
+  "highlights": [
+   "目标清单与大图检索形成明确的观察任务；圣诞场景是当前商店包装，不当作独立续作。"
+  ],
+  "innovations": [
+   "成对找茬改为单图指定物搜寻，差异化主要依赖遮挡、相似干扰与场景主题。"
+  ],
+  "target_user": "对应题材及玩法的休闲玩家；年龄性别分布未知",
+  "monetization": "具体广告展示频次、支付转化与收入未知；轻量关卡可评估提示/续局，经营养成可评估内容或外观付费，仅属设计推断。",
+  "lifecycle": "持续性依赖关卡或主题内容与实际留存，当前榜单入场不能证明收入、投放规模或长线成功。"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "成对找茬改为单图指定物搜寻，差异化主要依赖遮挡、相似干扰与场景主题。 建议只验证规则闭环与目标反馈，不复制原素材或将原型工时当整作成本。",
+  "suggestions": [
+   "制作一幅20个可点目标的原创房间，先开放其中6个目标测试；数量为原型设计，不是本作规则。",
+   "统计目标搜索耗时和误点热区，迭代干扰密度及命中范围。"
+  ],
+  "risks": [
+   "美术生产与目标标注可能远比点选逻辑昂贵；不宜宣称训练效果或固定留存。",
+   "尚未实际试玩，付费点、操作细节与画面表现需后续样本校正。"
+  ],
+  "effort": "原型5–8人日，单幅原创场景与标注另估；仅分析估算。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "物件清单可映射自有商品或知识点，观察式任务容易被用户理解。"
+    },
+    {
+     "lens": "用户",
+     "text": "目标清单与大图检索形成明确的观察任务；圣诞场景是当前商店包装，不当作独立续作。 作为体验判断需通过样本再验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "比双图找不同少一张对照图，但物件在场景中的自然融合仍需人工设计。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：场景分层、目标坐标与命中区是主要制作成本，优先保证小屏可辨识性。"
+    }
+   ],
+   "how": [
+    "制作一幅20个可点目标的原创房间，先开放其中6个目标测试；数量为原型设计，不是本作规则。",
+    "统计目标搜索耗时和误点热区，迭代干扰密度及命中范围。"
+   ],
+   "gain": [
+    "验证用户是否理解本作特有目标与操作。",
+    "获得关键失败点、完成耗时及再玩意愿的样本数据。",
+    "拆清规则开发与持续内容制作成本。",
+    "形成可复用组件或明确不继续的决策依据，非收益保证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "样本表现与版权边界明确后再评估合作，不以商店排名承诺商业回报。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法验证",
+     "how": "制作一幅20个可点目标的原创房间，先开放其中6个目标测试；数量为原型设计，不是本作规则。"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "来源转述：按目标清单在复杂图片中寻找指定物件，辨别与背景相似的形状或藏在角落的细节，找齐当前目标后继续下一幅场景；具体计时、误点惩罚和提示次数未确认。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.gr.hidden.object.games.search.find.seek&hl=en&gl=US"
+  },
+  {
+   "claim": "工程成本、创新与业务建议均为综合推断；未实机、未读包体或源码。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.gr.hidden.object.games.search.find.seek&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Hidden_Object_Games_Search_It_afc962"
+}

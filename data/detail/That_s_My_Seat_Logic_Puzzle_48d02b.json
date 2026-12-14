@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "name": "That’s My Seat – Logic Puzzle",
+ "updated_at": "2026-12-14",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "ROOFTOP GAMES OYUN TEKNOLOJILERI ANONIM SIRKETI",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 93
+  },
+  "platform_app_ids": {
+   "ios": "6532601126"
+  },
+  "first_seen": "2026-12-14",
+  "appearances": 1,
+  "best_rank": 93,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "以商店描述题材为基准，具体材质与渲染未实机验证",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 4,
+   "data": 4,
+   "server": 2,
+   "audio": 2
+  },
+  "cost_score": 2.5,
+  "cost_level": "低",
+  "asset_notes": "需要规则表达式、全局条件校验、提示系统和题库编辑；宣传关卡数量不等于已逐关验证。 商店包体约357.5MiB；仅用于素材量级参考。",
+  "notes": "8维和工时为工程分析。维度2D除正文明确3D者外为表现推断，不代表引擎确认。基准为派单商店ID对应页面；渠道关系不自行外推。"
+ },
+ "play": {
+  "core_loop": "阅读角色就座规则，将角色放入满足条件的座位，运用排除法逐步确定所有位置；满足整关条件后完成。商店说明无时间限制，另介绍每周挑战和月度活动。",
+  "highlights": [
+   "语言条件转成空间位置，排除错误座位的过程给玩家清晰的推理进展。"
+  ],
+  "innovations": [
+   "用学校、餐厅等社交场景包装约束满足问题，题目规则和可解性比角色皮肤更关键。"
+  ],
+  "target_user": "对应题材及玩法的休闲玩家；年龄性别分布未知",
+  "monetization": "具体广告展示频次、支付转化与收入未知；轻量关卡可评估提示/续局，经营养成可评估内容或外观付费，仅属设计推断。",
+  "lifecycle": "持续性依赖关卡或主题内容与实际留存，当前榜单入场不能证明收入、投放规模或长线成功。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "用学校、餐厅等社交场景包装约束满足问题，题目规则和可解性比角色皮肤更关键。 建议只验证规则闭环与目标反馈，不复制原素材或将原型工时当整作成本。",
+  "suggestions": [
+   "做一排6座的原创人物题，用相邻、远离与端点条件构造唯一解；6座为原型参数。",
+   "为每题自动枚举合法解，试玩记录错误来自推理还是语句理解。"
+  ],
+  "risks": [
+   "本地化歧义与多解会破坏逻辑公平性；名人或动漫造型不能直接复刻。",
+   "尚未实际试玩，付费点、操作细节与画面表现需后续样本校正。"
+  ],
+  "effort": "约束与题库原型12–18人日，多语言与活动服务另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "把抽象逻辑放到安排座位的常见情境，降低进入门槛。"
+    },
+    {
+     "lens": "用户",
+     "text": "语言条件转成空间位置，排除错误座位的过程给玩家清晰的推理进展。 作为体验判断需通过样本再验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "可与团队知识竞赛或座位活动结合，通用约束引擎适合重复出题。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：需要规则表达式、全局条件校验、提示系统和题库编辑；宣传关卡数量不等于已逐关验证。"
+    }
+   ],
+   "how": [
+    "做一排6座的原创人物题，用相邻、远离与端点条件构造唯一解；6座为原型参数。",
+    "为每题自动枚举合法解，试玩记录错误来自推理还是语句理解。"
+   ],
+   "gain": [
+    "验证用户是否理解本作特有目标与操作。",
+    "获得关键失败点、完成耗时及再玩意愿的样本数据。",
+    "拆清规则开发与持续内容制作成本。",
+    "形成可复用组件或明确不继续的决策依据，非收益保证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "样本表现与版权边界明确后再评估合作，不以商店排名承诺商业回报。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法验证",
+     "how": "做一排6座的原创人物题，用相邻、远离与端点条件构造唯一解；6座为原型参数。"
+    }
+   ]
+  }
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/fd/b0/a2fdb0d1-b74a-3291-a4a4-8f2a120384e5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store",
+   "caption": "商店图标，未实机核验"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/36/18/313618a3-8953-84a5-07e6-94e1caca49f6/Screenshot_Jap_IOS_1290x2796_1.jpg/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图1，本轮未观察画面"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/9f/1b/5f9f1b8a-f9cf-cdbe-b8e0-6f6cb2549421/Screenshot_Eng_IOS_1290x2796_1_JA.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图2，本轮未观察画面"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "来源转述：阅读角色就座规则，将角色放入满足条件的座位，运用排除法逐步确定所有位置；满足整关条件后完成。商店说明无时间限制，另介绍每周挑战和月度活动。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6532601126&country=jp"
+  },
+  {
+   "claim": "工程成本、创新与业务建议均为综合推断；未实机、未读包体或源码。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6532601126&country=jp"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "That_s_My_Seat_Logic_Puzzle_48d02b"
+}

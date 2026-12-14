@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "name": "どっちが運転!? - 2人乗り自転車",
+ "updated_at": "2026-12-14",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "IBUKI YOSHIDA",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 52
+  },
+  "platform_app_ids": {
+   "ios": "6842546042"
+  },
+  "first_seen": "2026-12-14",
+  "appearances": 1,
+  "best_rank": 52,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "以商店描述题材为基准，具体材质与渲染未实机验证",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 3,
+   "physics": 4,
+   "logic": 4,
+   "data": 3,
+   "server": 4,
+   "audio": 3
+  },
+  "cost_score": 3.38,
+  "cost_level": "中",
+  "asset_notes": "转向输入合成、联网状态同步、碰撞与生成道路是主要难点；语音能力只按描述理解，未验证实现。 商店包体约22.4MiB；仅用于素材量级参考。",
+  "notes": "8维和工时为工程分析。维度3D除正文明确3D者外为表现推断，不代表引擎确认。基准为派单商店ID对应页面；渠道关系不自行外推。"
+ },
+ "play": {
+  "core_loop": "两名玩家在线共同操纵一辆自行车：同向转向效果强，单方转向效果弱，反向输入抵消；轮换蹬踏与刹车/跳跃职责，躲避变化道路和突发障碍，碰撞或完全停下结束，以距离、连击和摔飞记录形成重玩目标。",
+  "highlights": [
+   "不一致输入天然产生协作笑点，失败后的摔倒图鉴把事故转成收集目标。"
+  ],
+  "innovations": [
+   "共享车辆而非并列竞速，周期换职责打断熟练分工，沟通是规则的一部分。"
+  ],
+  "target_user": "熟人双人协作与轻动作用户",
+  "monetization": "商店说明游戏内金币由游玩取得、无付费金币；不据此认定整个App没有广告。",
+  "lifecycle": "持续性依赖关卡或主题内容与实际留存，当前榜单入场不能证明收入、投放规模或长线成功。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "共享车辆而非并列竞速，周期换职责打断熟练分工，沟通是规则的一部分。 建议只验证规则闭环与目标反馈，不复制原素材或将原型工时当整作成本。",
+  "suggestions": [
+   "两端共享一辆车，先验证相同、单方、相反转向三种输入，再加入职责轮换。",
+   "在不同网络延迟下测碰撞分歧和重连，收集双人沟通与再来一局意愿。"
+  ],
+  "risks": [
+   "延迟会把协作失败误判成队友失误；断线、配对和生成路段可达性需验证。",
+   "尚未实际试玩，付费点、操作细节与画面表现需后续样本校正。"
+  ],
+  "effort": "双端同步与基础赛道原型20–35人日，语音、配对和路段内容另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "双方共同制造失误和补救，失败具社交叙事，适合熟人结伴。"
+    },
+    {
+     "lens": "用户",
+     "text": "不一致输入天然产生协作笑点，失败后的摔倒图鉴把事故转成收集目标。 作为体验判断需通过样本再验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "原型重点是同步可靠性和共享控制乐趣，不能按普通单机跑酷估成本。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：转向输入合成、联网状态同步、碰撞与生成道路是主要难点；语音能力只按描述理解，未验证实现。"
+    }
+   ],
+   "how": [
+    "两端共享一辆车，先验证相同、单方、相反转向三种输入，再加入职责轮换。",
+    "在不同网络延迟下测碰撞分歧和重连，收集双人沟通与再来一局意愿。"
+   ],
+   "gain": [
+    "验证用户是否理解本作特有目标与操作。",
+    "获得关键失败点、完成耗时及再玩意愿的样本数据。",
+    "拆清规则开发与持续内容制作成本。",
+    "形成可复用组件或明确不继续的决策依据，非收益保证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "样本表现与版权边界明确后再评估合作，不以商店排名承诺商业回报。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法验证",
+     "how": "两端共享一辆车，先验证相同、单方、相反转向三种输入，再加入职责轮换。"
+    }
+   ]
+  }
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/96/d1/3896d194-3d59-ade9-ea47-38b23fc45e05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store",
+   "caption": "商店图标，未实机核验"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/78/18/cf7818d3-ea80-c974-f455-fab9dc079f86/_U30b9_U30de_U30db_U30b9_U30af_U30b7_U30e7_U6a2a__U00286_U0029.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图1，本轮未观察画面"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/66/73/e9667394-f30f-3ee6-e4ef-227dcea7281f/_U30b9_U30de_U30db_U30b9_U30af_U30b7_U30e7_U6a2a__U00287_U0029.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图2，本轮未观察画面"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "来源转述：两名玩家在线共同操纵一辆自行车：同向转向效果强，单方转向效果弱，反向输入抵消；轮换蹬踏与刹车/跳跃职责，躲避变化道路和突发障碍，碰撞或完全停下结束，以距离、连击和摔飞记录形成重玩目标。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6842546042&country=jp"
+  },
+  {
+   "claim": "工程成本、创新与业务建议均为综合推断；未实机、未读包体或源码。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6842546042&country=jp"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "どっちが運転_2人乗り自転車_650bbe"
+}

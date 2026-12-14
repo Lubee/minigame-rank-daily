@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "name": "Bobbin Sort 3D",
+ "updated_at": "2026-12-14",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Breeze  Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 98
+  },
+  "platform_app_ids": {
+   "android": "com.yarn.cube.flow"
+  },
+  "first_seen": "2026-12-14",
+  "appearances": 1,
+  "best_rank": 98,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "以商店描述题材为基准，具体材质与渲染未实机验证",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 4,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.5,
+  "cost_level": "低",
+  "asset_notes": "需要模型按颜色或层级组织、抽线动画及状态保存；曲线动画不代表真实毛线物理。 未取得可靠包体大小，不作精确素材量推断。",
+  "notes": "8维和工时为工程分析。维度3D除正文明确3D者外为表现推断，不代表引擎确认。基准为派单商店ID对应页面；渠道关系不自行外推。"
+ },
+ "play": {
+  "core_loop": "观察3D毛线造型的可见颜色，选择匹配颜色的线轴送往模型；同色线逐步被抽走，调整后续选色顺序，直到整个造型解体完成关卡。未确认槽位上限、线轴容量或精确失败条件。",
+  "highlights": [
+   "线轴配色与3D造型逐丝拆解同步反馈，拆到内部后会改变可选颜色。"
+  ],
+  "innovations": [
+   "把颜色排序变成物体逐步消失的可视过程，主要卖点是拆线表现与模型题材。"
+  ],
+  "target_user": "对应题材及玩法的休闲玩家；年龄性别分布未知",
+  "monetization": "具体广告展示频次、支付转化与收入未知；轻量关卡可评估提示/续局，经营养成可评估内容或外观付费，仅属设计推断。",
+  "lifecycle": "持续性依赖关卡或主题内容与实际留存，当前榜单入场不能证明收入、投放规模或长线成功。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "把颜色排序变成物体逐步消失的可视过程，主要卖点是拆线表现与模型题材。 建议只验证规则闭环与目标反馈，不复制原素材或将原型工时当整作成本。",
+  "suggestions": [
+   "用三色低面数造型验证选轴、抽线、露出下一层的完整循环。",
+   "记录每次抽线帧耗与用户选色错误，先稳住反馈速度再增加模型复杂度。"
+  ],
+  "risks": [
+   "性能与穿插表现可能比颜色判断更难；评论中的广告或黑屏反馈仅作风险线索。",
+   "尚未实际试玩，付费点、操作细节与画面表现需后续样本校正。"
+  ],
+  "effort": "单模型原型12–20人日，模型拆分工具及内容批产另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "复杂造型被逐步拆空，目标可见且每步都有材质消失反馈。"
+    },
+    {
+     "lens": "用户",
+     "text": "线轴配色与3D造型逐丝拆解同步反馈，拆到内部后会改变可选颜色。 作为体验判断需通过样本再验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "可以共享线轴调度规则并换模型主题，但每个模型需要可拆分资源规范。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：需要模型按颜色或层级组织、抽线动画及状态保存；曲线动画不代表真实毛线物理。"
+    }
+   ],
+   "how": [
+    "用三色低面数造型验证选轴、抽线、露出下一层的完整循环。",
+    "记录每次抽线帧耗与用户选色错误，先稳住反馈速度再增加模型复杂度。"
+   ],
+   "gain": [
+    "验证用户是否理解本作特有目标与操作。",
+    "获得关键失败点、完成耗时及再玩意愿的样本数据。",
+    "拆清规则开发与持续内容制作成本。",
+    "形成可复用组件或明确不继续的决策依据，非收益保证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "样本表现与版权边界明确后再评估合作，不以商店排名承诺商业回报。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法验证",
+     "how": "用三色低面数造型验证选轴、抽线、露出下一层的完整循环。"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "来源转述：观察3D毛线造型的可见颜色，选择匹配颜色的线轴送往模型；同色线逐步被抽走，调整后续选色顺序，直到整个造型解体完成关卡。未确认槽位上限、线轴容量或精确失败条件。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.yarn.cube.flow&hl=en&gl=US"
+  },
+  {
+   "claim": "工程成本、创新与业务建议均为综合推断；未实机、未读包体或源码。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.yarn.cube.flow&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Bobbin_Sort_3D_d1de9c"
+}

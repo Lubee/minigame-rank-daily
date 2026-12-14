@@ -1,0 +1,160 @@
+{
+ "schema_version": 1,
+ "name": "Splash Buster: Physics Puzzle",
+ "updated_at": "2026-12-14",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Nebula  Studio",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 78
+  },
+  "platform_app_ids": {
+   "android": "com.nebula.splashbuster"
+  },
+  "first_seen": "2026-12-13",
+  "appearances": 2,
+  "best_rank": 78,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "彩色低多边形 3D 竞技场，木箱、石块、冰晶与炸药桶等可破坏物件，明亮饱和的卡通渲染",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 5,
+   "logic": 3,
+   "data": 2,
+   "server": 1,
+   "audio": 3
+  },
+  "dim_notes": {
+   "physics": "全部卖点压在刚体破坏与连锁塌陷上：石块碎裂、冰块开裂、塔体倾倒都要可信，还要与有限弹药形成可解性，这是最高成本项",
+   "art": "多材质可破坏物件与场景需要成体系的 3D 资产，iOS 包体约 373MB 说明资源量不小",
+   "anim": "破坏瞬间的碎块、烟尘与镜头反馈密集",
+   "audio": "撞击与碎裂音效是爽感的一半，需要分层定制",
+   "logic": "关卡要按弹药预算设计可解结构，逐关验证",
+   "data": "仅三星评价与关卡解锁，无长线养成",
+   "server": "无联网与对战证据，按单机处理"
+  },
+  "asset_notes": "可破坏物件多为几何体加材质，可用工具批量生成；成本在破坏效果与材质表现，不在美术设计",
+  "notes": "工程成本为玩法或假设方向的估算，未看图、未试玩、未读取包体或源码。按对应Google Play描述，观察3D目标结构，瞄准并发射数量有限的炮弹，击打支撑点、爆炸桶或机关引发连锁倒塌，清理目标完成挑战。没有证实可调发射力度或三星条件，不沿用原稿下载与留存推断。物理倒塌来自官方描述；具体引擎未知。",
+  "cost_score": 3.0,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "按对应Google Play描述，观察3D目标结构，瞄准并发射数量有限的炮弹，击打支撑点、爆炸桶或机关引发连锁倒塌，清理目标完成挑战。没有证实可调发射力度或三星条件，不沿用原稿下载与留存推断。",
+  "highlights": [
+   "体验分析：一发打中承重点，整座塔轰然倒塌的视听反馈极强，是典型的破坏解压"
+  ],
+  "innovations": [
+   "分析判断：差异化来自上述核心循环与内容组合，未证明首创。"
+  ],
+  "target_user": "对应题材与玩法爱好者；原稿年龄、性别偏好没有直接统计证据。",
+  "monetization": "变现设计推断：轻量关卡可评估自愿提示或续局广告，内容型可评估外观与内容购买；目标作品实际配置和收入未知。",
+  "lifecycle": "分析判断：更新内容、题库或场景的成本与实际留存决定持续性，不能由排名推出收益、留存或生命周期。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "设计评估依据上述版本边界或明确假设，不复制近名作品的具体系统。规则闭环可研究，原素材与完整运营内容不可直接复制。",
+  "suggestions": [
+   "原型建议：把目标从拆光改成精准拆除：只允许打掉标记部件，其余必须保留，用精度替代数量",
+   "原型建议：换成垂直题材的结构（如拆旧厂房、拆违建），用场景叙事提升素材辨识度"
+  ],
+  "risks": [
+   "来源与渠道版本存在上述局限，未实机验证。",
+   "原型效果、工程成本与实际留存需独立验证。"
+  ],
+  "effort": "原稿工时仅作原型估算，题库、场景、资源与服务端另拆分，不承诺整作固定人日。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "体验判断：体验分析：一发打中承重点，整座塔轰然倒塌的视听反馈极强，是典型的破坏解压"
+    },
+    {
+     "lens": "用户",
+     "text": "让目标、当前操作和结果反馈可见，是否愿意重复体验需实际样本检验。"
+    },
+    {
+     "lens": "业务",
+     "text": "以本档案所注明版本或假设方向验证一个完整循环，不把近名作品机制当本作事实。"
+    },
+    {
+     "lens": "业务",
+     "text": "规则开发、内容制作与长期维护分别估算，避免将原型成本当完整产品预算。"
+    }
+   ],
+   "how": [
+    "设计建议：先做一关物理破坏 demo，在目标机型上测帧率与稳定性，达标再谈扩展",
+    "设计建议：把弹药限制改成看广告补一发，作为激励视频位验证，一周内看点击率与通关率"
+   ],
+   "gain": [
+    "预期获得目标理解与操作完成的样本证据。",
+    "预期发现实际失败点与内容消耗速度。",
+    "拆清规则、素材与服务成本边界。",
+    "据测试结果继续或停止，收益与回访提升均不保证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "仅在样本表现、主体与版权边界明确后评估合作，不推测对方授权意愿。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "家装拆改可视化",
+     "how": "把拆塔换成拆墙体，玩家按承重规则决定先拆哪块，用于装修方案演示"
+    },
+    {
+     "scene": "安全教育互动",
+     "how": "关卡改成违规搭建的结构，玩家拆解时学习承重与风险点"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "按对应Google Play描述，观察3D目标结构，瞄准并发射数量有限的炮弹，击打支撑点、爆炸桶或机关引发连锁倒塌，清理目标完成挑战。没有证实可调发射力度或三星条件，不沿用原稿下载与留存推断。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "confirmed仅指实际读到的来源陈述，非实测；成本、变现、创新和业务价值为待验证判断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.nebula.splashbuster",
+  "https://playstoreradar.com/ios/game/6793949299",
+  "https://m.memuplay.com/zh/download-splash-buster-smash-fest-3d-apk.html"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Splash_Buster_Physics_Puzzle_dd01b4"
+}

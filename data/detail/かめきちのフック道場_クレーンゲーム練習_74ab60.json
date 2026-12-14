@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "name": "かめきちのフック道場 - クレーンゲーム練習",
+ "updated_at": "2026-12-14",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "KAMEKICHI STUDIO",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 94
+  },
+  "platform_app_ids": {
+   "ios": "6839634916"
+  },
+  "first_seen": "2026-12-14",
+  "appearances": 1,
+  "best_rank": 94,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "以商店描述题材为基准，具体材质与渲染未实机验证",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 3,
+   "physics": 5,
+   "logic": 3,
+   "data": 3,
+   "server": 2,
+   "audio": 2
+  },
+  "cost_score": 3.0,
+  "cost_level": "中",
+  "asset_notes": "接触判定、摆动、链长和相机关系需调校；商店明确虚拟奖品，不保证现实机台成功。 商店包体约147.3MiB；仅用于素材量级参考。",
+  "notes": "8维和工时为工程分析。维度3D除正文明确3D者外为表现推断，不代表引擎确认。基准为派单商店ID对应页面；渠道关系不自行外推。"
+ },
+ "play": {
+  "core_loop": "观察3D吊环摇摆，控制移动和停机/按键时机，使吊环与钩子对准；自由练习可调钩环形状、大小、链长和速度，每日三分钟挑战统计虚拟奖品并提供排名与图鉴。不是实物抓取或兑付。",
+  "highlights": [
+   "用可调参数重复练同一动作，摇摆与触发时机直接决定练习体验。"
+  ],
+  "innovations": [
+   "从泛抓娃娃转向吊环钩取专项训练，教程示范与自由调参构成学习循环。"
+  ],
+  "target_user": "对应题材及玩法的休闲玩家；年龄性别分布未知",
+  "monetization": "商店说明广告和一次性去广告购买，包含重试视频；不涉及实物奖品或兑付。",
+  "lifecycle": "持续性依赖关卡或主题内容与实际留存，当前榜单入场不能证明收入、投放规模或长线成功。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "从泛抓娃娃转向吊环钩取专项训练，教程示范与自由调参构成学习循环。 建议只验证规则闭环与目标反馈，不复制原素材或将原型工时当整作成本。",
+  "suggestions": [
+   "仅做单环单钩与速度、链长参数，固定随机初态记录不同触发时机。",
+   "比较示范前后的虚拟命中率和偏差，验证手感一致性，不承诺真实抓取能力。"
+  ],
+  "risks": [
+   "真实机型摩擦与延迟不同，不能把模拟成绩当现实命中率；排行榜要防伪造。",
+   "尚未实际试玩，付费点、操作细节与画面表现需后续样本校正。"
+  ],
+  "effort": "物理与手感样本15–25人日，设备校准与排行榜另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "练习可重复且反馈具体，降低现实投币前对操作的陌生感。"
+    },
+    {
+     "lens": "用户",
+     "text": "用可调参数重复练同一动作，摇摆与触发时机直接决定练习体验。 作为体验判断需通过样本再验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "核心投入是可校准手感而非内容数量；少量场景即可验证是否有训练价值。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：接触判定、摆动、链长和相机关系需调校；商店明确虚拟奖品，不保证现实机台成功。"
+    }
+   ],
+   "how": [
+    "仅做单环单钩与速度、链长参数，固定随机初态记录不同触发时机。",
+    "比较示范前后的虚拟命中率和偏差，验证手感一致性，不承诺真实抓取能力。"
+   ],
+   "gain": [
+    "验证用户是否理解本作特有目标与操作。",
+    "获得关键失败点、完成耗时及再玩意愿的样本数据。",
+    "拆清规则开发与持续内容制作成本。",
+    "形成可复用组件或明确不继续的决策依据，非收益保证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "样本表现与版权边界明确后再评估合作，不以商店排名承诺商业回报。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法验证",
+     "how": "仅做单环单钩与速度、链长参数，固定随机初态记录不同触发时机。"
+    }
+   ]
+  }
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/85/f5/f685f54a-01cb-d32d-d577-acbea5be7124/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store",
+   "caption": "商店图标，未实机核验"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/48/6e/a0/486ea028-56d7-84a0-8777-e6e3741d4f01/01.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图1，本轮未观察画面"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/be/83/6dbe8343-16c9-73f5-4361-ff08f238c7ac/02.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图2，本轮未观察画面"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "来源转述：观察3D吊环摇摆，控制移动和停机/按键时机，使吊环与钩子对准；自由练习可调钩环形状、大小、链长和速度，每日三分钟挑战统计虚拟奖品并提供排名与图鉴。不是实物抓取或兑付。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6839634916&country=jp"
+  },
+  {
+   "claim": "工程成本、创新与业务建议均为综合推断；未实机、未读包体或源码。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6839634916&country=jp"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "かめきちのフック道場_クレーンゲーム練習_74ab60"
+}

@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "name": "Geometry Defender",
+ "updated_at": "2026-12-14",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Grupo Promineo S.L.U.",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 96
+  },
+  "platform_app_ids": {
+   "android": "com.promineo.geometrydefender"
+  },
+  "first_seen": "2026-12-14",
+  "appearances": 1,
+  "best_rank": 96,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "几何霓虹风",
+  "dims": {
+   "engine": 3,
+   "art": 2,
+   "anim": 3,
+   "physics": 2,
+   "logic": 4,
+   "data": 3,
+   "server": 2,
+   "audio": 3
+  },
+  "cost_score": 2.75,
+  "cost_level": "中",
+  "asset_notes": "寻路更新、建造合法性、炮台目标选择和波次经济是核心成本；霓虹几何风降低模型负担。 未取得可靠包体大小，不作精确素材量推断。",
+  "notes": "8维和工时为工程分析。维度2D除正文明确3D者外为表现推断，不代表引擎确认。基准为派单商店ID对应页面；渠道关系不自行外推。"
+ },
+ "play": {
+  "core_loop": "在棋盘上放置墙块改变敌人路线，将武器布在合适位置；击杀获金币，每波从候选构件中购买或重抽，挡住全部波次后取得星星；Boss开启后续世界，局外用金币或星星抽取永久强化。",
+  "highlights": [
+   "造迷宫与布炮共享空间，路线长度、减速和范围攻击产生组合收益。"
+  ],
+  "innovations": [
+   "商店列出塔炮、地雷、冰冻、增益与经济建筑，不能把经济建筑统称直接攻击武器。"
+  ],
+  "target_user": "对应题材及玩法的休闲玩家；年龄性别分布未知",
+  "monetization": "具体广告展示频次、支付转化与收入未知；轻量关卡可评估提示/续局，经营养成可评估内容或外观付费，仅属设计推断。",
+  "lifecycle": "持续性依赖关卡或主题内容与实际留存，当前榜单入场不能证明收入、投放规模或长线成功。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "商店列出塔炮、地雷、冰冻、增益与经济建筑，不能把经济建筑统称直接攻击武器。 建议只验证规则闭环与目标反馈，不复制原素材或将原型工时当整作成本。",
+  "suggestions": [
+   "制作墙块、单体炮、减速器与经济建筑的单地图，检查改路后敌人能否到达终点。",
+   "通过固定随机种子比较两种路线，记录每波漏怪和金币余量，避免单纯延长路线必胜。"
+  ],
+  "risks": [
+   "堵死路径、实时寻路卡顿及经济滚雪球需重点验证；永久随机强化是否付费不能凭抽取机制推定。",
+   "尚未实际试玩，付费点、操作细节与画面表现需后续样本校正。"
+  ],
+  "effort": "单图原型15–25人日；波次平衡、永久成长和表现扩展另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "玩家能看到摆位改变敌人路线，策略反馈比单纯升级数值更直观。"
+    },
+    {
+     "lens": "用户",
+     "text": "造迷宫与布炮共享空间，路线长度、减速和范围攻击产生组合收益。 作为体验判断需通过样本再验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "可复用轻塔防战斗和网格编辑模块，先验证寻路与经济再扩武器库。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：寻路更新、建造合法性、炮台目标选择和波次经济是核心成本；霓虹几何风降低模型负担。"
+    }
+   ],
+   "how": [
+    "制作墙块、单体炮、减速器与经济建筑的单地图，检查改路后敌人能否到达终点。",
+    "通过固定随机种子比较两种路线，记录每波漏怪和金币余量，避免单纯延长路线必胜。"
+   ],
+   "gain": [
+    "验证用户是否理解本作特有目标与操作。",
+    "获得关键失败点、完成耗时及再玩意愿的样本数据。",
+    "拆清规则开发与持续内容制作成本。",
+    "形成可复用组件或明确不继续的决策依据，非收益保证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "样本表现与版权边界明确后再评估合作，不以商店排名承诺商业回报。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法验证",
+     "how": "制作墙块、单体炮、减速器与经济建筑的单地图，检查改路后敌人能否到达终点。"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "来源转述：在棋盘上放置墙块改变敌人路线，将武器布在合适位置；击杀获金币，每波从候选构件中购买或重抽，挡住全部波次后取得星星；Boss开启后续世界，局外用金币或星星抽取永久强化。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.promineo.geometrydefender&hl=en&gl=US"
+  },
+  {
+   "claim": "工程成本、创新与业务建议均为综合推断；未实机、未读包体或源码。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.promineo.geometrydefender&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Geometry_Defender_05d31a"
+}

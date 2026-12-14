@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "name": "Tidy UP: Find & Sort",
+ "updated_at": "2026-12-14",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Art Coloring Group",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 89
+  },
+  "platform_app_ids": {
+   "android": "com.tidy.up.find.sort.puzzle.free.games"
+  },
+  "first_seen": "2026-12-14",
+  "appearances": 1,
+  "best_rank": 89,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "以商店描述题材为基准，具体材质与渲染未实机验证",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.12,
+  "cost_level": "低",
+  "asset_notes": "需要对象分类、层级遮挡与组完成反馈，房间、咖啡馆、季节主题形成内容矩阵。 未取得可靠包体大小，不作精确素材量推断。",
+  "notes": "8维和工时为工程分析。维度2D除正文明确3D者外为表现推断，不代表引擎确认。基准为派单商店ID对应页面；渠道关系不自行外推。"
+ },
+ "play": {
+  "core_loop": "在杂乱场景寻找物件，按类别收集散落物品，判断先补齐哪一组；完成一组使对应杂物消失，清完最后一组后进入新场景。暂未证实有限槽位或固定三件一组。",
+  "highlights": [
+   "找物与类别归组结合，补齐一组就减少视觉杂乱，进度直接可见。"
+  ],
+  "innovations": [
+   "排序对象来自生活场景，视觉搜索和组别优先级共同产生决策，不预设常见三消槽位限制。"
+  ],
+  "target_user": "对应题材及玩法的休闲玩家；年龄性别分布未知",
+  "monetization": "具体广告展示频次、支付转化与收入未知；轻量关卡可评估提示/续局，经营养成可评估内容或外观付费，仅属设计推断。",
+  "lifecycle": "持续性依赖关卡或主题内容与实际留存，当前榜单入场不能证明收入、投放规模或长线成功。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "排序对象来自生活场景，视觉搜索和组别优先级共同产生决策，不预设常见三消槽位限制。 建议只验证规则闭环与目标反馈，不复制原素材或将原型工时当整作成本。",
+  "suggestions": [
+   "制作厨房场景的四类物件，类别数量是验证方案；完成一类后显式清场。",
+   "记录用户选组顺序、剩最后一件时的停顿，验证分类标签是否自解释。"
+  ],
+  "risks": [
+   "组别区分不清会把解压变成猜标签；内容更新成本与广告影响需样本验证。",
+   "尚未实际试玩，付费点、操作细节与画面表现需后续样本校正。"
+  ],
+  "effort": "原型8–12人日，后续每类场景单独估美术与标注工时。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "从乱到整齐给用户可见的阶段成就，不必依赖失败惩罚。"
+    },
+    {
+     "lens": "用户",
+     "text": "找物与类别归组结合，补齐一组就减少视觉杂乱，进度直接可见。 作为体验判断需通过样本再验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "可复用对象分类与搜寻组件，用自有商品素材验证活动收纳。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：需要对象分类、层级遮挡与组完成反馈，房间、咖啡馆、季节主题形成内容矩阵。"
+    }
+   ],
+   "how": [
+    "制作厨房场景的四类物件，类别数量是验证方案；完成一类后显式清场。",
+    "记录用户选组顺序、剩最后一件时的停顿，验证分类标签是否自解释。"
+   ],
+   "gain": [
+    "验证用户是否理解本作特有目标与操作。",
+    "获得关键失败点、完成耗时及再玩意愿的样本数据。",
+    "拆清规则开发与持续内容制作成本。",
+    "形成可复用组件或明确不继续的决策依据，非收益保证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "样本表现与版权边界明确后再评估合作，不以商店排名承诺商业回报。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法验证",
+     "how": "制作厨房场景的四类物件，类别数量是验证方案；完成一类后显式清场。"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "来源转述：在杂乱场景寻找物件，按类别收集散落物品，判断先补齐哪一组；完成一组使对应杂物消失，清完最后一组后进入新场景。暂未证实有限槽位或固定三件一组。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.tidy.up.find.sort.puzzle.free.games&hl=en&gl=US"
+  },
+  {
+   "claim": "工程成本、创新与业务建议均为综合推断；未实机、未读包体或源码。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.tidy.up.find.sort.puzzle.free.games&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Tidy_UP_Find_Sort_57fff9"
+}

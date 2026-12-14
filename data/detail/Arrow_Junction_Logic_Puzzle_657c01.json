@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "name": "Arrow Junction: Logic Puzzle",
+ "updated_at": "2026-12-14",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "QBA TECH LIMITED",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 99
+  },
+  "platform_app_ids": {
+   "ios": "6811773139"
+  },
+  "first_seen": "2026-12-12",
+  "appearances": 2,
+  "best_rank": 90,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "以商店描述题材为基准，具体材质与渲染未实机验证",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.0,
+  "cost_level": "低",
+  "asset_notes": "方向路径检测、阻挡关系与关卡可解验证为主要逻辑，美术可从矢量箭头起步。 商店包体约235.4MiB；仅用于素材量级参考。",
+  "notes": "8维和工时为工程分析。维度2D除正文明确3D者外为表现推断，不代表引擎确认。基准为派单商店ID对应页面；渠道关系不自行外推。"
+ },
+ "play": {
+  "core_loop": "观察箭头朝向及出口路径，选择不会被阻挡的箭头依次移出；清走一条可释放其他箭头的通道，直到棋盘清空。精确碰撞惩罚、生命值和撤销规则未说明。",
+  "highlights": [
+   "可行出口随移除顺序变化，每次清路都在缩小剩余依赖关系。"
+  ],
+  "innovations": [
+   "空间观察与依赖顺序结合，区别于任意拖动的解线；保持原文的按顺序移出，不额外添加格子移动限制。"
+  ],
+  "target_user": "对应题材及玩法的休闲玩家；年龄性别分布未知",
+  "monetization": "具体广告展示频次、支付转化与收入未知；轻量关卡可评估提示/续局，经营养成可评估内容或外观付费，仅属设计推断。",
+  "lifecycle": "持续性依赖关卡或主题内容与实际留存，当前榜单入场不能证明收入、投放规模或长线成功。"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "空间观察与依赖顺序结合，区别于任意拖动的解线；保持原文的按顺序移出，不额外添加格子移动限制。 建议只验证规则闭环与目标反馈，不复制原素材或将原型工时当整作成本。",
+  "suggestions": [
+   "生成有标准清空顺序的小棋盘，先检测无遮挡出口，再依次释放后续箭头。",
+   "记录死锁、误点和首步耗时，用可解性验证筛掉随机坏局。"
+  ],
+  "risks": [
+   "箭头过密时可读性与点选区冲突；原地错误反馈和提示策略需试玩确认。",
+   "尚未实际试玩，付费点、操作细节与画面表现需后续样本校正。"
+  ],
+  "effort": "原型6–10人日，自动生成和难度分层另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "每次移除都让局面更简洁，适合短时空间逻辑挑战。"
+    },
+    {
+     "lens": "用户",
+     "text": "可行出口随移除顺序变化，每次清路都在缩小剩余依赖关系。 作为体验判断需通过样本再验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "网格路径与依赖图可复用，内容可程序化但必须附解法验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：方向路径检测、阻挡关系与关卡可解验证为主要逻辑，美术可从矢量箭头起步。"
+    }
+   ],
+   "how": [
+    "生成有标准清空顺序的小棋盘，先检测无遮挡出口，再依次释放后续箭头。",
+    "记录死锁、误点和首步耗时，用可解性验证筛掉随机坏局。"
+   ],
+   "gain": [
+    "验证用户是否理解本作特有目标与操作。",
+    "获得关键失败点、完成耗时及再玩意愿的样本数据。",
+    "拆清规则开发与持续内容制作成本。",
+    "形成可复用组件或明确不继续的决策依据，非收益保证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "样本表现与版权边界明确后再评估合作，不以商店排名承诺商业回报。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法验证",
+     "how": "生成有标准清空顺序的小棋盘，先检测无遮挡出口，再依次释放后续箭头。"
+    }
+   ]
+  }
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/cf/b8/37cfb85c-0331-dc32-e2fc-57ea5bcb701e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store",
+   "caption": "商店图标，未实机核验"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/27/01/9827017f-9318-0cf2-3078-4ac2bb23d7d4/1242-2688_U6a2a_U5c4f.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图1，本轮未观察画面"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/b5/11/2fb51125-6c68-3d88-8670-be1c24dc12c4/2.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图2，本轮未观察画面"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "来源转述：观察箭头朝向及出口路径，选择不会被阻挡的箭头依次移出；清走一条可释放其他箭头的通道，直到棋盘清空。精确碰撞惩罚、生命值和撤销规则未说明。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6811773139&country=jp"
+  },
+  {
+   "claim": "工程成本、创新与业务建议均为综合推断；未实机、未读包体或源码。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6811773139&country=jp"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Arrow_Junction_Logic_Puzzle_657c01"
+}

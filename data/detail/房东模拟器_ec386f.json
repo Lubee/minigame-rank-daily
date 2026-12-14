@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "name": "房东模拟器",
+ "updated_at": "2026-12-14",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Shimmer Games Co., Ltd.",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 35
+  },
+  "platform_app_ids": {
+   "ios": "6443746197"
+  },
+  "first_seen": "2026-12-13",
+  "appearances": 2,
+  "best_rank": 35,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "以商店描述题材为基准，具体材质与渲染未实机验证",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 1,
+   "logic": 4,
+   "data": 4,
+   "server": 2,
+   "audio": 3
+  },
+  "cost_score": 3.0,
+  "cost_level": "中",
+  "asset_notes": "商店包体约束仅作素材量线索；房间变体、租客事件、装修资源和经济配置需独立维护。 商店包体约1712.8MiB；仅用于素材量级参考。",
+  "notes": "8维和工时为工程分析。维度3D除正文明确3D者外为表现推断，不代表引擎确认。基准为派单商店ID对应页面；渠道关系不自行外推。"
+ },
+ "play": {
+  "core_loop": "从单身公寓起步，建设和改善住处，接待并满足不同租客的需求，通过经营收益继续解锁房型和社区地图；与租客互动并装饰房东自己的私人空间。收益循环为经营描述的综合推断，未核实离线结算公式与数值。",
+  "highlights": [
+   "住户需求使建设升级有具象理由，房型与社区扩展提供中长目标。"
+  ],
+  "innovations": [
+   "房东视角把经营收益、住户关系和自宅装修串成社区成长，非真实房地产收益模拟。"
+  ],
+  "target_user": "对应题材及玩法的休闲玩家；年龄性别分布未知",
+  "monetization": "具体广告展示频次、支付转化与收入未知；轻量关卡可评估提示/续局，经营养成可评估内容或外观付费，仅属设计推断。",
+  "lifecycle": "持续性依赖关卡或主题内容与实际留存，当前榜单入场不能证明收入、投放规模或长线成功。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "房东视角把经营收益、住户关系和自宅装修串成社区成长，非真实房地产收益模拟。 建议只验证规则闭环与目标反馈，不复制原素材或将原型工时当整作成本。",
+  "suggestions": [
+   "以一栋公寓、三类租客和基础设施做闭环，需求响应后影响模拟满意度与经营收益。",
+   "用固定时长测试升级是否存在空转，检查不同租客需求是否真的引出不同决策。"
+  ],
+  "risks": [
+   "收益节奏失衡会把经营变等待；网络状态、广告位与存档冲突均未实测。",
+   "尚未实际试玩，付费点、操作细节与画面表现需后续样本校正。"
+  ],
+  "effort": "基础公寓原型20–30人日，装修和多地图内容另估，不代表整作成本。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "为租客改善居住条件有明确生活共鸣，经营结果可通过房间变化表达。"
+    },
+    {
+     "lens": "用户",
+     "text": "住户需求使建设升级有具象理由，房型与社区扩展提供中长目标。 作为体验判断需通过样本再验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "可复用需求驱动经营与装修配置，但场景美术和事件内容会持续消耗产能。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：商店包体约束仅作素材量线索；房间变体、租客事件、装修资源和经济配置需独立维护。"
+    }
+   ],
+   "how": [
+    "以一栋公寓、三类租客和基础设施做闭环，需求响应后影响模拟满意度与经营收益。",
+    "用固定时长测试升级是否存在空转，检查不同租客需求是否真的引出不同决策。"
+   ],
+   "gain": [
+    "验证用户是否理解本作特有目标与操作。",
+    "获得关键失败点、完成耗时及再玩意愿的样本数据。",
+    "拆清规则开发与持续内容制作成本。",
+    "形成可复用组件或明确不继续的决策依据，非收益保证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "样本表现与版权边界明确后再评估合作，不以商店排名承诺商业回报。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法验证",
+     "how": "以一栋公寓、三类租客和基础设施做闭环，需求响应后影响模拟满意度与经营收益。"
+    }
+   ]
+  }
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/50/1a/d8501a03-65c5-56a1-b941-35f39af97cce/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store",
+   "caption": "商店图标，未实机核验"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/61/cd/b561cda0-1a50-a529-e8fc-543c9cecdae8/_U7b80_U4f53_946x2048__U56fe1.jpg/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图1，本轮未观察画面"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/31/d2/3331d2fe-9331-f8b2-da9f-31890904b861/_U7b80_U4f53_946x2048__U56fe2.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图2，本轮未观察画面"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "来源转述：从单身公寓起步，建设和改善住处，接待并满足不同租客的需求，通过经营收益继续解锁房型和社区地图；与租客互动并装饰房东自己的私人空间。收益循环为经营描述的综合推断，未核实离线结算公式与数值。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6443746197&country=cn"
+  },
+  {
+   "claim": "工程成本、创新与业务建议均为综合推断；未实机、未读包体或源码。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6443746197&country=cn"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "房东模拟器_ec386f"
+}

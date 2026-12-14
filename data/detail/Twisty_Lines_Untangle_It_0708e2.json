@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "name": "Twisty Lines: Untangle It",
+ "updated_at": "2026-12-14",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Wind Games AS",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 93
+  },
+  "platform_app_ids": {
+   "android": "com.pksw.twistylines"
+  },
+  "first_seen": "2026-12-14",
+  "appearances": 1,
+  "best_rank": 93,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "以商店描述题材为基准，具体材质与渲染未实机验证",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.0,
+  "cost_level": "低",
+  "asset_notes": "需要线段相交判定、节点拖拽、可解关卡生成和图案目标数据，不等同真实绳索物理。 未取得可靠包体大小，不作精确素材量推断。",
+  "notes": "8维和工时为工程分析。维度2D除正文明确3D者外为表现推断，不代表引擎确认。基准为派单商店ID对应页面；渠道关系不自行外推。"
+ },
+ "play": {
+  "core_loop": "移动彩色节点，改变相连线段的位置，逐步解开重叠与缠绕；解开后显露预设形状并完成当前关卡。商店未说明步数或倒计时，不自行添加。",
+  "highlights": [
+   "移动节点后线段关系立即变化，最后呈现可识别图案形成收尾奖励。"
+  ],
+  "innovations": [
+   "平面解线结合图案揭晓，机制成熟，价值在关卡拓扑与最终视觉构图。"
+  ],
+  "target_user": "对应题材及玩法的休闲玩家；年龄性别分布未知",
+  "monetization": "具体广告展示频次、支付转化与收入未知；轻量关卡可评估提示/续局，经营养成可评估内容或外观付费，仅属设计推断。",
+  "lifecycle": "持续性依赖关卡或主题内容与实际留存，当前榜单入场不能证明收入、投放规模或长线成功。"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "平面解线结合图案揭晓，机制成熟，价值在关卡拓扑与最终视觉构图。 建议只验证规则闭环与目标反馈，不复制原素材或将原型工时当整作成本。",
+  "suggestions": [
+   "用小规模节点图验证拖拽和交叉消除，保存标准解并进行关卡回放。",
+   "对比图案揭晓前后用户完成意愿，逐步增加交叉数而非只加节点数。"
+  ],
+  "risks": [
+   "随机生成若缺解法验证可能产生无解或视觉混乱；少数评论提及广告中断，不能推出全体用户频次。",
+   "尚未实际试玩，付费点、操作细节与画面表现需后续样本校正。"
+  ],
+  "effort": "原型6–10人日；可解生成与批量内容工具另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "局部移动带来全局理顺的顿悟，适合短局逻辑爱好者。"
+    },
+    {
+     "lens": "用户",
+     "text": "移动节点后线段关系立即变化，最后呈现可识别图案形成收尾奖励。 作为体验判断需通过样本再验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "图结构与相交检测可作为通用解线模块，后续内容由关卡数据驱动。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：需要线段相交判定、节点拖拽、可解关卡生成和图案目标数据，不等同真实绳索物理。"
+    }
+   ],
+   "how": [
+    "用小规模节点图验证拖拽和交叉消除，保存标准解并进行关卡回放。",
+    "对比图案揭晓前后用户完成意愿，逐步增加交叉数而非只加节点数。"
+   ],
+   "gain": [
+    "验证用户是否理解本作特有目标与操作。",
+    "获得关键失败点、完成耗时及再玩意愿的样本数据。",
+    "拆清规则开发与持续内容制作成本。",
+    "形成可复用组件或明确不继续的决策依据，非收益保证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "样本表现与版权边界明确后再评估合作，不以商店排名承诺商业回报。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法验证",
+     "how": "用小规模节点图验证拖拽和交叉消除，保存标准解并进行关卡回放。"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "来源转述：移动彩色节点，改变相连线段的位置，逐步解开重叠与缠绕；解开后显露预设形状并完成当前关卡。商店未说明步数或倒计时，不自行添加。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.pksw.twistylines&hl=en&gl=US"
+  },
+  {
+   "claim": "工程成本、创新与业务建议均为综合推断；未实机、未读包体或源码。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.pksw.twistylines&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Twisty_Lines_Untangle_It_0708e2"
+}

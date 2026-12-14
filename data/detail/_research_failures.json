@@ -480,5 +480,70 @@
   "acceptance_stopped": true,
   "acceptance_stop_reason": "原稿槽位三消来源为近名《就你还能消》，同作关系未建立；扩大检索未取得目标作品可用核心规则。",
   "acceptance_task_id": "workbuddy-2026-12-12-20"
+ },
+ "益智来动脑": {
+  "name": "益智来动脑",
+  "rounds": {
+   "acceptance:2026-12-14:review1": {
+    "type": "acceptance_rejection",
+    "reason": "来源为通用动脑合集而非目标作品；扩大精确名称检索仅有榜单，删去泛化解谜后没有可描述的具体操作对象或规则。",
+    "recorded_at": "2026-12-14"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "来源为通用动脑合集而非目标作品；扩大精确名称检索仅有榜单，删去泛化解谜后没有可描述的具体操作对象或规则。",
+  "acceptance_task_id": "workbuddy-2026-12-14-20"
+ },
+ "脑瓜空空": {
+  "name": "脑瓜空空",
+  "rounds": {
+   "acceptance:2026-12-14:review1": {
+    "type": "acceptance_rejection",
+    "reason": "引用为创意思维游戏合集，具体图文题、拖动输入和失败规则均无目标来源，扩大检索后仍为空壳分析。",
+    "recorded_at": "2026-12-14"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "引用为创意思维游戏合集，具体图文题、拖动输入和失败规则均无目标来源，扩大检索后仍为空壳分析。",
+  "acceptance_task_id": "workbuddy-2026-12-14-20"
+ },
+ "解压通关王": {
+  "name": "解压通关王",
+  "rounds": {
+   "acceptance:2026-12-14:review1": {
+    "type": "acceptance_rejection",
+    "reason": "原稿只给清空/归位/连通等互斥可能目标，没有识别到具体对象与核心规则，扩大检索仍无法选定可用基准。",
+    "recorded_at": "2026-12-14"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "原稿只给清空/归位/连通等互斥可能目标，没有识别到具体对象与核心规则，扩大检索仍无法选定可用基准。",
+  "acceptance_task_id": "workbuddy-2026-12-14-20"
+ },
+ "闯关随心消": {
+  "name": "闯关随心消",
+  "rounds": {
+   "acceptance:2026-12-14:review1": {
+    "type": "acceptance_rejection",
+    "reason": "交换相邻或点击连片两种玩法未能确定，引用TapTap《随心消》为其他作品；去除串作后无明确核心规则。",
+    "recorded_at": "2026-12-14"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "交换相邻或点击连片两种玩法未能确定，引用TapTap《随心消》为其他作品；去除串作后无明确核心规则。",
+  "acceptance_task_id": "workbuddy-2026-12-14-20"
+ },
+ "致富经模拟器": {
+  "name": "致富经模拟器",
+  "rounds": {
+   "acceptance:2026-12-14:review1": {
+    "type": "acceptance_rejection",
+    "reason": "主玩法引用实际为《钱多到没地花》，企业备案不提供目标游戏规则；扩大同名检索仍不能支持生产/出售/离线收益等核心循环。",
+    "recorded_at": "2026-12-14"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "主玩法引用实际为《钱多到没地花》，企业备案不提供目标游戏规则；扩大同名检索仍不能支持生产/出售/离线收益等核心循环。",
+  "acceptance_task_id": "workbuddy-2026-12-14-20"
  }
 }
