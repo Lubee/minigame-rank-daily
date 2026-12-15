@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "name": "Horde Alert: War Defense TD",
+ "updated_at": "2026-12-15",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "ANTARES – Tower Defense & Strategy Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 97
+  },
+  "platform_app_ids": {
+   "android": "orc.horde.survival.tower.defense.td"
+  },
+  "first_seen": "2026-12-15",
+  "appearances": 1,
+  "best_rank": 97,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2.5D",
+  "art_style": "按商店描述题材分析，画面未观察，具体渲染待确认",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 4,
+   "physics": 2,
+   "logic": 4,
+   "data": 4,
+   "server": 2,
+   "audio": 3
+  },
+  "cost_score": 3.12,
+  "cost_level": "中",
+  "asset_notes": "大量单位调度、攻击目标选择、范围伤害与强化叠加；资源经济和关卡数据也是成本。 未取得可靠商店包体，不编造资源数量。",
+  "notes": "八维与工时为工程判断，未读源码/包体、未试玩或看视频。除商店明确3D的项目外，dimension为表现推断，不代表已确认引擎。基准为输入商店ID；不混合近名作品。商店HTTP响应曾中断，但已读到玩法正文；未将未获取部分作为证据。当前可读玩法依据主要为该商店原文，交叉资料有限，明确保留此局限。"
+ },
+ "play": {
+  "core_loop": "在防线布置炮塔和小队，对抗从森林涌来的兽人及哥布林波次；搭配速射与重火力，局内选择随机强化组合，战后资源投入伤害、装填、城墙与新炮塔等永久成长，再尝试更深波次。",
+  "highlights": [
+   "同屏大量敌人与防线濒临突破构成压力，局内构筑和局外成长提供两层决策。"
+  ],
+  "innovations": [
+   "轻塔防融合增量成长与roguelite选择，不把敌人数宣传当实测性能。"
+  ],
+  "target_user": "对应题材及玩法玩家，具体年龄性别比例未知",
+  "monetization": "具体广告频率、支付转化与收入未知。提示、续局、外观或内容付费可作为原型设计假设，不认定目标作品均已配置。",
+  "lifecycle": "内容更新、数值平衡与实际留存决定持续性，榜位只能表示公开榜单信号，不能证明收入或运营寿命。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "轻塔防融合增量成长与roguelite选择，不把敌人数宣传当实测性能。 以上为分析判断，先验证关键闭环，不直接复制原作素材。",
+  "suggestions": [
+   "先以固定波次、两类炮塔和三个随机强化做样本，分别测试战术选择和永久成长的贡献。",
+   "记录漏怪、胜负与帧耗，固定随机种子复盘，不用不断加血量代替难度设计。"
+  ],
+  "risks": [
+   "永久数值可能压过摆位决策；大量敌人、弹道与特效的性能需要真实低端机验证。",
+   "网络描述不等同实机体验，成本、留存和可复用范围需样本校正。"
+  ],
+  "effort": "单地图战斗与成长原型18–28人日，性能和经济平衡另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "危急波次撑住的反馈清晰，强化组合可以增加再次挑战动力。"
+    },
+    {
+     "lens": "用户",
+     "text": "同屏大量敌人与防线濒临突破构成压力，局内构筑和局外成长提供两层决策。 为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "战斗、波次与成长模块要分离，便于平衡与性能定位；素材数量不宜先铺大。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：大量单位调度、攻击目标选择、范围伤害与强化叠加；资源经济和关卡数据也是成本。"
+    }
+   ],
+   "how": [
+    "先以固定波次、两类炮塔和三个随机强化做样本，分别测试战术选择和永久成长的贡献。",
+    "记录漏怪、胜负与帧耗，固定随机种子复盘，不用不断加血量代替难度设计。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的可观察样本。",
+    "定位关键误操作、失败和内容消耗问题。",
+    "拆分规则、表现与长期内容成本。",
+    "形成继续/停止或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "在样本表现、素材权利与实际维护成本明确后评估合作，不以榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "先以固定波次、两类炮塔和三个随机强化做样本，分别测试战术选择和永久成长的贡献。"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "来源转述：在防线布置炮塔和小队，对抗从森林涌来的兽人及哥布林波次；搭配速射与重火力，局内选择随机强化组合，战后资源投入伤害、装填、城墙与新炮塔等永久成长，再尝试更深波次。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=orc.horde.survival.tower.defense.td&hl=en&gl=US"
+  },
+  {
+   "claim": "confirmed仅表示读到来源有限陈述，并非本轮实测。引擎未知，成本、表现维度、创新与业务建议为推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=orc.horde.survival.tower.defense.td&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Horde_Alert_War_Defense_TD_64a5eb"
+}

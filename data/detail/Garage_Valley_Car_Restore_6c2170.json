@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "name": "Garage Valley: Car Restore",
+ "updated_at": "2026-12-15",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Airo Puzzle Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 95
+  },
+  "platform_app_ids": {
+   "android": "com.airo.garagevalley.restore.custom.taprun.carmatchpuzzle"
+  },
+  "first_seen": "2026-12-15",
+  "appearances": 1,
+  "best_rank": 95,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2.5D",
+  "art_style": "按商店描述题材分析，画面未观察，具体渲染待确认",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 1,
+   "logic": 3,
+   "data": 4,
+   "server": 2,
+   "audio": 2
+  },
+  "cost_score": 2.75,
+  "cost_level": "中",
+  "asset_notes": "货架可达性、托盘容量与配对状态，加上车辆修复阶段和剧情资产配置。 未取得可靠商店包体，不编造资源数量。",
+  "notes": "八维与工时为工程判断，未读源码/包体、未试玩或看视频。除商店明确3D的项目外，dimension为表现推断，不代表已确认引擎。基准为输入商店ID；不混合近名作品。当前可读玩法依据主要为该商店原文，交叉资料有限，明确保留此局限。"
+ },
+ "play": {
+  "core_loop": "点击货架上可取得的汽车零件，收进有限托盘，凑三个完全相同物件消除，逐步清空货架；托盘先装满而未形成配对则重试。过关后返回车库推进旧车修复和少年开店故事，再挑战新局。",
+  "highlights": [
+   "货架遮挡和有限托盘迫使玩家提前找第三件，修车前后对比提供局外目标。"
+  ],
+  "innovations": [
+   "成熟三件匹配串联修车叙事，单局并非车辆驾驶或真实机械维修。"
+  ],
+  "target_user": "对应题材及玩法玩家，具体年龄性别比例未知",
+  "monetization": "具体广告频率、支付转化与收入未知。提示、续局、外观或内容付费可作为原型设计假设，不认定目标作品均已配置。",
+  "lifecycle": "内容更新、数值平衡与实际留存决定持续性，榜位只能表示公开榜单信号，不能证明收入或运营寿命。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "成熟三件匹配串联修车叙事，单局并非车辆驾驶或真实机械维修。 以上为分析判断，先验证关键闭环，不直接复制原作素材。",
+  "suggestions": [
+   "制作一辆旧车的两个修复阶段和一个三件匹配棋盘，托盘容量作为原型参数单独调节。",
+   "比较只有清屏与附带修车目标时的继续意愿，记录卡盘是否来自策略还是物件不清。"
+  ],
+  "risks": [
+   "零件相似度和遮挡会造成误点；局外美术与叙事内容可能超过消除规则开发成本。",
+   "网络描述不等同实机体验，成本、留存和可复用范围需样本校正。"
+  ],
+  "effort": "单车双阶段原型15–22人日，持续车辆内容与剧情另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "修好的车承接消除奖励，让重复清屏有可见的长期结果。"
+    },
+    {
+     "lens": "用户",
+     "text": "货架遮挡和有限托盘迫使玩家提前找第三件，修车前后对比提供局外目标。 为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "货架三消可复用，但不能把更换车题材误算成只换图标的成本。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：货架可达性、托盘容量与配对状态，加上车辆修复阶段和剧情资产配置。"
+    }
+   ],
+   "how": [
+    "制作一辆旧车的两个修复阶段和一个三件匹配棋盘，托盘容量作为原型参数单独调节。",
+    "比较只有清屏与附带修车目标时的继续意愿，记录卡盘是否来自策略还是物件不清。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的可观察样本。",
+    "定位关键误操作、失败和内容消耗问题。",
+    "拆分规则、表现与长期内容成本。",
+    "形成继续/停止或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "在样本表现、素材权利与实际维护成本明确后评估合作，不以榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "制作一辆旧车的两个修复阶段和一个三件匹配棋盘，托盘容量作为原型参数单独调节。"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "来源转述：点击货架上可取得的汽车零件，收进有限托盘，凑三个完全相同物件消除，逐步清空货架；托盘先装满而未形成配对则重试。过关后返回车库推进旧车修复和少年开店故事，再挑战新局。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.airo.garagevalley.restore.custom.taprun.carmatchpuzzle&hl=en&gl=US"
+  },
+  {
+   "claim": "confirmed仅表示读到来源有限陈述，并非本轮实测。引擎未知，成本、表现维度、创新与业务建议为推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.airo.garagevalley.restore.custom.taprun.carmatchpuzzle&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Garage_Valley_Car_Restore_6c2170"
+}

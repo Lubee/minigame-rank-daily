@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "name": "无尽保卫战-合金弹头联动",
+ "updated_at": "2026-12-15",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Guangzhou Kuyu Culture Communication Co., Ltd.",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 8
+  },
+  "platform_app_ids": {
+   "ios": "6780331733"
+  },
+  "first_seen": "2026-12-15",
+  "appearances": 1,
+  "best_rank": 8,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "按商店描述题材分析，画面未观察，具体渲染待确认",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 4,
+   "physics": 2,
+   "logic": 4,
+   "data": 4,
+   "server": 3,
+   "audio": 3
+  },
+  "cost_score": 3.38,
+  "cost_level": "中",
+  "asset_notes": "塔与敌兵、技能组合、英雄养成、地图和合作状态需分别维护；联网具体架构未知。 商店包体约557.4MiB，作为素材量级参考而非全部资源量。",
+  "notes": "八维与工时为工程判断，未读源码/包体、未试玩或看视频。除商店明确3D的项目外，dimension为表现推断，不代表已确认引擎。基准为输入商店ID；不混合近名作品。"
+ },
+ "play": {
+  "core_loop": "作为指挥官部署防御塔和部队抵挡敌军攻势，在关卡中搭配随机技能，战后升级炮塔科技并解锁英雄，继续推进战场地图；商店还介绍好友联合作战。合金弹头联动为商店与官方帖子陈述，未核实实际联动角色及技能清单。",
+  "highlights": [
+   "现代战场塔防把英雄、炮台和随机技能组合到同一防守循环，街机风格强化清屏反馈。"
+  ],
+  "innovations": [
+   "联动IP提供内容入口，不能据IP直接推定玩法首创或移植原街机的横版操作。"
+  ],
+  "target_user": "对应题材及玩法玩家，具体年龄性别比例未知",
+  "monetization": "具体广告频率、支付转化与收入未知。提示、续局、外观或内容付费可作为原型设计假设，不认定目标作品均已配置。",
+  "lifecycle": "内容更新、数值平衡与实际留存决定持续性，榜位只能表示公开榜单信号，不能证明收入或运营寿命。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "联动IP提供内容入口，不能据IP直接推定玩法首创或移植原街机的横版操作。 以上为分析判断，先验证关键闭环，不直接复制原作素材。",
+  "suggestions": [
+   "用自有战场素材验证单图、两塔和一个英雄的协同，再增加随机技能选择；不复制联动角色。",
+   "分别测试随机组合与纯升级的胜负贡献，确认合作模式后再做联机成本评估。"
+  ],
+  "risks": [
+   "联动资产与多人合作范围不宜仅凭宣传扩推；数值成长需避免替代策略。",
+   "网络描述不等同实机体验，成本、留存和可复用范围需样本校正。"
+  ],
+  "effort": "单机关卡原型18–28人日，联机、英雄与联动资源另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "放置防线后观察攻势与清屏，目标明确，英雄养成可以承接战后奖励。"
+    },
+    {
+     "lens": "用户",
+     "text": "现代战场塔防把英雄、炮台和随机技能组合到同一防守循环，街机风格强化清屏反馈。 为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "轻塔防框架可复用，但IP资产和合作运营内容不是低成本换皮能覆盖的。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：塔与敌兵、技能组合、英雄养成、地图和合作状态需分别维护；联网具体架构未知。"
+    }
+   ],
+   "how": [
+    "用自有战场素材验证单图、两塔和一个英雄的协同，再增加随机技能选择；不复制联动角色。",
+    "分别测试随机组合与纯升级的胜负贡献，确认合作模式后再做联机成本评估。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的可观察样本。",
+    "定位关键误操作、失败和内容消耗问题。",
+    "拆分规则、表现与长期内容成本。",
+    "形成继续/停止或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "在样本表现、素材权利与实际维护成本明确后评估合作，不以榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "用自有战场素材验证单图、两塔和一个英雄的协同，再增加随机技能选择；不复制联动角色。"
+    }
+   ]
+  }
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/e4/e8/cce4e87f-30c8-b440-d45a-7791d655b3c4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store",
+   "caption": "商店图标，未实机核验"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/1b/29/d21b29bb-ef45-0a86-062f-86ac3397ef12/01.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图1，本轮未观察画面"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/de/66/6ede666a-d5b3-8d9b-cd8a-68a63e69887c/02.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图2，本轮未观察画面"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "来源转述：作为指挥官部署防御塔和部队抵挡敌军攻势，在关卡中搭配随机技能，战后升级炮塔科技并解锁英雄，继续推进战场地图；商店还介绍好友联合作战。合金弹头联动为商店与官方帖子陈述，未核实实际联动角色及技能清单。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6780331733&country=cn"
+  },
+  {
+   "claim": "confirmed仅表示读到来源有限陈述，并非本轮实测。引擎未知，成本、表现维度、创新与业务建议为推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6780331733&country=cn",
+  "https://www.taptap.cn/app/823120?os=android"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "无尽保卫战_合金弹头联动_4daa74"
+}

@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "name": "Sausage Smash",
+ "updated_at": "2026-12-15",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Hiroto Koshida",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 73
+  },
+  "platform_app_ids": {
+   "ios": "6845876443"
+  },
+  "first_seen": "2026-12-15",
+  "appearances": 1,
+  "best_rank": 73,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2.5D",
+  "art_style": "按商店描述题材分析，画面未观察，具体渲染待确认",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 4,
+   "physics": 4,
+   "logic": 4,
+   "data": 3,
+   "server": 4,
+   "audio": 3
+  },
+  "cost_score": 3.5,
+  "cost_level": "高",
+  "asset_notes": "球路模型、击球窗口、CPU、在线同步和跨端账号/迁移；具体实现和渲染方式未知。 商店包体约29.4MiB，作为素材量级参考而非全部资源量。",
+  "notes": "八维与工时为工程判断，未读源码/包体、未试玩或看视频。除商店明确3D的项目外，dimension为表现推断，不代表已确认引擎。基准为输入商店ID；不混合近名作品。"
+ },
+ "play": {
+  "core_loop": "控制香肠角色进行羽毛球对打，击球位置与时机改变扣杀、吊球、挑高或网前球；可离线对CPU，在线参加排位或好友对战，收集角色、球拍、鞋与装饰。浏览器进度迁移和公会功能为商店陈述，未实测迁移。",
+  "highlights": [
+   "反差角色与认真球路结合，位置、时机和回球落点可形成操作博弈。"
+  ],
+  "innovations": [
+   "搞笑外观不等于无技术深度，在线同步与击球判定是核心门槛。"
+  ],
+  "target_user": "对应题材及玩法玩家，具体年龄性别比例未知",
+  "monetization": "商店明确可购买宝石和战令升级，并可在游戏内查看抽取概率；价格、概率与装备作用未实测。",
+  "lifecycle": "内容更新、数值平衡与实际留存决定持续性，榜位只能表示公开榜单信号，不能证明收入或运营寿命。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "搞笑外观不等于无技术深度，在线同步与击球判定是核心门槛。 以上为分析判断，先验证关键闭环，不直接复制原作素材。",
+  "suggestions": [
+   "先做单机一球来回、两种击球与CPU，固定轨迹验证击球窗口，再评估联网。",
+   "记录不同延迟下双方判定差异、球落点与新手连续回合长度，先稳住可读性。"
+  ],
+  "risks": [
+   "延迟可能改变击球结果，装备属性是否影响竞技公平未知，不能假定纯外观。",
+   "网络描述不等同实机体验，成本、留存和可复用范围需样本校正。"
+  ],
+  "effort": "单机手感原型18–25人日，在线同步、配对和迁移另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "角色易懂有趣，真实回球选择可支撑持续练习与好友较量。"
+    },
+    {
+     "lens": "用户",
+     "text": "反差角色与认真球路结合，位置、时机和回球落点可形成操作博弈。 为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "体育手感与网络成本比换角色高，必须先验证对打稳定性再做收藏和战令。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：球路模型、击球窗口、CPU、在线同步和跨端账号/迁移；具体实现和渲染方式未知。"
+    }
+   ],
+   "how": [
+    "先做单机一球来回、两种击球与CPU，固定轨迹验证击球窗口，再评估联网。",
+    "记录不同延迟下双方判定差异、球落点与新手连续回合长度，先稳住可读性。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的可观察样本。",
+    "定位关键误操作、失败和内容消耗问题。",
+    "拆分规则、表现与长期内容成本。",
+    "形成继续/停止或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "在样本表现、素材权利与实际维护成本明确后评估合作，不以榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "先做单机一球来回、两种击球与CPU，固定轨迹验证击球窗口，再评估联网。"
+    }
+   ]
+  }
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/c4/ff/51c4ffd2-f893-4c89-4f36-62cca816c435/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store",
+   "caption": "商店图标，未实机核验"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/05/d9/3405d90c-9d3e-4c23-289b-6a1aec39cd9d/iphone_1match.jpg/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图1，本轮未观察画面"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ca/36/12/ca361248-cd95-d021-2ee1-f2e64b4ac0a6/iphone_2home.jpg/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图2，本轮未观察画面"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "来源转述：控制香肠角色进行羽毛球对打，击球位置与时机改变扣杀、吊球、挑高或网前球；可离线对CPU，在线参加排位或好友对战，收集角色、球拍、鞋与装饰。浏览器进度迁移和公会功能为商店陈述，未实测迁移。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6845876443&country=us"
+  },
+  {
+   "claim": "confirmed仅表示读到来源有限陈述，并非本轮实测。引擎未知，成本、表现维度、创新与业务建议为推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6845876443&country=us",
+  "https://sausagesmash.com/"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Sausage_Smash_ae3aa7"
+}

@@ -1,0 +1,167 @@
+{
+ "schema_version": 1,
+ "name": "SoPure Mahjong: Tile Match",
+ "updated_at": "2026-12-15",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "SOHI PTE. LTD.",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 42,
+   "ios/日区免费榜": 61
+  },
+  "platform_app_ids": {
+   "ios": "6762116641"
+  },
+  "first_seen": "2026-12-15",
+  "appearances": 1,
+  "best_rank": 42,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "按商店描述题材分析，画面未观察，具体渲染待确认",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.12,
+  "cost_level": "低",
+  "asset_notes": "牌面清晰度、可选对象管理与匹配判定，展馆收藏配置和内容美术是持续成本。 商店包体约248.9MiB，作为素材量级参考而非全部资源量。",
+  "notes": "八维与工时为工程判断，未读源码/包体、未试玩或看视频。除商店明确3D的项目外，dimension为表现推断，不代表已确认引擎。基准为输入商店ID；不混合近名作品。当前可读玩法依据主要为该商店原文，交叉资料有限，明确保留此局限。"
+ },
+ "play": {
+  "core_loop": "选择三个相同图案的牌进行匹配并清空牌面，完成关卡后收集文化主题藏品，逐步建立个人展馆。商店说明无计时与支持离线；没有证据确认具体托盘格数、遮挡规则或失败惩罚，不套用传统麻将对战规则。",
+  "highlights": [
+   "大图案、慢节奏与关后藏品将完成感从单局消除延伸到展馆积累。"
+  ],
+  "innovations": [
+   "采用三件匹配而非麻将配对或四人麻将，传统视觉主题只是包装的一部分。"
+  ],
+  "target_user": "对应题材及玩法玩家，具体年龄性别比例未知",
+  "monetization": "具体广告频率、支付转化与收入未知。提示、续局、外观或内容付费可作为原型设计假设，不认定目标作品均已配置。",
+  "lifecycle": "内容更新、数值平衡与实际留存决定持续性，榜位只能表示公开榜单信号，不能证明收入或运营寿命。"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "采用三件匹配而非麻将配对或四人麻将，传统视觉主题只是包装的一部分。 以上为分析判断，先验证关键闭环，不直接复制原作素材。",
+  "suggestions": [
+   "制作大尺寸牌面的三件匹配样本，完成后解锁一件原创藏品，托盘限制另做可调实验。",
+   "测试不同字号和对比度的识别准确率，观察藏品奖励是否让用户愿意下一局。"
+  ],
+  "risks": [
+   "未明确失败机制时不能照搬七槽；收藏奖励若过于重复，可能不能形成长期目标。",
+   "网络描述不等同实机体验，成本、留存和可复用范围需样本校正。"
+  ],
+  "effort": "单局加展馆原型8–12人日，原创牌面及收藏内容另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "清楚的大牌面与无计时降低紧张感，适合希望自主节奏的玩家。"
+    },
+    {
+     "lens": "用户",
+     "text": "大图案、慢节奏与关后藏品将完成感从单局消除延伸到展馆积累。 为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "可以复用匹配组件和收藏目录，优先验证可读性而非堆高关卡压力。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：牌面清晰度、可选对象管理与匹配判定，展馆收藏配置和内容美术是持续成本。"
+    }
+   ],
+   "how": [
+    "制作大尺寸牌面的三件匹配样本，完成后解锁一件原创藏品，托盘限制另做可调实验。",
+    "测试不同字号和对比度的识别准确率，观察藏品奖励是否让用户愿意下一局。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的可观察样本。",
+    "定位关键误操作、失败和内容消耗问题。",
+    "拆分规则、表现与长期内容成本。",
+    "形成继续/停止或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "在样本表现、素材权利与实际维护成本明确后评估合作，不以榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "制作大尺寸牌面的三件匹配样本，完成后解锁一件原创藏品，托盘限制另做可调实验。"
+    }
+   ]
+  }
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/51/31/c7513185-1db3-7694-fac9-c100c07a637f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store",
+   "caption": "商店图标，未实机核验"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/82/36/37823691-6144-f320-14f7-1ad8b894d593/1.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图1，本轮未观察画面"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/af/22/87af22b9-49f7-602b-5acc-45d33026b79d/2.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图2，本轮未观察画面"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "来源转述：选择三个相同图案的牌进行匹配并清空牌面，完成关卡后收集文化主题藏品，逐步建立个人展馆。商店说明无计时与支持离线；没有证据确认具体托盘格数、遮挡规则或失败惩罚，不套用传统麻将对战规则。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6762116641&country=us"
+  },
+  {
+   "claim": "confirmed仅表示读到来源有限陈述，并非本轮实测。引擎未知，成本、表现维度、创新与业务建议为推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6762116641&country=us"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "SoPure_Mahjong_Tile_Match_f277bc"
+}

@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "name": "Jelly Stretch",
+ "updated_at": "2026-12-15",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Pocket Spark Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 82
+  },
+  "platform_app_ids": {
+   "android": "com.pocketspark.jellystretch"
+  },
+  "first_seen": "2026-12-15",
+  "appearances": 1,
+  "best_rank": 82,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "以商店明确的3D果冻表现为基准",
+  "dims": {
+   "engine": 3,
+   "art": 2,
+   "anim": 4,
+   "physics": 2,
+   "logic": 4,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.62,
+  "cost_level": "中",
+  "asset_notes": "网格占用、数字面积校验、拖拽形状预览和弹性动画；实际软体物理解算未确认。 未取得可靠商店包体，不编造资源数量。",
+  "notes": "八维与工时为工程判断，未读源码/包体、未试玩或看视频。除商店明确3D的项目外，dimension为表现推断，不代表已确认引擎。基准为输入商店ID；不混合近名作品。当前可读玩法依据主要为该商店原文，交叉资料有限，明确保留此局限。"
+ },
+ "play": {
+  "core_loop": "拖动带数字的果冻块，让其在中央格子中扩展并覆盖空格，扩展面积应满足该块目标数量；在时间结束前填满棋盘完成空间逻辑挑战。商店称借鉴Shikaku，但未确认所有区域必须矩形或恰含一个数字，不套用完整经典规则。",
+  "highlights": [
+   "可拉伸的果冻反馈把面积计算变成直观形变，数字和覆盖面积可互相校验。"
+  ],
+  "innovations": [
+   "在数字分区逻辑外加入弹性3D表现，玩法价值来自形状与面积约束，非真实软体模拟已证实。"
+  ],
+  "target_user": "对应题材及玩法玩家，具体年龄性别比例未知",
+  "monetization": "具体广告频率、支付转化与收入未知。提示、续局、外观或内容付费可作为原型设计假设，不认定目标作品均已配置。",
+  "lifecycle": "内容更新、数值平衡与实际留存决定持续性，榜位只能表示公开榜单信号，不能证明收入或运营寿命。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "在数字分区逻辑外加入弹性3D表现，玩法价值来自形状与面积约束，非真实软体模拟已证实。 以上为分析判断，先验证关键闭环，不直接复制原作素材。",
+  "suggestions": [
+   "做3个数字块的小棋盘，显示扩张预览和剩余面积，用动画表达弹性而非先上复杂软体。",
+   "记录覆盖错误与时间耗尽位置，比较有无计时的完成率和理解成本。"
+  ],
+  "risks": [
+   "形变反馈不能让边界模糊；计时压力是否破坏放松感需样本测试。",
+   "网络描述不等同实机体验，成本、留存和可复用范围需样本校正。"
+  ],
+  "effort": "规则与形变原型12–18人日，可解生成和表现打磨另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "手指拉动后面积即时变化，有机会降低数字约束理解门槛。"
+    },
+    {
+     "lens": "用户",
+     "text": "可拉伸的果冻反馈把面积计算变成直观形变，数字和覆盖面积可互相校验。 为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "网格判定可复用，表现单独封装，避免物理模拟侵入逻辑规则。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：网格占用、数字面积校验、拖拽形状预览和弹性动画；实际软体物理解算未确认。"
+    }
+   ],
+   "how": [
+    "做3个数字块的小棋盘，显示扩张预览和剩余面积，用动画表达弹性而非先上复杂软体。",
+    "记录覆盖错误与时间耗尽位置，比较有无计时的完成率和理解成本。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的可观察样本。",
+    "定位关键误操作、失败和内容消耗问题。",
+    "拆分规则、表现与长期内容成本。",
+    "形成继续/停止或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "在样本表现、素材权利与实际维护成本明确后评估合作，不以榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "做3个数字块的小棋盘，显示扩张预览和剩余面积，用动画表达弹性而非先上复杂软体。"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "来源转述：拖动带数字的果冻块，让其在中央格子中扩展并覆盖空格，扩展面积应满足该块目标数量；在时间结束前填满棋盘完成空间逻辑挑战。商店称借鉴Shikaku，但未确认所有区域必须矩形或恰含一个数字，不套用完整经典规则。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.pocketspark.jellystretch&hl=en&gl=US"
+  },
+  {
+   "claim": "confirmed仅表示读到来源有限陈述，并非本轮实测。引擎未知，成本、表现维度、创新与业务建议为推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.pocketspark.jellystretch&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Jelly_Stretch_891b62"
+}

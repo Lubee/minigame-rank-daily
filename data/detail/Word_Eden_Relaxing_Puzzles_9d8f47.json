@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "name": "Word Eden: Relaxing Puzzles",
+ "updated_at": "2026-12-15",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "GlimmerJoy Limited",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 20
+  },
+  "platform_app_ids": {
+   "ios": "6813771955"
+  },
+  "first_seen": "2026-12-15",
+  "appearances": 1,
+  "best_rank": 20,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "按商店描述题材分析，画面未观察，具体渲染待确认",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 4,
+   "server": 2,
+   "audio": 2
+  },
+  "cost_score": 2.38,
+  "cost_level": "低",
+  "asset_notes": "词盘与纵横排布生成、有效词判定、释义显示与来源链接；多语言词形处理增加数据成本。 商店包体约263.4MiB，作为素材量级参考而非全部资源量。",
+  "notes": "八维与工时为工程判断，未读源码/包体、未试玩或看视频。除商店明确3D的项目外，dimension为表现推断，不代表已确认引擎。基准为输入商店ID；不混合近名作品。当前可读玩法依据主要为该商店原文，交叉资料有限，明确保留此局限。"
+ },
+ "play": {
+  "core_loop": "滑动连接给定字母组成单词，填入纵横字谜棋盘，补齐目标词完成关卡；额外找到的词可获奖励，另有每日挑战、提示和个人词典。词典定义由商店注明来源于Wiktionary及FreeDictionaryAPI，不能把词典接口当自有内容。",
+  "highlights": [
+   "棋盘缺口提示字长与交叉字母，额外词与个人词典让发现得到保留。"
+  ],
+  "innovations": [
+   "常见连字填词结合自然背景与发现词典，差异主要在词库质量和学习反馈。"
+  ],
+  "target_user": "词汇与连字游戏爱好者",
+  "monetization": "具体广告频率、支付转化与收入未知。提示、续局、外观或内容付费可作为原型设计假设，不认定目标作品均已配置。",
+  "lifecycle": "内容更新、数值平衡与实际留存决定持续性，榜位只能表示公开榜单信号，不能证明收入或运营寿命。"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "常见连字填词结合自然背景与发现词典，差异主要在词库质量和学习反馈。 以上为分析判断，先验证关键闭环，不直接复制原作素材。",
+  "suggestions": [
+   "用少量有明确来源的词表实现字母轮盘、交叉填格与额外词收集，标清定义来源。",
+   "记录错词接受争议和提示依赖，比较显示词义是否促进再次挑战，而非只看过关数。"
+  ],
+  "risks": [
+   "冷僻词或地区拼写可能造成挫败；字典来源与署名信息需要随内容保留，不能随意复制成私有库。",
+   "网络描述不等同实机体验，成本、留存和可复用范围需样本校正。"
+  ],
+  "effort": "核心原型10–15人日，词库、释义和多语言另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "交叉字母提供推理线索，词义留档给完成词盘之外的收集价值。"
+    },
+    {
+     "lens": "用户",
+     "text": "棋盘缺口提示字长与交叉字母，额外词与个人词典让发现得到保留。 为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "可复用词盘和词典显示组件，但词库、定义来源与本地化要持续维护。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：词盘与纵横排布生成、有效词判定、释义显示与来源链接；多语言词形处理增加数据成本。"
+    }
+   ],
+   "how": [
+    "用少量有明确来源的词表实现字母轮盘、交叉填格与额外词收集，标清定义来源。",
+    "记录错词接受争议和提示依赖，比较显示词义是否促进再次挑战，而非只看过关数。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的可观察样本。",
+    "定位关键误操作、失败和内容消耗问题。",
+    "拆分规则、表现与长期内容成本。",
+    "形成继续/停止或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "在样本表现、素材权利与实际维护成本明确后评估合作，不以榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "用少量有明确来源的词表实现字母轮盘、交叉填格与额外词收集，标清定义来源。"
+    }
+   ]
+  }
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/bf/3c/f0bf3c70-ea49-5f97-43b4-36b6e074324d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store",
+   "caption": "商店图标，未实机核验"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/29/f9/85/29f985c0-a09e-5c71-5948-075900e8589f/5.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图1，本轮未观察画面"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/15/5a/3a155aab-8fc3-c1bd-0626-2e5b0d3394a9/3.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图2，本轮未观察画面"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "来源转述：滑动连接给定字母组成单词，填入纵横字谜棋盘，补齐目标词完成关卡；额外找到的词可获奖励，另有每日挑战、提示和个人词典。词典定义由商店注明来源于Wiktionary及FreeDictionaryAPI，不能把词典接口当自有内容。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6813771955&country=us"
+  },
+  {
+   "claim": "confirmed仅表示读到来源有限陈述，并非本轮实测。引擎未知，成本、表现维度、创新与业务建议为推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6813771955&country=us"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Word_Eden_Relaxing_Puzzles_9d8f47"
+}

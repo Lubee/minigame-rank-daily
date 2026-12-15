@@ -1,0 +1,167 @@
+{
+ "schema_version": 1,
+ "name": "Slap And Run",
+ "updated_at": "2026-12-15",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Voodoo",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 73,
+   "ios/日区免费榜": 49
+  },
+  "platform_app_ids": {
+   "ios": "1591587100"
+  },
+  "first_seen": "2026-12-15",
+  "appearances": 1,
+  "best_rank": 49,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "按商店描述题材分析，画面未观察，具体渲染待确认",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 3,
+   "physics": 2,
+   "logic": 3,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.25,
+  "cost_level": "低",
+  "asset_notes": "横向控制、碰撞命中、追赶者运动与人群动画；引擎和真实人群规模未知。 商店包体约265.7MiB，作为素材量级参考而非全部资源量。",
+  "notes": "八维与工时为工程判断，未读源码/包体、未试玩或看视频。除商店明确3D的项目外，dimension为表现推断，不代表已确认引擎。基准为输入商店ID；不混合近名作品。当前可读玩法依据主要为该商店原文，交叉资料有限，明确保留此局限。"
+ },
+ "play": {
+  "core_loop": "左右滑动控制移动路线，击打沿路行人后继续逃跑，避免被追赶者抓住。官方描述简短，具体终点计分、关卡数、乘数及道具未说明，不从同类跑酷补成确定规则。",
+  "highlights": [
+   "主动招惹再逃离把常见躲障碍跑酷改成风险随操作累积的追逐。"
+  ],
+  "innovations": [
+   "追赶压力来自自己选择的目标，是否有更高阶连击和结算系统待实机确认。"
+  ],
+  "target_user": "对应题材及玩法玩家，具体年龄性别比例未知",
+  "monetization": "具体广告频率、支付转化与收入未知。提示、续局、外观或内容付费可作为原型设计假设，不认定目标作品均已配置。",
+  "lifecycle": "内容更新、数值平衡与实际留存决定持续性，榜位只能表示公开榜单信号，不能证明收入或运营寿命。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "追赶压力来自自己选择的目标，是否有更高阶连击和结算系统待实机确认。 以上为分析判断，先验证关键闭环，不直接复制原作素材。",
+  "suggestions": [
+   "用抽象角色做左右移动、触碰目标和追赶失败闭环，暂不加未经确认的倍数结算。",
+   "比较目标密度与追赶速度对冒险选择的影响，记录失败是否清楚可解释。"
+  ],
+  "risks": [
+   "碰撞距离与追赶速度关系决定公平感；不能用广告素材推定正式版本的全部关卡。",
+   "网络描述不等同实机体验，成本、留存和可复用范围需样本校正。"
+  ],
+  "effort": "追逐原型8–12人日，人群表现与完整关卡另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "玩家自己触发追逐，风险与即时反馈结合，适合短局动作体验。"
+    },
+    {
+     "lens": "用户",
+     "text": "主动招惹再逃离把常见躲障碍跑酷改成风险随操作累积的追逐。 为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "核心控制和追逐模块可复用，先验证触碰距离与镜头可读性，不先铺场景。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：横向控制、碰撞命中、追赶者运动与人群动画；引擎和真实人群规模未知。"
+    }
+   ],
+   "how": [
+    "用抽象角色做左右移动、触碰目标和追赶失败闭环，暂不加未经确认的倍数结算。",
+    "比较目标密度与追赶速度对冒险选择的影响，记录失败是否清楚可解释。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的可观察样本。",
+    "定位关键误操作、失败和内容消耗问题。",
+    "拆分规则、表现与长期内容成本。",
+    "形成继续/停止或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "在样本表现、素材权利与实际维护成本明确后评估合作，不以榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "用抽象角色做左右移动、触碰目标和追赶失败闭环，暂不加未经确认的倍数结算。"
+    }
+   ]
+  }
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/93/9f/89939f20-dfba-046d-080a-35514058a554/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store",
+   "caption": "商店图标，未实机核验"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/46/7b/5b/467b5b72-6574-9664-780a-14182da25c37/e5f23e60-fb11-49b7-a0e1-147b6290a179_Screenshot_90.19841.png/392x696bb.png",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图1，本轮未观察画面"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/b0/a6/7a/b0a67a47-ffbf-3505-77b4-34cd27961e64/0018c3e1-5653-4553-9043-1b3d8ad660c2_Screenshot_155.3682.png/392x696bb.png",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图2，本轮未观察画面"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "来源转述：左右滑动控制移动路线，击打沿路行人后继续逃跑，避免被追赶者抓住。官方描述简短，具体终点计分、关卡数、乘数及道具未说明，不从同类跑酷补成确定规则。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=1591587100&country=us"
+  },
+  {
+   "claim": "confirmed仅表示读到来源有限陈述，并非本轮实测。引擎未知，成本、表现维度、创新与业务建议为推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=1591587100&country=us"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Slap_And_Run_7c145a"
+}

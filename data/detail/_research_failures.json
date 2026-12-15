@@ -545,5 +545,70 @@
   "acceptance_stopped": true,
   "acceptance_stop_reason": "主玩法引用实际为《钱多到没地花》，企业备案不提供目标游戏规则；扩大同名检索仍不能支持生产/出售/离线收益等核心循环。",
   "acceptance_task_id": "workbuddy-2026-12-14-20"
+ },
+ "吞噬我无敌": {
+  "name": "吞噬我无敌",
+  "rounds": {
+   "acceptance:2026-12-15:review1": {
+    "type": "acceptance_rejection",
+    "reason": "原引用实际为《欢乐嗨玩》，招聘页不能证明局内规则；扩大名称检索后黑洞、小兵、Boss与升级属性仍无本作可用来源。",
+    "recorded_at": "2026-12-15"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "原引用实际为《欢乐嗨玩》，招聘页不能证明局内规则；扩大名称检索后黑洞、小兵、Boss与升级属性仍无本作可用来源。",
+  "acceptance_task_id": "workbuddy-2026-12-15-20"
+ },
+ "营救橡皮人": {
+  "name": "营救橡皮人",
+  "rounds": {
+   "acceptance:2026-12-15:review1": {
+    "type": "acceptance_rejection",
+    "reason": "引用实际为《救救橡皮人》等近名作品；原稿绳索、伸长肢体和断裂拼接多个可能框架，删去后无本作可用规则。",
+    "recorded_at": "2026-12-15"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "引用实际为《救救橡皮人》等近名作品；原稿绳索、伸长肢体和断裂拼接多个可能框架，删去后无本作可用规则。",
+  "acceptance_task_id": "workbuddy-2026-12-15-20"
+ },
+ "滚圆的球球": {
+  "name": "滚圆的球球",
+  "rounds": {
+   "acceptance:2026-12-15:review1": {
+    "type": "acceptance_rejection",
+    "reason": "引用为近名滚球作品和同主体清单；扩大精确检索后无法支持本作平台控制、倾斜或终点规则，仍为空壳。",
+    "recorded_at": "2026-12-15"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "引用为近名滚球作品和同主体清单；扩大精确检索后无法支持本作平台控制、倾斜或终点规则，仍为空壳。",
+  "acceptance_task_id": "workbuddy-2026-12-15-20"
+ },
+ "满满来解压": {
+  "name": "满满来解压",
+  "rounds": {
+   "acceptance:2026-12-15:review1": {
+    "type": "acceptance_rejection",
+    "reason": "来源仅同主体列表和其他解压作品，装满/推开/清理等互斥泛化描述未形成具体循环，扩大检索未找到可用同名基准。",
+    "recorded_at": "2026-12-15"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "来源仅同主体列表和其他解压作品，装满/推开/清理等互斥泛化描述未形成具体循环，扩大检索未找到可用同名基准。",
+  "acceptance_task_id": "workbuddy-2026-12-15-20"
+ },
+ "料理餐厅经营": {
+  "name": "料理餐厅经营",
+  "rounds": {
+   "acceptance:2026-12-15:review1": {
+    "type": "acceptance_rejection",
+    "reason": "仅有主体小程序清单，未发现本作页；订单、烹饪、营业额与升级均为任意餐厅可套用描述，无法形成具体分析。",
+    "recorded_at": "2026-12-15"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "仅有主体小程序清单，未发现本作页；订单、烹饪、营业额与升级均为任意餐厅可套用描述，无法形成具体分析。",
+  "acceptance_task_id": "workbuddy-2026-12-15-20"
  }
 }

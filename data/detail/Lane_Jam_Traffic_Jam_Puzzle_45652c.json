@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "name": "Lane Jam: Traffic Jam Puzzle",
+ "updated_at": "2026-12-15",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Burny Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 74
+  },
+  "platform_app_ids": {
+   "android": "games.burny.roadhome.trafficjam.carjam.carout.puzzle"
+  },
+  "first_seen": "2026-12-15",
+  "appearances": 1,
+  "best_rank": 74,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "按商店描述题材分析，画面未观察，具体渲染待确认",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 4,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.25,
+  "cost_level": "低",
+  "asset_notes": "道路可视化、车辆占道检测和可解棋盘验证是主体；不要默认有实时交通物理。 未取得可靠商店包体，不编造资源数量。",
+  "notes": "八维与工时为工程判断，未读源码/包体、未试玩或看视频。除商店明确3D的项目外，dimension为表现推断，不代表已确认引擎。基准为输入商店ID；不混合近名作品。商店HTTP响应曾中断，但已读到玩法正文；未将未获取部分作为证据。当前可读玩法依据主要为该商店原文，交叉资料有限，明确保留此局限。"
+ },
+ "play": {
+  "core_loop": "按正确顺序让车沿各自颜色道路驶回车库；道路交叉本身不挡路，停在路线上的车辆才形成阻挡。整条路畅通才能走，撞到阻挡会退回并损失生命；全部车辆回库完成棋盘。商店说明无计时，后续引入洗车、栏杆、清雪等规则。",
+  "highlights": [
+   "每辆车的预设路线把问题变成依赖排序，交叉不阻挡避免误解为同时行驶碰撞模拟。"
+  ],
+  "innovations": [
+   "从普通直线挪车扩展到弯曲彩色路线、特殊车与条件解锁，难度来自可见阻挡关系。"
+  ],
+  "target_user": "对应题材及玩法玩家，具体年龄性别比例未知",
+  "monetization": "具体广告频率、支付转化与收入未知。提示、续局、外观或内容付费可作为原型设计假设，不认定目标作品均已配置。",
+  "lifecycle": "内容更新、数值平衡与实际留存决定持续性，榜位只能表示公开榜单信号，不能证明收入或运营寿命。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "从普通直线挪车扩展到弯曲彩色路线、特殊车与条件解锁，难度来自可见阻挡关系。 以上为分析判断，先验证关键闭环，不直接复制原作素材。",
+  "suggestions": [
+   "用5辆车和预设弯路建立依赖图，原型数量为设计方案，验证所有车均能按序回库。",
+   "先单独加入栏杆条件，记录首步犹豫与错误原因，确认交叉道路不误导。"
+  ],
+  "risks": [
+   "路线交叉与真实阻挡若表达不清会让玩家把错误归咎规则；特殊规则叠加需控制节奏。",
+   "网络描述不等同实机体验，成本、留存和可复用范围需样本校正。"
+  ],
+  "effort": "单规则原型10–15人日，特殊车与难度工具另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "点走一辆就释放下一条路，进展和顿悟直接可见。"
+    },
+    {
+     "lens": "用户",
+     "text": "每辆车的预设路线把问题变成依赖排序，交叉不阻挡避免误解为同时行驶碰撞模拟。 为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "网格依赖引擎可复用到车辆与其他运输题材，可解生成工具比堆关卡更优先。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：道路可视化、车辆占道检测和可解棋盘验证是主体；不要默认有实时交通物理。"
+    }
+   ],
+   "how": [
+    "用5辆车和预设弯路建立依赖图，原型数量为设计方案，验证所有车均能按序回库。",
+    "先单独加入栏杆条件，记录首步犹豫与错误原因，确认交叉道路不误导。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的可观察样本。",
+    "定位关键误操作、失败和内容消耗问题。",
+    "拆分规则、表现与长期内容成本。",
+    "形成继续/停止或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "在样本表现、素材权利与实际维护成本明确后评估合作，不以榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "用5辆车和预设弯路建立依赖图，原型数量为设计方案，验证所有车均能按序回库。"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "来源转述：按正确顺序让车沿各自颜色道路驶回车库；道路交叉本身不挡路，停在路线上的车辆才形成阻挡。整条路畅通才能走，撞到阻挡会退回并损失生命；全部车辆回库完成棋盘。商店说明无计时，后续引入洗车、栏杆、清雪等规则。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=games.burny.roadhome.trafficjam.carjam.carout.puzzle&hl=en&gl=US"
+  },
+  {
+   "claim": "confirmed仅表示读到来源有限陈述，并非本轮实测。引擎未知，成本、表现维度、创新与业务建议为推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=games.burny.roadhome.trafficjam.carjam.carout.puzzle&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Lane_Jam_Traffic_Jam_Puzzle_45652c"
+}

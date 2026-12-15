@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "name": "WordCove:Word Puzzle",
+ "updated_at": "2026-12-15",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "TOP TREND ON CLICK LIMITED",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 72
+  },
+  "platform_app_ids": {
+   "android": "com.biod.texense.wordsort"
+  },
+  "first_seen": "2026-12-15",
+  "appearances": 1,
+  "best_rank": 72,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "按商店描述题材分析，画面未观察，具体渲染待确认",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 2,
+   "audio": 2
+  },
+  "cost_score": 2.12,
+  "cost_level": "低",
+  "asset_notes": "词表过滤、字盘生成、拖拽路径与目标词校验；奖励账户若真实存在另需服务端，但实现未知。 未取得可靠商店包体，不编造资源数量。",
+  "notes": "八维与工时为工程判断，未读源码/包体、未试玩或看视频。除商店明确3D的项目外，dimension为表现推断，不代表已确认引擎。基准为输入商店ID；不混合近名作品。当前可读玩法依据主要为该商店原文，交叉资料有限，明确保留此局限。"
+ },
+ "play": {
+  "core_loop": "在字母棋盘中滑动连字，找出隐藏单词完成经典挑战；另有无尽字盘追求高分和每日签到。商店宣传累计奖励及满足条件后提现，但兑现条件、可靠性和收益均未核实，不当作已验证奖励。",
+  "highlights": [
+   "海岸主题把连字搜索包装为放松体验；词库与可读性决定实际挑战质量。"
+  ],
+  "innovations": [
+   "局内为连字找词，商店奖励营销与核心玩法分开理解，不能把它当语义词组分类。"
+  ],
+  "target_user": "词汇与连字游戏爱好者",
+  "monetization": "商店宣传奖励兑换，但具体门槛、真实性与收益未验证；广告和支付配置未知，不作为赚钱建议。",
+  "lifecycle": "内容更新、数值平衡与实际留存决定持续性，榜位只能表示公开榜单信号，不能证明收入或运营寿命。"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "局内为连字找词，商店奖励营销与核心玩法分开理解，不能把它当语义词组分类。 以上为分析判断，先验证关键闭环，不直接复制原作素材。",
+  "suggestions": [
+   "制作一套不涉及现金的海岸词盘样本，以原创或许可词表验证拖拽识别与搜索难度。",
+   "记录目标词耗时、误连与提示使用，判断能否单靠找词而非奖励留住用户。"
+  ],
+  "risks": [
+   "奖励宣传可能掩盖玩法反馈，需要分别核查规则、广告和兑换体验；不能承诺任何收入。",
+   "网络描述不等同实机体验，成本、留存和可复用范围需样本校正。"
+  ],
+  "effort": "词盘原型8–12人日，词库清理与后续内容另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "找词目标清晰，连续发现单词可形成轻量成就。"
+    },
+    {
+     "lens": "用户",
+     "text": "海岸主题把连字搜索包装为放松体验；词库与可读性决定实际挑战质量。 为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "可复用词盘与词库组件；先去掉营销奖励变量验证真实玩法吸引力。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：词表过滤、字盘生成、拖拽路径与目标词校验；奖励账户若真实存在另需服务端，但实现未知。"
+    }
+   ],
+   "how": [
+    "制作一套不涉及现金的海岸词盘样本，以原创或许可词表验证拖拽识别与搜索难度。",
+    "记录目标词耗时、误连与提示使用，判断能否单靠找词而非奖励留住用户。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的可观察样本。",
+    "定位关键误操作、失败和内容消耗问题。",
+    "拆分规则、表现与长期内容成本。",
+    "形成继续/停止或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "在样本表现、素材权利与实际维护成本明确后评估合作，不以榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "制作一套不涉及现金的海岸词盘样本，以原创或许可词表验证拖拽识别与搜索难度。"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "来源转述：在字母棋盘中滑动连字，找出隐藏单词完成经典挑战；另有无尽字盘追求高分和每日签到。商店宣传累计奖励及满足条件后提现，但兑现条件、可靠性和收益均未核实，不当作已验证奖励。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.biod.texense.wordsort&hl=en&gl=US"
+  },
+  {
+   "claim": "confirmed仅表示读到来源有限陈述，并非本轮实测。引擎未知，成本、表现维度、创新与业务建议为推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.biod.texense.wordsort&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "WordCove_Word_Puzzle_b64cfa"
+}

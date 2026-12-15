@@ -1,0 +1,147 @@
+{
+ "schema_version": 1,
+ "name": "Skate Up! - Skateboard Game",
+ "updated_at": "2026-12-15",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Onebutton Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 87
+  },
+  "platform_app_ids": {
+   "android": "com.newgames.skateup"
+  },
+  "first_seen": "2026-12-15",
+  "appearances": 1,
+  "best_rank": 87,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "3D 卡通低多边形下坡场景与滑手，明快色块，阳光山谷到霓虹都市主题",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 4,
+   "physics": 4,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 3
+  },
+  "dim_notes": {},
+  "asset_notes": "按上述基准的角色、场景、交互与成长需求估算，具体资源规模未知。",
+  "notes": "技术维度与成本为公开资料基础的推断，未读源码、包体或实机；基准与冲突：按Google Play描述，拉动弹弓发射滑板沿山坡下滑，以单指控制方向，通过坡台做空中特技并落地继续；按距离和途中金币获得收益，升级滑板、弹弓及收入能力，到达坡底开放新地点，另有每日碰撞挑战。",
+  "cost_score": 3.0,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "按Google Play描述，拉动弹弓发射滑板沿山坡下滑，以单指控制方向，通过坡台做空中特技并落地继续；按距离和途中金币获得收益，升级滑板、弹弓及收入能力，到达坡底开放新地点，另有每日碰撞挑战。",
+  "highlights": [
+   "体验分析：弹弓拉满松手的发射瞬间与空中翻转落地成功的手感，失败摔飞也有笑点"
+  ],
+  "innovations": [
+   "分析判断：评估上述规则与题材组合，不认定首创，近名版本差异如核心循环所述。"
+  ],
+  "target_user": "对应题材及玩法爱好者，年龄性别比例未知。",
+  "monetization": "具体支付、广告频率和收益未实测；提示/续局或内容付费可作为设计假设，不认定本作全部配置。",
+  "lifecycle": "内容更新、平衡与真实留存决定持续性，榜位不证明收入、投放或生命周期。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "以已注明的同名版本或有限推断验证单循环；不把其他作品规则、数值和素材当本作事实。",
+  "suggestions": [
+   "制作单循环样本：按Google Play描述，拉动弹弓发射滑板沿山坡下滑，以单指控制方向，通过坡台做空中特技并落地继续；按距离和途中金币获得收益，升级滑板、弹弓及收入能力，到达坡底开放新地点，另有每日碰撞挑战",
+   "采用自有素材，记录目标理解、失败位置和再次挑战意愿，再决定内容扩展。"
+  ],
+  "risks": [
+   "同名版本和渠道关系可能不同，保留上述来源局限。",
+   "未实机验证，成本、留存和商业表现需样本校正。"
+  ],
+  "effort": "按规则原型、素材和内容工具分别估算，不承诺整作固定人日。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "体验分析：弹弓拉满松手的发射瞬间与空中翻转落地成功的手感，失败摔飞也有笑点"
+    },
+    {
+     "lens": "用户",
+     "text": "明确当前目标、操作与结果反馈，是否有持续体验价值需要样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "围绕上述核心循环做独立样本，先验证玩法而非复制原作题材。"
+    },
+    {
+     "lens": "业务",
+     "text": "区分规则开发与内容维护，避免单关原型成本替代完整产品预算。"
+    }
+   ],
+   "how": [
+    "用自有素材验证：按Google Play描述，拉动弹弓发射滑板沿山坡下滑，以单指控制方向，通过坡台做空中特技并落地继续；按距离和途中金币获得收益，升级滑板、弹弓及收入能力，到达坡底开放新地点，另有每日碰撞挑战",
+    "记录完成率、失败原因和再玩意愿，结合内容生产工时决定继续或停止。"
+   ],
+   "gain": [
+    "得到目标理解与完成样本。",
+    "识别关键失败和内容消耗。",
+    "拆清规则、素材及维护成本。",
+    "形成继续或调整方向的依据，不承诺收益。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "确认样本表现、素材权利与主体边界后再评估合作。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部原型评审",
+     "how": "按本档案明确基准验证一个完整循环。"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "按Google Play描述，拉动弹弓发射滑板沿山坡下滑，以单指控制方向，通过坡台做空中特技并落地继续；按距离和途中金币获得收益，升级滑板、弹弓及收入能力，到达坡底开放新地点，另有每日碰撞挑战。",
+   "level": "inferred"
+  },
+  {
+   "claim": "来源转述不代表本轮试玩；工程与商业判断待验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.newgames.skateup",
+  "https://playstoreradar.com/game/com.newgames.skateup"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Skate_Up_Skateboard_Game_8d0c6a"
+}
