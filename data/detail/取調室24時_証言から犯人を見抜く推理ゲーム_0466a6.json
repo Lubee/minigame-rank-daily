@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "name": "取調室24時 - 証言から犯人を見抜く推理ゲーム",
+ "updated_at": "2026-12-16",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "ONIGIRI GAMES",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 63
+  },
+  "platform_app_ids": {
+   "ios": "6822174534"
+  },
+  "first_seen": "2026-12-16",
+  "appearances": 1,
+  "best_rank": 63,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "按商店描述题材分析；未观察截图或实际运行，具体渲染待确认。",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 4,
+   "data": 4,
+   "server": 1,
+   "audio": 3
+  },
+  "cost_score": 2.5,
+  "cost_level": "低",
+  "asset_notes": "证词分支、已读记录、嫌疑人关系和案件答案验证；文本本地化要保持线索含义。 商店包体约767.6MiB，仅为素材量级参考。",
+  "notes": "8维与工时为工程推断，未读源码/包体或试玩。dimension为描述基础上的表现推断，非引擎确认。以输入商店ID为基准，不混同近名作品。"
+ },
+ "play": {
+  "core_loop": "收集多名嫌疑人关于事件和行踪的证词，互相对照寻找矛盾或异常，根据线索选择认为的犯人并结束当前案件。具体审讯选项、指控次数、失败结算和案件数量未说明，不套用其他刑侦游戏规则。",
+  "highlights": [
+   "同一事件从多人视角陈述，玩家靠信息差和矛盾完成判断。"
+  ],
+  "innovations": [
+   "用对话信息组织逻辑题，核心竞争在证词严密度而非大量操作系统。"
+  ],
+  "target_user": "主动找出说谎者带来归因清楚的顿悟，适合偏静态推理受众。",
+  "monetization": "支付点、广告频率和收益未实测；提示/续局、内容或外观付费仅作设计假设，不将商店榜位当收入证据。",
+  "lifecycle": "持续性依赖内容更新、平衡与真实留存，当前榜位不能证明长线成功。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "用对话信息组织逻辑题，核心竞争在证词严密度而非大量操作系统。 先用自有素材验证规则闭环，完整产品内容成本另计。",
+  "suggestions": [
+   "制作三名原创嫌疑人的一个案件，给出可互相交叉验证的时间与地点证词。",
+   "盲测玩家能否指出有效证据而非猜人，记录误解句子并修订提示。"
+  ],
+  "risks": [
+   "歧义或翻译错误会破坏唯一结论，不能靠选最可疑表情代替推理。",
+   "未实机验证，工程成本和体验判断需样本校正。"
+  ],
+  "effort": "单案原型10–15人日，剧本、多语言和演出另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "主动找出说谎者带来归因清楚的顿悟，适合偏静态推理受众。"
+    },
+    {
+     "lens": "用户",
+     "text": "同一事件从多人视角陈述，玩家靠信息差和矛盾完成判断。 此为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "可复用证词对照与案件编辑器，文本审校成本需要长期纳入。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：证词分支、已读记录、嫌疑人关系和案件答案验证；文本本地化要保持线索含义。"
+    }
+   ],
+   "how": [
+    "制作三名原创嫌疑人的一个案件，给出可互相交叉验证的时间与地点证词。",
+    "盲测玩家能否指出有效证据而非猜人，记录误解句子并修订提示。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的实际样本。",
+    "定位关键操作错误与失败原因。",
+    "拆清规则、素材和持续内容维护成本。",
+    "形成继续或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "确认样本表现、素材权利与维护成本后评估合作，不用榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "制作三名原创嫌疑人的一个案件，给出可互相交叉验证的时间与地点证词。"
+    }
+   ]
+  }
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/2a/61/3e2a612c-8e2b-509e-a855-1a05dc05ecfc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store",
+   "caption": "商店图标，未实机核验"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/74/b0/de74b07d-2ebb-cc1e-34b1-eb799c5d19fa/SS_1179x2556_01.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图1，本轮未观察画面"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/ee/85/63ee8591-1ecf-629d-203f-42f1d7587767/SS_1179x2556_02.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图2，本轮未观察画面"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "来源转述：收集多名嫌疑人关于事件和行踪的证词，互相对照寻找矛盾或异常，根据线索选择认为的犯人并结束当前案件。具体审讯选项、指控次数、失败结算和案件数量未说明，不套用其他刑侦游戏规则。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6822174534&country=jp"
+  },
+  {
+   "claim": "confirmed指实际读到的有限来源陈述，非本轮实测；引擎未知，成本、创新与业务建议是待验证判断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6822174534&country=jp",
+  "https://apps.apple.com/jp/app/id6822174534"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "取調室24時_証言から犯人を見抜く推理ゲーム_0466a6"
+}

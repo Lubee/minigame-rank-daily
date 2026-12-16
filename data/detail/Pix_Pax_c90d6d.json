@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "name": "Pix-Pax",
+ "updated_at": "2026-12-16",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "FALCON GAME",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 90
+  },
+  "platform_app_ids": {
+   "android": "com.fc.pix.pax"
+  },
+  "first_seen": "2026-12-16",
+  "appearances": 1,
+  "best_rank": 90,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2.5D",
+  "art_style": "按商店描述题材分析；未观察截图或实际运行，具体渲染待确认。",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 3,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.38,
+  "cost_level": "低",
+  "asset_notes": "像素对象分组、颜色匹配、消失队列及角色路径动画；引擎与实际网格规模未知。 未取得可靠包体，不编造资源量。",
+  "notes": "8维与工时为工程推断，未读源码/包体或试玩。dimension为描述基础上的表现推断，非引擎确认。以输入商店ID为基准，不混同近名作品。目前可读规则主要来自此商店原文，独立交叉资料有限。"
+ },
+ "play": {
+  "core_loop": "匹配Pax与相应颜色的像素方块，引导其吃掉匹配色块，按顺序清理像素图直到棋盘清空完成关卡。实际移动路径、可用槽位和失败条件未说明，不把玩家评论中的射手或蛇称谓当正式规则。",
+  "highlights": [
+   "角色吞食让像素消除有具象反馈，图案逐块消失给出持续进度。"
+  ],
+  "innovations": [
+   "配色清像素与伙伴动作结合，主要需要验证颜色顺序是否提供真实决策。"
+  ],
+  "target_user": "看见伙伴吃掉图案可以将抽象匹配转成连续的完成感。",
+  "monetization": "支付点、广告频率和收益未实测；提示/续局、内容或外观付费仅作设计假设，不将商店榜位当收入证据。",
+  "lifecycle": "持续性依赖内容更新、平衡与真实留存，当前榜位不能证明长线成功。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "配色清像素与伙伴动作结合，主要需要验证颜色顺序是否提供真实决策。 先用自有素材验证规则闭环，完整产品内容成本另计。",
+  "suggestions": [
+   "用一个三色原创像素图验证颜色选择、吞食反馈和清空，不添加未确认的容量数值。",
+   "记录下一可选颜色与剩余目标的一致性，用关卡解法校验排除无法清空局。"
+  ],
+  "risks": [
+   "不可见颜色或无法完成的配置会让玩家怀疑随机性；个别评论只是线索，需标准解复核。",
+   "未实机验证，工程成本和体验判断需样本校正。"
+  ],
+  "effort": "单图原型10–16人日，像素资产管线和可解生成另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "看见伙伴吃掉图案可以将抽象匹配转成连续的完成感。"
+    },
+    {
+     "lens": "用户",
+     "text": "角色吞食让像素消除有具象反馈，图案逐块消失给出持续进度。 此为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "像素分组和消失表现可复用，需建设内容验证工具而不是只换图案。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：像素对象分组、颜色匹配、消失队列及角色路径动画；引擎与实际网格规模未知。"
+    }
+   ],
+   "how": [
+    "用一个三色原创像素图验证颜色选择、吞食反馈和清空，不添加未确认的容量数值。",
+    "记录下一可选颜色与剩余目标的一致性，用关卡解法校验排除无法清空局。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的实际样本。",
+    "定位关键操作错误与失败原因。",
+    "拆清规则、素材和持续内容维护成本。",
+    "形成继续或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "确认样本表现、素材权利与维护成本后评估合作，不用榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "用一个三色原创像素图验证颜色选择、吞食反馈和清空，不添加未确认的容量数值。"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "来源转述：匹配Pax与相应颜色的像素方块，引导其吃掉匹配色块，按顺序清理像素图直到棋盘清空完成关卡。实际移动路径、可用槽位和失败条件未说明，不把玩家评论中的射手或蛇称谓当正式规则。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.fc.pix.pax&hl=en&gl=US"
+  },
+  {
+   "claim": "confirmed指实际读到的有限来源陈述，非本轮实测；引擎未知，成本、创新与业务建议是待验证判断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.fc.pix.pax&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Pix_Pax_c90d6d"
+}

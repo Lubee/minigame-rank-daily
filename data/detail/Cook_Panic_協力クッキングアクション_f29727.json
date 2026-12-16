@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "name": "Cook Panic - 協力クッキングアクション",
+ "updated_at": "2026-12-16",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "IBUKI YOSHIDA",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 87
+  },
+  "platform_app_ids": {
+   "ios": "6817883757"
+  },
+  "first_seen": "2026-12-16",
+  "appearances": 1,
+  "best_rank": 87,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2.5D",
+  "art_style": "按商店描述题材分析；未观察截图或实际运行，具体渲染待确认。",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 2,
+   "logic": 4,
+   "data": 4,
+   "server": 4,
+   "audio": 3
+  },
+  "cost_score": 3.38,
+  "cost_level": "中",
+  "asset_notes": "食材/容器状态机、订单计时、交互优先级和双端同步，场景障碍增加组合复杂度。 商店包体约49.1MiB，仅为素材量级参考。",
+  "notes": "8维与工时为工程推断，未读源码/包体或试玩。dimension为描述基础上的表现推断，非引擎确认。以输入商店ID为基准，不混同近名作品。目前可读规则主要来自此商店原文，独立交叉资料有限。"
+ },
+ "play": {
+  "core_loop": "操控厨师搬取食材、切配、煮烤、装盘并送餐，利用等待加热时间准备下一道菜，避免烧焦并清洗回收盘子；支持单人及在线双人分工，按提供订单表现得星用于技能或外观成长，另有放慢节奏设置。",
+  "highlights": [
+   "多人分工和并行工序把厨房空间与时间变成可讨论的协作资源。"
+  ],
+  "innovations": [
+   "料理流水线与变化动线结合，联机与无账号宣传不能证明后台完全没有身份状态。"
+  ],
+  "target_user": "分工成功的反馈明确，失败也能围绕流程复盘，适合熟人协作。",
+  "monetization": "支付点、广告频率和收益未实测；提示/续局、内容或外观付费仅作设计假设，不将商店榜位当收入证据。",
+  "lifecycle": "持续性依赖内容更新、平衡与真实留存，当前榜位不能证明长线成功。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "料理流水线与变化动线结合，联机与无账号宣传不能证明后台完全没有身份状态。 先用自有素材验证规则闭环，完整产品内容成本另计。",
+  "suggestions": [
+   "先做两道菜、一个灶台和洗盘循环，验证单机状态，再把取放操作同步给第二端。",
+   "记录每道菜等待和移动耗时，在延迟环境下比较重复拾取、丢失状态与合作完成率。"
+  ],
+  "risks": [
+   "延迟和错误拾取容易让失败像操作失灵；配色之外的状态提示需要可访问性测试。",
+   "未实机验证，工程成本和体验判断需样本校正。"
+  ],
+  "effort": "单机厨房原型18–25人日，联机同步、关卡及菜谱内容另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "分工成功的反馈明确，失败也能围绕流程复盘，适合熟人协作。"
+    },
+    {
+     "lens": "用户",
+     "text": "多人分工和并行工序把厨房空间与时间变成可讨论的协作资源。 此为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "厨房状态机与订单系统可复用，联机正确性需要单独估算和验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：食材/容器状态机、订单计时、交互优先级和双端同步，场景障碍增加组合复杂度。"
+    }
+   ],
+   "how": [
+    "先做两道菜、一个灶台和洗盘循环，验证单机状态，再把取放操作同步给第二端。",
+    "记录每道菜等待和移动耗时，在延迟环境下比较重复拾取、丢失状态与合作完成率。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的实际样本。",
+    "定位关键操作错误与失败原因。",
+    "拆清规则、素材和持续内容维护成本。",
+    "形成继续或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "确认样本表现、素材权利与维护成本后评估合作，不用榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "先做两道菜、一个灶台和洗盘循环，验证单机状态，再把取放操作同步给第二端。"
+    }
+   ]
+  }
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/63/78/f16378d3-5809-ab67-3a9e-3823cc00783b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store",
+   "caption": "商店图标，未实机核验"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/74/8c/4c/748c4c89-f1ee-b90e-0355-a6ff4d86a164/_U30a2_U30d5_U309a_U30ea_U30b9_U30af_U30b7_U30e7_Uff08_U30b9_U30de_U30db_U6a2a_Uff09.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图1，本轮未观察画面"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/00/ee/fc/00eefc99-f816-ab31-b607-93fbfe635efb/_U30a2_U30d5_U309a_U30ea_U30b9_U30af_U30b7_U30e7_Uff08_U30b9_U30de_U30db_U6a2a_Uff09__U00281_U0029.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图2，本轮未观察画面"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "来源转述：操控厨师搬取食材、切配、煮烤、装盘并送餐，利用等待加热时间准备下一道菜，避免烧焦并清洗回收盘子；支持单人及在线双人分工，按提供订单表现得星用于技能或外观成长，另有放慢节奏设置。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6817883757&country=jp"
+  },
+  {
+   "claim": "confirmed指实际读到的有限来源陈述，非本轮实测；引擎未知，成本、创新与业务建议是待验证判断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6817883757&country=jp"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Cook_Panic_協力クッキングアクション_f29727"
+}

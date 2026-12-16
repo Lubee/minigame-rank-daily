@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "name": "Tidy House - そうじかたづけ収納アイテムルームズ",
+ "updated_at": "2026-12-16",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Shycheese",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 2
+  },
+  "platform_app_ids": {
+   "ios": "6829605223"
+  },
+  "first_seen": "2026-12-16",
+  "appearances": 1,
+  "best_rank": 2,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "按商店描述题材分析；未观察截图或实际运行，具体渲染待确认。",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.12,
+  "cost_level": "低",
+  "asset_notes": "类别计数、遮挡、取物层级和临时存储，生活场景需持续生产。 商店包体约435.3MiB，仅为素材量级参考。",
+  "notes": "8维与工时为工程推断，未读源码/包体或试玩。dimension为描述基础上的表现推断，非引擎确认。以输入商店ID为基准，不混同近名作品。目前可读规则主要来自此商店原文，独立交叉资料有限。"
+ },
+ "play": {
+  "core_loop": "按顶部类别及所需数量，在杂乱场景点击收集衣服、手机或零食等物品，优先选择能完成类别的对象；临时存储空间满且放不下更多物品时结束，完成需求后过关。基准是iOS6829605223，英文历史名只作同ID别名。",
+  "highlights": [
+   "物件被取走后场景变清爽，但取物还需考虑有限临时空间。"
+  ],
+  "innovations": [
+   "找物类别目标与暂存空间组合，和Cozy Jam同厂但ID不同，不自动当成同一款。"
+  ],
+  "target_user": "整理结果可见，玩家能通过收齐一组获得短阶段成就。",
+  "monetization": "支付点、广告频率和收益未实测；提示/续局、内容或外观付费仅作设计假设，不将商店榜位当收入证据。",
+  "lifecycle": "持续性依赖内容更新、平衡与真实留存，当前榜位不能证明长线成功。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "找物类别目标与暂存空间组合，和Cozy Jam同厂但ID不同，不自动当成同一款。 先用自有素材验证规则闭环，完整产品内容成本另计。",
+  "suggestions": [
+   "用同一场景的三类物件和可调临时空间验证组别完成，数量属于原型参数。",
+   "记录搜索、分类与空间管理各自造成的失败，避免仅靠缩小容量提高难度。"
+  ],
+  "risks": [
+   "榜单改名可能造成重复档案，后续按同一商店ID识别；规则容量未给精确数。",
+   "未实机验证，工程成本和体验判断需样本校正。"
+  ],
+  "effort": "单场景原型8–12人日，持续内容另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "整理结果可见，玩家能通过收齐一组获得短阶段成就。"
+    },
+    {
+     "lens": "用户",
+     "text": "物件被取走后场景变清爽，但取物还需考虑有限临时空间。 此为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "同ID别名可统一研究基准；搜寻组件可复用，不能把别名当新产品凑量。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：类别计数、遮挡、取物层级和临时存储，生活场景需持续生产。"
+    }
+   ],
+   "how": [
+    "用同一场景的三类物件和可调临时空间验证组别完成，数量属于原型参数。",
+    "记录搜索、分类与空间管理各自造成的失败，避免仅靠缩小容量提高难度。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的实际样本。",
+    "定位关键操作错误与失败原因。",
+    "拆清规则、素材和持续内容维护成本。",
+    "形成继续或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "确认样本表现、素材权利与维护成本后评估合作，不用榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "用同一场景的三类物件和可调临时空间验证组别完成，数量属于原型参数。"
+    }
+   ]
+  }
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/12/5b/23125b9d-2686-a983-a151-a85b5af79563/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store",
+   "caption": "商店图标，未实机核验"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/ca/32/a2ca3210-cf63-026f-c65a-a6718e28519d/5.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图1，本轮未观察画面"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/0d/84/010d8474-d625-caad-b5fd-1912c921337e/4.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图2，本轮未观察画面"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "来源转述：按顶部类别及所需数量，在杂乱场景点击收集衣服、手机或零食等物品，优先选择能完成类别的对象；临时存储空间满且放不下更多物品时结束，完成需求后过关。基准是iOS6829605223，英文历史名只作同ID别名。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6829605223&country=jp"
+  },
+  {
+   "claim": "confirmed指实际读到的有限来源陈述，非本轮实测；引擎未知，成本、创新与业务建议是待验证判断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6829605223&country=jp"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Tidy_House_そうじかたづけ収納アイテムルームズ_8f2afb"
+}

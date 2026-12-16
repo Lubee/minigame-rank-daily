@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "name": "Cozy Jam: Tidy House",
+ "updated_at": "2026-12-16",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Shycheese",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 86
+  },
+  "platform_app_ids": {
+   "android": "cozy.jam.house.tidy.puzzle"
+  },
+  "first_seen": "2026-12-16",
+  "appearances": 1,
+  "best_rank": 86,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "按商店描述题材分析；未观察截图或实际运行，具体渲染待确认。",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.12,
+  "cost_level": "低",
+  "asset_notes": "目标计数、遮挡物件命中、托盘与组完成清理，场景图与对象标注是持续成本。 未取得可靠包体，不编造资源量。",
+  "notes": "8维与工时为工程推断，未读源码/包体或试玩。dimension为描述基础上的表现推断，非引擎确认。以输入商店ID为基准，不混同近名作品。目前可读规则主要来自此商店原文，独立交叉资料有限。HTTP响应部分中断，但已取得正文；未读部分不作证据。"
+ },
+ "play": {
+  "core_loop": "按目标列表在杂乱场景点击收集物品，凑齐各类别所需数量；使用有限托盘安排先补齐哪一组，若托盘占满且无法再放物品则本轮结束，完成所有类别清理场景。具体托盘格数未知，不套用固定三消。",
+  "highlights": [
+   "找物和类别补齐共享有限暂存空间，临近完成的组别会改变下一步选择。"
+  ],
+  "innovations": [
+   "把物件搜索与空间管理连接，和同厂Tidy House名称接近但商店ID不同，不擅自合并规则。"
+  ],
+  "target_user": "从乱到整齐是明确可见的结果，托盘增加轻量规划。",
+  "monetization": "支付点、广告频率和收益未实测；提示/续局、内容或外观付费仅作设计假设，不将商店榜位当收入证据。",
+  "lifecycle": "持续性依赖内容更新、平衡与真实留存，当前榜位不能证明长线成功。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "把物件搜索与空间管理连接，和同厂Tidy House名称接近但商店ID不同，不擅自合并规则。 先用自有素材验证规则闭环，完整产品内容成本另计。",
+  "suggestions": [
+   "制作四类生活用品的单房间样本，类别数为原型参数，验证取物与托盘释放。",
+   "记录剩最后一件的搜索时间、爆盘前操作和误点，测试目标列表是否足够清楚。"
+  ],
+  "risks": [
+   "类别标签难辨与密集遮挡会制造无意义误点；未实测广告节奏或长期留存。",
+   "未实机验证，工程成本和体验判断需样本校正。"
+  ],
+  "effort": "单房间原型8–12人日，场景与物件标注另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "从乱到整齐是明确可见的结果，托盘增加轻量规划。"
+    },
+    {
+     "lens": "用户",
+     "text": "找物和类别补齐共享有限暂存空间，临近完成的组别会改变下一步选择。 此为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "可以复用分类搜寻组件与物件编辑工具，但每幅场景需要可点区域和可达性校验。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：目标计数、遮挡物件命中、托盘与组完成清理，场景图与对象标注是持续成本。"
+    }
+   ],
+   "how": [
+    "制作四类生活用品的单房间样本，类别数为原型参数，验证取物与托盘释放。",
+    "记录剩最后一件的搜索时间、爆盘前操作和误点，测试目标列表是否足够清楚。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的实际样本。",
+    "定位关键操作错误与失败原因。",
+    "拆清规则、素材和持续内容维护成本。",
+    "形成继续或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "确认样本表现、素材权利与维护成本后评估合作，不用榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "制作四类生活用品的单房间样本，类别数为原型参数，验证取物与托盘释放。"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "来源转述：按目标列表在杂乱场景点击收集物品，凑齐各类别所需数量；使用有限托盘安排先补齐哪一组，若托盘占满且无法再放物品则本轮结束，完成所有类别清理场景。具体托盘格数未知，不套用固定三消。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=cozy.jam.house.tidy.puzzle&hl=en&gl=US"
+  },
+  {
+   "claim": "confirmed指实际读到的有限来源陈述，非本轮实测；引擎未知，成本、创新与业务建议是待验证判断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=cozy.jam.house.tidy.puzzle&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Cozy_Jam_Tidy_House_cdd917"
+}

@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "name": "螺母分类",
+ "updated_at": "2026-12-16",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "杭州汉堡科技有限公司",
+  "category_l1": "",
+  "category_l2": "",
+  "boards": [
+   "douyin/新游榜"
+  ],
+  "ranks": {
+   "douyin/新游榜": 78
+  },
+  "platform_app_ids": {},
+  "first_seen": "2026-12-16",
+  "appearances": 1,
+  "best_rank": 78,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "2D 螺丝/螺母拟物卡通，按颜色区分（参照同名 4399 H5 与同类产品）",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 2,
+   "logic": 3,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {},
+  "asset_notes": "螺母/螺栓/扳手等 2D 小图标与 UI，素材极轻，可批量换色",
+  "notes": "技术维度、表现与成本为工程推断，未观察画面、试玩或读取源码。版本与证据边界：以4399精确同名H5为基准，将堆叠的不同色螺母移动到其他螺丝上，使同色归类，全部整理完成过关。与抖音渠道关系未确认；Google Play近类的四格容量、空柱/同色限制仅供比较，不视为本作确定规则。",
+  "cost_score": 2.0,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "以4399精确同名H5为基准，将堆叠的不同色螺母移动到其他螺丝上，使同色归类，全部整理完成过关。与抖音渠道关系未确认；Google Play近类的四格容量、空柱/同色限制仅供比较，不视为本作确定规则。",
+  "highlights": [
+   "体验分析：颜色分拣零学习成本，第一眼就知道怎么玩"
+  ],
+  "innovations": [
+   "基于所注明版本或有限推断评估题材与规则组合，不认定首创。"
+  ],
+  "target_user": "相应题材及玩法爱好者，年龄性别比例未知。",
+  "monetization": "具体广告频率、支付转化和收入未知；提示/续局或内容外观付费仅作设计假设，不由榜位推定收益。",
+  "lifecycle": "内容更新与真实留存决定持续性，不用榜位证明收入、买量或生命周期。"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "以已注明的同名版本或有限推断验证规则闭环，不混入近名作品的数值、机制和素材。",
+  "suggestions": [
+   "先用自有素材验证：以4399精确同名H5为基准，将堆叠的不同色螺母移动到其他螺丝上，使同色归类，全部整理完成过关",
+   "记录理解率、完成率和失败原因，依据样本和内容工时决定继续或停止。"
+  ],
+  "risks": [
+   "同名、版本与来源局限见核心循环，未实机核验。",
+   "原型效果、成本和商业表现需实际验证。"
+  ],
+  "effort": "按规则原型、资源与持续内容分别估算，不把原稿工时当完整产品承诺。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "体验分析：颜色分拣零学习成本，第一眼就知道怎么玩"
+    },
+    {
+     "lens": "用户",
+     "text": "目标和结果反馈清晰度影响首次理解，需用实际样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "围绕该档案核心方向制作一个闭环样本，保留来源边界。"
+    },
+    {
+     "lens": "业务",
+     "text": "将规则、素材和内容维护分开预算，不把同名参考当可直接复制产品。"
+    }
+   ],
+   "how": [
+    "自有素材验证：以4399精确同名H5为基准，将堆叠的不同色螺母移动到其他螺丝上，使同色归类，全部整理完成过关",
+    "收集关键误操作、完成率和再玩意愿，明确内容生产成本后决定投入。"
+   ],
+   "gain": [
+    "获得目标理解样本。",
+    "定位规则和操作失败点。",
+    "拆清规则、资源与维护成本。",
+    "形成继续或调整的依据，不保证留存与收入。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "样本、主体与素材权利确认后再评估合作。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部原型评审",
+     "how": "按本档案明确基准实现并验证一个完整循环。"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "以4399精确同名H5为基准，将堆叠的不同色螺母移动到其他螺丝上，使同色归类，全部整理完成过关。与抖音渠道关系未确认；Google Play近类的四格容量、空柱/同色限制仅供比较，不视为本作确定规则。",
+   "level": "inferred"
+  },
+  {
+   "claim": "来源陈述不等于本轮实测，所有工程与商业建议待验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://h.4399.com/zzy/257794.htm",
+  "https://www.17yoo.cn/strategy/detail/3995?pid=PIDZNUoyTp1G",
+  "https://play.google.com/store/apps/details?hl=zh_HK&id=com.screw.nut.bolt.sort.game"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "螺母分类_ea51fa"
+}

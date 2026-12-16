@@ -610,5 +610,44 @@
   "acceptance_stopped": true,
   "acceptance_stop_reason": "仅有主体小程序清单，未发现本作页；订单、烹饪、营业额与升级均为任意餐厅可套用描述，无法形成具体分析。",
   "acceptance_task_id": "workbuddy-2026-12-15-20"
+ },
+ "爽完就走": {
+  "name": "爽完就走",
+  "rounds": {
+   "acceptance:2026-12-16:review1": {
+    "type": "acceptance_rejection",
+    "reason": "同名页和榜单仅为「不是，这游戏也太好玩了吧」口号，与其他作品简介相同不能证明同作；扩大检索后无可用具体操作与目标，移除推测后为空壳。",
+    "recorded_at": "2026-12-16"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "同名页和榜单仅为「不是，这游戏也太好玩了吧」口号，与其他作品简介相同不能证明同作；扩大检索后无可用具体操作与目标，移除推测后为空壳。",
+  "acceptance_task_id": "workbuddy-2026-12-16-20"
+ },
+ "爆单工厂": {
+  "name": "爆单工厂",
+  "rounds": {
+   "acceptance:2026-12-16:review1": {
+    "type": "acceptance_rejection",
+    "reason": "引用实际是《碾碎面前的一切》及近名《爆款工厂》，原稿种植加工、20级订单与红包金额无本作证据；扩大检索仍无法选定目标基准。",
+    "recorded_at": "2026-12-16"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "引用实际是《碾碎面前的一切》及近名《爆款工厂》，原稿种植加工、20级订单与红包金额无本作证据；扩大检索仍无法选定目标基准。",
+  "acceptance_task_id": "workbuddy-2026-12-16-20"
+ },
+ "数字谜境": {
+  "name": "数字谜境",
+  "rounds": {
+   "acceptance:2026-12-16:review1": {
+    "type": "acceptance_rejection",
+    "reason": "只有企业身份和数字迷宫/排序/填格/合成等互斥猜测，扩大检索未找到本作具体循环；不能形成有用玩法分析。",
+    "recorded_at": "2026-12-16"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "只有企业身份和数字迷宫/排序/填格/合成等互斥猜测，扩大检索未找到本作具体循环；不能形成有用玩法分析。",
+  "acceptance_task_id": "workbuddy-2026-12-16-20"
  }
 }

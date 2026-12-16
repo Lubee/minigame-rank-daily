@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "name": "Chaos Crew: Tower Smash",
+ "updated_at": "2026-12-16",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Supercraft",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 94
+  },
+  "platform_app_ids": {
+   "android": "games.trueloop.angrysmash"
+  },
+  "first_seen": "2026-12-16",
+  "appearances": 1,
+  "best_rank": 94,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "按商店描述题材分析；未观察截图或实际运行，具体渲染待确认。",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 4,
+   "physics": 4,
+   "logic": 3,
+   "data": 4,
+   "server": 2,
+   "audio": 3
+  },
+  "cost_score": 3.38,
+  "cost_level": "中",
+  "asset_notes": "破坏构件、刚体稳定、敌人状态、机关与材质表现；内容和活动配置持续增加成本。 未取得可靠包体，不编造资源量。",
+  "notes": "8维与工时为工程推断，未读源码/包体或试玩。dimension为描述基础上的表现推断，非引擎确认。以输入商店ID为基准，不混同近名作品。目前可读规则主要来自此商店原文，独立交叉资料有限。"
+ },
+ "play": {
+  "core_loop": "用数量有限的炮弹瞄准支撑结构，借助重力、爆炸物或场景机关击倒建筑并清理Redlings，完成后推进新世界；过关可获星星参与Chaos Pass及头像收藏。不同敌人与材质改变击打优先级，具体关卡总数以版本为准。",
+  "highlights": [
+   "一炮击中结构弱点引发连续倒塌，有限弹药促使先观察再发射。"
+  ],
+  "innovations": [
+   "结构破坏与有性格敌人、事件及收藏组合，不能把更新文案的关卡数当已试玩范围。"
+  ],
+  "target_user": "结构轰塌和敌人反馈将单次操作放大，适合短局破坏解压。",
+  "monetization": "支付点、广告频率和收益未实测；提示/续局、内容或外观付费仅作设计假设，不将商店榜位当收入证据。",
+  "lifecycle": "持续性依赖内容更新、平衡与真实留存，当前榜位不能证明长线成功。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "结构破坏与有性格敌人、事件及收藏组合，不能把更新文案的关卡数当已试玩范围。 先用自有素材验证规则闭环，完整产品内容成本另计。",
+  "suggestions": [
+   "制作一座可重复倒塌的低复杂塔和两种敌人，验证同一发射条件下的结果稳定性。",
+   "记录帧耗、弹药余量与失败原因，先确认支撑结构可读，再扩爆炸机关和助推器。"
+  ],
+  "risks": [
+   "物理随机性可能让同一解法表现不稳；广告与难度付费的评论需与实际版本区分。",
+   "未实机验证，工程成本和体验判断需样本校正。"
+  ],
+  "effort": "单塔原型15–25人日，破坏资产、机关和活动系统另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "结构轰塌和敌人反馈将单次操作放大，适合短局破坏解压。"
+    },
+    {
+     "lens": "用户",
+     "text": "一炮击中结构弱点引发连续倒塌，有限弹药促使先观察再发射。 此为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "可复用发射、破坏和关卡编辑模块，但稳定的物理手感比增加材质数更优先。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：破坏构件、刚体稳定、敌人状态、机关与材质表现；内容和活动配置持续增加成本。"
+    }
+   ],
+   "how": [
+    "制作一座可重复倒塌的低复杂塔和两种敌人，验证同一发射条件下的结果稳定性。",
+    "记录帧耗、弹药余量与失败原因，先确认支撑结构可读，再扩爆炸机关和助推器。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的实际样本。",
+    "定位关键操作错误与失败原因。",
+    "拆清规则、素材和持续内容维护成本。",
+    "形成继续或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "确认样本表现、素材权利与维护成本后评估合作，不用榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "制作一座可重复倒塌的低复杂塔和两种敌人，验证同一发射条件下的结果稳定性。"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "来源转述：用数量有限的炮弹瞄准支撑结构，借助重力、爆炸物或场景机关击倒建筑并清理Redlings，完成后推进新世界；过关可获星星参与Chaos Pass及头像收藏。不同敌人与材质改变击打优先级，具体关卡总数以版本为准。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=games.trueloop.angrysmash&hl=en&gl=US"
+  },
+  {
+   "claim": "confirmed指实际读到的有限来源陈述，非本轮实测；引擎未知，成本、创新与业务建议是待验证判断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=games.trueloop.angrysmash&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Chaos_Crew_Tower_Smash_8a3c4a"
+}

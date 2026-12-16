@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "name": "Home Sort: Tidy Up Puzzle",
+ "updated_at": "2026-12-16",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "UltraPub",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 96
+  },
+  "platform_app_ids": {
+   "android": "com.vt.sort.cozy"
+  },
+  "first_seen": "2026-12-16",
+  "appearances": 1,
+  "best_rank": 96,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "按商店描述题材分析；未观察截图或实际运行，具体渲染待确认。",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.12,
+  "cost_level": "低",
+  "asset_notes": "盒子目标、遮挡关系、命中区域和完成反馈；暖色手绘房间是主要内容成本。 未取得可靠包体，不编造资源量。",
+  "notes": "8维与工时为工程推断，未读源码/包体或试玩。dimension为描述基础上的表现推断，非引擎确认。以输入商店ID为基准，不混同近名作品。目前可读规则主要来自此商店原文，独立交叉资料有限。"
+ },
+ "play": {
+  "core_loop": "查看房间里每个盒子所需物品，点击对应对象收纳，从杂物下显露更多物品，安排收取顺序避免空间耗尽，逐步清理房间。商店说明无时间压力，具体盒子容量与配组数量未知。",
+  "highlights": [
+   "盒子需求与逐步揭露物件让找物成为带顺序的收纳任务。"
+  ],
+  "innovations": [
+   "生活物件分类配合空位管理，不能直接当作三件相同消除。"
+  ],
+  "target_user": "收拾常见生活物件容易产生秩序感，进展可直接由房间变化表达。",
+  "monetization": "支付点、广告频率和收益未实测；提示/续局、内容或外观付费仅作设计假设，不将商店榜位当收入证据。",
+  "lifecycle": "持续性依赖内容更新、平衡与真实留存，当前榜位不能证明长线成功。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "生活物件分类配合空位管理，不能直接当作三件相同消除。 先用自有素材验证规则闭环，完整产品内容成本另计。",
+  "suggestions": [
+   "制作厨房盒子目标样本，至少一个目标物被其他物件遮挡，检查顺序是否可理解。",
+   "比较盒子图标和文字标签的识别差异，记录空间耗尽时玩家是否能解释原因。"
+  ],
+  "risks": [
+   "小屏堆叠物件的可识别性需要验证，不能用无倒计时推定绝无失败。",
+   "未实机验证，工程成本和体验判断需样本校正。"
+  ],
+  "effort": "单房间原型8–12人日，场景资源和内容工具另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "收拾常见生活物件容易产生秩序感，进展可直接由房间变化表达。"
+    },
+    {
+     "lens": "用户",
+     "text": "盒子需求与逐步揭露物件让找物成为带顺序的收纳任务。 此为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "盒子目标和遮挡数据可复用，内容美术与标注成本应单独预算。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：盒子目标、遮挡关系、命中区域和完成反馈；暖色手绘房间是主要内容成本。"
+    }
+   ],
+   "how": [
+    "制作厨房盒子目标样本，至少一个目标物被其他物件遮挡，检查顺序是否可理解。",
+    "比较盒子图标和文字标签的识别差异，记录空间耗尽时玩家是否能解释原因。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的实际样本。",
+    "定位关键操作错误与失败原因。",
+    "拆清规则、素材和持续内容维护成本。",
+    "形成继续或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "确认样本表现、素材权利与维护成本后评估合作，不用榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "制作厨房盒子目标样本，至少一个目标物被其他物件遮挡，检查顺序是否可理解。"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "来源转述：查看房间里每个盒子所需物品，点击对应对象收纳，从杂物下显露更多物品，安排收取顺序避免空间耗尽，逐步清理房间。商店说明无时间压力，具体盒子容量与配组数量未知。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.vt.sort.cozy&hl=en&gl=US"
+  },
+  {
+   "claim": "confirmed指实际读到的有限来源陈述，非本轮实测；引擎未知，成本、创新与业务建议是待验证判断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.vt.sort.cozy&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Home_Sort_Tidy_Up_Puzzle_1372c3"
+}

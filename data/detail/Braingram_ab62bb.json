@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "name": "Braingram",
+ "updated_at": "2026-12-16",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "MerryTap Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 81
+  },
+  "platform_app_ids": {
+   "android": "com.gpe.braingram"
+  },
+  "first_seen": "2026-12-16",
+  "appearances": 1,
+  "best_rank": 81,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "按商店描述题材分析；未观察截图或实际运行，具体渲染待确认。",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 4,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.12,
+  "cost_level": "低",
+  "asset_notes": "轮廓与多边形命中、放置吸附、剩余空间和提示状态；关卡标准解需保留。 未取得可靠包体，不编造资源量。",
+  "notes": "8维与工时为工程推断，未读源码/包体或试玩。dimension为描述基础上的表现推断，非引擎确认。以输入商店ID为基准，不混同近名作品。目前可读规则主要来自此商店原文，独立交叉资料有限。"
+ },
+ "play": {
+  "core_loop": "把木质几何块拖入给定轮廓，匹配边角并逐区填满；若留下无法容纳余块的空隙就调整排列，所有区域填完完成图案。提示可把若干块合为一个更易放置的形状。旋转、计时及固定七块规则未确认。",
+  "highlights": [
+   "局部可放并不代表全局可解，最后剩余空隙促使玩家复盘前一步。"
+  ],
+  "innovations": [
+   "轮廓填充配合局部合块提示，价值在关卡可解性与几何可读性，不能凭名字认定数独。"
+  ],
+  "target_user": "拼块能直接看到当前空缺，适合喜欢空间推演的短局玩家。",
+  "monetization": "支付点、广告频率和收益未实测；提示/续局、内容或外观付费仅作设计假设，不将商店榜位当收入证据。",
+  "lifecycle": "持续性依赖内容更新、平衡与真实留存，当前榜位不能证明长线成功。"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "轮廓填充配合局部合块提示，价值在关卡可解性与几何可读性，不能凭名字认定数独。 先用自有素材验证规则闭环，完整产品内容成本另计。",
+  "suggestions": [
+   "用一套原创轮廓和少量几何块验证拖拽、吸附、撤回与完成判定。",
+   "为每题保存至少一个标准解，记录用户死角与提示位置，再增加轮廓复杂度。"
+  ],
+  "risks": [
+   "错误吸附和形状接缝会让逻辑题变操作题；随机出题必须排除无解。",
+   "未实机验证，工程成本和体验判断需样本校正。"
+  ],
+  "effort": "原型8–12人日；多边形工具、解算与批量内容另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "拼块能直接看到当前空缺，适合喜欢空间推演的短局玩家。"
+    },
+    {
+     "lens": "用户",
+     "text": "局部可放并不代表全局可解，最后剩余空隙促使玩家复盘前一步。 此为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "几何放置与关卡验证可复用，图案内容由数据驱动而非重复写逻辑。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：轮廓与多边形命中、放置吸附、剩余空间和提示状态；关卡标准解需保留。"
+    }
+   ],
+   "how": [
+    "用一套原创轮廓和少量几何块验证拖拽、吸附、撤回与完成判定。",
+    "为每题保存至少一个标准解，记录用户死角与提示位置，再增加轮廓复杂度。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的实际样本。",
+    "定位关键操作错误与失败原因。",
+    "拆清规则、素材和持续内容维护成本。",
+    "形成继续或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "确认样本表现、素材权利与维护成本后评估合作，不用榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "用一套原创轮廓和少量几何块验证拖拽、吸附、撤回与完成判定。"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "来源转述：把木质几何块拖入给定轮廓，匹配边角并逐区填满；若留下无法容纳余块的空隙就调整排列，所有区域填完完成图案。提示可把若干块合为一个更易放置的形状。旋转、计时及固定七块规则未确认。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.gpe.braingram&hl=en&gl=US"
+  },
+  {
+   "claim": "confirmed指实际读到的有限来源陈述，非本轮实测；引擎未知，成本、创新与业务建议是待验证判断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.gpe.braingram&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Braingram_ab62bb"
+}

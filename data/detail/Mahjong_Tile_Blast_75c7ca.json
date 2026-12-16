@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "name": "Mahjong Tile Blast",
+ "updated_at": "2026-12-16",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Taidou Qianfan (beijing)Technology Co.,Ltd",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 94
+  },
+  "platform_app_ids": {
+   "ios": "6821785163"
+  },
+  "first_seen": "2026-12-16",
+  "appearances": 1,
+  "best_rank": 94,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "按商店描述题材分析；未观察截图或实际运行，具体渲染待确认。",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.12,
+  "cost_level": "低",
+  "asset_notes": "牌可选状态、分层遮挡、匹配组和托盘结算顺序，提示需基于当前局面。 商店包体约180.2MiB，仅为素材量级参考。",
+  "notes": "8维与工时为工程推断，未读源码/包体或试玩。dimension为描述基础上的表现推断，非引擎确认。以输入商店ID为基准，不混同近名作品。目前可读规则主要来自此商店原文，独立交叉资料有限。"
+ },
+ "play": {
+  "core_loop": "点击可选牌放入底部四格托盘，两张相同或属于同一可匹配组的牌自动消除；从上层移走牌可显露下层，托盘满且无匹配时本轮结束，清空全部牌完成关卡。另有提示、洗牌和撤回。不是三件匹配。",
+  "highlights": [
+   "四格限制让每一张非立即匹配牌都占用有限缓冲，同组异图牌增加识别要求。"
+  ],
+  "innovations": [
+   "双牌匹配与分层选择结合，同组规则使其区别于只看完全相同图案。"
+  ],
+  "target_user": "规则短但每步都有空间代价，适合短局配对爱好者。",
+  "monetization": "支付点、广告频率和收益未实测；提示/续局、内容或外观付费仅作设计假设，不将商店榜位当收入证据。",
+  "lifecycle": "持续性依赖内容更新、平衡与真实留存，当前榜位不能证明长线成功。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "双牌匹配与分层选择结合，同组规则使其区别于只看完全相同图案。 先用自有素材验证规则闭环，完整产品内容成本另计。",
+  "suggestions": [
+   "制作两层牌堆、四格托盘与两个可匹配组，测试异图同组规则的学习。",
+   "验证满盘前后的消除结算顺序，检查提示和洗牌是否引入死局。"
+  ],
+  "risks": [
+   "异图同组如果没有清楚提示会被误当bug；洗牌后必须仍可解。",
+   "未实机验证，工程成本和体验判断需样本校正。"
+  ],
+  "effort": "规则原型8–12人日，关卡生成与提示解算另估。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "规则短但每步都有空间代价，适合短局配对爱好者。"
+    },
+    {
+     "lens": "用户",
+     "text": "四格限制让每一张非立即匹配牌都占用有限缓冲，同组异图牌增加识别要求。 此为体验判断，需样本验证。"
+    },
+    {
+     "lens": "业务",
+     "text": "匹配组与层级数据可复用，重点在结算一致性与内容可解性。"
+    },
+    {
+     "lens": "业务",
+     "text": "成本边界：牌可选状态、分层遮挡、匹配组和托盘结算顺序，提示需基于当前局面。"
+    }
+   ],
+   "how": [
+    "制作两层牌堆、四格托盘与两个可匹配组，测试异图同组规则的学习。",
+    "验证满盘前后的消除结算顺序，检查提示和洗牌是否引入死局。"
+   ],
+   "gain": [
+    "获得目标理解与完成率的实际样本。",
+    "定位关键操作错误与失败原因。",
+    "拆清规则、素材和持续内容维护成本。",
+    "形成继续或调整方向的依据，不承诺收入与留存提升。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "确认样本表现、素材权利与维护成本后评估合作，不用榜位承诺收益。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法原型评审",
+     "how": "制作两层牌堆、四格托盘与两个可匹配组，测试异图同组规则的学习。"
+    }
+   ]
+  }
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/e6/49/9ae649f3-5082-266f-f3a8-f202d022cd84/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store",
+   "caption": "商店图标，未实机核验"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/b0/6b/82b06b35-50d5-7884-7dd2-b724800e6432/1.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图1，本轮未观察画面"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/d4/6b/4cd46bc0-11c1-7e18-bf48-8f6425cd69a1/2.png/320x480bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store",
+   "caption": "商店截图2，本轮未观察画面"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "来源转述：点击可选牌放入底部四格托盘，两张相同或属于同一可匹配组的牌自动消除；从上层移走牌可显露下层，托盘满且无匹配时本轮结束，清空全部牌完成关卡。另有提示、洗牌和撤回。不是三件匹配。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6821785163&country=jp"
+  },
+  {
+   "claim": "confirmed指实际读到的有限来源陈述，非本轮实测；引擎未知，成本、创新与业务建议是待验证判断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6821785163&country=jp"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Mahjong_Tile_Blast_75c7ca"
+}
