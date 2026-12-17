@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "name": "Monsters Collection: Hide&Seek",
+ "updated_at": "2026-12-17",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Hapix Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 65
+  },
+  "platform_app_ids": {
+   "android": "monsters.hideandseek.hapix"
+  },
+  "first_seen": "2026-12-14",
+  "appearances": 3,
+  "best_rank": 65,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（3D 卡通多人 Hide&Seek，未披露引擎）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "Q 版 3D 卡通怪物皮肤（奇形怪状、色彩鲜艳），关卡为彩色主题场景",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 3,
+   "physics": 2,
+   "logic": 2,
+   "data": 2,
+   "server": 4,
+   "audio": 2
+  },
+  "dim_notes": {
+   "server": "主打 Survivor/Hunter 分阵营多人躲藏，需要房间匹配与位置同步，联网是主要成本",
+   "anim": "追逃角色的移动、变身与躲藏动画，Q 版骨骼或序列帧",
+   "engine": "3D 追逃 + 多人同步，需要成熟引擎与网络层",
+   "art": "怪物皮肤与彩色关卡，2026-12-16 更新一次新增 14 个角色与 20 关，内容迭代快但单件制作轻"
+  },
+  "asset_notes": "Q 版 3D 角色皮肤与关卡模块，皮肤是主要收集与变现点，可批量制作",
+  "notes": "塞浦路斯 Hapix Games Ltd 出品，50K+ 下载，含广告与内购；同厂还有 Backrooms Brainrot: hide&seek、Brain Mix: Hide & Seek、Hunter Clicker，形成躲藏/追逃产品矩阵；数据安全页显示收集位置与财务信息且不可删除",
+  "cost_score": 2.62,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "进入彩色关卡后选择身份：当 Survivor 就变身怪物躲藏、避开追捕直到撑到时间结束，当 Hunter 就根据动静追捕所有对手；单局几分钟，赛后解锁新的怪物皮肤，继续收集更多角色再开下一局。",
+  "highlights": [
+   "变成各种离谱怪物藏在场景里、眼看追捕者擦身而过的紧张感",
+   "当 Hunter 逐一抓出对手的掌控感，阵营互换让同一张图有双重体验",
+   "每局结束解锁新怪物皮肤，收集驱动下一局"
+  ],
+  "innovations": [
+   "把怪物收集（皮肤图鉴）与躲猫猫的变身机制绑定：皮肤既是外观也是躲藏时的种族辨识",
+   "短局快节奏 + 双阵营切换，降低单边挫败感"
+  ],
+  "target_user": "12–24 岁喜欢派对追逃与搞怪收集的欧美休闲玩家",
+  "monetization": "广告 + 内购（角色皮肤、去广告、赛季通行证）混合变现",
+  "lifecycle": "短平快派对型，靠新角色与新关卡周更维持，单产品生命周期取决于买量而非长线养成"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "躲猫猫/追逃是社交派对的常青玩法，胜负规则零门槛；本作差异化全在怪物皮肤与快节奏短局。换本土梗题材（如山海经小妖、职场摸鱼）或换社交场景即可成立，但多人同步的成本与买量门槛需评估。",
+  "suggestions": [
+   "题材换成「山海经异兽躲猫猫」或「办公室摸鱼躲主管」，用本土梗做皮肤与场景",
+   "先做 6 人小房间 + 语音表情快捷喊话，不做大房间，降低同步与匹配成本",
+   "把皮肤收集做成图鉴与赛季，避免纯外观付费无法支撑长线"
+  ],
+  "risks": [
+   "多人实时同步的研发与服务器成本高于单机",
+   "派对躲猫猫赛道已有头部产品，买量素材易被比较",
+   "数据合规：原作数据安全页显示收集位置与财务信息且不可删除，需避开同类问题"
+  ],
+  "effort": "40–60 人日（1 前端 + 1 后端 + 1 3D 美术 + 0.5 策划）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户要的是「藏起来差点被发现」的心跳与把对手揪出来的反转爽，本作 50K+ 下载、12-16 刚更新 14 个新角色与 20 个新关卡，说明靠皮肤与短局能维持一小批活跃玩家"
+    },
+    {
+     "lens": "用户",
+     "text": "规则一句话讲得清（躲或抓），但强依赖同时在线的人；若自有产品是单人向，用户缺少一起玩的朋友与语音场景，迁移接受度低"
+    },
+    {
+     "lens": "业务",
+     "text": "阵营切换与躲藏判定是轻量模块，但多人同步无法直接塞进单机产品，需改造成异步「躲藏点选」或活动小游戏才能复用"
+    },
+    {
+     "lens": "业务",
+     "text": "若自有产品线有社交/公会体系，可做周末躲猫猫活动；否则为一款派对游戏新建联网与匹配基建，投入产出不划算"
+    }
+   ],
+   "how": [
+    "先不改核心：用现有场景做单机「找伪装怪物」活动，关卡里 N 个物件有一个是躲藏的怪物，点中过关，一周看参与率",
+    "若验证有效再做 4–6 人轻房间联机活动，限定人机混排降低匹配等待"
+   ],
+   "gain": [
+    "以极低成本验证躲藏类玩法在自有用户群的需求，不先背联网包袱",
+    "沉淀双阵营玩法与皮肤收集的组件，可迁移到派对/活动场景",
+    "避开派对游戏买量与服务器双高成本",
+    "拿到短局派对玩法的留存曲线参考，避免盲目立项"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "Hapix Games 自研自发且已形成躲藏产品矩阵（Backrooms Brainrot、Brain Mix 等），无对外代理动机",
+    "50K+ 下载体量偏小且上线时间短，合作价值有限，不建议接触"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "品牌直播间互动",
+     "how": "观众在画面里找出伪装成商品的怪物并弹幕抢答，答对领券"
+    },
+    {
+     "scene": "商场快闪活动",
+     "how": "把皮肤收集做成集章，找全散落在店铺里的怪物换礼品"
+    }
+   ]
+  },
+  "summary": "躲猫猫皮肤收集型派对游戏，联网成本高只宜做异步活动"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "Google Play 包名 monsters.hideandseek.hapix，Hapix Games（HAPIX GAMES LTD，塞浦路斯），50K+ 下载，含广告与内购，2026-12-16 更新",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Google Play 官方描述：收集并解锁怪物皮肤，可当 Survivor 躲藏或 Hunter 追捕，快节奏短局；What's new：新增 14 个角色、20 个关卡；分类 Arcade",
+   "level": "confirmed"
+  },
+  {
+   "claim": "数据安全页：可能与第三方共享位置、财务信息等数据，数据未加密且不可删除",
+   "level": "confirmed"
+  },
+  {
+   "claim": "同开发者另有 Backrooms Brainrot: hide&seek、Brain Mix: Hide & Seek、Hunter Clicker 等（Google Play 开发者页）",
+   "level": "confirmed"
+  },
+  {
+   "claim": "当前评分条数未在页面展示，评分未知；引擎未披露",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=monsters.hideandseek.hapix"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Monsters_Collection_Hide_Seek_fe57f8"
+}

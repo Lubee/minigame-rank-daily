@@ -1,0 +1,145 @@
+{
+ "schema_version": 1,
+ "name": "MiniMech",
+ "updated_at": "2026-12-17",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "David Pruitt",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 75
+  },
+  "platform_app_ids": {
+   "android": "com.crimsonblaze.minimech"
+  },
+  "first_seen": "2026-12-15",
+  "appearances": 2,
+  "best_rank": 75,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2.5D",
+  "art_style": "按商店文字描述判断，画面细节待观察",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 3,
+   "physics": 1,
+   "logic": 4,
+   "data": 3,
+   "server": 2,
+   "audio": 2
+  },
+  "cost_score": 2.62,
+  "cost_level": "中",
+  "asset_notes": "回合状态、任务判定、单位配置及对手行为",
+  "notes": "以派单商店ID原文为玩法基准。表现维度、工时和资源规模属于分析，未实机或检查包体。"
+ },
+ "play": {
+  "core_loop": "选择机甲编队进行回合制战术战斗，在歼灭、夺旗或无尽波次模式下完成相应目标。行动点、战斗网格和伤害公式未知。",
+  "highlights": [
+   "任务目标改变布阵取舍"
+  ],
+  "innovations": [
+   "分析判断：任务目标改变布阵取舍，需样本验证。"
+  ],
+  "target_user": "对相应题材和操作有兴趣的玩家，受众比例未知。",
+  "monetization": "具体付费和广告频次未验证，产品收入未知。",
+  "lifecycle": "持续性取决于内容、规则平衡与实际留存，榜位仅供观察。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "任务目标改变布阵取舍。原型验证聚焦可复用规则与原创表现。",
+  "suggestions": [
+   "用两类原创机甲分别验证歼灭和夺旗模式的策略差异",
+   "记录完成率和操作错误，按反馈调整原型。"
+  ],
+  "risks": [
+   "如果不同目标都能靠堆伤害解决，模式差异会很弱"
+  ],
+  "effort": "按单循环原型、内容生产和持续维护分别估算。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "任务目标改变布阵取舍可能形成清晰的阶段反馈。"
+    },
+    {
+     "lens": "用户",
+     "text": "验证关键选择是否可理解，以及失败后是否愿意重试。"
+    },
+    {
+     "lens": "业务",
+     "text": "优先验证和拆分回合状态、任务判定、单位配置及对手行为。"
+    },
+    {
+     "lens": "业务",
+     "text": "如果不同目标都能靠堆伤害解决，模式差异会很弱"
+    }
+   ],
+   "how": [
+    "用两类原创机甲分别验证歼灭和夺旗模式的策略差异",
+    "记录目标理解、完成率和重试意愿，核算内容工时。"
+   ],
+   "gain": [
+    "获得用户理解证据。",
+    "定位失败原因。",
+    "估计规则与内容成本。",
+    "据样本决定继续投入或调整。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "样本验证后再评估合作与内容成本。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "用两类原创机甲分别验证歼灭和夺旗模式的策略差异"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "选择机甲编队进行回合制战术战斗，在歼灭、夺旗或无尽波次模式下完成相应目标。行动点、战斗网格和伤害公式未知。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.crimsonblaze.minimech&hl=en&gl=US"
+  },
+  {
+   "claim": "成本及体验价值为分析推断，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.crimsonblaze.minimech&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "MiniMech_9c5aca"
+}

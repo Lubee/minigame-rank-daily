@@ -649,5 +649,70 @@
   "acceptance_stopped": true,
   "acceptance_stop_reason": "只有企业身份和数字迷宫/排序/填格/合成等互斥猜测，扩大检索未找到本作具体循环；不能形成有用玩法分析。",
   "acceptance_task_id": "workbuddy-2026-12-16-20"
+ },
+ "探路小小队": {
+  "name": "探路小小队",
+  "rounds": {
+   "acceptance:2026-12-17:review1": {
+    "type": "acceptance_rejection",
+    "reason": "只有榜单和主体背景，未找到可对应本作的玩法说明或素材。",
+    "recorded_at": "2026-12-17"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "只有榜单和主体背景，未找到可对应本作的玩法说明或素材。",
+  "acceptance_task_id": "workbuddy-2026-12-17-20"
+ },
+ "一路狂飙到底": {
+  "name": "一路狂飙到底",
+  "rounds": {
+   "acceptance:2026-12-17:review1": {
+    "type": "acceptance_rejection",
+    "reason": "只有榜单身份，近名作品无法对应，无法判断核心循环。",
+    "recorded_at": "2026-12-17"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "只有榜单身份，近名作品无法对应，无法判断核心循环。",
+  "acceptance_task_id": "workbuddy-2026-12-17-20"
+ },
+ "全民打恐龙": {
+  "name": "全民打恐龙",
+  "rounds": {
+   "acceptance:2026-12-17:review1": {
+    "type": "acceptance_rejection",
+    "reason": "同名合成挂机和横版射击资料对应的作品不同，未能绑定本批抖音目标。",
+    "recorded_at": "2026-12-17"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "同名合成挂机和横版射击资料对应的作品不同，未能绑定本批抖音目标。",
+  "acceptance_task_id": "workbuddy-2026-12-17-20"
+ },
+ "吞噬进化世界": {
+  "name": "吞噬进化世界",
+  "rounds": {
+   "acceptance:2026-12-17:review1": {
+    "type": "acceptance_rejection",
+    "reason": "同名榜单仅给出冒险类别，近名安卓资料无法绑定，核心循环仍无依据。",
+    "recorded_at": "2026-12-17"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "同名榜单仅给出冒险类别，近名安卓资料无法绑定，核心循环仍无依据。",
+  "acceptance_task_id": "workbuddy-2026-12-17-20"
+ },
+ "轻松来一关": {
+  "name": "轻松来一关",
+  "rounds": {
+   "acceptance:2026-12-17:review1": {
+    "type": "acceptance_rejection",
+    "reason": "只找到榜单、运营主体与近名异作，无法建立本作玩法。",
+    "recorded_at": "2026-12-17"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "只找到榜单、运营主体与近名异作，无法建立本作玩法。",
+  "acceptance_task_id": "workbuddy-2026-12-17-20"
  }
 }

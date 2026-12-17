@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "name": "Realm Builder 3D: Explore",
+ "updated_at": "2026-12-17",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Metagame.Ltd",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 63
+  },
+  "platform_app_ids": {
+   "android": "com.wilds.craft.mysticland.explore"
+  },
+  "first_seen": "2026-12-14",
+  "appearances": 3,
+  "best_rank": 63,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（3D 沙盒体素建造类，未披露引擎；有 Android 与 Windows 双端）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "体素/方块风 3D 沙盒（Stazelized/Pixelated 标签：果冻质感方块、低饱和奇幻地貌与城堡地标）",
+  "dims": {
+   "engine": 4,
+   "art": 4,
+   "anim": 1,
+   "physics": 2,
+   "logic": 2,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "3D 体素世界、方块放置破坏、资源采集与双端适配，需成熟 3D 引擎与体素网格优化",
+   "art": "方块材质库、结构预制件与地貌生成，素材规格化可复用，但初始库建设量大",
+   "data": "资源采集—建造—解锁元素/新区域的循环，含大量可解锁方块与结构，内容池需持续扩充",
+   "physics": "方块放置与简单碰撞，无刚体物理；建造手感要求吸附对齐顺滑"
+  },
+  "asset_notes": "素材为方块材质与结构预制，程序化生成地貌为主，边际新增成本低；适配低端机是主要技术挑战",
+  "notes": "越南 Metagame.Ltd（DO XUAN CHUNG）出品，Google Play 1000 万+ 下载、3.7 分 10.8 万条评价，标签为 Simulation/Sandbox/Single player，含广告与内购，2026-11-10 更新，另有 Windows 版；同厂还有 Brainy Escape 等解谜产品线",
+  "cost_score": 2.38,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "在一片方块构成的开阔 3D 地貌里自由移动，砍树挖矿收集资源，用获得的方块搭建房屋、塔楼、村庄并改造地形，边建边解锁新方块与新区域，没有强制目标，按自己的节奏把一个空世界变成自己的领地。",
+  "highlights": [
+   "空地上从第一块地基到成片城堡的「这是我的世界」掌控感",
+   "方块放置即成型、地形随手改的零门槛建造反馈",
+   "资源采集与解锁新方块形成持续的「再建一样」驱动力"
+  ],
+  "innovations": [
+   "把重沙盒做成单机轻量版：无饥饿生存压力、无联机，只保留建造与探索，面向低龄与休闲用户",
+   "「Explore」版本以探索与地标打卡为主线，降低纯沙盒的目标缺失感"
+  ],
+  "target_user": "低龄与家庭用户、喜欢动手建造的休闲玩家，碎片时间单机游玩",
+  "monetization": "广告（插屏/激励）+ 内购方块包/皮肤/去广告的混合变现",
+  "lifecycle": "长青单机沙盒，靠新建材与主题包更新，下载量级大但评分一般，属走量产品"
+ },
+ "clone": {
+  "verdict": "微创新",
+  "rationale": "体素沙盒已被 Minecraft 类产品把认知占满，直接照抄没有胜算；但本作证明「去生存压力、纯建造 + 探索」的轻量单机方向在移动端能拿到千万级下载。若要做，只能在题材（窄化为某类建筑）、操作（一键成型）或场景（城市改造）上做体验升级。",
+  "suggestions": [
+   "题材窄化为「中式古镇/园林搭建」，只保留院落、屋檐、小桥等成套组件，一键拼装降低建造门槛",
+   "加入「委托订单」：NPC 下单要一座茶楼或戏台，用收集的材料搭建交付，把无目标沙盒变成有反馈的关卡制",
+   "把建造成果生成可分享的 3D 卡片，接入抖音/微信分享做自然量"
+  ],
+  "risks": [
+   "体素沙盒认知已被头部锁定，买量素材易被比较",
+   "3D 双端性能优化成本高，低端机适配差会直接影响评分",
+   "沙盒缺少强目标，留存依赖内容更新与 UGC 意愿"
+  ],
+  "effort": "45–70 人日（1 前端 + 1 3D 美术 + 0.5 策划，轻量单机版）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户要的是「从空地到城堡」的可视化创造与掌控，本作 1000 万+ 下载、10.8 万条评价说明轻量单机建造有广泛需求，但 3.7 分也说明纯沙盒缺少目标容易乏味"
+    },
+    {
+     "lens": "用户",
+     "text": "规则一句话能懂（收集方块、随手搭建），但若把无目标沙盒直接塞进以关卡驱动的产品，用户会因「不知道下一步干嘛」流失"
+    },
+    {
+     "lens": "业务",
+     "text": "体素放置与结构预制件可拆成搭建模块，改造集中在目标系统（委托/订单）与性能适配，能做活动位的「搭建解锁权益」"
+    },
+    {
+     "lens": "业务",
+     "text": "若自有产品线有家园/装修/收集系统，可借用其搭建表单做轻量 UGC；不做则这块高时长低付费人群继续被同类产品吸纳"
+    }
+   ],
+   "how": [
+    "把「搭建」改造成限时委托：一周 3 个订单主题（茶楼、牌坊、小桥），挂活动位灰度，看完成率与分享率",
+    "先做单场景小地图 + 一键吸附放置，在低端机做性能基线与崩溃率对比后再扩内容"
+   ],
+   "gain": [
+    "拿到一套方块搭建与预制件系统的组件，可复用到家园/装修类模块",
+    "用委托订单把沙盒变成可验证留存的关卡内容，降低立项风险",
+    "沉淀 3D 轻量场景的性能适配清单，减少后续 3D 项目的返工",
+    "规避风险：不做无目标纯沙盒，避免重复本作 3.7 分的口碑问题"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "Metagame.Ltd 自研自发，靠千万级下载走广告与内购变现，产品线已多款，无代理需求",
+    "产品数据规模远超一般合作体量，且沙盒题材无需引进，不建议接触"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "家居品牌线上展厅",
+     "how": "把方块搭建换成家具摆放，用户搭出的样板间可直接对接商品链接"
+    },
+    {
+     "scene": "校园劳动教育",
+     "how": "把地形改造换成校园/农田规划，完成任务获得实践积分"
+    }
+   ]
+  },
+  "summary": "轻量体素建造有量无口碑，改造成委托制才有复用价值"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "Google Play 包名 com.wilds.craft.mysticland.explore，Metagame.Ltd（开发者 DO XUAN CHUNG，越南），1000 万+ 下载，3.7 分 / 10.8 万条评价，含广告与内购",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Google Play 官方描述：3D 沙盒，收集资源、用不同方块建造房屋/塔楼/村庄并改造地貌，标签 Simulation/Sandbox/Single player，Stylized/Pixelated；支持 Android 与 Windows；2026-11-10 更新；分类 #4 top free simulation",
+   "level": "confirmed"
+  },
+  {
+   "claim": "同厂另有 Brainy Escape Quest、Brainy Escape 2 等解谜产品（Google Play 开发者页）",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎与内购价格未披露，按同类 3D 沙盒推断",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.wilds.craft.mysticland.explore"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Realm_Builder_3D_Explore_d4a6af"
+}

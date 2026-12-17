@@ -1,0 +1,145 @@
+{
+ "schema_version": 1,
+ "name": "Sole Haven:Jigsaw & Story",
+ "updated_at": "2026-12-17",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "XinHangTech",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 92
+  },
+  "platform_app_ids": {
+   "android": "com.art.game.story"
+  },
+  "first_seen": "2026-12-16",
+  "appearances": 1,
+  "best_rank": 92,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "按商店文字描述判断，画面细节待观察",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 4,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.38,
+  "cost_level": "低",
+  "asset_notes": "拼片边缘匹配、场景修复状态、章节叙事",
+  "notes": "以派单商店ID原文为玩法基准。表现维度、工时和资源规模属于分析，未实机或检查包体。"
+ },
+ "play": {
+  "core_loop": "拼合图画卡片，借助连续色块和轮廓完成图片，解锁修窗、修壁炉等场景修复，再推进下一章故事。",
+  "highlights": [
+   "拼图和修复结果关联"
+  ],
+  "innovations": [
+   "分析判断：拼图和修复结果关联，需样本验证。"
+  ],
+  "target_user": "对相应题材和操作有兴趣的玩家，受众比例未知。",
+  "monetization": "具体付费和广告频次未验证，产品收入未知。",
+  "lifecycle": "持续性取决于内容、规则平衡与实际留存，榜位仅供观察。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "拼图和修复结果关联。原型验证聚焦可复用规则与原创表现。",
+  "suggestions": [
+   "做一幅原创拼图和一项修复，比较修复前后的继续意愿",
+   "记录完成率和操作错误，按反馈调整原型。"
+  ],
+  "risks": [
+   "剧情和场景制作会持续占用产能"
+  ],
+  "effort": "按单循环原型、内容生产和持续维护分别估算。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "拼图和修复结果关联可能形成清晰的阶段反馈。"
+    },
+    {
+     "lens": "用户",
+     "text": "验证关键选择是否可理解，以及失败后是否愿意重试。"
+    },
+    {
+     "lens": "业务",
+     "text": "优先验证和拆分拼片边缘匹配、场景修复状态、章节叙事。"
+    },
+    {
+     "lens": "业务",
+     "text": "剧情和场景制作会持续占用产能"
+    }
+   ],
+   "how": [
+    "做一幅原创拼图和一项修复，比较修复前后的继续意愿",
+    "记录目标理解、完成率和重试意愿，核算内容工时。"
+   ],
+   "gain": [
+    "获得用户理解证据。",
+    "定位失败原因。",
+    "估计规则与内容成本。",
+    "据样本决定继续投入或调整。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "样本验证后再评估合作与内容成本。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "做一幅原创拼图和一项修复，比较修复前后的继续意愿"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "拼合图画卡片，借助连续色块和轮廓完成图片，解锁修窗、修壁炉等场景修复，再推进下一章故事。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.art.game.story&hl=en&gl=US"
+  },
+  {
+   "claim": "成本及体验价值为分析推断，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.art.game.story&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Sole_Haven_Jigsaw_Story_dc799d"
+}

@@ -1,0 +1,145 @@
+{
+ "schema_version": 1,
+ "name": "A Button",
+ "updated_at": "2026-12-17",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Heseri Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 30
+  },
+  "platform_app_ids": {
+   "android": "io.heseri.button"
+  },
+  "first_seen": "2026-12-14",
+  "appearances": 3,
+  "best_rank": 30,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "按商店文字描述判断，画面细节待观察",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 3,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.12,
+  "cost_level": "低",
+  "asset_notes": "产出计时、离线结算、升级数值和状态反馈",
+  "notes": "以派单商店ID原文为玩法基准。表现维度、工时和资源规模属于分析，未实机或检查包体。"
+ },
+ "play": {
+  "core_loop": "按按钮积累游戏内货币，用余额提升单击价值、速度与自动点击，持续改变按钮外观和产出。另有爆发奖励及离线积累。未验证现金兑换，资料仅支持游戏内经营分析。",
+  "highlights": [
+   "单按钮操作连接数值与外观变化"
+  ],
+  "innovations": [
+   "分析判断：单按钮操作连接数值与外观变化，需样本验证。"
+  ],
+  "target_user": "对相应题材和操作有兴趣的玩家，受众比例未知。",
+  "monetization": "具体付费和广告频次未验证，产品收入未知。",
+  "lifecycle": "持续性取决于内容、规则平衡与实际留存，榜位仅供观察。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "单按钮操作连接数值与外观变化。原型验证聚焦可复用规则与原创表现。",
+  "suggestions": [
+   "做三个升级阶段，测自动点击是否过早取代手动体验",
+   "记录完成率和操作错误，按反馈调整原型。"
+  ],
+  "risks": [
+   "增长曲线失控会让后续升级只剩等待"
+  ],
+  "effort": "按单循环原型、内容生产和持续维护分别估算。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "单按钮操作连接数值与外观变化可能形成清晰的阶段反馈。"
+    },
+    {
+     "lens": "用户",
+     "text": "验证关键选择是否可理解，以及失败后是否愿意重试。"
+    },
+    {
+     "lens": "业务",
+     "text": "优先验证和拆分产出计时、离线结算、升级数值和状态反馈。"
+    },
+    {
+     "lens": "业务",
+     "text": "增长曲线失控会让后续升级只剩等待"
+    }
+   ],
+   "how": [
+    "做三个升级阶段，测自动点击是否过早取代手动体验",
+    "记录目标理解、完成率和重试意愿，核算内容工时。"
+   ],
+   "gain": [
+    "获得用户理解证据。",
+    "定位失败原因。",
+    "估计规则与内容成本。",
+    "据样本决定继续投入或调整。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "样本验证后再评估合作与内容成本。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "做三个升级阶段，测自动点击是否过早取代手动体验"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "按按钮积累游戏内货币，用余额提升单击价值、速度与自动点击，持续改变按钮外观和产出。另有爆发奖励及离线积累。未验证现金兑换，资料仅支持游戏内经营分析。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=io.heseri.button&hl=en&gl=US"
+  },
+  {
+   "claim": "成本及体验价值为分析推断，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=io.heseri.button&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "A_Button_194aec"
+}

@@ -1,0 +1,145 @@
+{
+ "schema_version": 1,
+ "name": "BLAZE CROWN(ブレクラ)",
+ "updated_at": "2026-12-17",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Studio Z,Inc.",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 29
+  },
+  "platform_app_ids": {
+   "ios": "6811797329"
+  },
+  "first_seen": "2026-12-15",
+  "appearances": 2,
+  "best_rank": 29,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "按商店文字描述判断，画面细节待观察",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 1,
+   "logic": 4,
+   "data": 4,
+   "server": 4,
+   "audio": 3
+  },
+  "cost_score": 3.25,
+  "cost_level": "中",
+  "asset_notes": "实时对战状态、角色条件检测、卡牌结算和解说事件",
+  "notes": "以派单商店ID原文为玩法基准。表现维度、工时和资源规模属于分析，未实机或检查包体。"
+ },
+ "play": {
+  "core_loop": "选三名角色进入实时在线对抗，满足角色各自条件取得SP卡，并争取发动组合或阻止对方满足条件。商店称竞技场提供解说语音，具体回合与结算规则未确认。",
+  "highlights": [
+   "角色条件带来可被干扰的爆发时机"
+  ],
+  "innovations": [
+   "分析判断：角色条件带来可被干扰的爆发时机，需样本验证。"
+  ],
+  "target_user": "对相应题材和操作有兴趣的玩家，受众比例未知。",
+  "monetization": "具体付费和广告频次未验证，产品收入未知。",
+  "lifecycle": "持续性取决于内容、规则平衡与实际留存，榜位仅供观察。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "角色条件带来可被干扰的爆发时机。原型验证聚焦可复用规则与原创表现。",
+  "suggestions": [
+   "用两组原创角色验证预告条件能否让对手及时反制",
+   "记录完成率和操作错误，按反馈调整原型。"
+  ],
+  "risks": [
+   "隐藏信息过多或网络延迟会损害对局可读性"
+  ],
+  "effort": "按单循环原型、内容生产和持续维护分别估算。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "角色条件带来可被干扰的爆发时机可能形成清晰的阶段反馈。"
+    },
+    {
+     "lens": "用户",
+     "text": "验证关键选择是否可理解，以及失败后是否愿意重试。"
+    },
+    {
+     "lens": "业务",
+     "text": "优先验证和拆分实时对战状态、角色条件检测、卡牌结算和解说事件。"
+    },
+    {
+     "lens": "业务",
+     "text": "隐藏信息过多或网络延迟会损害对局可读性"
+    }
+   ],
+   "how": [
+    "用两组原创角色验证预告条件能否让对手及时反制",
+    "记录目标理解、完成率和重试意愿，核算内容工时。"
+   ],
+   "gain": [
+    "获得用户理解证据。",
+    "定位失败原因。",
+    "估计规则与内容成本。",
+    "据样本决定继续投入或调整。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "样本验证后再评估合作与内容成本。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "用两组原创角色验证预告条件能否让对手及时反制"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "选三名角色进入实时在线对抗，满足角色各自条件取得SP卡，并争取发动组合或阻止对方满足条件。商店称竞技场提供解说语音，具体回合与结算规则未确认。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6811797329&country=jp"
+  },
+  {
+   "claim": "成本及体验价值为分析推断，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6811797329&country=jp"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "BLAZE_CROWN_ブレクラ_81e8ad"
+}

@@ -1,0 +1,145 @@
+{
+ "schema_version": 1,
+ "name": "Just One Rock",
+ "updated_at": "2026-12-17",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Ade-Amaner",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 62
+  },
+  "platform_app_ids": {
+   "android": "com.aryantech.rock"
+  },
+  "first_seen": "2026-12-15",
+  "appearances": 2,
+  "best_rank": 62,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "按商店文字描述判断，画面细节待观察",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 3,
+   "physics": 4,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.75,
+  "cost_level": "中",
+  "asset_notes": "发射曲线、滚动物理、碰撞计分、升级曲线",
+  "notes": "以派单商店ID原文为玩法基准。表现维度、工时和资源规模属于分析，未实机或检查包体。"
+ },
+ "play": {
+  "core_loop": "拉弹弓发射石头，左右调整滚动路线，撞开障碍获得金币并积累体积，按距离结算。升级弹弓、石头及收入后再次挑战距离。",
+  "highlights": [
+   "路线选择和成长叠加"
+  ],
+  "innovations": [
+   "分析判断：路线选择和成长叠加，需样本验证。"
+  ],
+  "target_user": "对相应题材和操作有兴趣的玩家，受众比例未知。",
+  "monetization": "具体付费和广告频次未验证，产品收入未知。",
+  "lifecycle": "持续性取决于内容、规则平衡与实际留存，榜位仅供观察。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "路线选择和成长叠加。原型验证聚焦可复用规则与原创表现。",
+  "suggestions": [
+   "用一条测试坡道验证体积成长是否带来有效路线选择",
+   "记录完成率和操作错误，按反馈调整原型。"
+  ],
+  "risks": [
+   "体积增加后镜头遮挡和碰撞稳定性需验证"
+  ],
+  "effort": "按单循环原型、内容生产和持续维护分别估算。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "路线选择和成长叠加可能形成清晰的阶段反馈。"
+    },
+    {
+     "lens": "用户",
+     "text": "验证关键选择是否可理解，以及失败后是否愿意重试。"
+    },
+    {
+     "lens": "业务",
+     "text": "优先验证和拆分发射曲线、滚动物理、碰撞计分、升级曲线。"
+    },
+    {
+     "lens": "业务",
+     "text": "体积增加后镜头遮挡和碰撞稳定性需验证"
+    }
+   ],
+   "how": [
+    "用一条测试坡道验证体积成长是否带来有效路线选择",
+    "记录目标理解、完成率和重试意愿，核算内容工时。"
+   ],
+   "gain": [
+    "获得用户理解证据。",
+    "定位失败原因。",
+    "估计规则与内容成本。",
+    "据样本决定继续投入或调整。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "样本验证后再评估合作与内容成本。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "用一条测试坡道验证体积成长是否带来有效路线选择"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "拉弹弓发射石头，左右调整滚动路线，撞开障碍获得金币并积累体积，按距离结算。升级弹弓、石头及收入后再次挑战距离。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.aryantech.rock&hl=en&gl=US"
+  },
+  {
+   "claim": "成本及体验价值为分析推断，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.aryantech.rock&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Just_One_Rock_7746cc"
+}

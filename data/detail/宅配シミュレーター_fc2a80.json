@@ -1,0 +1,145 @@
+{
+ "schema_version": 1,
+ "name": "宅配シミュレーター",
+ "updated_at": "2026-12-17",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Takeshi Himeno",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 98
+  },
+  "platform_app_ids": {
+   "ios": "6826962338"
+  },
+  "first_seen": "2026-12-13",
+  "appearances": 3,
+  "best_rank": 42,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "按商店文字描述判断，画面细节待观察",
+  "dims": {
+   "engine": 4,
+   "art": 4,
+   "anim": 3,
+   "physics": 4,
+   "logic": 4,
+   "data": 4,
+   "server": 3,
+   "audio": 3
+  },
+  "cost_score": 3.62,
+  "cost_level": "高",
+  "asset_notes": "交通与导航、订单状态、时间窗、车辆消耗及联机",
+  "notes": "以派单商店ID原文为玩法基准。表现维度、工时和资源规模属于分析，未实机或检查包体。"
+ },
+ "play": {
+  "core_loop": "到营业所装货后驾驶轻型货车，按收件时间窗规划路线，遇到不在家则留通知后重投。结算收入和成本后升级车辆或搬运能力，继续下一天。商店另介绍合作和限时对抗。",
+  "highlights": [
+   "行驶、交付和重投形成路线取舍"
+  ],
+  "innovations": [
+   "分析判断：行驶、交付和重投形成路线取舍，需样本验证。"
+  ],
+  "target_user": "对相应题材和操作有兴趣的玩家，受众比例未知。",
+  "monetization": "具体付费和广告频次未验证，产品收入未知。",
+  "lifecycle": "持续性取决于内容、规则平衡与实际留存，榜位仅供观察。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "行驶、交付和重投形成路线取舍。原型验证聚焦可复用规则与原创表现。",
+  "suggestions": [
+   "用一个街区验证混合时间窗和重投是否会产生有意义的改道",
+   "记录完成率和操作错误，按反馈调整原型。"
+  ],
+  "risks": [
+   "大地图与交通环境可能超过订单系统的制作预算"
+  ],
+  "effort": "按单循环原型、内容生产和持续维护分别估算。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "行驶、交付和重投形成路线取舍可能形成清晰的阶段反馈。"
+    },
+    {
+     "lens": "用户",
+     "text": "验证关键选择是否可理解，以及失败后是否愿意重试。"
+    },
+    {
+     "lens": "业务",
+     "text": "优先验证和拆分交通与导航、订单状态、时间窗、车辆消耗及联机。"
+    },
+    {
+     "lens": "业务",
+     "text": "大地图与交通环境可能超过订单系统的制作预算"
+    }
+   ],
+   "how": [
+    "用一个街区验证混合时间窗和重投是否会产生有意义的改道",
+    "记录目标理解、完成率和重试意愿，核算内容工时。"
+   ],
+   "gain": [
+    "获得用户理解证据。",
+    "定位失败原因。",
+    "估计规则与内容成本。",
+    "据样本决定继续投入或调整。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "样本验证后再评估合作与内容成本。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "用一个街区验证混合时间窗和重投是否会产生有意义的改道"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "到营业所装货后驾驶轻型货车，按收件时间窗规划路线，遇到不在家则留通知后重投。结算收入和成本后升级车辆或搬运能力，继续下一天。商店另介绍合作和限时对抗。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6826962338&country=jp"
+  },
+  {
+   "claim": "成本及体验价值为分析推断，未实机验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6826962338&country=jp"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "宅配シミュレーター_fc2a80"
+}
