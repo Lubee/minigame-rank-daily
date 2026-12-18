@@ -1,0 +1,181 @@
+{
+ "schema_version": 1,
+ "name": "Free Fire: Winterlands",
+ "updated_at": "2026-12-18",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "GARENA INTERNATIONAL I PRIVATE LIMITED",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 46,
+   "android/美区免费榜": 68
+  },
+  "platform_app_ids": {
+   "ios": "1300146617",
+   "android": "com.dts.freefireth"
+  },
+  "first_seen": "2026-12-17",
+  "appearances": 1,
+  "best_rank": 46,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（Wikiwand/Fandom/Chii 资料：引擎 Unity；开发商 111dots Studio，Garena 发行）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "写实偏卡通的低配 3D：热带头像/服装、Bermuda 等海岛地图，主视觉随「Winterlands」冬季活动换成雪地/冰雕",
+  "dims": {
+   "engine": 4,
+   "art": 5,
+   "anim": 5,
+   "physics": 4,
+   "logic": 5,
+   "data": 5,
+   "server": 5,
+   "audio": 5
+  },
+  "dim_notes": {
+   "art": "iOS 包体 1.61GB：多张大型 3D 地图（Bermuda、neXTerra、Kalahari 等）、数十英雄皮肤、武器/载具资产，是顶级量级",
+   "anim": "角色骨骼动画、枪械/技能特效与冬季主题（雪鸮滑翔、冰雕）表现",
+   "physics": "载具驾驶、弹道与碰撞、50 人同场同步判定",
+   "logic": "50 人缩圈大逃杀+4v4 Clash Squad+团队突击+僵尸猎手等 15+ 模式，赛季规则迭代",
+   "data": "英雄被动技能、宠物、武器皮肤、赛季通行证与抽奖构成多线长线养成",
+   "server": "50 人实时对战（含语音/队伍）全球服，强联网硬成本",
+   "audio": "全定制枪声/环境音/赛季音乐与语音"
+  },
+  "asset_notes": "iOS 1.61GB、Android 同源：大量 3D 地图、角色、皮肤与特效，资产量与更新体量均为大厂级别",
+  "notes": "美国区 App Store 名称为「Free Fire: Winterlands」（id 1300146617，v1.135.1，4.01 分/372,523 条，2017-12-08 首发、2026-12-16 更新，iOS 13.0+），Android 包名 com.dts.freefireth；「Winterlands」为当前冬季赛季/版本名（2026-12-11 Winterlands: Before Dawn 活动、12-16 OB56 补丁），并非新产品；发行 GARENA INTERNATIONAL I PRIVATE LIMITED。Unity 为第三方资料所载，未查验本版本包体。",
+  "cost_score": 4.75,
+  "cost_level": "极高"
+ },
+ "play": {
+  "core_loop": "一局约 10 分钟、最多 50 人：选角色（带被动技能）跳伞空降到海岛，搜武器/护甲/物资，驾车转移，在安全区收缩中交火，最后存活者 BOOYAH；另有 4v4 Clash Squad（开局买装、短回合经济）、团队突击、僵尸猎手等模式；本季 Winterlands 加入冰雪「Frozen Battlefield」占领冰雕与雪鸮滑翔机制及「Frosty Tour」掷骰走格活动。",
+  "highlights": [
+   "10 分钟一局、50 人活到最后的生存张力，缩圈倒计时把节奏压到极短",
+   "英雄被动技能+武器/宠物组合，低门槛也有成长与「这把更顺手」的回报",
+   "冬季限定玩法（冰雕占领、雪鸮滑翔）与皮肤/主题皮肤带来的换季新鲜感",
+   "4v4 Clash Squad 的快节奏回合与刚枪经济、与好友组队开黑社交"
+  ],
+  "innovations": [
+   "把大逃杀压缩成 10 分钟 50 人的移动端低配版，适配东南亚/拉美中低端机",
+   "英雄技能被动（如 Frey 每次命中叠加减伤）与宠物系统给 BR 加入 IP 化收集层",
+   "赛季化主题地图改造（Winterlands 把 Bermuda 改成冰封城堡+雪鸮滑翔）持续制造话题"
+  ],
+  "target_user": "东南亚、拉美、中东等地区的 15–30 岁安卓年轻男性，低配手机用户与社交开黑群体",
+  "monetization": "免费+内购：英雄/武器皮肤、赛季通行证、箱子/活动抽奖、钻石礼包；无强制广告，靠外观与收集变现",
+  "lifecycle": "长线 9 年运营（2017-12 上线），赛季与周年庆持续迭代，全球头部大逃杀之一"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "这是 50 人实时 3D 大逃杀，全球服、强联网、反外挂、赛季内容产能每一项都是重资本；Garena 自研自发并已锁死品类头部位置。复刻无任何成本与版权可行性，只能借鉴「缩圈节奏+赛季主题」到轻量玩法。",
+  "suggestions": [
+   "若只借节奏：做 8 人同屏/异步的「3 分钟缩圈」2D 轻对战或合成玩法，把「安全区缩小」当关卡机制",
+   "借「冬季主题限时地图」思路，为自有产品做节日皮肤与限时规则，不碰 BR 核心",
+   "借「英雄被动+宠物」的轻收集做自有产品的陪伴/加成层"
+  ],
+  "risks": [
+   "无授权使用 Free Fire 名称/角色/地图会被 Garena 维权，且无法与腾讯系/海外大厂买量拼",
+   "实时射击服务端、反外挂与全球多地区合规成本远超小团队",
+   "重 3D 资产与赛季更新产能，小团队立项即死"
+  ],
+  "effort": "数千人日（≥30 人团队 12 个月以上，不适合小团队，也无建议估算意义）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户买的是「10 分钟一局、和好友开黑、赛季换新」的长期陪伴与社交认同，这套体验绑在 50 人实时服务与九年账号资产上，单拆任何一环都掉价值"
+    },
+    {
+     "lens": "用户",
+     "text": "若自有产品线是消除/休闲，用户来这里要的是射击对抗与开黑社交，迁到轻解压完全不对口；强行套「缩圈」也缺实时对战的心跳"
+    },
+    {
+     "lens": "业务",
+     "text": "50 人实时同步、全球服运维、反外挂与赛季产能是数十人团队级别投入，与自研自发小游戏产品线能力错配，会把团队拖进重资本"
+    },
+    {
+     "lens": "业务",
+     "text": "去跟 9 年、上亿用户的头部抢 BR 份额，机会成本远高于做自己的轻玩法；即使做出竞品也难越过买量与社交图谱壁垒"
+    }
+   ],
+   "how": [
+    "只取「安全区缩小+10 分钟一局」的节奏，做成自有轻玩法的限时关卡（如棋盘逐格缩小、道具圈），一周看参与率",
+    "取「赛季主题皮肤+限时规则」做法，给自有已上线小游戏做冬日/节日主题赛季包，A/B 看皮肤购买或分享率"
+   ],
+   "gain": [
+    "规避重 3D、实时服务端与反外挂的巨额投入",
+    "拿到「缩圈/限时压力」这一节奏机制在轻用户中的留存数据",
+    "沉淀赛季主题皮肤包的制作模板，可反复用于自有产品的节日运营",
+    "避免用 2–3 人团队去挑战全球 BR 头部的必败立项"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "Garena（新加坡）自研自发 Free Fire，并自持 Firelink/Max 等技术与地区发行体系，是全球头部大逃杀，无对外代理或换皮授权动机",
+    "仅可能在东南亚本地联名/电竞活动层面合作，且门槛极高，现阶段不建议接触"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "自有小游戏冬日赛季",
+     "how": "把「缩圈」改成棋盘逐格缩小的节日关卡，皮肤用雪地主题"
+    },
+    {
+     "scene": "品牌电竞观赛活动",
+     "how": "做「观赛预测」小活动：竞猜缩圈落点/存活队，接品牌会员"
+    }
+   ]
+  },
+  "summary": "9年大逃杀技术壁垒高，仅可借缩圈与赛季节奏做轻玩法"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "App Store 美区 lookup（2026-12-18）：id 1300146617，trackName「Free Fire: Winterlands」，seller GARENA INTERNATIONAL I PRIVATE LIMITED，bundle com.dts.freefireth，version 1.135.1，fileSizeBytes 1,614,787,584，平均 4.01 分/372,523 份评分，releaseDate 2017-12-08，currentVersionReleaseDate 2026-12-16，genre Games/Adventure/Action，iOS 13.0+；update notes 含 Winterlands: Frozen Battlefield、雪鸮、Frey 等",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Garena 官网 ff.garena.com：2026-12-16 OB56 Patch Notes、2026-12-11 「Free Fire's Winterlands: Before Dawn」活动公告；官网自述 Free Fire 为多人 BR/Clash Squad 的免费生存射击，10 分钟一局",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Wikiwand/Fandom/Chii 词条：开发商 111dots Studio、发行 Garena，引擎 Unity，2017-12-04 正式上线，地图 Bermuda/neXTerra 等，模式含 BR/Clash Squad/僵尸猎手",
+   "level": "inferred"
+  },
+  {
+   "claim": "输入：boards android/美区免费榜 #68 与 ios/美区免费榜 #46，platform_app_ids ios 1300146617 / android com.dts.freefireth；Android 侧评分/下载未单独抓取",
+   "level": "confirmed"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/us/app/id1300146617",
+  "https://itunes.apple.com/lookup?id=1300146617&country=us",
+  "https://ff.garena.com/",
+  "https://www.wikiwand.com/zh/Free_Fire%E2%80%94%E6%88%91%E8%A6%81%E6%B4%BB%E4%B8%8B%E5%8E%BB"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Free_Fire_Winterlands_ba659c"
+}

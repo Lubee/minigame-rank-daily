@@ -1,0 +1,172 @@
+{
+ "schema_version": 1,
+ "name": "Base Demolish",
+ "updated_at": "2026-12-18",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Voodoo",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 56
+  },
+  "platform_app_ids": {
+   "ios": "6797715356"
+  },
+  "first_seen": "2026-12-17",
+  "appearances": 1,
+  "best_rank": 56,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（Voodoo 发行的 iOS 休闲游戏，包名前缀 com.xia；推断 Unity + 轻量物理）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "低饱和卡通 3D：沙色/雪地基地、砖墙/木掩体、隐藏的小敌人",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 4,
+   "physics": 4,
+   "logic": 3,
+   "data": 3,
+   "server": 2,
+   "audio": 3
+  },
+  "dim_notes": {
+   "art": "多套 3D 基地结构、掩体材质与小敌人模型，需保证可破坏部件切分",
+   "physics": "有限炮弹的刚体破坏/碎裂与被遮敌人暴露，是核心手感与难度来源",
+   "anim": "爆炸、碎块飞散、掩体塌落与命中反馈",
+   "logic": "数百关卡的要塞布局与关键破拆点设计（观察结构→找破绽）",
+   "engine": "Voodoo 系休闲多为 Unity，物理破坏需稳定帧率"
+  },
+  "asset_notes": "iOS 包体 329MB：3D 低模建筑/掩体/敌人与物理碎片，资产中等",
+  "notes": "App Store 日区 id 6797715356，publisher Voodoo，bundle com.xia.basedemolish，v2.1.6，2026-09-07 首发、2026-12-15 更新，329,144,320 字节，4.22 分/255 份，免费，iOS 15.0+；官方描述：休闲射击拆解游戏——敌人藏在加固基地内，炮弹数量有限，观察结构瞄准关键点，打穿墙壁/掩体/防御设施，揭露并击败隐藏目标；关卡考验判断与准度，乱射浪费炮弹。原维度说明：3D（低模卡通 3D 要塞/掩体+炮弹物理破坏）",
+  "cost_score": 3.25,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "每关是一座 3D 加固基地，敌人藏在墙后/掩体下；玩家只有有限发炮弹，旋转/选择角度瞄准承重墙、掩体连接点开火，用物理塌落和破洞暴露藏在后面的敌人，再点射击杀；清完目标过关，炮弹不够就失败重来。",
+  "highlights": [
+   "一炮打穿承重墙后整面结构塌落、露出藏在后面的敌人，连锁崩塌的解压感",
+   "「只剩两发炮弹」时找结构破绽的观察-推理成就感",
+   "爆炸、碎块与命中反馈做得足，低失败成本鼓励立刻重试"
+  ],
+  "innovations": [
+   "把「找隐藏敌人」做成物理拆解谜题：不是直接射击敌人，而是先拆掩体/建筑结构",
+   "有限炮弹+结构爆破的组合，把射击从手速变成观察与角度推理"
+  ],
+  "target_user": "20–45 岁男性向休闲解压玩家，喜欢爆炸破坏与找茬/拆解类",
+  "monetization": "IAA 为主（Voodoo 常见）：激励视频加炮弹/提示/跳关，关卡间插屏；可能少量去广告内购（未确认）",
+  "lifecycle": "中短期买量产品：2026-09 上线、12 月仍在更新，靠关卡包更新与买量滚量"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "「有限炮弹+物理拆解+找出隐藏目标」把射击做成观察型解谜，玩法有辨识度；但 3D 物理破坏的手感与碎裂资产成本不低，直接照搬会被 Voodoo 系买量压制，需改结构（2D/固定视角/换场景）降本。",
+  "suggestions": [
+   "把 3D 要塞改成 2D 侧视剖面（类似愤怒的小鸟物理），用 2D 刚体降成本并保持拆解乐趣",
+   "换场景做「拆墙找猫」「拆快递找惊喜」「拆违章建筑」等生活化题材，避开军事要塞",
+   "炮弹改为「次数+道具（穿甲/爆破/透视）」做收集与关卡分支，拉长养成"
+  ],
+  "risks": [
+   "Voodoo 的买量与素材工业化极强，同玩法同类产品会被高价 CPI 压制",
+   "3D 物理破坏的碎片/塌落调优难度高，小团队易出物理穿模与性能问题",
+   "军事要塞/射击题材在部分渠道与年龄分级受限"
+  ],
+  "effort": "25–45 人日（3D，1 前端+1 美术+0.5 物理调优；2D 化约 15–25 人日）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户要的是「一炮拆掉一片」的破坏爽感与「藏在哪」的观察挑战：本作 4.22 分/255 份（日区 iOS，上线 3 个月），说明拆解+找敌人组合有认可"
+    },
+    {
+     "lens": "用户",
+     "text": "操作只要瞄准-点射两步，物理结果直观，泛用户与中老年都能懂，不会因复杂操作流失"
+    },
+    {
+     "lens": "业务",
+     "text": "「有限次数+物理破坏+揭露目标」可改成 2D 活动小游戏（拆包装/拆墙找福利），两周开发，接自有积分体系"
+    },
+    {
+     "lens": "业务",
+     "text": "不做的话，短视频里「一炮拆楼」类解压内容带来的流量无处承接；一个轻量拆解玩法可做投放素材落地页"
+    }
+   ],
+   "how": [
+    "做 2D 剖面版「拆墙找福利」活动：每日 3 发炮弹，拆出藏在墙后的券/道具，一周看参与率与视频点击",
+    "把「炮弹用完→看视频加 1 发」按 1:1 触发时机复刻，与现有广告位 A/B"
+   ],
+   "gain": [
+    "拿到「物理破坏」类玩法的用户停留与广告点击基线",
+    "沉淀 2D 刚体破坏的轻量组件，可复用到其他活动",
+    "开发量可控（2D 化），不占 3D 美术产能",
+    "为短视频投放提供可玩落地页素材"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "Voodoo 自持发行体系与买量工业化能力，本作由其发行（包名 com.xia 推断为合作工作室），对外通常以发行合作为主",
+    "若自有团队有物理拆解原型，可关注 Voodoo 系工作室发包/合作，但门槛高，先观察"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "电商快递盒互动",
+     "how": "拆快递盒找隐藏优惠券，炮弹换成手指点击破坏"
+    },
+    {
+     "scene": "门店开箱活动",
+     "how": "拆「盲盒墙」找奖品，物理破坏做视觉爽点"
+    }
+   ]
+  },
+  "summary": "限弹拆解找隐藏敌人，有辨识度但3D成本高，可2D化进活动位"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "App Store 日区 lookup（2026-12-18）：id 6797715356，trackName「Base Demolish」，seller Voodoo，bundle com.xia.basedemolish，version 2.1.6，fileSizeBytes 329,144,320，releaseDate 2026-09-07，currentVersionReleaseDate 2026-12-15（release notes: Fix bugs），平均 4.22 分/255 份，free，iOS 15.0+，genre Games",
+   "level": "confirmed"
+  },
+  {
+   "claim": "官方描述：休闲射击与拆解游戏；敌人藏在加固基地内部、炮弹数量有限；观察每座结构瞄准关键点，打穿墙/掩体/防御后揭露并击败隐藏目标；每关考验判断与准确度，乱射会浪费炮弹；含多样化基地结构与爆炸破坏反馈",
+   "level": "confirmed"
+  },
+  {
+   "claim": "input：ios/日区免费榜 #56，platform_app_ids ios 6797715356，publisher Voodoo，first_seen 2026-12-17",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎（按 Voodoo 系推断 Unity）、开发商 com.xia 工作室与广告位细节未披露，为推断；未实机",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/jp/app/id6797715356",
+  "https://itunes.apple.com/lookup?id=6797715356&country=jp"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Base_Demolish_c1e994"
+}

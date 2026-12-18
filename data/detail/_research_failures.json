@@ -714,5 +714,70 @@
   "acceptance_stopped": true,
   "acceptance_stop_reason": "只找到榜单、运营主体与近名异作，无法建立本作玩法。",
   "acceptance_task_id": "workbuddy-2026-12-17-20"
+ },
+ "未逢敌手": {
+  "name": "未逢敌手",
+  "rounds": {
+   "acceptance:2026-12-18:review1": {
+    "type": "acceptance_rejection",
+    "reason": "仅榜单和主体矩阵，无法支持本作核心循环。",
+    "recorded_at": "2026-12-18"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "仅榜单和主体矩阵，无法支持本作核心循环。",
+  "acceptance_task_id": "workbuddy-2026-12-18-20"
+ },
+ "荣耀战将": {
+  "name": "荣耀战将",
+  "rounds": {
+   "acceptance:2026-12-18:review1": {
+    "type": "acceptance_rejection",
+    "reason": "只有科幻题材文案，近名三国卡牌为异作。",
+    "recorded_at": "2026-12-18"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "只有科幻题材文案，近名三国卡牌为异作。",
+  "acceptance_task_id": "workbuddy-2026-12-18-20"
+ },
+ "今天打怪没": {
+  "name": "今天打怪没",
+  "rounds": {
+   "acceptance:2026-12-18:review1": {
+    "type": "acceptance_rejection",
+    "reason": "只有榜单与主体作品，无法判断本作操作。",
+    "recorded_at": "2026-12-18"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "只有榜单与主体作品，无法判断本作操作。",
+  "acceptance_task_id": "workbuddy-2026-12-18-20"
+ },
+ "超级火柴人战": {
+  "name": "超级火柴人战",
+  "rounds": {
+   "acceptance:2026-12-18:review1": {
+    "type": "acceptance_rejection",
+    "reason": "宣传口号不足以支持玩法，近名安卓款尚未建立关联。",
+    "recorded_at": "2026-12-18"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "宣传口号不足以支持玩法，近名安卓款尚未建立关联。",
+  "acceptance_task_id": "workbuddy-2026-12-18-20"
+ },
+ "跳跳闯关王": {
+  "name": "跳跳闯关王",
+  "rounds": {
+   "acceptance:2026-12-18:review1": {
+    "type": "acceptance_rejection",
+    "reason": "同名安卓资料玩法互斥，均无法绑定抖音目标。",
+    "recorded_at": "2026-12-18"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "同名安卓资料玩法互斥，均无法绑定抖音目标。",
+  "acceptance_task_id": "workbuddy-2026-12-18-20"
  }
 }

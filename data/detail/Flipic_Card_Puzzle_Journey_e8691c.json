@@ -1,0 +1,176 @@
+{
+ "schema_version": 1,
+ "name": "Flipic: Card Puzzle Journey",
+ "updated_at": "2026-12-18",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Lumi Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 43
+  },
+  "platform_app_ids": {
+   "android": "gridplus.jiggy.solitaire.journey.games"
+  },
+  "first_seen": "2026-12-17",
+  "appearances": 1,
+  "best_rank": 43,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（Lumi Games 发行，Android gridplus.jiggy.solitaire.journey.games；推断 Unity/Godot 等通用 2D 卡牌框架）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "清新写实/插画风景拼图+纸质卡牌 UI，暖色治愈",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 4,
+   "data": 3,
+   "server": 2,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "接龙式出牌规则+每关拼图碎片掉落/归位，需要牌局生成与难度曲线",
+   "art": "隐藏图画（风景/动物等）+卡牌/UI 皮肤，图量决定更新成本",
+   "data": "关卡/场景解锁、牌组与道具构成轻成长",
+   "engine": "2D 纸牌+拼图，无物理，通用 2D 框架即可"
+  },
+  "asset_notes": "多幅高清插画拼图（Android 版与 iOS 版约 360MB 级）+卡牌 UI；美术为图量驱动",
+  "notes": "Google Play：gridplus.jiggy.solitaire.journey.games，开发者 Lumi Games，2026-10-27 上线（Apptopia；Google Play 更新 2026-11-27），适用 Android/Windows，含内购（含随机物品）；iOS 版 id 6824372081 由 Faith Mobile Limited 发行，2026-11-18 上架、v1.0.2（11-30），363MB，4.2 分/15 份，图解 Solitaire+Jigsaw；input：android/美区免费新游榜 #43，publisher Lumi Games",
+  "cost_score": 2.38,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "每关是一局接龙式纸牌（Klondike 类）：按规则把牌从牌堆/列间移动、清关或达标；每完成一步会掉出隐藏图画的一块拼图，把碎片放到正确位置，图画逐渐显形；拼完整幅图即过关并解锁下一关与下一个场景。",
+  "highlights": [
+   "「每出一张牌，画就多一块」的双线反馈：纸牌的通关欲叠加拼图揭晓欲",
+   "图block gradually come together 的完成一刻的治愈满足",
+   "随时可停、按自己的节奏玩，无倒计时压力"
+  ],
+  "innovations": [
+   "把接龙与 Jigsaw 揭开图画拼合：不是纯赢牌过关，而是把「清关」变成「揭晓一幅画」",
+   "用图画拼合做进度可视化，替代传统接龙的分数/时间压力"
+  ],
+  "target_user": "25–55 岁女性与轻解谜/纸牌用户，喜欢治愈插画与慢节奏",
+  "monetization": "免费+IAP（含随机物品/去广告/道具包）；Google Play 标注 In-Game Purchases (Includes Random Items)",
+  "lifecycle": "多端长线：Android+iOS+Windows，靠新图画包/场景更新维持，2026 年 10-11 月新上线"
+ },
+ "clone": {
+  "verdict": "微创新",
+  "rationale": "接龙+拼图揭晓是成熟品类的组合创新，技术门槛低但牌局手感与图画选题决定留存；本作多端同步（Android/iOS/Windows）说明可覆盖 PC 纸牌用户，整体属「在细节做体验升级」，不建议独立重投。",
+  "suggestions": [
+   "换「名画/城市明信片/老照片修复」图画主题，用地域文化做本地化差异",
+   "把「随机物品」改为确定性图鉴收集，降低抽卡观感、提升口碑",
+   "加每日牌局与好友进度对比，补社交回访"
+  ],
+  "risks": [
+   "纸牌接龙红海（微软纸牌/各类 App 竞争），买量成本高且用户认知固定",
+   "含随机物品内购在部分地区/平台需披露概率，合规成本",
+   "图画素材版权（若无授权用名画需注意公版）与更新产能压力"
+  ],
+  "effort": "25–40 人日（1 前端/牌局逻辑 + 1 美术出图，跨端再加 10 人日）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户买的是「出牌→揭画」的微快乐：iOS 4.2 分/15 份、2026-10-27 上线即进美区免费新游榜（Windows/Android 同步），说明治愈向纸牌仍有细分需求"
+    },
+    {
+     "lens": "用户",
+     "text": "纸牌规则与拼图都是全民认知，两块合在一起不需要教学，年纪偏大的用户也玩得惯"
+    },
+    {
+     "lens": "业务",
+     "text": "「每完成一局掉落一块收集物并渐进拼合」是通用进度包装，可套到自有消除/答题产品，把单局接成长线收集"
+    },
+    {
+     "lens": "业务",
+     "text": "不做的话，自有用户的慢节奏/女向需求缺口让给这类治愈纸牌；两周开发可做「通关掉拼图」的活动皮肤"
+    }
+   ],
+   "how": [
+    "先在自有小游戏做「过关掉拼图块→拼成品牌主题图」7 日活动，接图鉴与奖励，一周看 D2 分享率",
+    "按「卡关→看视频拿提示/换牌」做激励视频位，A/B 对照"
+   ],
+   "gain": [
+    "拿到「收集物渐进拼合」对次日留存的提效数据",
+    "沉淀拼图图鉴与每局掉落的前端组件",
+    "不占主美术产能，图画可由 AI 辅助出图",
+    "形成可复用的治愈系主题皮肤包"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "Lumi Games 自研自发多端（Google Play 资料），iOS 侧由 Faith Mobile Limited 发行，暂无对外代理信息",
+    "若自有团队有纸牌/拼图框架，可关注其多端发行合作，但现阶段无公开入口"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "城市文旅明信片",
+     "how": "把拼图换成城市景点插画，集齐一套兑文创优惠"
+    },
+    {
+     "scene": "公益护眼活动",
+     "how": "做成眼保健操打卡掉拼图，拼出护眼海报"
+    }
+   ]
+  },
+  "summary": "接龙+拼图揭画的双线治愈玩法，进度包装可复用，仅小创新"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "Google Play（gridplus.jiggy.solitaire.journey.games，Lumi Games）：简介「为经典接龙加入缤纷拼图与美丽图画」；玩法：打出纸牌、规划步数、清关，过程中找到隐藏图画碎片，放到正确位置拼完整，解锁后续关卡；更新日期 2026-11-27；适用 Android/Windows；含内购",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Apptopia：Flipic: Card Puzzle Journey 由 Lumi Games 于 Google Play 上线 2026-10-27，In-Game Purchases (Includes Random Items)",
+   "level": "confirmed"
+  },
+  {
+   "claim": "PlayStoreRadar（iOS id 6824372081）：Faith Mobile Limited 发行，★4.2（15 份评分，11-24 为 2 份→12-13 为 15 份），363MB，2026-11-18 上架，v1.0.1→v1.0.2（11-30），Mechanics Solitaire (card)+Jigsaw，曾在 KR Top Free Card #56",
+   "level": "confirmed"
+  },
+  {
+   "claim": "input：android/美区免费新游榜 #43，publisher Lumi Games，platform_app_ids android gridplus.jiggy.solitaire.journey.games，first_seen 2026-12-17",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎、Android 具体包体与广告位细节未披露，为推断",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=gridplus.jiggy.solitaire.journey.games",
+  "https://apptopia.com/google-play/app/gridplus.jiggy.solitaire.journey.games/about",
+  "https://playstoreradar.com/ios/game/6824372081"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Flipic_Card_Puzzle_Journey_e8691c"
+}

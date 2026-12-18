@@ -1,0 +1,172 @@
+{
+ "schema_version": 1,
+ "name": "Tile Chime: Mahjong Time",
+ "updated_at": "2026-12-18",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "NETWORK WARAOS",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 45
+  },
+  "platform_app_ids": {
+   "android": "com.tilechime.mahjongtime"
+  },
+  "first_seen": "2026-12-17",
+  "appearances": 1,
+  "best_rank": 45,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（NETWORK WARAOS 小型 Android 发行；推断原生 Android/Flutter 类轻量框架，含闹钟系统权限）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "麻将牌面+清晨暖色闹钟界面，简洁轻量",
+  "dims": {
+   "engine": 1,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 2,
+   "server": 1,
+   "audio": 3
+  },
+  "dim_notes": {
+   "logic": "麻将牌配对（三张/对子）牌局+闹钟触发/贪睡/关闭流程，规则简单但闹钟可靠性与时序是工程重点",
+   "art": "麻将牌面与闹钟界面 UI，极轻素材",
+   "audio": "闹钟铃声与麻将牌碰撞/消除音效是体验核心",
+   "data": "牌局难度/关卡与闹钟设置数据",
+   "engine": "无物理无联网，原生闹钟 API 即可"
+  },
+  "asset_notes": "2D 麻将牌面+闹钟 UI 贴图，素材极少；包体小",
+  "notes": "Google Play 包名 com.tilechime.mahjongtime，开发者 NETWORK WARAOS；2026-12-04 上线，5,000+ 下载（PlayStoreRadar 估 5,504，上线 2 周），5.0 分/8 份，免费、无内购、含广告；玩法标签 Mahjong/tile match (triple)；商店描述：把闹钟与麻将挑战配对——早晨闹钟响起时先找到并配平对应牌面，获得小小成就感后再开始一天，是一款「an alarm app that…」闹钟应用",
+  "cost_score": 1.88,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "它本质上是一个「必须先玩一局麻将配对才能关掉的闹钟」：设定起床时间，闹钟响后不出「关闭」而出一盘麻将牌，玩家在牌堆里找到并点掉相同的牌（三张/对子配对），牌面清完或配平即停止响铃；带贪睡与重复设置，让你在小小的配对小成就里清醒过来。",
+  "highlights": [
+   "「不起床就解不掉」的强制清醒机制：把起床气转成找牌的小任务",
+   "麻将牌配对的轻成就感与清脆牌音，作为清晨第一件事的记忆点",
+   "无内购、无强制推广，工具属性纯净，好口碑传播"
+  ],
+  "innovations": [
+   "把闹钟的「关闭按钮」换成麻将牌配对任务，用游戏化任务替代贪睡键",
+   "用「小盘面几千块、几十秒可完成」的短任务降低起床负担，区别于重度起床游戏"
+  ],
+  "target_user": "18–45 岁上班族/学生中爱麻将或轻益智的用户，需强提醒的早起困难户",
+  "monetization": "纯 IAA：免费、无内购、含广告（商店页标注 Contains ads）；广告出现在关卡间隙/结果页",
+  "lifecycle": "超轻工具型新品：2026-12-04 上线 2 周 5,000+ 下载，留存取决于闹钟刚需，商业天花板低"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "「闹钟+麻将消除」把工具与游戏缝合，有传播噱头且开发量小；但闹钟应用的系统权限审核与可靠性要求是真正门槛，复刻本身不难，值得在「起床任务化」结构上做变体（打卡/学习任务）。",
+  "suggestions": [
+   "换成「早起必须先背 3 个单词/做 3 道口算」的闹钟，向教育打卡场景延伸",
+   "把「麻将」换成「找不同/拼图」等低上手成本任务，扩大非麻将用户",
+   "加「连续早起打卡+好友监督」的留存层，摆脱只靠工具属性的低天花板"
+  ],
+  "risks": [
+   "Android 闹钟类应用需精确闹钟权限（SCHEDULE_EXACT_ALARM/USE_EXACT_ALARM），商店审核趋严，权限被拒则不可用",
+   "闹钟不响/延迟是致命差评，后台保活与厂商省电白名单适配成本高",
+   "工具型 IAA 变现 ARPU 低，若用户只在起床时打开 1 次/天，广告库存有限"
+  ],
+  "effort": "15–25 人日（1 Android 前端；含厂商保活与闹钟权限适配）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户要的是「被强制叫醒但不烦躁」：把关闭闹钟变成 30 秒麻将配对的小成就，上线 2 周 5,000+ 下载、5.0 分（8 份）说明这个噱头能带来尝鲜"
+    },
+    {
+     "lens": "用户",
+     "text": "麻将牌/消除是全民认知，闹钟响时半睡半醒也能点对，不需要学习"
+    },
+    {
+     "lens": "业务",
+     "text": "「功能触发前置一个 30 秒小任务」的结构可搬进自有产品的打卡/签到/防沉迷提醒，约两周开发"
+    },
+    {
+     "lens": "业务",
+     "text": "不做的话，用户清晨/签到的高唤醒时刻没有产品触点；一个轻任务弹窗能把推送的到达转成实际参与"
+    }
+   ],
+   "how": [
+    "先做「签到前玩 10 秒消除」的打卡活动位：每日签到需先清一盘小牌，一周看签到率与广告点击",
+    "把「贪睡→看视频延后 1 次」做成激励视频位，与现有推送/签到广告位 A/B"
+   ],
+   "gain": [
+    "拿到「任务前置」对签到/推送转化的提升数据",
+    "沉淀 30 秒轻牌局的组件与广告触发模板",
+    "不占主玩法排期，独立活动位上线",
+    "探索工具+游戏化的传播噱头，复用为营销活动"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "NETWORK WARAOS 为小型独立发行方（新上线工具型应用，下载量 5,000+ 级），无公开商务合作信息",
+    "产品体量与题材不足以构成联运标的，且闹钟工具形态对自有产品线帮助有限"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "学生早起打卡",
+     "how": "用「先做 3 道口算再关闹钟」的闹钟/打卡小程序，接班级排行"
+    },
+    {
+     "scene": "企业健康打卡",
+     "how": "早晨打卡前置一个 10 秒拉伸提示，完成即签到"
+    }
+   ]
+  },
+  "summary": "闹钟+麻将三消的起床任务化工具，噱头可借，商业天花板低"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "PlayStoreRadar（com.tilechime.mahjongtime）：NETWORK WARAOS，上线 2026-12-04，5,000+ 下载（估 5,504），5.0 分/8 份，免费、无内购、含广告；Mechanics: Mahjong & pair connect / Tile match (triple)；商店描述开头「Begin your morning with a match. Tile Chime: Mahjong Time helps make the move from bed to your day feel more inviting. Pair your alarm with a Mahjong challenge, find the matching tiles… an alarm app that…」",
+   "level": "confirmed"
+  },
+  {
+   "claim": "input：android/美区免费新游榜 #45，publisher NETWORK WARAOS，platform_app_ids android com.tilechime.mahjongtime，first_seen 2026-12-17",
+   "level": "confirmed"
+  },
+  {
+   "claim": "PlayStoreRadar 更新记录：v1.0.0（2026-12-04，seen 2026-12-11），近 7 天新增装机约 5.5K，未见榜单前 200 排名",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎、具体闹钟权限实现、贪睡/铃声细节与广告位未披露；「吵闹钟必须配牌才停」的完整流程为描述推断，未实机",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://playstoreradar.com/game/com.tilechime.mahjongtime",
+  "https://play.google.com/store/apps/details?id=com.tilechime.mahjongtime"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Tile_Chime_Mahjong_Time_aadc06"
+}

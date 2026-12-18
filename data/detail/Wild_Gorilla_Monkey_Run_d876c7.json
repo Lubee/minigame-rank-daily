@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "Wild Gorilla: Monkey Run",
+ "updated_at": "2026-12-18",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Game Ware",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 35
+  },
+  "platform_app_ids": {
+   "android": "com.gw.monkey.tag.jungle.game"
+  },
+  "first_seen": "2026-12-17",
+  "appearances": 1,
+  "best_rank": 35,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "表现维度按公开描述估计，画面细节待核",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 3,
+   "physics": 3,
+   "logic": 3,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.5,
+  "cost_level": "低",
+  "asset_notes": "障碍生成、跳摆输入和收集物",
+  "notes": "依据同一商店 ID 或包名定位，技术投入和评分为分析估算。"
+ },
+ "play": {
+  "core_loop": "同包名商店显示 Gorilla Tag，简介又称 Monkey Tag: Jungle Escape。核心为跑、跳、荡越障碍，收集香蕉与刷新跑酷成绩；名称差异需注明。",
+  "highlights": [
+   "跳跃摆荡与丛林跑酷"
+  ],
+  "innovations": [
+   "可验证的设计判断：跳跃摆荡与丛林跑酷"
+  ],
+  "target_user": "对跳跃摆荡与丛林跑酷有兴趣的玩家，受众规模未核验。",
+  "monetization": "Google Play 标注含广告，频次和收入未知。",
+  "lifecycle": "持续性需结合内容产出、更新和实际留存验证。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "跳跃摆荡与丛林跑酷可用于拆解，验证范围以单个机制为限。",
+  "suggestions": [
+   "比较跳跃与摆荡的读图和触发窗口"
+  ],
+  "risks": [
+   "快速镜头容易遮挡危险"
+  ],
+  "effort": "优先估算障碍生成、跳摆输入和收集物的原型及维护投入。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "跳跃摆荡与丛林跑酷提供明确的体验目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "比较跳跃与摆荡的读图和触发窗口，核对理解和重试意愿。"
+    },
+    {
+     "lens": "业务",
+     "text": "首轮成本集中在障碍生成、跳摆输入和收集物。"
+    },
+    {
+     "lens": "业务",
+     "text": "快速镜头容易遮挡危险。"
+    }
+   ],
+   "how": [
+    "比较跳跃与摆荡的读图和触发窗口",
+    "记录达成率、重试原因和对应的制作工时。"
+   ],
+   "gain": [
+    "明确跳跃摆荡与丛林跑酷的目标反馈。",
+    "定位失败和理解成本。",
+    "估计障碍生成、跳摆输入和收集物投入。",
+    "据原型数据决定后续投入。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "快速镜头容易遮挡危险，先做小样本验证。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "比较跳跃与摆荡的读图和触发窗口"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "同包名商店显示 Gorilla Tag，简介又称 Monkey Tag: Jungle Escape。核心为跑、跳、荡越障碍，收集香蕉与刷新跑酷成绩；名称差异需注明。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.gw.monkey.tag.jungle.game&hl=en&gl=US"
+  },
+  {
+   "claim": "工程评分、受众和方案为分析推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.gw.monkey.tag.jungle.game&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Wild_Gorilla_Monkey_Run_d876c7"
+}
