@@ -1,11 +1,11 @@
 {
   "date_beijing": "2026-12-19",
-  "scraped_at_utc": "2026-12-19T08:18:12.135244+00:00",
+  "scraped_at_utc": "2026-12-19T09:33:24.446733+00:00",
   "country": "us",
   "coverage": "官方美区榜单与新应用候选，覆盖有限，不保证枚举全部新游戏；发布日期不代表美国区首次开放日期。",
   "verification": {
-    "selected": 40,
-    "attempted": 40,
+    "selected": 5,
+    "attempted": 5,
     "limit": 40
   },
   "basic_media": {
@@ -14,25 +14,25 @@
   },
   "sources": {
     "apple:newapplications": {
-      "attempted_at": "2026-12-19T08:18:12.135244+00:00",
-      "last_success_at": "2026-12-19T08:18:12.135244+00:00",
-      "source_updated_at": "2026-12-19T00:18:12-07:00",
+      "attempted_at": "2026-12-19T09:33:24.446733+00:00",
+      "last_success_at": "2026-12-19T09:33:24.446733+00:00",
+      "source_updated_at": "2026-12-19T01:33:24-07:00",
       "candidates": 33,
       "error": null,
       "latest_candidate_release_date": "2026-12-17"
     },
     "apple:newfreeapplications": {
-      "attempted_at": "2026-12-19T08:18:12.135244+00:00",
-      "last_success_at": "2026-12-19T08:18:12.135244+00:00",
-      "source_updated_at": "2026-12-19T00:18:12-07:00",
+      "attempted_at": "2026-12-19T09:33:24.446733+00:00",
+      "last_success_at": "2026-12-19T09:33:24.446733+00:00",
+      "source_updated_at": "2026-12-19T01:33:25-07:00",
       "candidates": 31,
       "error": null,
       "latest_candidate_release_date": "2026-12-17"
     },
     "apple:newpaidapplications": {
-      "attempted_at": "2026-12-19T08:18:12.135244+00:00",
-      "last_success_at": "2026-12-19T08:18:12.135244+00:00",
-      "source_updated_at": "2026-12-19T00:18:13-07:00",
+      "attempted_at": "2026-12-19T09:33:24.446733+00:00",
+      "last_success_at": "2026-12-19T09:33:24.446733+00:00",
+      "source_updated_at": "2026-12-19T01:33:25-07:00",
       "candidates": 38,
       "error": null,
       "latest_candidate_release_date": "2026-12-17"
@@ -54,16 +54,16 @@
       "latest_candidate_release_date": null
     },
     "apple:free": {
-      "attempted_at": "2026-12-19T08:18:12.135244+00:00",
-      "last_success_at": "2026-12-19T08:18:12.135244+00:00",
+      "attempted_at": "2026-12-19T09:33:24.446733+00:00",
+      "last_success_at": "2026-12-19T09:33:24.446733+00:00",
       "source_updated_at": "2026-12-19T08:17:55+00:00",
       "candidates": 100,
       "error": null,
       "latest_candidate_release_date": null
     },
     "google:free": {
-      "attempted_at": "2026-12-19T08:18:12.135244+00:00",
-      "last_success_at": "2026-12-19T08:18:12.135244+00:00",
+      "attempted_at": "2026-12-19T09:33:24.446733+00:00",
+      "last_success_at": "2026-12-19T09:33:24.446733+00:00",
       "source_updated_at": "2026-12-19T08:18:05Z",
       "candidates": 100,
       "error": null,
@@ -2650,16 +2650,16 @@
         "screenshots"
       ],
       "media_status": "missing",
-      "last_attempt_at": "2026-12-16T13:37:48.280606+00:00",
-      "checked_at": "2026-12-16T13:37:48.280606+00:00",
+      "last_attempt_at": "2026-12-19T09:33:24.446733+00:00",
+      "checked_at": "2026-12-19T09:33:24.446733+00:00",
       "error": null,
       "supported_platforms": [
         "Apple Vision Pro"
       ],
-      "media_checked_at": "2026-12-16T13:37:48.280606+00:00",
+      "media_checked_at": "2026-12-19T09:33:24.446733+00:00",
       "rating": 0,
       "rating_count": 0,
-      "metrics_checked_at": "2026-12-16T13:37:48.280606+00:00",
+      "metrics_checked_at": "2026-12-19T09:33:24.446733+00:00",
       "videos": [
         {
           "url": "https://apptrailers.itunes.apple.com/itunes-assets/PurpleVideo221/v4/98/b4/d1/98b4d1ed-3638-0f49-f3e3-bdcb2214d7dd/P1552591549_default.m3u8",
@@ -19764,7 +19764,7 @@
       "url": "https://apps.apple.com/us/app/id6839520431",
       "rating": 0,
       "rating_count": 0,
-      "metrics_checked_at": "2026-12-16T13:37:48.280606+00:00",
+      "metrics_checked_at": "2026-12-19T09:33:24.446733+00:00",
       "release_date": "2026-12-02",
       "last_updated_date": "2026-12-09",
       "release_date_raw": "2026-12-02T08:00:00Z",
@@ -19784,9 +19784,9 @@
         "screenshots"
       ],
       "media_status": "missing",
-      "media_checked_at": "2026-12-16T13:37:48.280606+00:00",
-      "last_attempt_at": "2026-12-16T13:37:48.280606+00:00",
-      "checked_at": "2026-12-16T13:37:48.280606+00:00",
+      "media_checked_at": "2026-12-19T09:33:24.446733+00:00",
+      "last_attempt_at": "2026-12-19T09:33:24.446733+00:00",
+      "checked_at": "2026-12-19T09:33:24.446733+00:00",
       "error": null
     },
     {
@@ -20549,7 +20549,7 @@
       "url": "https://apps.apple.com/us/app/id6839520795",
       "rating": 0,
       "rating_count": 0,
-      "metrics_checked_at": "2026-12-16T13:37:48.280606+00:00",
+      "metrics_checked_at": "2026-12-19T09:33:24.446733+00:00",
       "release_date": "2026-12-02",
       "last_updated_date": "2026-12-07",
       "release_date_raw": "2026-12-02T08:00:00Z",
@@ -20569,9 +20569,9 @@
         "screenshots"
       ],
       "media_status": "missing",
-      "media_checked_at": "2026-12-16T13:37:48.280606+00:00",
-      "last_attempt_at": "2026-12-16T13:37:48.280606+00:00",
-      "checked_at": "2026-12-16T13:37:48.280606+00:00",
+      "media_checked_at": "2026-12-19T09:33:24.446733+00:00",
+      "last_attempt_at": "2026-12-19T09:33:24.446733+00:00",
+      "checked_at": "2026-12-19T09:33:24.446733+00:00",
       "error": null
     },
     {
@@ -20686,7 +20686,7 @@
       "url": "https://apps.apple.com/us/app/id6833073218",
       "rating": 0,
       "rating_count": 0,
-      "metrics_checked_at": "2026-12-16T13:37:48.280606+00:00",
+      "metrics_checked_at": "2026-12-19T09:33:24.446733+00:00",
       "release_date": "2026-12-02",
       "last_updated_date": "2026-12-02",
       "release_date_raw": "2026-12-02T08:00:00Z",
@@ -20705,9 +20705,9 @@
         "screenshots"
       ],
       "media_status": "missing",
-      "media_checked_at": "2026-12-16T13:37:48.280606+00:00",
-      "last_attempt_at": "2026-12-16T13:37:48.280606+00:00",
-      "checked_at": "2026-12-16T13:37:48.280606+00:00",
+      "media_checked_at": "2026-12-19T09:33:24.446733+00:00",
+      "last_attempt_at": "2026-12-19T09:33:24.446733+00:00",
+      "checked_at": "2026-12-19T09:33:24.446733+00:00",
       "error": null
     },
     {
@@ -34649,7 +34649,7 @@
       "url": "https://apps.apple.com/us/app/id6755640292",
       "rating": 0,
       "rating_count": 0,
-      "metrics_checked_at": "2026-12-17T08:41:22.235259+00:00",
+      "metrics_checked_at": "2026-12-19T09:33:24.446733+00:00",
       "release_date": "2026-12-15",
       "last_updated_date": "2026-12-15",
       "release_date_raw": "2026-12-15T16:16:52Z",
@@ -34668,9 +34668,9 @@
         "screenshots"
       ],
       "media_status": "missing",
-      "media_checked_at": "2026-12-17T08:41:22.235259+00:00",
-      "last_attempt_at": "2026-12-17T08:41:22.235259+00:00",
-      "checked_at": "2026-12-17T08:41:22.235259+00:00",
+      "media_checked_at": "2026-12-19T09:33:24.446733+00:00",
+      "last_attempt_at": "2026-12-19T09:33:24.446733+00:00",
+      "checked_at": "2026-12-19T09:33:24.446733+00:00",
       "error": null
     },
     {
