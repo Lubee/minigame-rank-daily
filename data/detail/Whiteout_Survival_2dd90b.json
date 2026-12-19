@@ -1,0 +1,147 @@
+{
+ "schema_version": 1,
+ "name": "Whiteout Survival",
+ "updated_at": "2026-12-19",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Century Games Pte. Ltd.",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 32,
+   "android/美区免费榜": 87
+  },
+  "platform_app_ids": {
+   "ios": "6443575749",
+   "android": "com.gof.global"
+  },
+  "first_seen": "2026-08-21",
+  "appearances": 35,
+  "best_rank": 10,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "依据公开描述分析，表现细节待验证",
+  "dims": {
+   "engine": 4,
+   "art": 4,
+   "anim": 4,
+   "physics": 2,
+   "logic": 5,
+   "data": 5,
+   "server": 5,
+   "audio": 3
+  },
+  "cost_score": 4.0,
+  "cost_level": "高",
+  "asset_notes": "人口资源、建筑排程、英雄养成和在线服务",
+  "notes": "按商店 ID 或包名匹配。维度、资源和成本为估计。"
+ },
+ "play": {
+  "core_loop": "点燃熔炉、分配人口和资源重建冰雪聚落；派遣英雄取得养成资源，再投入建筑升级和聚落发展。",
+  "highlights": [
+   "熔炉驱动聚落建设"
+  ],
+  "innovations": [
+   "熔炉驱动聚落建设的体验价值待原型验证。"
+  ],
+  "target_user": "偏好熔炉驱动聚落建设的受众，实际画像待验证。",
+  "monetization": "实际变现频次、付费表现和收入未核验。",
+  "lifecycle": "观察内容更新与长期重复游玩意愿。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究熔炉驱动聚落建设，按单个机制评估复用价值。",
+  "suggestions": [
+   "用一个寒潮阶段测试采集与升级的优先级取舍"
+  ],
+  "risks": [
+   "多套资源并行会抬高新手理解成本"
+  ],
+  "effort": "估算人口资源、建筑排程、英雄养成和在线服务的原型和维护成本。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "熔炉驱动聚落建设提供明确体验目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "用一个寒潮阶段测试采集与升级的优先级取舍。"
+    },
+    {
+     "lens": "业务",
+     "text": "投入重点为人口资源、建筑排程、英雄养成和在线服务。"
+    },
+    {
+     "lens": "业务",
+     "text": "多套资源并行会抬高新手理解成本。"
+    }
+   ],
+   "how": [
+    "用一个寒潮阶段测试采集与升级的优先级取舍",
+    "记录完成率及制作工时。"
+   ],
+   "gain": [
+    "明确熔炉驱动聚落建设的可读性。",
+    "定位操作瓶颈。",
+    "量化人口资源、建筑排程、英雄养成和在线服务成本。",
+    "据实测决定是否继续投入。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "多套资源并行会抬高新手理解成本，先验证关键体验。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "用一个寒潮阶段测试采集与升级的优先级取舍"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "点燃熔炉、分配人口和资源重建冰雪聚落；派遣英雄取得养成资源，再投入建筑升级和聚落发展。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6443575749&country=us"
+  },
+  {
+   "claim": "工程维度和成本为分析推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6443575749&country=us"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Whiteout_Survival_2dd90b"
+}

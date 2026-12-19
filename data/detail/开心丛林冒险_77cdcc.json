@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "开心丛林冒险",
+ "updated_at": "2026-12-19",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Shenzhen Weichuangxiang Technology Co.,Ltd.",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 73
+  },
+  "platform_app_ids": {
+   "ios": "6798096336"
+  },
+  "first_seen": "2026-12-18",
+  "appearances": 1,
+  "best_rank": 73,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "依据公开描述分析，表现细节待验证",
+  "dims": {
+   "engine": 4,
+   "art": 4,
+   "anim": 4,
+   "physics": 3,
+   "logic": 5,
+   "data": 5,
+   "server": 5,
+   "audio": 3
+  },
+  "cost_score": 4.12,
+  "cost_level": "高",
+  "asset_notes": "技能动作、装备数据、匹配与战斗同步",
+  "notes": "按商店 ID 或包名匹配。维度、资源和成本为估计。"
+ },
+ "play": {
+  "core_loop": "选具备独立技能树的猎手，配置装备与能量石，参加丛林混战、竞技场或合作秘境；通过副本和活动获取资源继续养成。",
+  "highlights": [
+   "短局战斗与局外流派搭配"
+  ],
+  "innovations": [
+   "短局战斗与局外流派搭配的体验价值待原型验证。"
+  ],
+  "target_user": "偏好短局战斗与局外流派搭配的受众，实际画像待验证。",
+  "monetization": "实际变现频次、付费表现和收入未核验。",
+  "lifecycle": "观察内容更新与长期重复游玩意愿。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究短局战斗与局外流派搭配，按单个机制评估复用价值。",
+  "suggestions": [
+   "用两类武器与两名猎手测不同流派是否成立"
+  ],
+  "risks": [
+   "对战与副本共用数值可能使平衡目标冲突"
+  ],
+  "effort": "估算技能动作、装备数据、匹配与战斗同步的原型和维护成本。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "短局战斗与局外流派搭配提供明确体验目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "用两类武器与两名猎手测不同流派是否成立。"
+    },
+    {
+     "lens": "业务",
+     "text": "投入重点为技能动作、装备数据、匹配与战斗同步。"
+    },
+    {
+     "lens": "业务",
+     "text": "对战与副本共用数值可能使平衡目标冲突。"
+    }
+   ],
+   "how": [
+    "用两类武器与两名猎手测不同流派是否成立",
+    "记录完成率及制作工时。"
+   ],
+   "gain": [
+    "明确短局战斗与局外流派搭配的可读性。",
+    "定位操作瓶颈。",
+    "量化技能动作、装备数据、匹配与战斗同步成本。",
+    "据实测决定是否继续投入。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "对战与副本共用数值可能使平衡目标冲突，先验证关键体验。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "用两类武器与两名猎手测不同流派是否成立"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "选具备独立技能树的猎手，配置装备与能量石，参加丛林混战、竞技场或合作秘境；通过副本和活动获取资源继续养成。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6798096336&country=cn"
+  },
+  {
+   "claim": "工程维度和成本为分析推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6798096336&country=cn"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "开心丛林冒险_77cdcc"
+}

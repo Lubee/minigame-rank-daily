@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "Tidy House: Room Sort Puzzle",
+ "updated_at": "2026-12-19",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Shycheese",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 21
+  },
+  "platform_app_ids": {
+   "android": "find.tidy.house.sort.puzzle.game"
+  },
+  "first_seen": "2026-12-18",
+  "appearances": 1,
+  "best_rank": 21,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "依据公开描述分析，表现细节待验证",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.12,
+  "cost_level": "低",
+  "asset_notes": "遮挡判定、篮子需求、托盘和物件素材",
+  "notes": "按商店 ID 或包名匹配。维度、资源和成本为估计。"
+ },
+ "play": {
+  "core_loop": "按篮子图示及数量，从重叠物件中挑选目标分类收纳；需要规划有限暂存位，收齐物件后完成房间整理。",
+  "highlights": [
+   "找物和暂存位规划结合"
+  ],
+  "innovations": [
+   "找物和暂存位规划结合的体验价值待原型验证。"
+  ],
+  "target_user": "偏好找物和暂存位规划结合的受众，实际画像待验证。",
+  "monetization": "实际变现频次、付费表现和收入未核验。",
+  "lifecycle": "观察内容更新与长期重复游玩意愿。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究找物和暂存位规划结合，按单个机制评估复用价值。",
+  "suggestions": [
+   "对比按形状与按颜色识别目标的误选率"
+  ],
+  "risks": [
+   "背景和物件太相似会妨碍公平识别"
+  ],
+  "effort": "估算遮挡判定、篮子需求、托盘和物件素材的原型和维护成本。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "找物和暂存位规划结合提供明确体验目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "对比按形状与按颜色识别目标的误选率。"
+    },
+    {
+     "lens": "业务",
+     "text": "投入重点为遮挡判定、篮子需求、托盘和物件素材。"
+    },
+    {
+     "lens": "业务",
+     "text": "背景和物件太相似会妨碍公平识别。"
+    }
+   ],
+   "how": [
+    "对比按形状与按颜色识别目标的误选率",
+    "记录完成率及制作工时。"
+   ],
+   "gain": [
+    "明确找物和暂存位规划结合的可读性。",
+    "定位操作瓶颈。",
+    "量化遮挡判定、篮子需求、托盘和物件素材成本。",
+    "据实测决定是否继续投入。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "背景和物件太相似会妨碍公平识别，先验证关键体验。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "对比按形状与按颜色识别目标的误选率"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "按篮子图示及数量，从重叠物件中挑选目标分类收纳；需要规划有限暂存位，收齐物件后完成房间整理。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=find.tidy.house.sort.puzzle.game&hl=en&gl=US"
+  },
+  {
+   "claim": "工程维度和成本为分析推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=find.tidy.house.sort.puzzle.game&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Tidy_House_Room_Sort_Puzzle_f6f089"
+}

@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "异环",
+ "updated_at": "2026-12-19",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "完美世界手游中心",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 64
+  },
+  "platform_app_ids": {
+   "ios": "6514281568"
+  },
+  "first_seen": "2026-12-18",
+  "appearances": 1,
+  "best_rank": 64,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "依据公开描述分析，表现细节待验证",
+  "dims": {
+   "engine": 5,
+   "art": 5,
+   "anim": 5,
+   "physics": 4,
+   "logic": 5,
+   "data": 5,
+   "server": 4,
+   "audio": 5
+  },
+  "cost_score": 4.75,
+  "cost_level": "极高",
+  "asset_notes": "开放城区、剧情演出、角色与遭遇内容",
+  "notes": "按商店 ID 或包名匹配。维度、资源和成本为估计。"
+ },
+ "play": {
+  "core_loop": "以异象猎人身份加入古董店伊波恩，接取民间异象委托，与伙伴探索城市、处理超自然事件并推进角色故事。",
+  "highlights": [
+   "都市日常和异象委托交替"
+  ],
+  "innovations": [
+   "都市日常和异象委托交替的体验价值待原型验证。"
+  ],
+  "target_user": "偏好都市日常和异象委托交替的受众，实际画像待验证。",
+  "monetization": "实际变现频次、付费表现和收入未核验。",
+  "lifecycle": "观察内容更新与长期重复游玩意愿。"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "可研究都市日常和异象委托交替，按单个机制评估复用价值。",
+  "suggestions": [
+   "制作一条街区和一件委托验证探索引导"
+  ],
+  "risks": [
+   "开放城市和剧情更新需要持续内容投入"
+  ],
+  "effort": "估算开放城区、剧情演出、角色与遭遇内容的原型和维护成本。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "都市日常和异象委托交替提供明确体验目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "制作一条街区和一件委托验证探索引导。"
+    },
+    {
+     "lens": "业务",
+     "text": "投入重点为开放城区、剧情演出、角色与遭遇内容。"
+    },
+    {
+     "lens": "业务",
+     "text": "开放城市和剧情更新需要持续内容投入。"
+    }
+   ],
+   "how": [
+    "制作一条街区和一件委托验证探索引导",
+    "记录完成率及制作工时。"
+   ],
+   "gain": [
+    "明确都市日常和异象委托交替的可读性。",
+    "定位操作瓶颈。",
+    "量化开放城区、剧情演出、角色与遭遇内容成本。",
+    "据实测决定是否继续投入。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "开放城市和剧情更新需要持续内容投入，先验证关键体验。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "制作一条街区和一件委托验证探索引导"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "以异象猎人身份加入古董店伊波恩，接取民间异象委托，与伙伴探索城市、处理超自然事件并推进角色故事。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6514281568&country=cn"
+  },
+  {
+   "claim": "工程维度和成本为分析推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6514281568&country=cn"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "异环_9110b6"
+}

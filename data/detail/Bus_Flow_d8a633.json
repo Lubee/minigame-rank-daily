@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "name": "Bus Flow!",
+ "updated_at": "2026-12-19",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Rex Games Studio",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 60
+  },
+  "platform_app_ids": {
+   "android": "com.dino.color.bus.flow"
+  },
+  "first_seen": "2026-12-18",
+  "appearances": 1,
+  "best_rank": 60,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（Google Play，com.dino.color.bus.flow，Rex Games Studio；未披露引擎）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "像素艺术风：上方由像素小人组成的像素画（动物、名画改绘），下方彩色巴士排队（商店描述与截图）",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 2,
+   "server": 2,
+   "audio": 2
+  },
+  "dim_notes": {
+   "logic": "核心是调度顺序与站台容量谜题：点巴士→同色像素小人上车→满员发车→腾出站台，错序会堵死，需规划（官方描述）",
+   "art": "数百张手绘像素画关卡（动物到名画改绘），是内容与差异化主体"
+  },
+  "asset_notes": "APK 约 105.8MB（AppBrain），像素画关卡加巴士与小人为 2D 贴图，素材量中轻。",
+  "notes": "Google Play，com.dino.color.bus.flow，Rex Games Studio，2026-12-02 上线，版本号已迭代至 0.12.0（2026-12-15 更新，1~2 天一更），APK 105.83MB，IAP $1.99–$99.99（推断为去广告/加速/礼包），含广告，5000+ 下载、暂无评分（AppBrain/PlayStoreRadar）；美区安卓免费新游榜 #60（12-18 首见）。同类同名产品另有 XBORDER 的 com.gg.bus.flow 与 com.hg.busflow 等，本档仅指 Rex Games Studio 的 com.dino.color.bus.flow。",
+  "cost_score": 2.12,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "上方是一幅由像素小人拼成的像素画，下方一排彩色巴士堵在停车区；玩家点巴士把它送到上客位，同色像素小人就跑下画面并上车，满载后巴士驶离腾出车位，站台位有限一旦选错色就堵死；把整幅画的像素小人清空即过关。",
+  "highlights": [
+   "像素小人成群跑向同色巴士的秩序感与逐块清空画面的完成感",
+   "站台位有限带来的调度谜题：先发哪辆、保留哪个空位要想清楚",
+   "通关揭示完整像素画（动物、名画改绘）的揭晓爽感",
+   "无计时、2 倍速按钮的慢节奏解压"
+  ],
+  "innovations": [
+   "把 Bus Jam 类调度与像素画拼图结合：清关即还原一幅像素画，把「清空」目标具象成画面完成"
+  ],
+  "target_user": "全球泛休闲玩家，喜欢解谜与像素画（推断）；美区新游榜用户以北美为主",
+  "monetization": "IAA 加 IAP：含广告，IAP $1.99–$99.99（推断为去广告、加速/道具包）；商店称 2x 加速免费",
+  "lifecycle": "短平快解谜关卡型（数百关），2026-12 新上线且 1~2 天一更，靠买量增长"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "「点巴士让同色小人上车、满员发车、站台有限」的调度规则照搬即成立，无物理无联网、成本极低；差异点在像素画关卡内容与节奏，换一层画风题材就能做新作，但同类拥挤且小团队已扎堆。",
+  "suggestions": [
+   "画风从像素画换成「名画/城市地标线稿」或「美食插画」，过关还原画面",
+   "巴士换成「外卖骑手/快递车/摆渡船」等题材，站台位改成泊位或码头",
+   "把「站台有限」扩成「站台可临时扩容」的看广告点，天然接激励视频"
+  ],
+  "risks": [
+   "Bus Jam 类调度品极饱和，同包体量级的竞品已很多",
+   "数百张像素画内容产能要求持续更新",
+   "新作无评分无口碑，买量成本高且易被淹没"
+  ],
+  "effort": "10–18 人日（1 前端 + 0.5 美术做像素画关卡）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "同色上车、满员发车、清空即还原像素画的闭环让每一步都有可见进展，靠像素画揭晓这一下完成感撑住重玩（5000+ 下载、无评分的早期产品）"
+    },
+    {
+     "lens": "用户",
+     "text": "规则一眼懂、无计时无压力；但解法容易踩错导致堵死，站台有限的挫败需要即时「扩容/撤销」出口否则流失"
+    },
+    {
+     "lens": "业务",
+     "text": "调度加站台容量的谜题规则是纯配置型逻辑，与题材解耦，可整块作为自有产品的活动副玩法接入，仅需替换上方「画」的题材"
+    },
+    {
+     "lens": "业务",
+     "text": "「清关即还原画面」的结构正适合承接品牌图形或节庆主题，能补齐自有产品缺的低成本传播素材位"
+    }
+   ],
+   "how": [
+    "把「点车→同色上车→满员发车→站台有限」规则做成自有产品的节庆副玩法：上方像素画换成品牌图案，一周看关卡完成率与分享率",
+    "按 Bus Flow 的节奏设「站台扩容/撤销」广告位，A/B 测堵死时的激励视频观看率与流失率"
+   ],
+   "gain": [
+    "拿到一套可换皮复用的小人调度谜题规则模板",
+    "验证「清空即还原画面」的分享传播点，补自有产品拉新素材",
+    "校准「卡死→扩容」广告位的转化效率",
+    "省掉从零设计调度关卡规则的策划时间"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "Rex Games Studio 为小体量新工作室（2026-12 才上线且在快速迭版本），未见对外合作或代理公开信息",
+    "无评分、下载量小，目前仅值得作为换皮模板观察，不主动接触"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "品牌节庆拼图活动",
+     "how": "把像素画换成品牌 LOGO 或节日图案，清空小人即点亮完整画面"
+    },
+    {
+     "scene": "商场停车调度宣传",
+     "how": "改造成「同色车入同位」的停车小游戏，接商场会员卡"
+    }
+   ]
+  },
+  "summary": "小人调度加像素画还原，规则可复用，适合换皮做节庆副玩法"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "AppBrain：Bus Flow!（com.dino.color.bus.flow），Rex Games Studio，版本 0.12.0，2026-12 上架，APK 105.83MB，5000+ 下载，暂无评分，最后更新 2026-12-15；官方描述：顶部像素小人拼成像素画、底部彩色巴士堵车，点巴士送上客位、同色小人上车、满员发车、站台有限、清空所有像素过关，数百张像素画关卡，无计时，2x 加速免费",
+   "level": "confirmed"
+  },
+  {
+   "claim": "PlayStoreRadar：发布日期 2026-12-02，IAP $1.99–$99.99，含广告，约 1 天一更（0.7.0 → 0.12.0）",
+   "level": "confirmed"
+  },
+  {
+   "claim": "input：android/美区免费新游榜 #60，publisher Rex Games Studio，first_seen 2026-12-18，1 天在榜",
+   "level": "confirmed"
+  },
+  {
+   "claim": "同类同名异作：XBORDER PTE. LTD. 的 com.gg.bus.flow、com.hg.busflow 的 Bus Flow: Color Puzzle 均非本作，本档只对应 com.dino.color.bus.flow",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎、收入与下载规模、IAP 具体档位内容为推断",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://www.appbrain.com/app/bus-flow/com.dino.color.bus.flow",
+  "https://playstoreradar.com/game/com.dino.color.bus.flow",
+  "https://play.google.com/store/apps/details?id=com.dino.color.bus.flow"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Bus_Flow_d8a633"
+}

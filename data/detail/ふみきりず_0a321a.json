@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "ふみきりず",
+ "updated_at": "2026-12-19",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Seiko Aoki",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 97
+  },
+  "platform_app_ids": {
+   "ios": "6760018984"
+  },
+  "first_seen": "2026-12-18",
+  "appearances": 1,
+  "best_rank": 97,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "依据公开描述分析，表现细节待验证",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 3,
+   "physics": 1,
+   "logic": 2,
+   "data": 2,
+   "server": 1,
+   "audio": 3
+  },
+  "cost_score": 2.0,
+  "cost_level": "低",
+  "asset_notes": "栏杆状态、灯光音效、车辆事件和配色",
+  "notes": "按商店 ID 或包名匹配。维度、资源和成本为估计。"
+ },
+ "play": {
+  "core_loop": "分别控制铁路道口栏杆和警示灯，点击画面让列车等事物出现，也可自定义道口颜色；商店介绍以自由互动为主。",
+  "highlights": [
+   "无文字的道口互动"
+  ],
+  "innovations": [
+   "无文字的道口互动的体验价值待原型验证。"
+  ],
+  "target_user": "偏好无文字的道口互动的受众，实际画像待验证。",
+  "monetization": "商店描述支持购买部分追加物品。",
+  "lifecycle": "观察内容更新与长期重复游玩意愿。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究无文字的道口互动，按单个机制评估复用价值。",
+  "suggestions": [
+   "测试孩子能否自行区分栏杆和信号灯控制"
+  ],
+  "risks": [
+   "重复触发的反馈不足容易降低探索意愿"
+  ],
+  "effort": "估算栏杆状态、灯光音效、车辆事件和配色的原型和维护成本。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "无文字的道口互动提供明确体验目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "测试孩子能否自行区分栏杆和信号灯控制。"
+    },
+    {
+     "lens": "业务",
+     "text": "投入重点为栏杆状态、灯光音效、车辆事件和配色。"
+    },
+    {
+     "lens": "业务",
+     "text": "重复触发的反馈不足容易降低探索意愿。"
+    }
+   ],
+   "how": [
+    "测试孩子能否自行区分栏杆和信号灯控制",
+    "记录完成率及制作工时。"
+   ],
+   "gain": [
+    "明确无文字的道口互动的可读性。",
+    "定位操作瓶颈。",
+    "量化栏杆状态、灯光音效、车辆事件和配色成本。",
+    "据实测决定是否继续投入。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "重复触发的反馈不足容易降低探索意愿，先验证关键体验。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "测试孩子能否自行区分栏杆和信号灯控制"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "分别控制铁路道口栏杆和警示灯，点击画面让列车等事物出现，也可自定义道口颜色；商店介绍以自由互动为主。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6760018984&country=jp"
+  },
+  {
+   "claim": "工程维度和成本为分析推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6760018984&country=jp"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "ふみきりず_0a321a"
+}

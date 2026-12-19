@@ -1,0 +1,169 @@
+{
+ "schema_version": 1,
+ "name": "Mine Train: Real Money Games",
+ "updated_at": "2026-12-19",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Astergrove",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 53
+  },
+  "platform_app_ids": {
+   "android": "com.astergrove.idle.train.miner.cash.games"
+  },
+  "first_seen": "2026-12-18",
+  "appearances": 1,
+  "best_rank": 53,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（Google Play，com.astergrove.idle.train.miner.cash.games，Astergrove；未披露引擎）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "卡通低模/矢量风：矿山隧道、矿车、站台吊车，不同矿种（铁/铜/金/钻石）换色换景（按官方描述与包名推断）",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 2,
+   "data": 4,
+   "server": 3,
+   "audio": 2
+  },
+  "dim_notes": {
+   "data": "车厢/容量/速度升级、多矿种解锁、碎片收集、token 奖励进度与提现资格规则，数值与合规逻辑重",
+   "server": "需联网校验奖励资格、token 进度与提现规则，属服务端强依赖",
+   "logic": "自动行驶 + 长按加速 + 升级，玩法规则极简，重头在广告与奖励体系"
+  },
+  "asset_notes": "无包体数据；按描述为卡通矿山/火车/站台 2D 或低模资产，素材轻。",
+  "notes": "Google Play，com.astergrove.idle.train.miner.cash.games，Astergrove（USK 18+，休闲类），2026-12-14 更新，官方描述主打「RUN YOUR MINING TRAIN AND PLAY TO EARN REAL CASH」；美区安卓免费新游榜 #53（2026-12-18 首见）。属「play-to-earn 真钱奖励」类放置游戏，附带免责声明（16 岁以上、不保证现金收益、非赌博、Google/PayPal 不参与）。。维度判断依据：2D/2.5D（侧视矿山与铁轨，自动行驶的火车与吊车卸货，按官方描述推断）",
+  "cost_score": 2.25,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "火车自动在矿山与站台间往返：进山时车厢被矿石装满，回到站台由吊车卸货换金币与 token；玩家长按加速、用金币升级车厢数/容量/速度、解锁铁矿→铜矿→金矿→钻石矿，并沿途收集碎片解锁额外奖励活动；token 累积对应现金奖励进度（仅限合资格地区玩家）。",
+  "highlights": [
+   "自动跑车的「看着它自己赚钱」放置满足，长按加速给参与感",
+   "车厢越加越多、容量速度升级带来的效率跃升",
+   "不同矿种新场景与碎片收集的图鉴进展",
+   "「玩游戏赚真钱」的提现预期驱动留存（强钩子也有强合规风险）"
+  ],
+  "innovations": [
+   "把放置矿车与「token 进度 + 现金奖励资格」的 play-to-earn 体系绑定，用现金预期替代传统数值目标"
+  ],
+  "target_user": "18 岁以上、北美等合资格地区想赚零花钱的休闲用户（推断）",
+  "monetization": "商店文案提到现金奖励，实际兑付资格、门槛及可用地区未验证。",
+  "lifecycle": "短平快 play-to-earn 型，依赖奖励资格规则与买量，生命周期受平台政策影响大"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "核心是放置矿车 + play-to-earn 现金奖励，玩法层单薄且无差异化；现金奖励体系涉及地区资格、提现规则、平台政策与合规，风险远高于收益，小团队照做不可行。",
+  "suggestions": [
+   "只借「自动跑车循环 + 长按加速」的放置框架，把现金奖励换成虚拟成就或优惠券",
+   "若不涉现金，可做「矿车调度」轻经营，用矿种解锁当关卡目标",
+   "不要把 token 与法币挂钩，避免触达平台金融/赌博政策"
+  ],
+  "risks": [
+   "真钱奖励/提现涉金融合规与平台政策风险，易被下架",
+   "奖励资格与地区限制带来信任与差评风险",
+   "纯放置玩法单薄，无现金钩子后留存极低"
+  ],
+  "effort": "15–25 人日（去现金化的放置矿车版；涉现金奖励不建议做）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户下载是被「玩游戏赚真钱」的预期吸引，而非矿车本身；官方特意声明不保证收益、非赌博，说明卖点是现金预期，抽掉后只剩极简放置循环"
+    },
+    {
+     "lens": "用户",
+     "text": "长按加速加升级车厢的规则一句话懂、上手无门槛；但若自有产品是常规休闲线，用户不会为赚现金预期来，也不该被这种预期吸引"
+    },
+    {
+     "lens": "业务",
+     "text": "奖励资格、token 进度、提现规则需服务端与合规体系支撑，且依赖海外地区政策，搬进自有产品会把风险与成本整体带进来"
+    },
+    {
+     "lens": "业务",
+     "text": "平台与商店对真钱奖励类 app 的审核持续收紧（本作已加多重免责声明、18+/16+），跟进等于把产品置于随时下架风险中"
+    }
+   ],
+   "how": [
+    "只取「自动矿车往返 + 长按加速」的放置框架，把现金奖励换成虚拟图鉴或品牌券，在自有产品做一个 7 天试投活动看留存",
+    "取其「碎片收集解锁额外活动」的节奏，给自有收集线加隐藏关卡，A/B 看碎片收集完成率"
+   ],
+   "gain": [
+    "规避真钱奖励带来的合规与下架风险",
+    "拿到「自动循环 + 长按加速」这一极低门槛放置框架的留存数据",
+    "验证碎片收集解锁活动的转化效率",
+    "把精力留给无政策风险的纯虚拟奖励玩法"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "Astergrove 为独立发行主体（联系邮箱 astergrove@yeah.net，无公开公司信息），产品属 play-to-earn 小体量，无合作价值",
+    "真钱奖励类存在平台政策不确定性，接触风险高"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "物流/快递品牌日",
+     "how": "把矿车换成物流车，装货卸货积分兑优惠券（不涉现金）"
+    },
+    {
+     "scene": "理财教育互动",
+     "how": "把矿石换成「储蓄/投资」标的，升级车厢类比复利增长，做金融知识科普小游戏"
+    }
+   ]
+  },
+  "summary": "play-to-earn矿车放置，合规风险高，仅借无现金框架"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "Google Play 官方页（com.astergrove.idle.train.miner.cash.games，Astergrove，USK 18+，2026-12-14 更新）：火车自动往返矿山与站台，进山装矿、回站吊车卸货换金币，长按加速，金币升级车厢/容量/速度，解锁铁、铜、金、钻石矿，收集碎片解锁奖励活动；合资格玩家可按规则获得现金奖励，token 记录进度，不保证现金金额，非赌博，Google/PayPal 不参与",
+   "level": "confirmed"
+  },
+  {
+   "claim": "input：android/美区免费新游榜 #53，publisher Astergrove，first_seen 2026-12-18，1 天在榜，类目 Games",
+   "level": "confirmed"
+  },
+  {
+   "claim": "官方联系邮箱 astergrove@yeah.net；无公开公司信息与规模数据",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎、具体变现配比、下载量与收入均为推断（未见第三方估算）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.astergrove.idle.train.miner.cash.games&hl=en_US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Mine_Train_Real_Money_Games_d071bc"
+}

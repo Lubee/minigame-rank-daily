@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "Idol Live: Stream Idle Clicker",
+ "updated_at": "2026-12-19",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Think Different FC.",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 49
+  },
+  "platform_app_ids": {
+   "android": "com.fc.p.cp.idol.livestreamer.cliker.idle"
+  },
+  "first_seen": "2026-12-18",
+  "appearances": 1,
+  "best_rank": 49,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "依据公开描述分析，表现细节待验证",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.12,
+  "cost_level": "低",
+  "asset_notes": "点击反馈、收益曲线、房间阶段与服饰",
+  "notes": "按商店 ID 或包名匹配。维度、资源和成本为估计。"
+ },
+ "play": {
+  "core_loop": "点击开播吸引观众并收取虚拟打赏，把所得金币投入直播设备、房间和服装；随人气与等级解锁场景和情节。",
+  "highlights": [
+   "点击收益连接直播场景升级"
+  ],
+  "innovations": [
+   "点击收益连接直播场景升级的体验价值待原型验证。"
+  ],
+  "target_user": "偏好点击收益连接直播场景升级的受众，实际画像待验证。",
+  "monetization": "实际变现频次、付费表现和收入未核验。",
+  "lifecycle": "观察内容更新与长期重复游玩意愿。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究点击收益连接直播场景升级，按单个机制评估复用价值。",
+  "suggestions": [
+   "测装备和场景升级是否提供不同决策价值"
+  ],
+  "risks": [
+   "升级若只有倍率变化容易弱化情境感"
+  ],
+  "effort": "估算点击反馈、收益曲线、房间阶段与服饰的原型和维护成本。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "点击收益连接直播场景升级提供明确体验目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "测装备和场景升级是否提供不同决策价值。"
+    },
+    {
+     "lens": "业务",
+     "text": "投入重点为点击反馈、收益曲线、房间阶段与服饰。"
+    },
+    {
+     "lens": "业务",
+     "text": "升级若只有倍率变化容易弱化情境感。"
+    }
+   ],
+   "how": [
+    "测装备和场景升级是否提供不同决策价值",
+    "记录完成率及制作工时。"
+   ],
+   "gain": [
+    "明确点击收益连接直播场景升级的可读性。",
+    "定位操作瓶颈。",
+    "量化点击反馈、收益曲线、房间阶段与服饰成本。",
+    "据实测决定是否继续投入。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "升级若只有倍率变化容易弱化情境感，先验证关键体验。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "测装备和场景升级是否提供不同决策价值"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "点击开播吸引观众并收取虚拟打赏，把所得金币投入直播设备、房间和服装；随人气与等级解锁场景和情节。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.fc.p.cp.idol.livestreamer.cliker.idle&hl=en&gl=US"
+  },
+  {
+   "claim": "工程维度和成本为分析推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.fc.p.cp.idol.livestreamer.cliker.idle&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Idol_Live_Stream_Idle_Clicker_6d6efb"
+}

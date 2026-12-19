@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "Angry Birds Smash",
+ "updated_at": "2026-12-19",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Cypher Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 52
+  },
+  "platform_app_ids": {
+   "android": "com.cyphergames.absmash"
+  },
+  "first_seen": "2026-12-18",
+  "appearances": 1,
+  "best_rank": 52,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "依据公开描述分析，表现细节待验证",
+  "dims": {
+   "engine": 4,
+   "art": 4,
+   "anim": 4,
+   "physics": 5,
+   "logic": 4,
+   "data": 3,
+   "server": 2,
+   "audio": 3
+  },
+  "cost_score": 3.62,
+  "cost_level": "高",
+  "asset_notes": "碰撞材质、角色能力、坍塌反馈和关卡布局",
+  "notes": "按商店 ID 或包名匹配。维度、资源和成本为估计。"
+ },
+ "play": {
+  "core_loop": "瞄准木石冰等结构的薄弱部位，点击发射有限数量的小鸟；利用不同小鸟能力和连锁坍塌击倒关卡目标。",
+  "highlights": [
+   "有限发射次数下的三维结构解题"
+  ],
+  "innovations": [
+   "有限发射次数下的三维结构解题的体验价值待原型验证。"
+  ],
+  "target_user": "偏好有限发射次数下的三维结构解题的受众，实际画像待验证。",
+  "monetization": "实际变现频次、付费表现和收入未核验。",
+  "lifecycle": "观察内容更新与长期重复游玩意愿。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究有限发射次数下的三维结构解题，按单个机制评估复用价值。",
+  "suggestions": [
+   "用三种结构验证玩家能否预判倒塌方向"
+  ],
+  "risks": [
+   "物理表现随机性过高会削弱解谜反馈"
+  ],
+  "effort": "估算碰撞材质、角色能力、坍塌反馈和关卡布局的原型和维护成本。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "有限发射次数下的三维结构解题提供明确体验目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "用三种结构验证玩家能否预判倒塌方向。"
+    },
+    {
+     "lens": "业务",
+     "text": "投入重点为碰撞材质、角色能力、坍塌反馈和关卡布局。"
+    },
+    {
+     "lens": "业务",
+     "text": "物理表现随机性过高会削弱解谜反馈。"
+    }
+   ],
+   "how": [
+    "用三种结构验证玩家能否预判倒塌方向",
+    "记录完成率及制作工时。"
+   ],
+   "gain": [
+    "明确有限发射次数下的三维结构解题的可读性。",
+    "定位操作瓶颈。",
+    "量化碰撞材质、角色能力、坍塌反馈和关卡布局成本。",
+    "据实测决定是否继续投入。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "物理表现随机性过高会削弱解谜反馈，先验证关键体验。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "用三种结构验证玩家能否预判倒塌方向"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "瞄准木石冰等结构的薄弱部位，点击发射有限数量的小鸟；利用不同小鸟能力和连锁坍塌击倒关卡目标。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.cyphergames.absmash&hl=en&gl=US"
+  },
+  {
+   "claim": "工程维度和成本为分析推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.cyphergames.absmash&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Angry_Birds_Smash_3360f3"
+}

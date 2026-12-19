@@ -1,0 +1,181 @@
+{
+ "schema_version": 1,
+ "name": "Bingo BlitzTM - ビンゴゲーム",
+ "updated_at": "2026-12-19",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Playtika Santa Monica, LLC",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 99
+  },
+  "platform_app_ids": {
+   "ios": "529996768"
+  },
+  "first_seen": "2026-12-18",
+  "appearances": 1,
+  "best_rank": 99,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（iOS 日区版 6.12.1，Playtika Santa Monica；未披露引擎，推断为 Unity 一类主流通用引擎）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "美式卡通：Bingo 卡盘、目的地城市主题房间、猫咪 Blitzy 与纪念品贴图，暖色高饱和（商店描述与截图命名）",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 1,
+   "logic": 3,
+   "data": 5,
+   "server": 4,
+   "audio": 4
+  },
+  "dim_notes": {
+   "data": "金币/点数、老虎机、VIP 月卡、12 项月度 power-up、赛季房间与收集纪念品，长线多线经济体系",
+   "server": "实时多人 Bingo 房间、聊天室、好友送礼与每周联赛，强联网社交",
+   "art": "全球目的地主题房间、活动装饰与大量收集品，持续内容产出",
+   "audio": "全定制配音（Blitzy 猫）、音效与活动音乐"
+  },
+  "asset_notes": "iOS 日区包体 301MB（Play 同包体量级）：主题房间、卡面、老虎机与活动素材持续更新，属中重长期内容资产。",
+  "notes": "App Store 日区 id 529996768，trackName「Bingo Blitz™ - ビンゴゲーム」（input 名称缺 ™ 符号，为榜单展示名），seller Playtika Santa Monica, LLC，v6.12.1（2026-12-16 更新），首发 2012-08-09，301MB，日区 4.22 分/12,768 条，17+，类型 ゲーム/カジノ/ボード，日区免费榜 #99（2026-12-18）。Play 版 com.buffalostudios.newflashbingo（air 包）50M+ 安装、4.6 分 144 万条；Playtika 财报：Bingo Blitz 2026Q1 收入 $153.7M、Q2 $145.1M（环比 -5.6%、同比 -9.5%），并被引为全球 Bingo 品类第一。",
+  "cost_score": 3.38,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "进入主题房间打免费 Bingo：抽号→在最多 4 张卡上点中→连线拿 Bingo 奖励金币/点数，再用点数转老虎机、参加排行榜联赛、攒纪念品完成世界旅行收集；每日登录领免费金币/转盘/任务，限时活动与 VIP 月卡持续供奖励。",
+  "highlights": [
+   "多张卡同时打（最多 4 张）加大中奖频率，连线瞬间的音效与金币洒落",
+   "世界旅行主题：每到一个城市解锁主题房间与纪念品收集，把 Bingo 变成旅程",
+   "老虎机与 Bingo 双循环，赢来的点数可再赌一把，刺激叠加",
+   "实时多人房间、聊天室与好友送礼，社交氛围撑住长线"
+  ],
+  "innovations": [
+   "把 Bingo 从单机抽号做到实时多人、主题旅行收集、老虎机加联赛的复合运营，形成长线 live-ops 机器"
+  ],
+  "target_user": "北美、欧洲、日本 35–65 岁女性休闲玩家，偏好老虎机/宾果题材（日区 17+）",
+  "monetization": "含虚拟货币消费机制。产品级收入或现金兑付情况未经本轮核实。",
+  "lifecycle": "超长线运营 14 年（2012 年上线至今），靠每周活动与世界旅行房间续更，属现金牛老产品"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "Playtika 头部博彩休闲产品，十余年 live-ops、实时多人、IP 与品牌、买量体量和合规（21+/17+ 年龄门与随机付费）都是重资本壁垒；小团队复刻无胜算，且涉随机付费与年龄限制合规风险极高。",
+  "suggestions": [
+   "若做 Bingo 题材，只做「免费无现金化」的轻 Bingo 解谜（无老虎机无随机抽奖），靠关卡目标而非博彩吸引用户",
+   "只借「主题房间 + 纪念品收集」的旅行收集结构，套到消除或找物玩法上",
+   "借「每日免费领金币/转盘」的登录钩子设计自有产品的签到体系"
+  ],
+  "risks": [
+   "Bingo/老虎机组合涉及博彩性质，国内平台审核与年龄限制风险高",
+   "实时多人房间与社交系统运维成本高",
+   "缺乏 IP 与长期内容产能，无法与老品争买量与用户"
+  ],
+  "effort": "300+ 人日（完整实时多人 Bingo 加老虎机加活动体系；不建议小团队立项）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户买的是 Bingo 连线加老虎机的高频小奖励与「世界旅行」收集，核心由实时多人房间和每日免费供给维持，日区上线 14 年仍 4.2 分、Play 4.6 分 144 万条评价，黏性来自长期内容而非单点玩法"
+    },
+    {
+     "lens": "用户",
+     "text": "Bingo 认知零门槛、年龄跨度大；但该模式与随机虚拟物品内购绑定，若自有产品线是轻度休闲，搬进博彩化逻辑会伤用户口碑与合规"
+    },
+    {
+     "lens": "业务",
+     "text": "实时多人、聊天室、联赛与每周活动需要持续运维与专题美术产能，Playtika 全公司 2026Q2 营收 7.31 亿美元量级，层级完全不同，搬不动"
+    },
+    {
+     "lens": "业务",
+     "text": "Bingo+老虎机与 17+/21+ 年龄限制在国内小程序与版号体系下合规成本极高，投入产出远不如做纯关卡消除"
+    }
+   ],
+   "how": [
+    "只取「每日登录免费领金币+转盘」的登录钩子：在自有产品做每日签到抽奖（不用博彩元素），一周看次日回访提升",
+    "取「主题房间 + 纪念品收集」的旅行收集壳：把自有消除/找物活动改成城市主题关卡加纪念品图鉴，A/B 看收集完成率"
+   ],
+   "gain": [
+    "规避博彩元素带来的平台审核与版号合规风险",
+    "拿到「主题房间 + 图鉴收集」这套低成本长线留存壳",
+    "省掉一轮「要不要做博彩化小游戏」的立项讨论",
+    "用签到抽奖组件的 A/B 数据校准自有每日回访钩子"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "Playtika（NASDAQ: PLTK）自持 Bingo Blitz 等产品并全球化自研自发，Bingo Blitz 单季收入仍 1.45 亿美元，是全球头部，无对外代理或授权动机",
+    "若仅想谈素材或活动联动，对方品牌与法务门槛极高，现阶段不建议接触"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "品牌会员城市集章",
+     "how": "把「世界旅行 + 纪念品」改成城市门店集章图鉴，完成一城解锁券"
+    },
+    {
+     "scene": "文旅打卡活动",
+     "how": "把主题房间换成景区 Bingo 卡，扫码抽号、连成 Bingo 兑礼品"
+    }
+   ]
+  },
+  "summary": "头部博彩休闲长线产品，合规与运维门槛高，只可借收集壳"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "iTunes lookup（jp，id 529996768）：Bingo Blitz™ - ビンゴゲーム，seller Playtika Santa Monica, LLC，v6.12.1 更新 2026-12-16，首发 2012-08-09，301,041,664 字节，日区 4.218 分/12,768 条，17+，类型 ゲーム/カジノ/ボード",
+   "level": "confirmed"
+  },
+  {
+   "claim": "日区官方描述：世界旅行主题 Bingo，实时多人 Bingo 房间、聊天、好友送礼、老虎机、VIP Elite 会员（100 初始点数/每月 150 点数/12 项月度 power-up）、21 岁以上、不提供真钱赌博、含广告与随机虚拟物品内购",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Playtika 2026Q1/Q2 财报：Bingo Blitz 收入 Q1 $153.7M（环比 -3.0%、同比 -5.4%），Q2 $145.1M（环比 -5.6%、同比 -9.5%），Sensor Tower 2026-01 位列 Bingo 品类第一",
+   "level": "confirmed"
+  },
+  {
+   "claim": "AppGazers/SocialPeta 估算：Play 版 50M+ 安装、4.6 分 1,440,418 条；iOS 版 2026-11-07~12-07 估算 IAP 收入 $1.6M–$9.8M、下载 125.9K–570.8K",
+   "level": "confirmed"
+  },
+  {
+   "claim": "input：iOS 日区免费榜 #99，first_seen 2026-12-18，1 天在榜",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎推断为 Unity 一类通用引擎，无公开披露",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/jp/app/id529996768",
+  "https://investors.playtika.com/news-releases/news-release-details/playtika-holding-corp-reports-q2-2026-financial-results",
+  "https://investors.playtika.com/node/9921/html",
+  "https://appgazers.com/reports/apps/ios-529996768"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Bingo_BlitzTM_ビンゴゲーム_61c424"
+}

@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "Sheru Bhai Simulator Game 3D",
+ "updated_at": "2026-12-19",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Gameberry Labs",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 32
+  },
+  "platform_app_ids": {
+   "android": "com.gameberry.sherubhai.simulator"
+  },
+  "first_seen": "2026-12-18",
+  "appearances": 1,
+  "best_rank": 32,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "依据公开描述分析，表现细节待验证",
+  "dims": {
+   "engine": 4,
+   "art": 4,
+   "anim": 4,
+   "physics": 4,
+   "logic": 4,
+   "data": 4,
+   "server": 2,
+   "audio": 3
+  },
+  "cost_score": 3.62,
+  "cost_level": "高",
+  "asset_notes": "岛城地图、驾驶、任务线与拍卖反馈",
+  "notes": "按商店 ID 或包名匹配。维度、资源和成本为估计。"
+ },
+ "play": {
+  "core_loop": "扮演狮子老板在岛城探索，参加拍卖、收集车辆、完成任务并照顾家人；商店另列出豪宅与造型定制。",
+  "highlights": [
+   "岛城探索和竞拍收集"
+  ],
+  "innovations": [
+   "岛城探索和竞拍收集的体验价值待原型验证。"
+  ],
+  "target_user": "偏好岛城探索和竞拍收集的受众，实际画像待验证。",
+  "monetization": "实际变现频次、付费表现和收入未核验。",
+  "lifecycle": "观察内容更新与长期重复游玩意愿。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究岛城探索和竞拍收集，按单个机制评估复用价值。",
+  "suggestions": [
+   "用一个城区测试竞拍奖励是否促进探索"
+  ],
+  "risks": [
+   "开放地图活动稀疏会让探索沦为赶路"
+  ],
+  "effort": "估算岛城地图、驾驶、任务线与拍卖反馈的原型和维护成本。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "岛城探索和竞拍收集提供明确体验目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "用一个城区测试竞拍奖励是否促进探索。"
+    },
+    {
+     "lens": "业务",
+     "text": "投入重点为岛城地图、驾驶、任务线与拍卖反馈。"
+    },
+    {
+     "lens": "业务",
+     "text": "开放地图活动稀疏会让探索沦为赶路。"
+    }
+   ],
+   "how": [
+    "用一个城区测试竞拍奖励是否促进探索",
+    "记录完成率及制作工时。"
+   ],
+   "gain": [
+    "明确岛城探索和竞拍收集的可读性。",
+    "定位操作瓶颈。",
+    "量化岛城地图、驾驶、任务线与拍卖反馈成本。",
+    "据实测决定是否继续投入。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "开放地图活动稀疏会让探索沦为赶路，先验证关键体验。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "用一个城区测试竞拍奖励是否促进探索"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "扮演狮子老板在岛城探索，参加拍卖、收集车辆、完成任务并照顾家人；商店另列出豪宅与造型定制。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.gameberry.sherubhai.simulator&hl=en&gl=US"
+  },
+  {
+   "claim": "工程维度和成本为分析推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.gameberry.sherubhai.simulator&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Sheru_Bhai_Simulator_Game_3D_f6b97e"
+}

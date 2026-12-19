@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "Color Slide - Hexa Puzzle",
+ "updated_at": "2026-12-19",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "SayGames LTD",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 15
+  },
+  "platform_app_ids": {
+   "ios": "6590876141"
+  },
+  "first_seen": "2026-12-18",
+  "appearances": 1,
+  "best_rank": 15,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "依据公开描述分析，表现细节待验证",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.0,
+  "cost_level": "低",
+  "asset_notes": "六边格邻接、合并反馈和关卡编辑",
+  "notes": "按商店 ID 或包名匹配。维度、资源和成本为估计。"
+ },
+ "play": {
+  "core_loop": "在六边形网格整理同色块，合并后腾出空间给新块；颜色增加和场地变形逐步限制操作。",
+  "highlights": [
+   "空间整理与颜色合并"
+  ],
+  "innovations": [
+   "空间整理与颜色合并的体验价值待原型验证。"
+  ],
+  "target_user": "偏好空间整理与颜色合并的受众，实际画像待验证。",
+  "monetization": "实际变现频次、付费表现和收入未核验。",
+  "lifecycle": "观察内容更新与长期重复游玩意愿。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可研究空间整理与颜色合并，按单个机制评估复用价值。",
+  "suggestions": [
+   "对比窄入口棋盘与开放棋盘的卡局率"
+  ],
+  "risks": [
+   "新块生成过于随机会削弱规划感"
+  ],
+  "effort": "估算六边格邻接、合并反馈和关卡编辑的原型和维护成本。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "空间整理与颜色合并提供明确体验目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "对比窄入口棋盘与开放棋盘的卡局率。"
+    },
+    {
+     "lens": "业务",
+     "text": "投入重点为六边格邻接、合并反馈和关卡编辑。"
+    },
+    {
+     "lens": "业务",
+     "text": "新块生成过于随机会削弱规划感。"
+    }
+   ],
+   "how": [
+    "对比窄入口棋盘与开放棋盘的卡局率",
+    "记录完成率及制作工时。"
+   ],
+   "gain": [
+    "明确空间整理与颜色合并的可读性。",
+    "定位操作瓶颈。",
+    "量化六边格邻接、合并反馈和关卡编辑成本。",
+    "据实测决定是否继续投入。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "新块生成过于随机会削弱规划感，先验证关键体验。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "对比窄入口棋盘与开放棋盘的卡局率"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "在六边形网格整理同色块，合并后腾出空间给新块；颜色增加和场地变形逐步限制操作。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6590876141&country=us"
+  },
+  {
+   "claim": "工程维度和成本为分析推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6590876141&country=us"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Color_Slide_Hexa_Puzzle_fdedeb"
+}
