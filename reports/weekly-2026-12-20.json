@@ -1,0 +1,2974 @@
+{
+  "meta": {
+    "generated_at": "2026-12-21T10:29:28+08:00",
+    "week_end": "2026-12-20",
+    "baseline_date": "2026-12-13",
+    "baseline_gap_days": 7,
+    "snapshot_count": 172,
+    "history_start": "2026-06-29",
+    "learned_size": 759,
+    "trend_weeks": 4,
+    "trend_baseline_date": "2026-11-22",
+    "primary_board": "畅销榜",
+    "boards": [
+      "wx/人气榜",
+      "wx/畅销榜",
+      "wx/畅玩榜"
+    ],
+    "data_limit_note": "数据源匿名态每榜仅 TOP20：从榜外（21名以后）升入的会被计为「新进」而非「上升」；「腰部」指榜内 11-20 名。",
+    "site_url": "https://lubee.github.io/minigame-rank-daily/",
+    "clone_board": "微信三榜（畅销/人气/畅玩）TOP20 并集",
+    "clone_pool_size": 47,
+    "clone_index_size": 4644
+  },
+  "boards": [
+    {
+      "platform": "wx",
+      "board": "人气榜",
+      "date": "2026-12-20",
+      "baseline_date": "2026-12-13",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "羊了个羊：星球",
+          "category": "休闲",
+          "category_rank": 1,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "北京简游科技有限公司",
+          "change": "霸榜15天",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/b36708406e382cbe105bdccf2fca1da0",
+          "change_direction": "top"
+        },
+        {
+          "rank": 2,
+          "name": "沉浸式清洁达人",
+          "category": "其他",
+          "category_rank": 1,
+          "subcategory": "其他",
+          "slogan": "",
+          "publisher": "深圳市时间坊贸易有限公司",
+          "change": "1",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/57bdc3fab97784c4d98f11cae9efe674",
+          "change_direction": "down"
+        },
+        {
+          "rank": 3,
+          "name": "捞火锅啊",
+          "category": "休闲",
+          "category_rank": 2,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "武汉千勋科技有限公司",
+          "change": "1",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/d6e46bdaf0a502065d4418e42c3650b4",
+          "change_direction": "up"
+        },
+        {
+          "rank": 4,
+          "name": "腾讯欢乐斗地主",
+          "category": "棋牌",
+          "category_rank": 1,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "深圳市腾讯计算机系统有限公司",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/3346274bed9aabffae3b4fb958caa380",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 5,
+          "name": "捞火锅咯",
+          "category": "休闲",
+          "category_rank": 3,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/1bbf7d77b3c02ef97a093299e7040718",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 6,
+          "name": "上个了车",
+          "category": "休闲",
+          "category_rank": 4,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州指望科技有限公司",
+          "change": "4",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/d4cd5f522c9462f319cde715c7847163",
+          "change_direction": "down"
+        },
+        {
+          "rank": 7,
+          "name": "疯狂收杂物",
+          "category": "休闲",
+          "category_rank": 5,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州尊悦文化发展有限公司",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/a65524f1ea2cb91e4072a3d363f25402",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 8,
+          "name": "QQ经典农场",
+          "category": "休闲",
+          "category_rank": 6,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "深圳市腾讯计算机系统有限公司",
+          "change": "2",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/45966eb06e92a14455ad134a095cebb7",
+          "change_direction": "up"
+        },
+        {
+          "rank": 9,
+          "name": "抓大鹅",
+          "category": "休闲",
+          "category_rank": 7,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "青岛蓝飞互娱科技股份有限公司",
+          "change": "1",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/d85af53c8b419374c68c23931d867133",
+          "change_direction": "up"
+        },
+        {
+          "rank": 10,
+          "name": "解压超解压",
+          "category": "休闲",
+          "category_rank": 8,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "海南麦豆信息科技有限公司",
+          "change": "1",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/30a587b2ed1923eaefbaaff274156dcf",
+          "change_direction": "down"
+        },
+        {
+          "rank": 11,
+          "name": "向末日开炮",
+          "category": "休闲",
+          "category_rank": 9,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "海南易多量科技有限公司",
+          "change": "5",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/07f3346ce3cd03764e6cbbbf1a9d7b52",
+          "change_direction": "down"
+        },
+        {
+          "rank": 12,
+          "name": "一箭又一箭",
+          "category": "休闲",
+          "category_rank": 10,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "海南掌趣网络科技有限公司",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/2b80997e88fca1eed8b6a9147852d2e3",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 13,
+          "name": "开心消消乐",
+          "category": "休闲",
+          "category_rank": 11,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "乐元素科技(北京)股份有限公司",
+          "change": "4",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/700d3f8764161fd401de42b6004ee7e0",
+          "change_direction": "up"
+        },
+        {
+          "rank": 14,
+          "name": "甄嬛传：归来",
+          "category": "休闲",
+          "category_rank": 12,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "深圳市拾光筑梦文化传媒有限公司",
+          "change": "1",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f46ec606ee313d68c0c7d1b3a1b95697",
+          "change_direction": "down"
+        },
+        {
+          "rank": 15,
+          "name": "解局达人",
+          "category": "休闲",
+          "category_rank": 13,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州宝莉科技有限公司",
+          "change": "1",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/cbe9eff8ef9350846ae36fa3b910e7ae",
+          "change_direction": "up"
+        },
+        {
+          "rank": 16,
+          "name": "最强解环王",
+          "category": "休闲",
+          "category_rank": 14,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "杭州同趣科技有限公司",
+          "change": "3",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/970ae2e87889c56efaa8695071ad3c01",
+          "change_direction": "up"
+        },
+        {
+          "rank": 17,
+          "name": "浇灭太阳正版游戏",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "",
+          "change": "18",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/57922de6cb2d900c7b8a1aee9953b785",
+          "change_direction": "down"
+        },
+        {
+          "rank": 18,
+          "name": "肥鹅美食街",
+          "category": "休闲",
+          "category_rank": 16,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "北京豪腾创想科技有限公司",
+          "change": "8",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/ecb01918b448c2494d886ee26d06a1c1",
+          "change_direction": "down"
+        },
+        {
+          "rank": 19,
+          "name": "动物搬搬砖",
+          "category": "休闲",
+          "category_rank": 17,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "广州摩摩达科技有限公司",
+          "change": "12",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/4be290c59f310c9f122cf0893b2fb32b",
+          "change_direction": "down"
+        },
+        {
+          "rank": 20,
+          "name": "天天斗地主真人版",
+          "category": "棋牌",
+          "category_rank": 2,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "深圳市禅游科技股份有限公司",
+          "change": "1",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/02c285946634f5250b60b4f4c7dd1667",
+          "change_direction": "down"
+        }
+      ],
+      "total": 20,
+      "new_entrants": [
+        {
+          "name": "捞火锅咯",
+          "rank": 5,
+          "publisher": "",
+          "l1": "休闲",
+          "l2": "益智",
+          "streak": 4
+        },
+        {
+          "name": "解压超解压",
+          "rank": 10,
+          "publisher": "海南麦豆信息科技有限公司",
+          "l1": "休闲",
+          "l2": "益智",
+          "streak": 22
+        },
+        {
+          "name": "解局达人",
+          "rank": 15,
+          "publisher": "广州宝莉科技有限公司",
+          "l1": "休闲",
+          "l2": "益智",
+          "streak": 18
+        },
+        {
+          "name": "浇灭太阳正版游戏",
+          "rank": 17,
+          "publisher": "",
+          "l1": "休闲",
+          "l2": "益智",
+          "streak": 2
+        },
+        {
+          "name": "肥鹅美食街",
+          "rank": 18,
+          "publisher": "北京豪腾创想科技有限公司",
+          "l1": "休闲",
+          "l2": "模拟经营",
+          "streak": 29
+        },
+        {
+          "name": "动物搬搬砖",
+          "rank": 19,
+          "publisher": "广州摩摩达科技有限公司",
+          "l1": "休闲",
+          "l2": "消除",
+          "streak": 16
+        }
+      ],
+      "risers": [
+        {
+          "name": "沉浸式清洁达人",
+          "rank": 2,
+          "prev_rank": 8,
+          "delta": 6,
+          "l1": "其他",
+          "l2": "其他",
+          "publisher": "深圳市时间坊贸易有限公司"
+        },
+        {
+          "name": "向末日开炮",
+          "rank": 11,
+          "prev_rank": 15,
+          "delta": 4,
+          "l1": "休闲",
+          "l2": "塔防",
+          "publisher": "海南易多量科技有限公司"
+        },
+        {
+          "name": "上个了车",
+          "rank": 6,
+          "prev_rank": 9,
+          "delta": 3,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "广州指望科技有限公司"
+        }
+      ],
+      "fallers": [
+        {
+          "name": "最强解环王",
+          "rank": 16,
+          "prev_rank": 12,
+          "delta": -4,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "杭州同趣科技有限公司"
+        },
+        {
+          "name": "疯狂收杂物",
+          "rank": 7,
+          "prev_rank": 4,
+          "delta": -3,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "广州尊悦文化发展有限公司"
+        }
+      ],
+      "head_stability": {
+        "head_n": 10,
+        "retained": 8,
+        "turnover": 2,
+        "retention_rate": 80.0,
+        "turnover_rate": 20.0,
+        "entered": [
+          "捞火锅咯",
+          "解压超解压"
+        ],
+        "exited": [
+          "球你排好序",
+          "老司机花式停车"
+        ]
+      },
+      "waist": [
+        {
+          "name": "向末日开炮",
+          "rank": 11,
+          "streak": 137,
+          "l1": "休闲",
+          "l2": "塔防",
+          "publisher": "海南易多量科技有限公司"
+        },
+        {
+          "name": "一箭又一箭",
+          "rank": 12,
+          "streak": 82,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "海南掌趣网络科技有限公司"
+        },
+        {
+          "name": "开心消消乐",
+          "rank": 13,
+          "streak": 74,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "乐元素科技(北京)股份有限公司"
+        },
+        {
+          "name": "天天斗地主真人版",
+          "rank": 20,
+          "streak": 34,
+          "l1": "棋牌",
+          "l2": "牌类",
+          "publisher": "深圳市禅游科技股份有限公司"
+        },
+        {
+          "name": "甄嬛传：归来",
+          "rank": 14,
+          "streak": 33,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "深圳市拾光筑梦文化传媒有限公司"
+        },
+        {
+          "name": "肥鹅美食街",
+          "rank": 18,
+          "streak": 29,
+          "l1": "休闲",
+          "l2": "模拟经营",
+          "publisher": "北京豪腾创想科技有限公司"
+        },
+        {
+          "name": "解局达人",
+          "rank": 15,
+          "streak": 18,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "广州宝莉科技有限公司"
+        },
+        {
+          "name": "最强解环王",
+          "rank": 16,
+          "streak": 18,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "杭州同趣科技有限公司"
+        },
+        {
+          "name": "动物搬搬砖",
+          "rank": 19,
+          "streak": 16,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "广州摩摩达科技有限公司"
+        },
+        {
+          "name": "浇灭太阳正版游戏",
+          "rank": 17,
+          "streak": 2,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": ""
+        }
+      ],
+      "waist_long": [
+        {
+          "name": "向末日开炮",
+          "rank": 11,
+          "streak": 137,
+          "l1": "休闲",
+          "l2": "塔防",
+          "publisher": "海南易多量科技有限公司"
+        },
+        {
+          "name": "一箭又一箭",
+          "rank": 12,
+          "streak": 82,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "海南掌趣网络科技有限公司"
+        },
+        {
+          "name": "开心消消乐",
+          "rank": 13,
+          "streak": 74,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "乐元素科技(北京)股份有限公司"
+        },
+        {
+          "name": "甄嬛传：归来",
+          "rank": 14,
+          "streak": 33,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "深圳市拾光筑梦文化传媒有限公司"
+        },
+        {
+          "name": "解局达人",
+          "rank": 15,
+          "streak": 18,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "广州宝莉科技有限公司"
+        },
+        {
+          "name": "最强解环王",
+          "rank": 16,
+          "streak": 18,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "杭州同趣科技有限公司"
+        },
+        {
+          "name": "肥鹅美食街",
+          "rank": 18,
+          "streak": 29,
+          "l1": "休闲",
+          "l2": "模拟经营",
+          "publisher": "北京豪腾创想科技有限公司"
+        },
+        {
+          "name": "动物搬搬砖",
+          "rank": 19,
+          "streak": 16,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "广州摩摩达科技有限公司"
+        },
+        {
+          "name": "天天斗地主真人版",
+          "rank": 20,
+          "streak": 34,
+          "l1": "棋牌",
+          "l2": "牌类",
+          "publisher": "深圳市禅游科技股份有限公司"
+        }
+      ],
+      "waist_short": [
+        {
+          "name": "浇灭太阳正版游戏",
+          "rank": 17,
+          "streak": 2,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": ""
+        }
+      ],
+      "category_structure": {
+        "total": 20,
+        "unclassified": 0,
+        "l1": [
+          {
+            "name": "休闲",
+            "count": 17,
+            "share": 85.0,
+            "examples": [
+              "羊了个羊：星球",
+              "捞火锅啊",
+              "捞火锅咯"
+            ]
+          },
+          {
+            "name": "棋牌",
+            "count": 2,
+            "share": 10.0,
+            "examples": [
+              "腾讯欢乐斗地主",
+              "天天斗地主真人版"
+            ]
+          },
+          {
+            "name": "其他",
+            "count": 1,
+            "share": 5.0,
+            "examples": [
+              "沉浸式清洁达人"
+            ]
+          }
+        ],
+        "l2": [
+          {
+            "name": "益智",
+            "count": 10,
+            "share": 50.0
+          },
+          {
+            "name": "消除",
+            "count": 4,
+            "share": 20.0
+          },
+          {
+            "name": "牌类",
+            "count": 2,
+            "share": 10.0
+          },
+          {
+            "name": "模拟经营",
+            "count": 2,
+            "share": 10.0
+          },
+          {
+            "name": "其他",
+            "count": 1,
+            "share": 5.0
+          },
+          {
+            "name": "塔防",
+            "count": 1,
+            "share": 5.0
+          }
+        ]
+      },
+      "category_trend": {
+        "baseline_date": "2026-11-22",
+        "weeks": 4,
+        "actual_days": 28,
+        "items": [
+          {
+            "name": "棋牌",
+            "count": 2,
+            "share": 10.0,
+            "prev_share": 5.0,
+            "delta": 5.0,
+            "is_new": false
+          },
+          {
+            "name": "其他",
+            "count": 1,
+            "share": 5.0,
+            "prev_share": 0.0,
+            "delta": 5.0,
+            "is_new": true
+          },
+          {
+            "name": "休闲",
+            "count": 17,
+            "share": 85.0,
+            "prev_share": 90.0,
+            "delta": -5.0,
+            "is_new": false
+          }
+        ],
+        "dropped": [
+          {
+            "name": "角色RPG",
+            "count": 0,
+            "share": 0.0,
+            "prev_share": 5.0,
+            "delta": -5.0,
+            "is_new": false
+          }
+        ]
+      },
+      "concentration": {
+        "total": 20,
+        "distinct_publishers": 18,
+        "top_publishers": [
+          {
+            "publisher": "深圳市腾讯计算机系统有限公司",
+            "count": 2,
+            "share": 10.0
+          },
+          {
+            "publisher": "(未标注)",
+            "count": 2,
+            "share": 10.0
+          },
+          {
+            "publisher": "北京简游科技有限公司",
+            "count": 1,
+            "share": 5.0
+          },
+          {
+            "publisher": "深圳市时间坊贸易有限公司",
+            "count": 1,
+            "share": 5.0
+          },
+          {
+            "publisher": "武汉千勋科技有限公司",
+            "count": 1,
+            "share": 5.0
+          },
+          {
+            "publisher": "广州指望科技有限公司",
+            "count": 1,
+            "share": 5.0
+          }
+        ],
+        "top1_share": 10.0,
+        "top3_share": 25.0
+      }
+    },
+    {
+      "platform": "wx",
+      "board": "畅销榜",
+      "date": "2026-12-20",
+      "baseline_date": "2026-12-13",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "向僵尸开炮",
+          "category": "休闲",
+          "category_rank": 1,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "海南盛昌网络科技有限公司",
+          "change": "霸榜15天",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/2ff6b3e53aa84522c310ef0ab9765ae4",
+          "change_direction": "top"
+        },
+        {
+          "rank": 2,
+          "name": "三国：冰河时代",
+          "category": "其他",
+          "category_rank": 1,
+          "subcategory": "其他",
+          "slogan": "",
+          "publisher": "欢游互动（北京）科技有限公司",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/8266f46649fb00772ba1363069d1ab3e",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 3,
+          "name": "我要去修行",
+          "category": "角色",
+          "category_rank": 1,
+          "subcategory": "卡牌",
+          "slogan": "",
+          "publisher": "",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/d86954ecedb7a3d1d7ea4b26e71d947e",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 4,
+          "name": "浪漫餐厅",
+          "category": "休闲",
+          "category_rank": 2,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "北京柠檬微趣科技股份有限公司",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/4e6117ad571bb3900200f3927f1b5592",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 5,
+          "name": "向往的生活",
+          "category": "休闲",
+          "category_rank": 3,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "深圳市必凡娱乐科技有限公司",
+          "change": "1",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f394e815d74509c5ff6c735855926437",
+          "change_direction": "down"
+        },
+        {
+          "rank": 6,
+          "name": "向末日开炮",
+          "category": "休闲",
+          "category_rank": 4,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "海南易多量科技有限公司",
+          "change": "3",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/07f3346ce3cd03764e6cbbbf1a9d7b52",
+          "change_direction": "down"
+        },
+        {
+          "rank": 7,
+          "name": "甄嬛传：归来",
+          "category": "休闲",
+          "category_rank": 5,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "深圳市拾光筑梦文化传媒有限公司",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f46ec606ee313d68c0c7d1b3a1b95697",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 8,
+          "name": "梦幻消除战",
+          "category": "休闲",
+          "category_rank": 6,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "广州喜势网络科技有限公司",
+          "change": "6",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/48789b6413ca1767ec9b527a5210e21f",
+          "change_direction": "down"
+        },
+        {
+          "rank": 9,
+          "name": "灵画师",
+          "category": "角色",
+          "category_rank": 2,
+          "subcategory": "ARPG",
+          "slogan": "",
+          "publisher": "广州光游网络科技有限公司",
+          "change": "1",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/af04c4d0bf59cf9d7b30a429fc053532",
+          "change_direction": "down"
+        },
+        {
+          "rank": 10,
+          "name": "仙临九界",
+          "category": "角色",
+          "category_rank": 3,
+          "subcategory": "卡牌",
+          "slogan": "",
+          "publisher": "深圳盟趣科技有限公司",
+          "change": "20",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/26189d5797c46ad462c09c6b230daa2b",
+          "change_direction": "down"
+        },
+        {
+          "rank": 11,
+          "name": "原始征途",
+          "category": "角色",
+          "category_rank": 4,
+          "subcategory": "MMO",
+          "slogan": "",
+          "publisher": "巨人网络集团股份有限公司",
+          "change": "3",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f89015f706e6df65a81b466b3e7d90b7",
+          "change_direction": "up"
+        },
+        {
+          "rank": 12,
+          "name": "无尽冬日",
+          "category": "竞技",
+          "category_rank": 1,
+          "subcategory": "对战",
+          "slogan": "",
+          "publisher": "点点互动（北京）科技有限公司",
+          "change": "7",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/23581fa35013fd5ff1c3319332df3482",
+          "change_direction": "up"
+        },
+        {
+          "rank": 13,
+          "name": "武侠大明星",
+          "category": "休闲",
+          "category_rank": 7,
+          "subcategory": "塔防",
+          "slogan": "",
+          "publisher": "海南盛昌网络科技有限公司",
+          "change": "2",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/5754fd66f67fcd4b3101600b4d7e0b45",
+          "change_direction": "up"
+        },
+        {
+          "rank": 14,
+          "name": "疯狂水世界",
+          "category": "休闲",
+          "category_rank": 8,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "益世界网络科技有限公司",
+          "change": "2",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/3a21babb254d2b7f567c7bc5e19c9099",
+          "change_direction": "up"
+        },
+        {
+          "rank": 15,
+          "name": "我在古代有座城",
+          "category": "休闲",
+          "category_rank": 9,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "安徽盈趣网络科技有限公司",
+          "change": "5",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/d21c22bf3d9101fcb134e6afc02d218b",
+          "change_direction": "down"
+        },
+        {
+          "rank": 16,
+          "name": "我叫MT：崛起",
+          "category": "角色",
+          "category_rank": 5,
+          "subcategory": "卡牌",
+          "slogan": "",
+          "publisher": "海南祺曜互动娱乐有限公司",
+          "change": "1",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/3f68a039ffc214c8058af09c9a750116",
+          "change_direction": "up"
+        },
+        {
+          "rank": 17,
+          "name": "工匠小能手",
+          "category": "休闲",
+          "category_rank": 10,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "深圳市飞鸟与鱼科技开发有限公司",
+          "change": "1",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/fc59c61916efd8fd9e3a58612bcd7a0f",
+          "change_direction": "up"
+        },
+        {
+          "rank": 18,
+          "name": "奔奔王国",
+          "category": "竞技",
+          "category_rank": 2,
+          "subcategory": "对战",
+          "slogan": "",
+          "publisher": "福州点点松云网络有限公司",
+          "change": "5",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/4fd1672124806da7d544d6190b07faa6",
+          "change_direction": "down"
+        },
+        {
+          "rank": 19,
+          "name": "王者征途",
+          "category": "角色",
+          "category_rank": 6,
+          "subcategory": "MMO",
+          "slogan": "",
+          "publisher": "上海巨人统平网络科技有限公司",
+          "change": "6",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f735582e1c445ea36768ec49360cede2",
+          "change_direction": "up"
+        },
+        {
+          "rank": 20,
+          "name": "腾讯欢乐斗地主",
+          "category": "棋牌",
+          "category_rank": 1,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "深圳市腾讯计算机系统有限公司",
+          "change": "1",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/3346274bed9aabffae3b4fb958caa380",
+          "change_direction": "up"
+        }
+      ],
+      "total": 20,
+      "new_entrants": [
+        {
+          "name": "仙临九界",
+          "rank": 10,
+          "publisher": "深圳盟趣科技有限公司",
+          "l1": "角色RPG",
+          "l2": "卡牌",
+          "streak": 3
+        },
+        {
+          "name": "原始征途",
+          "rank": 11,
+          "publisher": "巨人网络集团股份有限公司",
+          "l1": "角色RPG",
+          "l2": "传奇",
+          "streak": 36
+        },
+        {
+          "name": "武侠大明星",
+          "rank": 13,
+          "publisher": "海南盛昌网络科技有限公司",
+          "l1": "休闲",
+          "l2": "塔防",
+          "streak": 33
+        },
+        {
+          "name": "我在古代有座城",
+          "rank": 15,
+          "publisher": "安徽盈趣网络科技有限公司",
+          "l1": "休闲",
+          "l2": "模拟经营",
+          "streak": 8
+        },
+        {
+          "name": "工匠小能手",
+          "rank": 17,
+          "publisher": "深圳市飞鸟与鱼科技开发有限公司",
+          "l1": "休闲",
+          "l2": "模拟经营",
+          "streak": 34
+        },
+        {
+          "name": "王者征途",
+          "rank": 19,
+          "publisher": "上海巨人统平网络科技有限公司",
+          "l1": "角色RPG",
+          "l2": "传奇",
+          "streak": 33
+        }
+      ],
+      "risers": [
+        {
+          "name": "灵画师",
+          "rank": 9,
+          "prev_rank": 20,
+          "delta": 11,
+          "l1": "角色RPG",
+          "l2": "ARPG",
+          "publisher": "广州光游网络科技有限公司"
+        },
+        {
+          "name": "甄嬛传：归来",
+          "rank": 7,
+          "prev_rank": 13,
+          "delta": 6,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "深圳市拾光筑梦文化传媒有限公司"
+        },
+        {
+          "name": "我要去修行",
+          "rank": 3,
+          "prev_rank": 7,
+          "delta": 4,
+          "l1": "角色RPG",
+          "l2": "卡牌",
+          "publisher": ""
+        },
+        {
+          "name": "向往的生活",
+          "rank": 5,
+          "prev_rank": 9,
+          "delta": 4,
+          "l1": "休闲",
+          "l2": "模拟经营",
+          "publisher": "深圳市必凡娱乐科技有限公司"
+        }
+      ],
+      "fallers": [
+        {
+          "name": "腾讯欢乐斗地主",
+          "rank": 20,
+          "prev_rank": 16,
+          "delta": -4,
+          "l1": "棋牌",
+          "l2": "牌类",
+          "publisher": "深圳市腾讯计算机系统有限公司"
+        }
+      ],
+      "head_stability": {
+        "head_n": 10,
+        "retained": 7,
+        "turnover": 3,
+        "retention_rate": 70.0,
+        "turnover_rate": 30.0,
+        "entered": [
+          "甄嬛传：归来",
+          "灵画师",
+          "仙临九界"
+        ],
+        "exited": [
+          "三国杀",
+          "咸鱼之王",
+          "无尽冬日"
+        ]
+      },
+      "waist": [
+        {
+          "name": "无尽冬日",
+          "rank": 12,
+          "streak": 168,
+          "l1": "竞技",
+          "l2": "SLG",
+          "publisher": "点点互动（北京）科技有限公司"
+        },
+        {
+          "name": "疯狂水世界",
+          "rank": 14,
+          "streak": 91,
+          "l1": "休闲",
+          "l2": "模拟经营",
+          "publisher": "益世界网络科技有限公司"
+        },
+        {
+          "name": "奔奔王国",
+          "rank": 18,
+          "streak": 56,
+          "l1": "竞技",
+          "l2": "SLG",
+          "publisher": "福州点点松云网络有限公司"
+        },
+        {
+          "name": "腾讯欢乐斗地主",
+          "rank": 20,
+          "streak": 46,
+          "l1": "棋牌",
+          "l2": "牌类",
+          "publisher": "深圳市腾讯计算机系统有限公司"
+        },
+        {
+          "name": "原始征途",
+          "rank": 11,
+          "streak": 36,
+          "l1": "角色RPG",
+          "l2": "传奇",
+          "publisher": "巨人网络集团股份有限公司"
+        },
+        {
+          "name": "工匠小能手",
+          "rank": 17,
+          "streak": 34,
+          "l1": "休闲",
+          "l2": "模拟经营",
+          "publisher": "深圳市飞鸟与鱼科技开发有限公司"
+        },
+        {
+          "name": "武侠大明星",
+          "rank": 13,
+          "streak": 33,
+          "l1": "休闲",
+          "l2": "塔防",
+          "publisher": "海南盛昌网络科技有限公司"
+        },
+        {
+          "name": "王者征途",
+          "rank": 19,
+          "streak": 33,
+          "l1": "角色RPG",
+          "l2": "传奇",
+          "publisher": "上海巨人统平网络科技有限公司"
+        },
+        {
+          "name": "我叫MT：崛起",
+          "rank": 16,
+          "streak": 24,
+          "l1": "角色RPG",
+          "l2": "卡牌",
+          "publisher": "海南祺曜互动娱乐有限公司"
+        },
+        {
+          "name": "我在古代有座城",
+          "rank": 15,
+          "streak": 8,
+          "l1": "休闲",
+          "l2": "模拟经营",
+          "publisher": "安徽盈趣网络科技有限公司"
+        }
+      ],
+      "waist_long": [
+        {
+          "name": "原始征途",
+          "rank": 11,
+          "streak": 36,
+          "l1": "角色RPG",
+          "l2": "传奇",
+          "publisher": "巨人网络集团股份有限公司"
+        },
+        {
+          "name": "无尽冬日",
+          "rank": 12,
+          "streak": 168,
+          "l1": "竞技",
+          "l2": "SLG",
+          "publisher": "点点互动（北京）科技有限公司"
+        },
+        {
+          "name": "武侠大明星",
+          "rank": 13,
+          "streak": 33,
+          "l1": "休闲",
+          "l2": "塔防",
+          "publisher": "海南盛昌网络科技有限公司"
+        },
+        {
+          "name": "疯狂水世界",
+          "rank": 14,
+          "streak": 91,
+          "l1": "休闲",
+          "l2": "模拟经营",
+          "publisher": "益世界网络科技有限公司"
+        },
+        {
+          "name": "我在古代有座城",
+          "rank": 15,
+          "streak": 8,
+          "l1": "休闲",
+          "l2": "模拟经营",
+          "publisher": "安徽盈趣网络科技有限公司"
+        },
+        {
+          "name": "我叫MT：崛起",
+          "rank": 16,
+          "streak": 24,
+          "l1": "角色RPG",
+          "l2": "卡牌",
+          "publisher": "海南祺曜互动娱乐有限公司"
+        },
+        {
+          "name": "工匠小能手",
+          "rank": 17,
+          "streak": 34,
+          "l1": "休闲",
+          "l2": "模拟经营",
+          "publisher": "深圳市飞鸟与鱼科技开发有限公司"
+        },
+        {
+          "name": "奔奔王国",
+          "rank": 18,
+          "streak": 56,
+          "l1": "竞技",
+          "l2": "SLG",
+          "publisher": "福州点点松云网络有限公司"
+        },
+        {
+          "name": "王者征途",
+          "rank": 19,
+          "streak": 33,
+          "l1": "角色RPG",
+          "l2": "传奇",
+          "publisher": "上海巨人统平网络科技有限公司"
+        },
+        {
+          "name": "腾讯欢乐斗地主",
+          "rank": 20,
+          "streak": 46,
+          "l1": "棋牌",
+          "l2": "牌类",
+          "publisher": "深圳市腾讯计算机系统有限公司"
+        }
+      ],
+      "waist_short": [],
+      "category_structure": {
+        "total": 20,
+        "unclassified": 0,
+        "l1": [
+          {
+            "name": "休闲",
+            "count": 10,
+            "share": 50.0,
+            "examples": [
+              "向僵尸开炮",
+              "浪漫餐厅",
+              "向往的生活"
+            ]
+          },
+          {
+            "name": "角色RPG",
+            "count": 6,
+            "share": 30.0,
+            "examples": [
+              "我要去修行",
+              "灵画师",
+              "仙临九界"
+            ]
+          },
+          {
+            "name": "竞技",
+            "count": 3,
+            "share": 15.0,
+            "examples": [
+              "三国：冰河时代",
+              "无尽冬日",
+              "奔奔王国"
+            ]
+          },
+          {
+            "name": "棋牌",
+            "count": 1,
+            "share": 5.0,
+            "examples": [
+              "腾讯欢乐斗地主"
+            ]
+          }
+        ],
+        "l2": [
+          {
+            "name": "模拟经营",
+            "count": 5,
+            "share": 25.0
+          },
+          {
+            "name": "塔防",
+            "count": 3,
+            "share": 15.0
+          },
+          {
+            "name": "SLG",
+            "count": 3,
+            "share": 15.0
+          },
+          {
+            "name": "卡牌",
+            "count": 3,
+            "share": 15.0
+          },
+          {
+            "name": "传奇",
+            "count": 2,
+            "share": 10.0
+          },
+          {
+            "name": "益智",
+            "count": 1,
+            "share": 5.0
+          },
+          {
+            "name": "消除",
+            "count": 1,
+            "share": 5.0
+          },
+          {
+            "name": "ARPG",
+            "count": 1,
+            "share": 5.0
+          },
+          {
+            "name": "牌类",
+            "count": 1,
+            "share": 5.0
+          }
+        ]
+      },
+      "category_trend": {
+        "baseline_date": "2026-11-22",
+        "weeks": 4,
+        "actual_days": 28,
+        "items": [
+          {
+            "name": "休闲",
+            "count": 10,
+            "share": 50.0,
+            "prev_share": 50.0,
+            "delta": 0.0,
+            "is_new": false
+          },
+          {
+            "name": "角色RPG",
+            "count": 6,
+            "share": 30.0,
+            "prev_share": 30.0,
+            "delta": 0.0,
+            "is_new": false
+          },
+          {
+            "name": "竞技",
+            "count": 3,
+            "share": 15.0,
+            "prev_share": 15.0,
+            "delta": 0.0,
+            "is_new": false
+          },
+          {
+            "name": "棋牌",
+            "count": 1,
+            "share": 5.0,
+            "prev_share": 5.0,
+            "delta": 0.0,
+            "is_new": false
+          }
+        ],
+        "dropped": []
+      },
+      "concentration": {
+        "total": 20,
+        "distinct_publishers": 19,
+        "top_publishers": [
+          {
+            "publisher": "海南盛昌网络科技有限公司",
+            "count": 2,
+            "share": 10.0
+          },
+          {
+            "publisher": "欢游互动（北京）科技有限公司",
+            "count": 1,
+            "share": 5.0
+          },
+          {
+            "publisher": "(未标注)",
+            "count": 1,
+            "share": 5.0
+          },
+          {
+            "publisher": "北京柠檬微趣科技股份有限公司",
+            "count": 1,
+            "share": 5.0
+          },
+          {
+            "publisher": "深圳市必凡娱乐科技有限公司",
+            "count": 1,
+            "share": 5.0
+          },
+          {
+            "publisher": "海南易多量科技有限公司",
+            "count": 1,
+            "share": 5.0
+          }
+        ],
+        "top1_share": 10.0,
+        "top3_share": 20.0
+      }
+    },
+    {
+      "platform": "wx",
+      "board": "畅玩榜",
+      "date": "2026-12-20",
+      "baseline_date": "2026-12-13",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "羊了个羊：星球",
+          "category": "休闲",
+          "category_rank": 1,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "北京简游科技有限公司",
+          "change": "霸榜107天",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/b36708406e382cbe105bdccf2fca1da0",
+          "change_direction": "top"
+        },
+        {
+          "rank": 2,
+          "name": "捞火锅啊",
+          "category": "休闲",
+          "category_rank": 2,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "武汉千勋科技有限公司",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/d6e46bdaf0a502065d4418e42c3650b4",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 3,
+          "name": "疯狂收杂物",
+          "category": "休闲",
+          "category_rank": 3,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州尊悦文化发展有限公司",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/a65524f1ea2cb91e4072a3d363f25402",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 4,
+          "name": "一箭又一箭",
+          "category": "休闲",
+          "category_rank": 4,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "海南掌趣网络科技有限公司",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/2b80997e88fca1eed8b6a9147852d2e3",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 5,
+          "name": "上个了车",
+          "category": "休闲",
+          "category_rank": 5,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州指望科技有限公司",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/d4cd5f522c9462f319cde715c7847163",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 6,
+          "name": "抓大鹅",
+          "category": "休闲",
+          "category_rank": 6,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "青岛蓝飞互娱科技股份有限公司",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/d85af53c8b419374c68c23931d867133",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 7,
+          "name": "赵云与阿斗",
+          "category": "休闲",
+          "category_rank": 7,
+          "subcategory": "塔防",
+          "slogan": "",
+          "publisher": "北京蜜獾工坊科技有限公司",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/c6f1ac8898cfd2673180a9e2e4a3d826",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 8,
+          "name": "不停找找找",
+          "category": "休闲",
+          "category_rank": 8,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "长沙指色网络科技有限公司",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/8addc03a4ede61ac3daeb7ecfbf6f401",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 9,
+          "name": "老司机花式停车",
+          "category": "休闲",
+          "category_rank": 9,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "长沙指色网络科技有限公司",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/2bfdad9b3be01283afd779d05daa139b",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 10,
+          "name": "打个螺丝",
+          "category": "休闲",
+          "category_rank": 10,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州尊悦文化发展有限公司",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/97ae2031d5d42970e0cf826293d0695c",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 11,
+          "name": "动物搬搬砖",
+          "category": "休闲",
+          "category_rank": 11,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "广州摩摩达科技有限公司",
+          "change": "1",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/4be290c59f310c9f122cf0893b2fb32b",
+          "change_direction": "down"
+        },
+        {
+          "rank": 12,
+          "name": "解压超解压",
+          "category": "休闲",
+          "category_rank": 12,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "海南麦豆信息科技有限公司",
+          "change": "4",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/30a587b2ed1923eaefbaaff274156dcf",
+          "change_direction": "down"
+        },
+        {
+          "rank": 13,
+          "name": "最强解环王",
+          "category": "休闲",
+          "category_rank": 13,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "杭州同趣科技有限公司",
+          "change": "2",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/970ae2e87889c56efaa8695071ad3c01",
+          "change_direction": "up"
+        },
+        {
+          "rank": 14,
+          "name": "对子乐消消",
+          "category": "休闲",
+          "category_rank": 14,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "厦门市宙火科技有限公司",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/36e66248557eb6309edc54daed4321db",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 15,
+          "name": "挪了个啥",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "个人开发者",
+          "change": "2",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/b8ea467f384c173b11ad073cc7e9cdbe",
+          "change_direction": "up"
+        },
+        {
+          "rank": 16,
+          "name": "的确很烧脑",
+          "category": "休闲",
+          "category_rank": 16,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "福州中恒乐游网络科技有限公司",
+          "change": "1",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/0f8247aad29fb86e556576d66d071112",
+          "change_direction": "up"
+        },
+        {
+          "rank": 17,
+          "name": "解局达人",
+          "category": "休闲",
+          "category_rank": 17,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州宝莉科技有限公司",
+          "change": "3",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/cbe9eff8ef9350846ae36fa3b910e7ae",
+          "change_direction": "down"
+        },
+        {
+          "rank": 18,
+          "name": "猪了个猪",
+          "category": "动作",
+          "category_rank": 1,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "杭州同趣科技有限公司",
+          "change": "- 稳定",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/c38648dfe350b66e28185dc691134608",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 19,
+          "name": "砖了个砖",
+          "category": "休闲",
+          "category_rank": 18,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "北京简游科技有限公司",
+          "change": "2",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/c23699e145c0dc74d0a211136931b622",
+          "change_direction": "up"
+        },
+        {
+          "rank": 20,
+          "name": "掼蛋",
+          "category": "棋牌",
+          "category_rank": 1,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "杭州边锋网络技术有限公司",
+          "change": "1",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/7a7b7f31466e9000a9459d579611ac5e",
+          "change_direction": "up"
+        }
+      ],
+      "total": 20,
+      "new_entrants": [
+        {
+          "name": "解压超解压",
+          "rank": 12,
+          "publisher": "海南麦豆信息科技有限公司",
+          "l1": "休闲",
+          "l2": "益智",
+          "streak": 28
+        },
+        {
+          "name": "最强解环王",
+          "rank": 13,
+          "publisher": "杭州同趣科技有限公司",
+          "l1": "休闲",
+          "l2": "消除",
+          "streak": 15
+        },
+        {
+          "name": "解局达人",
+          "rank": 17,
+          "publisher": "广州宝莉科技有限公司",
+          "l1": "休闲",
+          "l2": "益智",
+          "streak": 15
+        }
+      ],
+      "risers": [
+        {
+          "name": "上个了车",
+          "rank": 5,
+          "prev_rank": 10,
+          "delta": 5,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "广州指望科技有限公司"
+        },
+        {
+          "name": "对子乐消消",
+          "rank": 14,
+          "prev_rank": 19,
+          "delta": 5,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "厦门市宙火科技有限公司"
+        },
+        {
+          "name": "挪了个啥",
+          "rank": 15,
+          "prev_rank": 18,
+          "delta": 3,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "个人开发者"
+        }
+      ],
+      "fallers": [
+        {
+          "name": "砖了个砖",
+          "rank": 19,
+          "prev_rank": 12,
+          "delta": -7,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "北京简游科技有限公司"
+        },
+        {
+          "name": "猪了个猪",
+          "rank": 18,
+          "prev_rank": 13,
+          "delta": -5,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "杭州同趣科技有限公司"
+        },
+        {
+          "name": "掼蛋",
+          "rank": 20,
+          "prev_rank": 15,
+          "delta": -5,
+          "l1": "棋牌",
+          "l2": "牌类",
+          "publisher": "杭州边锋网络技术有限公司"
+        }
+      ],
+      "head_stability": {
+        "head_n": 10,
+        "retained": 10,
+        "turnover": 0,
+        "retention_rate": 100.0,
+        "turnover_rate": 0.0,
+        "entered": [],
+        "exited": []
+      },
+      "waist": [
+        {
+          "name": "猪了个猪",
+          "rank": 18,
+          "streak": 168,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "杭州同趣科技有限公司"
+        },
+        {
+          "name": "砖了个砖",
+          "rank": 19,
+          "streak": 168,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "北京简游科技有限公司"
+        },
+        {
+          "name": "掼蛋",
+          "rank": 20,
+          "streak": 168,
+          "l1": "棋牌",
+          "l2": "牌类",
+          "publisher": "杭州边锋网络技术有限公司"
+        },
+        {
+          "name": "对子乐消消",
+          "rank": 14,
+          "streak": 45,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "厦门市宙火科技有限公司"
+        },
+        {
+          "name": "挪了个啥",
+          "rank": 15,
+          "streak": 33,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "个人开发者"
+        },
+        {
+          "name": "的确很烧脑",
+          "rank": 16,
+          "streak": 33,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "福州中恒乐游网络科技有限公司"
+        },
+        {
+          "name": "解压超解压",
+          "rank": 12,
+          "streak": 28,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "海南麦豆信息科技有限公司"
+        },
+        {
+          "name": "动物搬搬砖",
+          "rank": 11,
+          "streak": 16,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "广州摩摩达科技有限公司"
+        },
+        {
+          "name": "最强解环王",
+          "rank": 13,
+          "streak": 15,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "杭州同趣科技有限公司"
+        },
+        {
+          "name": "解局达人",
+          "rank": 17,
+          "streak": 15,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "广州宝莉科技有限公司"
+        }
+      ],
+      "waist_long": [
+        {
+          "name": "动物搬搬砖",
+          "rank": 11,
+          "streak": 16,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "广州摩摩达科技有限公司"
+        },
+        {
+          "name": "解压超解压",
+          "rank": 12,
+          "streak": 28,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "海南麦豆信息科技有限公司"
+        },
+        {
+          "name": "最强解环王",
+          "rank": 13,
+          "streak": 15,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "杭州同趣科技有限公司"
+        },
+        {
+          "name": "对子乐消消",
+          "rank": 14,
+          "streak": 45,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "厦门市宙火科技有限公司"
+        },
+        {
+          "name": "挪了个啥",
+          "rank": 15,
+          "streak": 33,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "个人开发者"
+        },
+        {
+          "name": "的确很烧脑",
+          "rank": 16,
+          "streak": 33,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "福州中恒乐游网络科技有限公司"
+        },
+        {
+          "name": "解局达人",
+          "rank": 17,
+          "streak": 15,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "广州宝莉科技有限公司"
+        },
+        {
+          "name": "猪了个猪",
+          "rank": 18,
+          "streak": 168,
+          "l1": "休闲",
+          "l2": "益智",
+          "publisher": "杭州同趣科技有限公司"
+        },
+        {
+          "name": "砖了个砖",
+          "rank": 19,
+          "streak": 168,
+          "l1": "休闲",
+          "l2": "消除",
+          "publisher": "北京简游科技有限公司"
+        },
+        {
+          "name": "掼蛋",
+          "rank": 20,
+          "streak": 168,
+          "l1": "棋牌",
+          "l2": "牌类",
+          "publisher": "杭州边锋网络技术有限公司"
+        }
+      ],
+      "waist_short": [],
+      "category_structure": {
+        "total": 20,
+        "unclassified": 0,
+        "l1": [
+          {
+            "name": "休闲",
+            "count": 18,
+            "share": 90.0,
+            "examples": [
+              "羊了个羊：星球",
+              "捞火锅啊",
+              "疯狂收杂物"
+            ]
+          },
+          {
+            "name": "角色RPG",
+            "count": 1,
+            "share": 5.0,
+            "examples": [
+              "赵云与阿斗"
+            ]
+          },
+          {
+            "name": "棋牌",
+            "count": 1,
+            "share": 5.0,
+            "examples": [
+              "掼蛋"
+            ]
+          }
+        ],
+        "l2": [
+          {
+            "name": "益智",
+            "count": 11,
+            "share": 55.0
+          },
+          {
+            "name": "消除",
+            "count": 7,
+            "share": 35.0
+          },
+          {
+            "name": "卡牌",
+            "count": 1,
+            "share": 5.0
+          },
+          {
+            "name": "牌类",
+            "count": 1,
+            "share": 5.0
+          }
+        ]
+      },
+      "category_trend": {
+        "baseline_date": "2026-11-22",
+        "weeks": 4,
+        "actual_days": 28,
+        "items": [
+          {
+            "name": "休闲",
+            "count": 18,
+            "share": 90.0,
+            "prev_share": 90.0,
+            "delta": 0.0,
+            "is_new": false
+          },
+          {
+            "name": "角色RPG",
+            "count": 1,
+            "share": 5.0,
+            "prev_share": 5.0,
+            "delta": 0.0,
+            "is_new": false
+          },
+          {
+            "name": "棋牌",
+            "count": 1,
+            "share": 5.0,
+            "prev_share": 5.0,
+            "delta": 0.0,
+            "is_new": false
+          }
+        ],
+        "dropped": []
+      },
+      "concentration": {
+        "total": 20,
+        "distinct_publishers": 16,
+        "top_publishers": [
+          {
+            "publisher": "北京简游科技有限公司",
+            "count": 2,
+            "share": 10.0
+          },
+          {
+            "publisher": "广州尊悦文化发展有限公司",
+            "count": 2,
+            "share": 10.0
+          },
+          {
+            "publisher": "长沙指色网络科技有限公司",
+            "count": 2,
+            "share": 10.0
+          },
+          {
+            "publisher": "杭州同趣科技有限公司",
+            "count": 2,
+            "share": 10.0
+          },
+          {
+            "publisher": "武汉千勋科技有限公司",
+            "count": 1,
+            "share": 5.0
+          },
+          {
+            "publisher": "海南掌趣网络科技有限公司",
+            "count": 1,
+            "share": 5.0
+          }
+        ],
+        "top1_share": 10.0,
+        "top3_share": 30.0
+      }
+    }
+  ],
+  "primary": {
+    "platform": "wx",
+    "board": "畅销榜",
+    "date": "2026-12-20",
+    "baseline_date": "2026-12-13",
+    "rows": [
+      {
+        "rank": 1,
+        "name": "向僵尸开炮",
+        "category": "休闲",
+        "category_rank": 1,
+        "subcategory": "益智",
+        "slogan": "",
+        "publisher": "海南盛昌网络科技有限公司",
+        "change": "霸榜15天",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/2ff6b3e53aa84522c310ef0ab9765ae4",
+        "change_direction": "top"
+      },
+      {
+        "rank": 2,
+        "name": "三国：冰河时代",
+        "category": "其他",
+        "category_rank": 1,
+        "subcategory": "其他",
+        "slogan": "",
+        "publisher": "欢游互动（北京）科技有限公司",
+        "change": "- 稳定",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/8266f46649fb00772ba1363069d1ab3e",
+        "change_direction": "flat"
+      },
+      {
+        "rank": 3,
+        "name": "我要去修行",
+        "category": "角色",
+        "category_rank": 1,
+        "subcategory": "卡牌",
+        "slogan": "",
+        "publisher": "",
+        "change": "- 稳定",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/d86954ecedb7a3d1d7ea4b26e71d947e",
+        "change_direction": "flat"
+      },
+      {
+        "rank": 4,
+        "name": "浪漫餐厅",
+        "category": "休闲",
+        "category_rank": 2,
+        "subcategory": "益智",
+        "slogan": "",
+        "publisher": "北京柠檬微趣科技股份有限公司",
+        "change": "- 稳定",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/4e6117ad571bb3900200f3927f1b5592",
+        "change_direction": "flat"
+      },
+      {
+        "rank": 5,
+        "name": "向往的生活",
+        "category": "休闲",
+        "category_rank": 3,
+        "subcategory": "模拟经营",
+        "slogan": "",
+        "publisher": "深圳市必凡娱乐科技有限公司",
+        "change": "1",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f394e815d74509c5ff6c735855926437",
+        "change_direction": "down"
+      },
+      {
+        "rank": 6,
+        "name": "向末日开炮",
+        "category": "休闲",
+        "category_rank": 4,
+        "subcategory": "模拟经营",
+        "slogan": "",
+        "publisher": "海南易多量科技有限公司",
+        "change": "3",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/07f3346ce3cd03764e6cbbbf1a9d7b52",
+        "change_direction": "down"
+      },
+      {
+        "rank": 7,
+        "name": "甄嬛传：归来",
+        "category": "休闲",
+        "category_rank": 5,
+        "subcategory": "益智",
+        "slogan": "",
+        "publisher": "深圳市拾光筑梦文化传媒有限公司",
+        "change": "- 稳定",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f46ec606ee313d68c0c7d1b3a1b95697",
+        "change_direction": "flat"
+      },
+      {
+        "rank": 8,
+        "name": "梦幻消除战",
+        "category": "休闲",
+        "category_rank": 6,
+        "subcategory": "模拟经营",
+        "slogan": "",
+        "publisher": "广州喜势网络科技有限公司",
+        "change": "6",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/48789b6413ca1767ec9b527a5210e21f",
+        "change_direction": "down"
+      },
+      {
+        "rank": 9,
+        "name": "灵画师",
+        "category": "角色",
+        "category_rank": 2,
+        "subcategory": "ARPG",
+        "slogan": "",
+        "publisher": "广州光游网络科技有限公司",
+        "change": "1",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/af04c4d0bf59cf9d7b30a429fc053532",
+        "change_direction": "down"
+      },
+      {
+        "rank": 10,
+        "name": "仙临九界",
+        "category": "角色",
+        "category_rank": 3,
+        "subcategory": "卡牌",
+        "slogan": "",
+        "publisher": "深圳盟趣科技有限公司",
+        "change": "20",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/26189d5797c46ad462c09c6b230daa2b",
+        "change_direction": "down"
+      },
+      {
+        "rank": 11,
+        "name": "原始征途",
+        "category": "角色",
+        "category_rank": 4,
+        "subcategory": "MMO",
+        "slogan": "",
+        "publisher": "巨人网络集团股份有限公司",
+        "change": "3",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f89015f706e6df65a81b466b3e7d90b7",
+        "change_direction": "up"
+      },
+      {
+        "rank": 12,
+        "name": "无尽冬日",
+        "category": "竞技",
+        "category_rank": 1,
+        "subcategory": "对战",
+        "slogan": "",
+        "publisher": "点点互动（北京）科技有限公司",
+        "change": "7",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/23581fa35013fd5ff1c3319332df3482",
+        "change_direction": "up"
+      },
+      {
+        "rank": 13,
+        "name": "武侠大明星",
+        "category": "休闲",
+        "category_rank": 7,
+        "subcategory": "塔防",
+        "slogan": "",
+        "publisher": "海南盛昌网络科技有限公司",
+        "change": "2",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/5754fd66f67fcd4b3101600b4d7e0b45",
+        "change_direction": "up"
+      },
+      {
+        "rank": 14,
+        "name": "疯狂水世界",
+        "category": "休闲",
+        "category_rank": 8,
+        "subcategory": "模拟经营",
+        "slogan": "",
+        "publisher": "益世界网络科技有限公司",
+        "change": "2",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/3a21babb254d2b7f567c7bc5e19c9099",
+        "change_direction": "up"
+      },
+      {
+        "rank": 15,
+        "name": "我在古代有座城",
+        "category": "休闲",
+        "category_rank": 9,
+        "subcategory": "模拟经营",
+        "slogan": "",
+        "publisher": "安徽盈趣网络科技有限公司",
+        "change": "5",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/d21c22bf3d9101fcb134e6afc02d218b",
+        "change_direction": "down"
+      },
+      {
+        "rank": 16,
+        "name": "我叫MT：崛起",
+        "category": "角色",
+        "category_rank": 5,
+        "subcategory": "卡牌",
+        "slogan": "",
+        "publisher": "海南祺曜互动娱乐有限公司",
+        "change": "1",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/3f68a039ffc214c8058af09c9a750116",
+        "change_direction": "up"
+      },
+      {
+        "rank": 17,
+        "name": "工匠小能手",
+        "category": "休闲",
+        "category_rank": 10,
+        "subcategory": "益智",
+        "slogan": "",
+        "publisher": "深圳市飞鸟与鱼科技开发有限公司",
+        "change": "1",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/fc59c61916efd8fd9e3a58612bcd7a0f",
+        "change_direction": "up"
+      },
+      {
+        "rank": 18,
+        "name": "奔奔王国",
+        "category": "竞技",
+        "category_rank": 2,
+        "subcategory": "对战",
+        "slogan": "",
+        "publisher": "福州点点松云网络有限公司",
+        "change": "5",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/4fd1672124806da7d544d6190b07faa6",
+        "change_direction": "down"
+      },
+      {
+        "rank": 19,
+        "name": "王者征途",
+        "category": "角色",
+        "category_rank": 6,
+        "subcategory": "MMO",
+        "slogan": "",
+        "publisher": "上海巨人统平网络科技有限公司",
+        "change": "6",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f735582e1c445ea36768ec49360cede2",
+        "change_direction": "up"
+      },
+      {
+        "rank": 20,
+        "name": "腾讯欢乐斗地主",
+        "category": "棋牌",
+        "category_rank": 1,
+        "subcategory": "牌类",
+        "slogan": "",
+        "publisher": "深圳市腾讯计算机系统有限公司",
+        "change": "1",
+        "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/3346274bed9aabffae3b4fb958caa380",
+        "change_direction": "up"
+      }
+    ],
+    "total": 20,
+    "new_entrants": [
+      {
+        "name": "仙临九界",
+        "rank": 10,
+        "publisher": "深圳盟趣科技有限公司",
+        "l1": "角色RPG",
+        "l2": "卡牌",
+        "streak": 3
+      },
+      {
+        "name": "原始征途",
+        "rank": 11,
+        "publisher": "巨人网络集团股份有限公司",
+        "l1": "角色RPG",
+        "l2": "传奇",
+        "streak": 36
+      },
+      {
+        "name": "武侠大明星",
+        "rank": 13,
+        "publisher": "海南盛昌网络科技有限公司",
+        "l1": "休闲",
+        "l2": "塔防",
+        "streak": 33
+      },
+      {
+        "name": "我在古代有座城",
+        "rank": 15,
+        "publisher": "安徽盈趣网络科技有限公司",
+        "l1": "休闲",
+        "l2": "模拟经营",
+        "streak": 8
+      },
+      {
+        "name": "工匠小能手",
+        "rank": 17,
+        "publisher": "深圳市飞鸟与鱼科技开发有限公司",
+        "l1": "休闲",
+        "l2": "模拟经营",
+        "streak": 34
+      },
+      {
+        "name": "王者征途",
+        "rank": 19,
+        "publisher": "上海巨人统平网络科技有限公司",
+        "l1": "角色RPG",
+        "l2": "传奇",
+        "streak": 33
+      }
+    ],
+    "risers": [
+      {
+        "name": "灵画师",
+        "rank": 9,
+        "prev_rank": 20,
+        "delta": 11,
+        "l1": "角色RPG",
+        "l2": "ARPG",
+        "publisher": "广州光游网络科技有限公司"
+      },
+      {
+        "name": "甄嬛传：归来",
+        "rank": 7,
+        "prev_rank": 13,
+        "delta": 6,
+        "l1": "休闲",
+        "l2": "益智",
+        "publisher": "深圳市拾光筑梦文化传媒有限公司"
+      },
+      {
+        "name": "我要去修行",
+        "rank": 3,
+        "prev_rank": 7,
+        "delta": 4,
+        "l1": "角色RPG",
+        "l2": "卡牌",
+        "publisher": ""
+      },
+      {
+        "name": "向往的生活",
+        "rank": 5,
+        "prev_rank": 9,
+        "delta": 4,
+        "l1": "休闲",
+        "l2": "模拟经营",
+        "publisher": "深圳市必凡娱乐科技有限公司"
+      }
+    ],
+    "fallers": [
+      {
+        "name": "腾讯欢乐斗地主",
+        "rank": 20,
+        "prev_rank": 16,
+        "delta": -4,
+        "l1": "棋牌",
+        "l2": "牌类",
+        "publisher": "深圳市腾讯计算机系统有限公司"
+      }
+    ],
+    "head_stability": {
+      "head_n": 10,
+      "retained": 7,
+      "turnover": 3,
+      "retention_rate": 70.0,
+      "turnover_rate": 30.0,
+      "entered": [
+        "甄嬛传：归来",
+        "灵画师",
+        "仙临九界"
+      ],
+      "exited": [
+        "三国杀",
+        "咸鱼之王",
+        "无尽冬日"
+      ]
+    },
+    "waist": [
+      {
+        "name": "无尽冬日",
+        "rank": 12,
+        "streak": 168,
+        "l1": "竞技",
+        "l2": "SLG",
+        "publisher": "点点互动（北京）科技有限公司"
+      },
+      {
+        "name": "疯狂水世界",
+        "rank": 14,
+        "streak": 91,
+        "l1": "休闲",
+        "l2": "模拟经营",
+        "publisher": "益世界网络科技有限公司"
+      },
+      {
+        "name": "奔奔王国",
+        "rank": 18,
+        "streak": 56,
+        "l1": "竞技",
+        "l2": "SLG",
+        "publisher": "福州点点松云网络有限公司"
+      },
+      {
+        "name": "腾讯欢乐斗地主",
+        "rank": 20,
+        "streak": 46,
+        "l1": "棋牌",
+        "l2": "牌类",
+        "publisher": "深圳市腾讯计算机系统有限公司"
+      },
+      {
+        "name": "原始征途",
+        "rank": 11,
+        "streak": 36,
+        "l1": "角色RPG",
+        "l2": "传奇",
+        "publisher": "巨人网络集团股份有限公司"
+      },
+      {
+        "name": "工匠小能手",
+        "rank": 17,
+        "streak": 34,
+        "l1": "休闲",
+        "l2": "模拟经营",
+        "publisher": "深圳市飞鸟与鱼科技开发有限公司"
+      },
+      {
+        "name": "武侠大明星",
+        "rank": 13,
+        "streak": 33,
+        "l1": "休闲",
+        "l2": "塔防",
+        "publisher": "海南盛昌网络科技有限公司"
+      },
+      {
+        "name": "王者征途",
+        "rank": 19,
+        "streak": 33,
+        "l1": "角色RPG",
+        "l2": "传奇",
+        "publisher": "上海巨人统平网络科技有限公司"
+      },
+      {
+        "name": "我叫MT：崛起",
+        "rank": 16,
+        "streak": 24,
+        "l1": "角色RPG",
+        "l2": "卡牌",
+        "publisher": "海南祺曜互动娱乐有限公司"
+      },
+      {
+        "name": "我在古代有座城",
+        "rank": 15,
+        "streak": 8,
+        "l1": "休闲",
+        "l2": "模拟经营",
+        "publisher": "安徽盈趣网络科技有限公司"
+      }
+    ],
+    "waist_long": [
+      {
+        "name": "原始征途",
+        "rank": 11,
+        "streak": 36,
+        "l1": "角色RPG",
+        "l2": "传奇",
+        "publisher": "巨人网络集团股份有限公司"
+      },
+      {
+        "name": "无尽冬日",
+        "rank": 12,
+        "streak": 168,
+        "l1": "竞技",
+        "l2": "SLG",
+        "publisher": "点点互动（北京）科技有限公司"
+      },
+      {
+        "name": "武侠大明星",
+        "rank": 13,
+        "streak": 33,
+        "l1": "休闲",
+        "l2": "塔防",
+        "publisher": "海南盛昌网络科技有限公司"
+      },
+      {
+        "name": "疯狂水世界",
+        "rank": 14,
+        "streak": 91,
+        "l1": "休闲",
+        "l2": "模拟经营",
+        "publisher": "益世界网络科技有限公司"
+      },
+      {
+        "name": "我在古代有座城",
+        "rank": 15,
+        "streak": 8,
+        "l1": "休闲",
+        "l2": "模拟经营",
+        "publisher": "安徽盈趣网络科技有限公司"
+      },
+      {
+        "name": "我叫MT：崛起",
+        "rank": 16,
+        "streak": 24,
+        "l1": "角色RPG",
+        "l2": "卡牌",
+        "publisher": "海南祺曜互动娱乐有限公司"
+      },
+      {
+        "name": "工匠小能手",
+        "rank": 17,
+        "streak": 34,
+        "l1": "休闲",
+        "l2": "模拟经营",
+        "publisher": "深圳市飞鸟与鱼科技开发有限公司"
+      },
+      {
+        "name": "奔奔王国",
+        "rank": 18,
+        "streak": 56,
+        "l1": "竞技",
+        "l2": "SLG",
+        "publisher": "福州点点松云网络有限公司"
+      },
+      {
+        "name": "王者征途",
+        "rank": 19,
+        "streak": 33,
+        "l1": "角色RPG",
+        "l2": "传奇",
+        "publisher": "上海巨人统平网络科技有限公司"
+      },
+      {
+        "name": "腾讯欢乐斗地主",
+        "rank": 20,
+        "streak": 46,
+        "l1": "棋牌",
+        "l2": "牌类",
+        "publisher": "深圳市腾讯计算机系统有限公司"
+      }
+    ],
+    "waist_short": [],
+    "category_structure": {
+      "total": 20,
+      "unclassified": 0,
+      "l1": [
+        {
+          "name": "休闲",
+          "count": 10,
+          "share": 50.0,
+          "examples": [
+            "向僵尸开炮",
+            "浪漫餐厅",
+            "向往的生活"
+          ]
+        },
+        {
+          "name": "角色RPG",
+          "count": 6,
+          "share": 30.0,
+          "examples": [
+            "我要去修行",
+            "灵画师",
+            "仙临九界"
+          ]
+        },
+        {
+          "name": "竞技",
+          "count": 3,
+          "share": 15.0,
+          "examples": [
+            "三国：冰河时代",
+            "无尽冬日",
+            "奔奔王国"
+          ]
+        },
+        {
+          "name": "棋牌",
+          "count": 1,
+          "share": 5.0,
+          "examples": [
+            "腾讯欢乐斗地主"
+          ]
+        }
+      ],
+      "l2": [
+        {
+          "name": "模拟经营",
+          "count": 5,
+          "share": 25.0
+        },
+        {
+          "name": "塔防",
+          "count": 3,
+          "share": 15.0
+        },
+        {
+          "name": "SLG",
+          "count": 3,
+          "share": 15.0
+        },
+        {
+          "name": "卡牌",
+          "count": 3,
+          "share": 15.0
+        },
+        {
+          "name": "传奇",
+          "count": 2,
+          "share": 10.0
+        },
+        {
+          "name": "益智",
+          "count": 1,
+          "share": 5.0
+        },
+        {
+          "name": "消除",
+          "count": 1,
+          "share": 5.0
+        },
+        {
+          "name": "ARPG",
+          "count": 1,
+          "share": 5.0
+        },
+        {
+          "name": "牌类",
+          "count": 1,
+          "share": 5.0
+        }
+      ]
+    },
+    "category_trend": {
+      "baseline_date": "2026-11-22",
+      "weeks": 4,
+      "actual_days": 28,
+      "items": [
+        {
+          "name": "休闲",
+          "count": 10,
+          "share": 50.0,
+          "prev_share": 50.0,
+          "delta": 0.0,
+          "is_new": false
+        },
+        {
+          "name": "角色RPG",
+          "count": 6,
+          "share": 30.0,
+          "prev_share": 30.0,
+          "delta": 0.0,
+          "is_new": false
+        },
+        {
+          "name": "竞技",
+          "count": 3,
+          "share": 15.0,
+          "prev_share": 15.0,
+          "delta": 0.0,
+          "is_new": false
+        },
+        {
+          "name": "棋牌",
+          "count": 1,
+          "share": 5.0,
+          "prev_share": 5.0,
+          "delta": 0.0,
+          "is_new": false
+        }
+      ],
+      "dropped": []
+    },
+    "concentration": {
+      "total": 20,
+      "distinct_publishers": 19,
+      "top_publishers": [
+        {
+          "publisher": "海南盛昌网络科技有限公司",
+          "count": 2,
+          "share": 10.0
+        },
+        {
+          "publisher": "欢游互动（北京）科技有限公司",
+          "count": 1,
+          "share": 5.0
+        },
+        {
+          "publisher": "(未标注)",
+          "count": 1,
+          "share": 5.0
+        },
+        {
+          "publisher": "北京柠檬微趣科技股份有限公司",
+          "count": 1,
+          "share": 5.0
+        },
+        {
+          "publisher": "深圳市必凡娱乐科技有限公司",
+          "count": 1,
+          "share": 5.0
+        },
+        {
+          "publisher": "海南易多量科技有限公司",
+          "count": 1,
+          "share": 5.0
+        }
+      ],
+      "top1_share": 10.0,
+      "top3_share": 20.0
+    }
+  },
+  "clone": {
+    "board": "微信三榜（畅销/人气/畅玩）TOP20 并集",
+    "pool": 47,
+    "matched": 44,
+    "groups": [
+      {
+        "verdict": "换肤",
+        "band": "一线",
+        "tier": 0,
+        "label": "换皮即用",
+        "short": "成本最低，换题材即差异化",
+        "note": "机制照搬就成立，瓶颈在题材/美术；换题材即差异化，成本最低",
+        "items": [
+          {
+            "name": "一箭又一箭",
+            "rank": 4,
+            "board": "畅玩榜",
+            "publisher": "海南掌趣网络科技有限公司",
+            "verdict": "换肤",
+            "tier": 0,
+            "band": "一线",
+            "label": "换皮即用",
+            "verdict_note": "机制照搬就成立，瓶颈在题材/美术；换题材即差异化，成本最低",
+            "cost_level": "极低",
+            "cost_score": 1.38,
+            "effort": "15–25人日（1前端+0.5美术）",
+            "type": "休闲·益智",
+            "play": "点阵网格上点击箭头线段，使其像贪吃蛇向箭头方向前进，无遮挡则移出边界消除，消除全部箭头即胜",
+            "reason": "机制极简、无美术无物理，代码量极小",
+            "how": "换题材为'光线折射'或'管道连通'，复用线段移动+可解生成",
+            "status": "在榜",
+            "icon": "",
+            "slug": "一箭又一箭_0f018b"
+          },
+          {
+            "name": "对子乐消消",
+            "rank": 14,
+            "board": "畅玩榜",
+            "publisher": "厦门市宙火科技有限公司",
+            "verdict": "换肤",
+            "tier": 0,
+            "band": "一线",
+            "label": "换皮即用",
+            "verdict_note": "机制照搬就成立，瓶颈在题材/美术；换题材即差异化，成本最低",
+            "cost_level": "极低",
+            "cost_score": 1.5,
+            "effort": "10–15人日（1前端+0.5美术，含80关与3套牌面）",
+            "type": "休闲·消除",
+            "play": "盘面上铺满各种图案的方块，玩家找出两张完全相同的牌配对消除…",
+            "reason": "机制是连连看+堆叠消除的组合，规则一句话讲得完，代码量极小，关卡可用模板批量生成",
+            "how": "题材换成「中药柜抽屉」：同一味药的两包配对，连线路径模拟抓药动线",
+            "status": "上升 +5",
+            "icon": "",
+            "slug": "对子乐消消_40afa9"
+          },
+          {
+            "name": "羊了个羊:星球",
+            "rank": 1,
+            "board": "人气榜",
+            "publisher": "北京简游科技有限公司",
+            "verdict": "换肤",
+            "tier": 0,
+            "band": "一线",
+            "label": "换皮即用",
+            "verdict_note": "机制照搬就成立，瓶颈在题材/美术；换题材即差异化，成本最低",
+            "cost_level": "低",
+            "cost_score": 2.5,
+            "effort": "20–30人日（1前端+1美术+0.5策划）",
+            "type": "休闲·消除",
+            "play": "在多层堆叠的牌堆里点选可见牌移入下方7格槽位，集齐3个同图案即消除",
+            "reason": "三层堆叠消除机制简单、已被验证，代码量小、素材轻",
+            "how": "把题材换成『中药抓药台』，三张同药材合成一副方子，天然带知识感",
+            "status": "在榜",
+            "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/f8/2d/cff82daf-d527-24d5-0d18-47d703c68494/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+            "slug": "羊了个羊_星球_6c2eba"
+          },
+          {
+            "name": "捞火锅啊",
+            "rank": 2,
+            "board": "畅玩榜",
+            "publisher": "武汉千勋科技有限公司",
+            "verdict": "换肤",
+            "tier": 0,
+            "band": "一线",
+            "label": "换皮即用",
+            "verdict_note": "机制照搬就成立，瓶颈在题材/美术；换题材即差异化，成本最低",
+            "cost_level": "低",
+            "cost_score": 1.88,
+            "effort": "15–20人日（1前端+1美术+0.5策划）",
+            "type": "休闲·益智",
+            "play": "上方挂着订单（虾x3、章鱼x3……），下方密铺着十几个食材盘…",
+            "reason": "机制就是「按需求从一堆东西里挑出对应的放进容器」，规则零门槛、无物理无联网，代码量很小",
+            "how": "把火锅换成「中药抓药台」或「奶茶店备料」，订单变成药方/配方，机制一字不…",
+            "status": "在榜",
+            "icon": "",
+            "slug": "捞火锅啊_942ae2"
+          },
+          {
+            "name": "上个了车",
+            "rank": 5,
+            "board": "畅玩榜",
+            "publisher": "广州指望科技有限公司",
+            "verdict": "换肤",
+            "tier": 0,
+            "band": "一线",
+            "label": "换皮即用",
+            "verdict_note": "机制照搬就成立，瓶颈在题材/美术；换题材即差异化，成本最低",
+            "cost_level": "低",
+            "cost_score": 2.25,
+            "effort": "15–25人日（1前端+1美术+0.5策划）",
+            "type": "休闲·益智",
+            "play": "停车场里每辆车只能沿箭头方向直行，前方被挡就动不了",
+            "reason": "规则一句话讲完，代码量小，素材是纯2D色块，瓶颈完全在关卡编排和题材选择",
+            "how": "把场景从停车场换成「演唱会散场接人」或「医院取药窗口」，同一套网格规则换…",
+            "status": "上升 +5",
+            "icon": "",
+            "slug": "上个了车_f8f7f0"
+          }
+        ],
+        "total": 20
+      },
+      {
+        "verdict": "变种创意",
+        "band": "一线",
+        "tier": 0,
+        "label": "需改一处",
+        "short": "机制可取，需改一处结构",
+        "note": "核心机制可取，但必须改一处结构，照抄会撞车",
+        "items": [
+          {
+            "name": "疯狂收杂物",
+            "rank": 3,
+            "board": "畅玩榜",
+            "publisher": "广州尊悦文化发展有限公司",
+            "verdict": "变种创意",
+            "tier": 0,
+            "band": "一线",
+            "label": "需改一处",
+            "verdict_note": "核心机制可取，但必须改一处结构，照抄会撞车",
+            "cost_level": "低",
+            "cost_score": 2.38,
+            "effort": "25–45人日（成熟小游戏基建，1程序+1美术+兼职策划；十关原型估算，不含长期…",
+            "type": "休闲·益智",
+            "play": "媒体将本作归为房间收纳与堆叠消除，攻略转述为按目标类别连续拾取同款杂物、解除遮挡并整理空间",
+            "reason": "核心可拆为目标匹配与场景清理，但物品辨识和关卡可解性需要投入",
+            "how": "改成工具台分拣，以用途而非外形给目标，先做三关验证识别难度。",
+            "status": "在榜",
+            "icon": "",
+            "slug": "疯狂收杂物_2e23ca"
+          },
+          {
+            "name": "捞火锅咯",
+            "rank": 5,
+            "board": "人气榜",
+            "publisher": "",
+            "verdict": "变种创意",
+            "tier": 0,
+            "band": "一线",
+            "label": "需改一处",
+            "verdict_note": "核心机制可取，但必须改一处结构，照抄会撞车",
+            "cost_level": "低",
+            "cost_score": 2.5,
+            "effort": "25–40人日（1前端+1美术+0.5策划）",
+            "type": "休闲·益智",
+            "play": "根据本作简介，围绕订单从锅中取出食材并管理有限的备菜格",
+            "reason": "订单+暂存槽+遮挡三消已被《捞火锅啊》验证，但题材红利与先发在武汉千勋手里，照抄火锅只会…",
+            "how": "换成「中药抓药台」：按方剂订单从药柜抽屉抓药，戥子称重替代三同消除，药柜…",
+            "status": "新晋",
+            "icon": "",
+            "slug": "捞火锅咯_2833eb"
+          },
+          {
+            "name": "不停找找找",
+            "rank": 8,
+            "board": "畅玩榜",
+            "publisher": "长沙指色网络科技有限公司",
+            "verdict": "变种创意",
+            "tier": 0,
+            "band": "一线",
+            "label": "需改一处",
+            "verdict_note": "核心机制可取，但必须改一处结构，照抄会撞车",
+            "cost_level": "低",
+            "cost_score": 2.38,
+            "effort": "25–45人日（成熟小游戏基建，1程序+1美术+兼职策划；十关原型估算，不含长期…",
+            "type": "休闲·益智",
+            "play": "据游戏矩阵体验转述，玩家在杂乱房间辨认当前目标，将对应物品逐件装箱",
+            "reason": "核心可拆为目标匹配与场景清理，但物品辨识和关卡可解性需要投入",
+            "how": "改成工具台分拣，以用途而非外形给目标，先做三关验证识别难度。",
+            "status": "在榜",
+            "icon": "",
+            "slug": "不停找找找_4918ee"
+          }
+        ],
+        "total": 7
+      },
+      {
+        "verdict": "微创新",
+        "band": "二线",
+        "tier": 1,
+        "label": "细节升级",
+        "short": "只值得细节升级",
+        "note": "整体已成熟，只值得做细节体验升级，不建议独立立项",
+        "items": [
+          {
+            "name": "肥鹅美食街",
+            "rank": 18,
+            "board": "人气榜",
+            "publisher": "北京豪腾创想科技有限公司",
+            "verdict": "微创新",
+            "tier": 1,
+            "band": "二线",
+            "label": "细节升级",
+            "verdict_note": "整体已成熟，只值得做细节体验升级，不建议独立立项",
+            "cost_level": "中",
+            "cost_score": 2.88,
+            "effort": "30–45人日（1–2前端+1美术+1策划）",
+            "type": "休闲·模拟经营",
+            "play": "在棋盘点击闪电资源产出食材，拖拽两个相同物品二合升级…",
+            "reason": "合成经营赛道已极度成熟（豪腾自身就有矩阵），只值得在「合成+制作双抉择」上做细节升级，不…",
+            "how": "换IP题材为「萌宠咖啡馆」「中药铺」",
+            "status": "新晋",
+            "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/c2/a5/e1c2a525-1446-2715-7c52-bf7675cb9e3e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+            "slug": "肥鹅美食街_3e95be"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "picked": 9,
+    "candidates": 28,
+    "excluded": 10,
+    "missing": [
+      "我要去修行",
+      "解局达人",
+      "浇灭太阳正版游戏"
+    ],
+    "unmatched": [
+      "沉浸式清洁达人",
+      "解压超解压",
+      "动物搬搬砖",
+      "原始征途",
+      "挪了个啥",
+      "的确很烧脑"
+    ],
+    "generated_from": "data/detail/index.json"
+  }
+}
