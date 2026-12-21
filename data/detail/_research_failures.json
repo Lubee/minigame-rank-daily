@@ -831,5 +831,122 @@
   "acceptance_stopped": true,
   "acceptance_stop_reason": "仅确认第一人称射击分类，无法从公开资料判断目标和循环。",
   "acceptance_task_id": "workbuddy-2026-12-19-20"
+ },
+ "火力争霸模拟": {
+  "name": "火力争霸模拟",
+  "rounds": {
+   "acceptance:2026-12-21:review1": {
+    "type": "acceptance_rejection",
+    "reason": "只有备案及同厂商矩阵，缺少本作玩法资料。",
+    "recorded_at": "2026-12-21"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "只有备案及同厂商矩阵，缺少本作玩法资料。",
+  "acceptance_task_id": "workbuddy-2026-12-21-20"
+ },
+ "双人竞技大挑战": {
+  "name": "双人竞技大挑战",
+  "rounds": {
+   "acceptance:2026-12-21:review1": {
+    "type": "acceptance_rejection",
+    "reason": "只找到泛合集，无法定位本作玩法。",
+    "recorded_at": "2026-12-21"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "只找到泛合集，无法定位本作玩法。",
+  "acceptance_task_id": "workbuddy-2026-12-21-20"
+ },
+ "撤凳子": {
+  "name": "撤凳子",
+  "rounds": {
+   "acceptance:2026-12-21:review1": {
+    "type": "acceptance_rejection",
+    "reason": "仅有榜位及主体。",
+    "recorded_at": "2026-12-21"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "仅有榜位及主体。",
+  "acceptance_task_id": "workbuddy-2026-12-21-20"
+ },
+ "手慢一步就出局": {
+  "name": "手慢一步就出局",
+  "rounds": {
+   "acceptance:2026-12-21:review1": {
+    "type": "acceptance_rejection",
+    "reason": "仅有榜位及主体。",
+    "recorded_at": "2026-12-21"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "仅有榜位及主体。",
+  "acceptance_task_id": "workbuddy-2026-12-21-20"
+ },
+ "动物喂食模拟器": {
+  "name": "动物喂食模拟器",
+  "rounds": {
+   "acceptance:2026-12-21:review1": {
+    "type": "acceptance_rejection",
+    "reason": "同名页面文案描述整蛊邻居，无法建立本作玩法。",
+    "recorded_at": "2026-12-21"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "同名页面文案描述整蛊邻居，无法建立本作玩法。",
+  "acceptance_task_id": "workbuddy-2026-12-21-20"
+ },
+ "动物开枪模拟器": {
+  "name": "动物开枪模拟器",
+  "rounds": {
+   "acceptance:2026-12-21:review1": {
+    "type": "acceptance_rejection",
+    "reason": "仅榜单，玩法来自近名其他产品。",
+    "recorded_at": "2026-12-21"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "仅榜单，玩法来自近名其他产品。",
+  "acceptance_task_id": "workbuddy-2026-12-21-20"
+ },
+ "挪车派对": {
+  "name": "挪车派对",
+  "rounds": {
+   "acceptance:2026-12-21:review1": {
+    "type": "acceptance_rejection",
+    "reason": "同厂产品不能证明本作玩法。",
+    "recorded_at": "2026-12-21"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "同厂产品不能证明本作玩法。",
+  "acceptance_task_id": "workbuddy-2026-12-21-20"
+ },
+ "巧拼碎片寻藏小秘密": {
+  "name": "巧拼碎片寻藏小秘密",
+  "rounds": {
+   "acceptance:2026-12-21:review1": {
+    "type": "acceptance_rejection",
+    "reason": "同厂商另一作品无法支持本作核心循环。",
+    "recorded_at": "2026-12-21"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "同厂商另一作品无法支持本作核心循环。",
+  "acceptance_task_id": "workbuddy-2026-12-21-20"
+ },
+ "ふつうのビンゴ 人気のパーティーゲームで使える抽選アプリ": {
+  "name": "ふつうのビンゴ 人気のパーティーゲームで使える抽選アプリ",
+  "rounds": {
+   "acceptance:2026-12-21:review1": {
+    "type": "acceptance_rejection",
+    "reason": "抽号工具，缺少独立游戏玩法。",
+    "recorded_at": "2026-12-21"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "抽号工具，缺少独立游戏玩法。",
+  "acceptance_task_id": "workbuddy-2026-12-21-20"
  }
 }

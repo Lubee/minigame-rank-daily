@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "我还没上车",
+ "updated_at": "2026-12-21",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Supersasa Games",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 78
+  },
+  "platform_app_ids": {
+   "ios": "6822675581"
+  },
+  "first_seen": "2026-12-20",
+  "appearances": 1,
+  "best_rank": 78,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "画面维度按公开资料估计",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 4,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.25,
+  "cost_level": "低",
+  "asset_notes": "方块消除、路线检查和排队状态",
+  "notes": "玩法以同 ID 商店文字为依据，工程规模属于分析估计。"
+ },
+ "play": {
+  "core_loop": "点触消除方块并调度小人有序上车，结合障碍和空位规划路线，送走所有小人通关。",
+  "highlights": [
+   "消除结合上车调度"
+  ],
+  "innovations": [
+   "设计判断：消除结合上车调度"
+  ],
+  "target_user": "对消除结合上车调度有兴趣的玩家。",
+  "monetization": "广告、付费表现与收入未核验。",
+  "lifecycle": "通过更新频率及重复参与情况评估持续性。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "优先验证消除结合上车调度的体验价值。",
+  "suggestions": [
+   "用三类障碍验证玩家能否提前判断拥堵"
+  ],
+  "risks": [
+   "错误提示模糊会让卡关像随机失败"
+  ],
+  "effort": "按方块消除、路线检查和排队状态估计单循环原型投入。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "消除结合上车调度提供可理解的目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "用三类障碍验证玩家能否提前判断拥堵。"
+    },
+    {
+     "lens": "业务",
+     "text": "主要投入为方块消除、路线检查和排队状态。"
+    },
+    {
+     "lens": "业务",
+     "text": "错误提示模糊会让卡关像随机失败。"
+    }
+   ],
+   "how": [
+    "用三类障碍验证玩家能否提前判断拥堵",
+    "记录操作失误、完成率和制作工时。"
+   ],
+   "gain": [
+    "核对消除结合上车调度的识别度。",
+    "定位首次失败原因。",
+    "估计方块消除、路线检查和排队状态的投入。",
+    "确定是否适合进入后续验证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "错误提示模糊会让卡关像随机失败，先检查原型。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "用三类障碍验证玩家能否提前判断拥堵"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "点触消除方块并调度小人有序上车，结合障碍和空位规划路线，送走所有小人通关。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6822675581&country=cn"
+  },
+  {
+   "claim": "维度和成本是设计分析。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6822675581&country=cn"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "我还没上车_ddac46"
+}

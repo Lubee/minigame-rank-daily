@@ -1,0 +1,177 @@
+{
+ "schema_version": 1,
+ "name": "S Echo Pulse",
+ "updated_at": "2026-12-21",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Ultraviolet Euphemia Ashworth",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 80
+  },
+  "platform_app_ids": {
+   "ios": "6827397125"
+  },
+  "first_seen": "2026-12-19",
+  "appearances": 2,
+  "best_rank": 80,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未披露；按 3D 几何关卡 + 自动跑酷物理与 180MB 体量推断为 Unity 或同类 3D 引擎",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "极简几何 + 高饱和光影（粉紫晨光/青色潮汐/金色星芒三章），无文字界面优先（官方描述）",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 4,
+   "physics": 4,
+   "logic": 3,
+   "data": 2,
+   "server": 1,
+   "audio": 3
+  },
+  "dim_notes": {
+   "art": "180MB 包体对应三章不同色调的场景、几何塔群与光照，美术不是重资产但风格统一度要求高",
+   "anim": "棱镜旋转、滑翔拖尾、机关翻转（Flip Gates）与三星碎片演出，动效密度高",
+   "physics": "点按跳跃/长按滑翔的落点判定与重力翻转机关需要精细调参，是手感核心",
+   "logic": "每章固定关卡 + 每日按日期生成的短关 + 练习关，关卡结构规整但需设计",
+   "audio": "官方强调氛围与章节式体验，推断有定制配乐与音效（待确认）"
+  },
+  "asset_notes": "三章（Dawn Mesh / Tidal Prism / Nova Choir）场景、棱镜皮肤（5 种 prism looks）、Echo Shards 与每日关内容；无重角色与影视级资产。",
+  "notes": "iOS 中国区免费榜 #80（2026-12-19 首次进入，输入 appid 6827397125）。App Store 国区元数据：seller Ultraviolet Euphemia Ashworth（个人开发者形态），类型 游戏/娱乐，179.6MB，v1.0.3，2026-11-05 上架、2026-12-13 更新，评分 3.5（6 个评分），免费，4+，最低 iOS 15.6。官方描述信息很完整：单指跳跃/长按滑翔、三段 Movement（含滑翔隧道、Ring Chains、可反转重力的 Flip Gates）、碰刺即终局、进度百分比与最佳成绩、每几秒存档的 Practice 模式、每章 3 个 Echo Shards 共 9 个（解锁 5 种 prism 外观，需 3 日连续打卡）、按日期生成的 DAILY ECHO 与连续打卡日历、可写 200 字并加照片与 20 秒语音的 Echo Log、带 KBB stage code 的分享卡、Pulse Guide 提示与教学视频。与同名节奏游戏 Pulses 等无关，勿混淆。。表现维度属估计：3D 自动跑酷（玻璃棱镜在漂浮水晶塔间跳跃滑翔）",
+  "cost_score": 2.88,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "点屏幕跳跃、长按滑翔，操控一颗永远在自动前进的玻璃棱镜穿过漂浮水晶塔：躲开荆棘、借滑翔隧道跨越断口、穿过反转重力的 Flip Gates，摸到隐藏的 Echo Shards；一次触碰障碍就本轮结束，按到达百分比重开。",
+  "highlights": [
+   "「一触即终局」的高压单指操作：跳跃与滑翔一键切换，读秒式紧张感很强",
+   "三章色调与机关逐章升级（潮汐滑翔隧道 → 星芒反转重力），每章都是新的节奏",
+   "每章藏 3 个 Echo Shards 解锁外观，加上 Daily Echo 与连续打卡日历，把短局拼成长线目标",
+   "Echo Log 让玩家每局后写笔记、贴图、录 20 秒语音，把失败变成个人记录"
+  ],
+  "innovations": [
+   "把「每日关卡按日期生成 + 连续打卡」和「失败后写反思笔记」结合，给硬核单指跑酷装上了日记式留存层",
+   "分享卡用 KBB stage code 让朋友直接打开同一关卡，做轻社交的同关挑战"
+  ],
+  "target_user": "偏好极简高难度单指游戏的中核玩家，以及喜欢冥想式氛围体验的用户（推断）",
+  "monetization": "免费下载，未见内购信息；外观解锁走连续打卡而非付费，推断为主靠 IAA 或低干扰变现（待确认）",
+  "lifecycle": "内容 + 日常型长线：三章主线 + 每日关 + 打卡日历，靠 Daily Echo 撑日活"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "单指跳跃滑翔的跑酷已被大量产品覆盖，值钱的是「极简几何美学 + 每日关 + 连续打卡 + 笔记记录」这层留存包装；照抄手感会撞车，把这套留存结构搬到别的操作载体上才有意义。",
+  "suggestions": [
+   "把自动跑酷换成别的单指载体（滑索、摆荡、攀爬），保留滑翔/蓄力二段输入",
+   "保留 Daily Echo 与连续打卡，但把奖励从「外观」换成技能或关卡解锁，拉长目标链",
+   "把 Echo Log 做成可分享的「失败日记卡」，主攻社交媒体传播"
+  ],
+  "risks": [
+   "高精度手感与关卡节奏调优极耗时间，做不好会被评「廉价跑酷」",
+   "每日关生成与连续打卡需要长期运营，断更会直接掉日活",
+   "个人开发者项目，评分人数少（6 个），产品验证度还很早期"
+  ],
+  "effort": "35–60 人日（1–2 客户端 + 1 美术 + 0.5 策划）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "玩家要的是「一指控制、差一点就过」的紧张感和高光时刻，操作门槛极低但精通门槛高"
+    },
+    {
+     "lens": "用户",
+     "text": "但单指跑酷对泛用户容错低，「一触即终局」会带来早退，需要存档点练习模式兜底"
+    },
+    {
+     "lens": "业务",
+     "text": "Daily Echo（按日期生成每日关）+ 连续打卡日历，可直接移植到自有产品的签到/日活体系"
+    },
+    {
+     "lens": "业务",
+     "text": "重手感调优、轻付费点，若不自带内容团队与美术风格，完整复刻的 ROI 不高"
+    }
+   ],
+   "how": [
+    "抽「按日期生成每日关 + 连续打卡日历 + 一键重开」三层做 2 周小原型，挂到现有活动页测日活提升",
+    "把「分享卡带关卡码让好友同关挑战」复用为社交裂变入口，测分享转化"
+   ],
+   "gain": [
+    "一套可直接用的每日挑战/连续打卡机制模板",
+    "低成本拿到「单指高难 + 练习模式」的容错设计参考",
+    "为自有产品提供可分享的关卡码社交玩法",
+    "避开直接做单指跑酷的手感与买量硬仗"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "发行主体为个人开发者（Ultraviolet Euphemia Ashworth），自研自发、体量极小，无代理或联运空间",
+    "2026-11-05 上架、12-13 更新，仅 6 个评分，产品仍处早期，无可谈商业化数据"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "品牌每日签到挑战",
+     "how": "把 Daily Echo 改成每日一关的签到挑战，连续打卡 N 天解锁会员权益"
+    },
+    {
+     "scene": "学习/健身打卡日记",
+     "how": "把 Echo Log（每局写笔记+照片+语音）改成打卡记录页，接积分体系"
+    }
+   ]
+  },
+  "summary": "每日关与打卡日记结构可移植，单指手感复刻不划算"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "iOS 国区免费榜 #80（2026-12-19 首次进入），appid 6827397125",
+   "level": "confirmed"
+  },
+  {
+   "claim": "App Store 国区元数据：Ultraviolet Euphemia Ashworth（个人开发者），类型 游戏/娱乐，179.6MB，v1.0.3，2026-11-05 上架、12-13 更新，评分 3.5（6），免费，4+，iOS 15.6",
+   "level": "confirmed"
+  },
+  {
+   "claim": "官方描述：点按跳跃/长按滑翔，三章 Movement 与机关（Ring Chains、Flip Gates 重力反转），触刺即终局，Practice 存档点，每章 3 个 Echo Shards 共 9 个解锁 5 种外观（需 3 日连续）",
+   "level": "confirmed"
+  },
+  {
+   "claim": "官方描述：DAILY ECHO 按日期生成每日关并累计连续打卡，Echo Log 支持 200 字笔记/照片/20 秒语音，分享卡带 KBB stage code，Pulse Guide 提供提示",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎（Unity 类）、定制配乐、IAA 变现方式：无公开披露，属推断",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/cn/app/id6827397125",
+  "https://itunes.apple.com/lookup?id=6827397125&country=cn"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "S_Echo_Pulse_33a43d"
+}

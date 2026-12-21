@@ -1,0 +1,169 @@
+{
+ "schema_version": 1,
+ "name": "Tang Luck Real Cash",
+ "updated_at": "2026-12-21",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "TP GAME STUDIO",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 75
+  },
+  "platform_app_ids": {
+   "android": "com.tangluckrealcash.tangluckcasino.tpgame"
+  },
+  "first_seen": "2026-12-20",
+  "appearances": 1,
+  "best_rank": 75,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未披露；按轻量老虎机卷轴动画与 1K+ 下载量级推断为 2D/2.5D 轻量引擎或原生",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "拉斯维加斯风虎机符号（水果/7/铃铛）+ 金币与中奖特效，视觉偏传统赌场",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 3,
+   "physics": 1,
+   "logic": 3,
+   "data": 4,
+   "server": 2,
+   "audio": 3
+  },
+  "dim_notes": {
+   "data": "多层奖池、连赢、免费旋转、幸运值等虚拟数值体系是该类主要设计量，赔率与期望需精细配平以维持虚拟币循环",
+   "logic": "卷轴转停、符号组合判定、奖池与任务系统，逻辑耦合中等",
+   "anim": "卷轴滚动、闪烁与中奖弹窗动画，属常规特效工作",
+   "server": "推断有轻量服务端或远端配置以控制赔率与广告位（待确认）"
+  },
+  "asset_notes": "虎机符号、转轮、金币与奖池界面；无 3D 与角色资产，素材量中等偏低。",
+  "notes": "Android 美区免费新游榜 #75（2026-12-20 首次进入，输入包名 com.tangluckrealcash.tangluckcasino.tpgame，publisher TP GAME STUDIO）。Google Play 页面：开发者 TP GAME STUDIO，开发者信息 TP RENOV（法国昂蒂布），含广告、模拟赌博、青少年分级，4.6 星 106 条评价，1K+ 下载，2026-12-11 更新，分类 Casino，数据安全页称不收集数据、传输加密、不可删除。官方描述措辞为老虎机卷轴/符号/动画/幸运旋转等娱乐性描述，并明确声明为模拟赌场、非真钱、18+ 娱乐。第三方站点 todaygems 的包名记录显示 2026-10-13 以另一开发者名义上架、11-28 下架，与现行 Google Play 页（TP GAME STUDIO、12-11 更新）不一致，可能更换开发者重新上架，待确认。。表现维度属估计：2D 老虎机卷轴界面",
+  "cost_score": 2.62,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "点击旋转老虎机卷轴，押注虚拟币等符号连线出奖；中奖进奖池，用免费/幸运旋转与任务维持币量，凭更长的连胜与更大奖池冲更高数字（全为虚拟币，不涉真钱）。",
+  "highlights": [
+   "卷轴停稳的瞬间与连线闪奖，是经典赌场机器的即时正反馈",
+   "奖池累积与幸运旋转制造「下一把就中」的期待",
+   "名字带 Real Cash 的暗示拉高点击，但实际为模拟娱乐"
+  ],
+  "innovations": [
+   "无实质创新，属模拟赌场老虎机的换皮产品，靠名称与广告变现"
+  ],
+  "target_user": "喜欢赌场老虎机刺激的成人娱乐用户（推断）",
+  "monetization": "商店描述涉及广告和模拟赌博，实际现金兑付及地区资格未经验证。",
+  "lifecycle": "短平快：靠名称噱头与广告投放获量，同包名已有下架重上痕迹"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "模拟赌博类题材在应用商店与国内渠道均属高风险内容（Google Play 需 Simulated Gambling 声明，国内小游戏平台基本不接受），玩法无壁垒、靠名称与广告变现，复刻的商业收益远低于合规与下架风险。",
+  "suggestions": [
+   "如要取用「转轮抽奖」的紧张感，改为纯奖励型转盘（抽积分/优惠券），去掉押注与模拟赌场表达",
+   "把卷轴玩法包装成盲盒/抽卡类收集，把奖池换成图鉴收集进度",
+   "任何涉及「现金/Real Cash」的命名与表述都应剔除，避免虚假承诺与审核风险"
+  ],
+  "risks": [
+   "模拟赌博内容在多数平台受限，易被下架或拒审",
+   "名称「Real Cash」易被认定为误导性宣传",
+   "同包名存在上架后再下架的记录，产品稳定性与主体可信度存疑"
+  ],
+  "effort": "10–18 人日（1 前端 + 0.5 美术），但不建议投入"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "玩家图的是「押一把就翻倍」的赌性刺激，这类心理快感不适合进入我们的自有产品体系"
+    },
+    {
+     "lens": "用户",
+     "text": "且非真钱、只靠虚拟币，兑现感弱，留存和付费主要靠广告堆频次，体验并不好"
+    },
+    {
+     "lens": "业务",
+     "text": "模拟赌博在国内小游戏平台与主流渠道都是高风险品类，上架与买量都可能被拒"
+    },
+    {
+     "lens": "业务",
+     "text": "无技术或内容壁垒，商业价值主要来自名称噱头，与我们做长期产品的方向冲突"
+    }
+   ],
+   "how": [
+    "不移植赌场机制；若需「抽奖感」，只做无押注的积分转盘，兑换会员权益",
+    "把「累积奖池」改成「全服累计积分池」，按抽奖次数均分，规避赌博属性"
+   ],
+   "gain": [
+    "避免触及模拟赌博的合规与渠道审核红线",
+    "避免「Real Cash」式误导宣传带来的品牌与投诉风险",
+    "把抽奖类需求收敛到积分与权益体系，保持可控",
+    "减少在灰产化买量上的预算浪费"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "运营主体 TP GAME STUDIO/TP RENOV 为法国小型开发者，包名历史上有上架后被下架记录，主体稳定性存疑",
+    "模拟赌场品类无 IP 与合作价值，仅可作合规反面样本"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "会员积分转盘（纯虚拟奖励）",
+     "how": "把押注卷轴改成消耗少量积分的幸运转盘，只奖优惠券与权益，不涉现金"
+    }
+   ]
+  },
+  "summary": "模拟赌博类产品合规风险高，不建议搬也不接触"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "Android 美区免费新游榜 #75（2026-12-20 首次进入），包名 com.tangluckrealcash.tangluckcasino.tpgame，publisher TP GAME STUDIO",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Google Play 页面：开发者 TP GAME STUDIO（信息 TP RENOV，法国昂蒂布），含广告、Simulated Gambling、Teen，4.6 星 106 条评价，1K+ 下载，2026-12-11 更新，分类 Casino，数据安全为不收集数据、传输加密",
+   "level": "confirmed"
+  },
+  {
+   "claim": "官方描述为老虎机卷轴/符号/动画/幸运旋转的娱乐性描述，并声明为模拟赌场、非真钱、18+ 娱乐",
+   "level": "confirmed"
+  },
+  {
+   "claim": "第三方站点 todaygems 记录该包名 2026-10-13 以另一开发者名义上架、2026-11-28 下架，与当前页面不一致，疑换主体重上（待确认）",
+   "level": "inferred"
+  },
+  {
+   "claim": "变现为纯 IAA、无内购为推断",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.tangluckrealcash.tangluckcasino.tpgame&hl=en"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Tang_Luck_Real_Cash_62f17c"
+}

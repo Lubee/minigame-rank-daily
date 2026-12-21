@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "Prank Park: Crazy World",
+ "updated_at": "2026-12-21",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Unicorn Studio Official",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 38
+  },
+  "platform_app_ids": {
+   "android": "com.u1.prank.park"
+  },
+  "first_seen": "2026-12-20",
+  "appearances": 1,
+  "best_rank": 38,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "画面维度按公开资料估计",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 4,
+   "physics": 2,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 3
+  },
+  "cost_score": 2.88,
+  "cost_level": "中",
+  "asset_notes": "游乐设施、事件触发和角色反应",
+  "notes": "玩法以同 ID 商店文字为依据，工程规模属于分析估计。"
+ },
+ "play": {
+  "core_loop": "探索主题乐园，在不同区域选择布置恶作剧，观察游客的反馈并寻找下一个可互动场景。",
+  "highlights": [
+   "场景探索与反应反馈"
+  ],
+  "innovations": [
+   "设计判断：场景探索与反应反馈"
+  ],
+  "target_user": "对场景探索与反应反馈有兴趣的玩家。",
+  "monetization": "广告、付费表现与收入未核验。",
+  "lifecycle": "通过更新频率及重复参与情况评估持续性。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "优先验证场景探索与反应反馈的体验价值。",
+  "suggestions": [
+   "用三个互动点测试触发是否能被发现"
+  ],
+  "risks": [
+   "事件反应重复会消解探索动力"
+  ],
+  "effort": "按游乐设施、事件触发和角色反应估计单循环原型投入。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "场景探索与反应反馈提供可理解的目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "用三个互动点测试触发是否能被发现。"
+    },
+    {
+     "lens": "业务",
+     "text": "主要投入为游乐设施、事件触发和角色反应。"
+    },
+    {
+     "lens": "业务",
+     "text": "事件反应重复会消解探索动力。"
+    }
+   ],
+   "how": [
+    "用三个互动点测试触发是否能被发现",
+    "记录操作失误、完成率和制作工时。"
+   ],
+   "gain": [
+    "核对场景探索与反应反馈的识别度。",
+    "定位首次失败原因。",
+    "估计游乐设施、事件触发和角色反应的投入。",
+    "确定是否适合进入后续验证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "事件反应重复会消解探索动力，先检查原型。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "用三个互动点测试触发是否能被发现"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "探索主题乐园，在不同区域选择布置恶作剧，观察游客的反馈并寻找下一个可互动场景。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.u1.prank.park&hl=en&gl=US"
+  },
+  {
+   "claim": "维度和成本是设计分析。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.u1.prank.park&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Prank_Park_Crazy_World_ee6a52"
+}

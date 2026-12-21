@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "huntnow(ハントナウ) - リアル鬼ごっこ",
+ "updated_at": "2026-12-21",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Paratelic Inc.",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 14
+  },
+  "platform_app_ids": {
+   "ios": "6844795908"
+  },
+  "first_seen": "2026-12-20",
+  "appearances": 1,
+  "best_rank": 14,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "画面维度按公开资料估计",
+  "dims": {
+   "engine": 3,
+   "art": 2,
+   "anim": 1,
+   "physics": 1,
+   "logic": 4,
+   "data": 4,
+   "server": 5,
+   "audio": 3
+  },
+  "cost_score": 2.88,
+  "cost_level": "中",
+  "asset_notes": "地图定位、房间同步和活动范围",
+  "notes": "玩法以同 ID 商店文字为依据，工程规模属于分析估计。"
+ },
+ "play": {
+  "core_loop": "以手机定位组织线下追逃，定时显示逃跑方位置，活动区随时间缩小；支持队伍语音、普通与感染式模式、机器人练习。",
+  "highlights": [
+   "定时公开位置"
+  ],
+  "innovations": [
+   "设计判断：定时公开位置"
+  ],
+  "target_user": "对定时公开位置有兴趣的玩家。",
+  "monetization": "商店说明参与房间和机器人练习免费，开房需买断主持通行证。",
+  "lifecycle": "通过更新频率及重复参与情况评估持续性。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "优先验证定时公开位置的体验价值。",
+  "suggestions": [
+   "对比不同公开间隔下的找人与逃脱体验"
+  ],
+  "risks": [
+   "定位漂移和公共空间安全会影响体验"
+  ],
+  "effort": "按地图定位、房间同步和活动范围估计单循环原型投入。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "定时公开位置提供可理解的目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "对比不同公开间隔下的找人与逃脱体验。"
+    },
+    {
+     "lens": "业务",
+     "text": "主要投入为地图定位、房间同步和活动范围。"
+    },
+    {
+     "lens": "业务",
+     "text": "定位漂移和公共空间安全会影响体验。"
+    }
+   ],
+   "how": [
+    "对比不同公开间隔下的找人与逃脱体验",
+    "记录操作失误、完成率和制作工时。"
+   ],
+   "gain": [
+    "核对定时公开位置的识别度。",
+    "定位首次失败原因。",
+    "估计地图定位、房间同步和活动范围的投入。",
+    "确定是否适合进入后续验证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "定位漂移和公共空间安全会影响体验，先检查原型。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "对比不同公开间隔下的找人与逃脱体验"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "以手机定位组织线下追逃，定时显示逃跑方位置，活动区随时间缩小；支持队伍语音、普通与感染式模式、机器人练习。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6844795908&country=jp"
+  },
+  {
+   "claim": "维度和成本是设计分析。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6844795908&country=jp"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "huntnow_ハントナウ_リアル鬼ごっこ_d90934"
+}

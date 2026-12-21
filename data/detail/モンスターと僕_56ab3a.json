@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "モンスターと僕",
+ "updated_at": "2026-12-21",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "KuanChih Lin",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 91
+  },
+  "platform_app_ids": {
+   "ios": "6836635192"
+  },
+  "first_seen": "2026-12-20",
+  "appearances": 1,
+  "best_rank": 91,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "画面维度按公开资料估计",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 3,
+   "physics": 1,
+   "logic": 4,
+   "data": 4,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.62,
+  "cost_level": "中",
+  "asset_notes": "棋盘规则、队伍养成、农田和小屋状态",
+  "notes": "玩法以同 ID 商店文字为依据，工程规模属于分析估计。"
+ },
+ "play": {
+  "core_loop": "排列消除宝珠参与战斗，获取素材并在铁匠处换取金币。招募并进化怪物同伴，经营岛上小屋和农田。",
+  "highlights": [
+   "宝珠战斗连接岛屿生活"
+  ],
+  "innovations": [
+   "设计判断：宝珠战斗连接岛屿生活"
+  ],
+  "target_user": "对宝珠战斗连接岛屿生活有兴趣的玩家。",
+  "monetization": "广告、付费表现与收入未核验。",
+  "lifecycle": "通过更新频率及重复参与情况评估持续性。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "优先验证宝珠战斗连接岛屿生活的体验价值。",
+  "suggestions": [
+   "分别测试一局宝珠战斗和一次战后回收"
+  ],
+  "risks": [
+   "两条进度线若收益割裂会增加重复操作"
+  ],
+  "effort": "按棋盘规则、队伍养成、农田和小屋状态估计单循环原型投入。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "宝珠战斗连接岛屿生活提供可理解的目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "分别测试一局宝珠战斗和一次战后回收。"
+    },
+    {
+     "lens": "业务",
+     "text": "主要投入为棋盘规则、队伍养成、农田和小屋状态。"
+    },
+    {
+     "lens": "业务",
+     "text": "两条进度线若收益割裂会增加重复操作。"
+    }
+   ],
+   "how": [
+    "分别测试一局宝珠战斗和一次战后回收",
+    "记录操作失误、完成率和制作工时。"
+   ],
+   "gain": [
+    "核对宝珠战斗连接岛屿生活的识别度。",
+    "定位首次失败原因。",
+    "估计棋盘规则、队伍养成、农田和小屋状态的投入。",
+    "确定是否适合进入后续验证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "两条进度线若收益割裂会增加重复操作，先检查原型。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "分别测试一局宝珠战斗和一次战后回收"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "排列消除宝珠参与战斗，获取素材并在铁匠处换取金币。招募并进化怪物同伴，经营岛上小屋和农田。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6836635192&country=jp"
+  },
+  {
+   "claim": "维度和成本是设计分析。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6836635192&country=jp"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "モンスターと僕_56ab3a"
+}

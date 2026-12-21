@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "name": "Mystery Scoop: DIY Lucky Order",
+ "updated_at": "2026-12-21",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "ABI GAME",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 80
+  },
+  "platform_app_ids": {
+   "android": "com.cooperative.misteryscoop"
+  },
+  "first_seen": "2026-12-20",
+  "appearances": 1,
+  "best_rank": 80,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未披露；按 2D/2.5D 模拟经营与 50K+ 下载量级推断为 Unity 或同类轻量 3D/2D 引擎",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "糖果色/彩虹系 3D 小物与盲盒包装，主打 cozy、ASMR 视觉（官方描述含 cozy rainbow visuals）",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 3,
+   "physics": 3,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 4
+  },
+  "dim_notes": {
+   "art": "大量可舀取的幸运小物、盲盒、包装盒与店内装饰，物件数量与配色是主要素材成本",
+   "audio": "ASMR 卖点：勺舀颗粒、装箱、胶带打包的音效需专门录制与分层，是体验核心",
+   "physics": "舀取时颗粒/小物的堆积与掉落反馈需做得顺滑，属轻量物理",
+   "logic": "订单要求（数量 + 风格）匹配、打包流程步骤、升级商店，逻辑中等",
+   "data": "金币、店铺升级与物件解锁的轻养成线"
+  },
+  "asset_notes": "小物、盲盒、包装与店铺装饰的多套配色资产，中等偏重；音效为定制品类关键。",
+  "notes": "Android 美区免费新游榜 #80（2026-12-20 首次进入，包名 com.cooperative.misteryscoop，publisher ABI GAME）。Google Play 页面：开发者 DINO GAME LIMITED（联系邮箱 contact@abigames.com.vn，地址香港铜锣湾轩尼诗道 489 号），同开发者列表含 Pop's World、Rainbow Prank、Panda Simulator、Shock 'Em All、Cat Life: Pet Simulator 3D、Merge Number Cube 等；含广告与内购、Everyone 分级，50K+ 下载，2026-12-04 更新，分类 Simulation。官方描述完整：顾客下单指定舀取数量与风格，盲盒里装着未知的幸运小物（lucky charms），用勺子舀出并挑出匹配物件，选择包装盒、摆放、附感谢卡后打包寄出换金币，升级小店；关键词含 ASMR、DIY packing、blind box。同品类竞品另有《DIY Scoop: Lucky Order》（WingsMob）与《Lucky Scoop Shop》（Bro Dots），勿混淆。。表现维度属估计：2.5D/3D 小店柜台视角（舀物、装箱、打包）",
+  "cost_score": 2.88,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "顾客下单：要几勺、什么风格；玩家拿勺子从散装幸运小物里舀出盲盒，挑出符合订单的物件放进选好的盒子，摆齐、塞感谢卡、打包寄出，收金币升级小店与解锁更多物件和包装。",
+  "highlights": [
+   "「盲盒未知 + 舀」的双重不确定性：舀出来才知道是什么，拆盲盒的惊喜被前置到手部动作",
+   "ASMR 手部反馈：勺舀颗粒、装箱、封箱音效连成一段完整的治愈流程",
+   "订单匹配 + 打包步骤有真实做事感，完成后收金币与好评的满足直接"
+  ],
+  "innovations": [
+   "把「盲盒惊喜」与「ASMR 打包模拟」合并：订单给出数量与风格约束，让盲盒随机性变成需要挑选匹配的玩法，而不只是开箱动画"
+  ],
+  "target_user": "偏女性与年轻用户的解压向模拟经营、ASMR/DIY 内容爱好者（推断）",
+  "monetization": "IAA + IAP 混合：页面标注含广告与内购；推断为激励视频换加速/金币，内购去广告与礼包",
+  "lifecycle": "中短：靠 ASMR 短视频素材起量，靠店铺升级与物件收集维持，生命周期与内容更新节奏绑定"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "「舀」的交互与 ASMR 打包体验是同品类中最有辨识度的部分，值得借；但盲盒 + 打包模拟已有多款竞品（DIY Scoop、Lucky Scoop Shop），照抄会直接对撞，需换一个订单结构或场景。",
+  "suggestions": [
+   "把「顾客订单」换成有情绪的角色（失恋礼物、毕业礼物、道歉包裹），给打包加叙事与情绪价值",
+   "把盲盒触发改为玩家自选概率池（选主题袋），用「开不出稀有」的遗憾驱动复购",
+   "延展到非商店场景：快递驿站分拣、甜品台出餐，保留「舀 + 装 + 封」三连动作"
+  ],
+  "risks": [
+   "ASMR 品类买量素材同质，靠音效与画面质感拼消耗",
+   "订单与盲盒机制浅，中后期容易缺目标感，需靠收集/装修补深度",
+   "同品类多款竞品已占位，题材撞车明显"
+  ],
+  "effort": "25–45 人日（1–2 客户端 + 1 美术 + 0.5 音效/策划）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户要的是「舀出一勺未知小物 + 打包寄出」的确定治愈感，ASMR 音效与手部反馈是留存的真正钩子"
+    },
+    {
+     "lens": "用户",
+     "text": "但订单任务是体力型重复劳动，缺少收集与叙事目标的话，玩两天就腻"
+    },
+    {
+     "lens": "业务",
+     "text": "「舀 + 装 + 封」三连动作可高度复用，用来做品牌打包活动、开箱抽奖、积分兑换包裹的互动壳"
+    },
+    {
+     "lens": "业务",
+     "text": "若直接做模拟经营，需要长线内容与美术堆叠，与轻量线不匹配"
+    }
+   ],
+   "how": [
+    "抽「舀物 + 装箱 + 封箱」三段交互做 1 个 H5 小样，接上品牌盲盒/优惠券，先测分享率与视频素材产出",
+    "把订单系统换成「积分兑换包裹」，用发货流程做发货前的小互动"
+   ],
+   "gain": [
+    "一套 ASMR 式的互动壳，可用于品牌盲盒与电商包裹营销",
+    "验证「开盲盒 + 打包」素材在投放端的点击表现",
+    "以极低成本获得可复用的舀物/装箱交互模块",
+    "避免自建长线模拟经营的内容产能压力"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "ABI GAME / DINO GAME LIMITED 为面向海外的休闲模拟发行矩阵（Pop's World、Panda Simulator、Cat Life 等），有联运与素材需求的可能性",
+    "本作 12-20 新上美区免费新游榜 #80，数据尚早期，建议先观察两周留存与榜位再谈"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "电商盲盒/福袋营销",
+     "how": "把订单改成玩家自选福袋，舀出的幸运小物即券面奖励，打包页换成品牌包装"
+    },
+    {
+     "scene": "品牌私域开箱互动",
+     "how": "把店铺升级换成会员等级，寄出包裹给积分与开箱抽奖机会"
+    }
+   ]
+  },
+  "summary": "ASMR 舀装封三连可做营销互动壳，完整复刻价值一般"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "Android 美区免费新游榜 #80（2026-12-20 首次进入），包名 com.cooperative.misteryscoop，publisher ABI GAME",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Google Play 页面：开发者 DINO GAME LIMITED（邮箱 contact@abigames.com.vn、香港铜锣湾地址），含广告与内购，Everyone，50K+ 下载，2026-12-04 更新，分类 Simulation，开发者为 ABI GAME 系列（Pop's World、Panda Simulator 等）",
+   "level": "confirmed"
+  },
+  {
+   "claim": "官方描述：ASMR 模拟——顾客下单选舀取数量与风格，盲盒内为未知幸运小物，用勺舀出并挑选匹配，选盒/摆放/附感谢卡后打包寄出得金币、升级店铺，关键词含 ASMR/DIY packing/blind box",
+   "level": "confirmed"
+  },
+  {
+   "claim": "数据安全页显示向第三方共享 Device or other IDs、不收集数据（转述页面）",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎、音效制作方式、IAA+IAP 的具体组合为推断",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.cooperative.misteryscoop&hl=en"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Mystery_Scoop_DIY_Lucky_Order_2b72c0"
+}

@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "Gold Factory Idle",
+ "updated_at": "2026-12-21",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Kawak Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 74
+  },
+  "platform_app_ids": {
+   "android": "com.KawakGames.GoldFactory"
+  },
+  "first_seen": "2026-12-20",
+  "appearances": 1,
+  "best_rank": 74,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "画面维度按公开资料估计",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 3,
+   "physics": 4,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 3
+  },
+  "cost_score": 2.88,
+  "cost_level": "中",
+  "asset_notes": "传送、熔炼动画、模具和产能数据",
+  "notes": "玩法以同 ID 商店文字为依据，工程规模属于分析估计。"
+ },
+ "play": {
+  "core_loop": "采集金矿，送入熔炉熔化后浇铸成金条并出售，把收入投入输送和生产机器。",
+  "highlights": [
+   "熔炼与浇铸的可视进度"
+  ],
+  "innovations": [
+   "设计判断：熔炼与浇铸的可视进度"
+  ],
+  "target_user": "对熔炼与浇铸的可视进度有兴趣的玩家。",
+  "monetization": "广告、付费表现与收入未核验。",
+  "lifecycle": "通过更新频率及重复参与情况评估持续性。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "优先验证熔炼与浇铸的可视进度的体验价值。",
+  "suggestions": [
+   "用两段生产线验证玩家能否发现堵点"
+  ],
+  "risks": [
+   "液态表现的性能成本需验证"
+  ],
+  "effort": "按传送、熔炼动画、模具和产能数据估计单循环原型投入。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "熔炼与浇铸的可视进度提供可理解的目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "用两段生产线验证玩家能否发现堵点。"
+    },
+    {
+     "lens": "业务",
+     "text": "主要投入为传送、熔炼动画、模具和产能数据。"
+    },
+    {
+     "lens": "业务",
+     "text": "液态表现的性能成本需验证。"
+    }
+   ],
+   "how": [
+    "用两段生产线验证玩家能否发现堵点",
+    "记录操作失误、完成率和制作工时。"
+   ],
+   "gain": [
+    "核对熔炼与浇铸的可视进度的识别度。",
+    "定位首次失败原因。",
+    "估计传送、熔炼动画、模具和产能数据的投入。",
+    "确定是否适合进入后续验证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "液态表现的性能成本需验证，先检查原型。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "用两段生产线验证玩家能否发现堵点"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "采集金矿，送入熔炉熔化后浇铸成金条并出售，把收入投入输送和生产机器。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.KawakGames.GoldFactory&hl=en&gl=US"
+  },
+  {
+   "claim": "维度和成本是设计分析。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.KawakGames.GoldFactory&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Gold_Factory_Idle_c02b34"
+}

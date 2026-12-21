@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "Coco Farm",
+ "updated_at": "2026-12-21",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Gravitas Studio",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 72
+  },
+  "platform_app_ids": {
+   "android": "com.advanced.farm"
+  },
+  "first_seen": "2026-12-20",
+  "appearances": 1,
+  "best_rank": 72,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "画面维度按公开资料估计",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 3,
+   "physics": 2,
+   "logic": 4,
+   "data": 4,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.75,
+  "cost_level": "中",
+  "asset_notes": "体素场景、作物加工和工人排程",
+  "notes": "玩法以同 ID 商店文字为依据，工程规模属于分析估计。"
+ },
+ "play": {
+  "core_loop": "收割体素农场的作物，送入机器加工并出售，再提升工具和设备或雇用工人，扩展生产规模。",
+  "highlights": [
+   "收割加工与雇员自动化"
+  ],
+  "innovations": [
+   "设计判断：收割加工与雇员自动化"
+  ],
+  "target_user": "对收割加工与雇员自动化有兴趣的玩家。",
+  "monetization": "广告、付费表现与收入未核验。",
+  "lifecycle": "通过更新频率及重复参与情况评估持续性。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "优先验证收割加工与雇员自动化的体验价值。",
+  "suggestions": [
+   "从一块田和一条加工线验证瓶颈是否可理解"
+  ],
+  "risks": [
+   "自动化过早会让手动种植失去价值"
+  ],
+  "effort": "按体素场景、作物加工和工人排程估计单循环原型投入。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "收割加工与雇员自动化提供可理解的目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "从一块田和一条加工线验证瓶颈是否可理解。"
+    },
+    {
+     "lens": "业务",
+     "text": "主要投入为体素场景、作物加工和工人排程。"
+    },
+    {
+     "lens": "业务",
+     "text": "自动化过早会让手动种植失去价值。"
+    }
+   ],
+   "how": [
+    "从一块田和一条加工线验证瓶颈是否可理解",
+    "记录操作失误、完成率和制作工时。"
+   ],
+   "gain": [
+    "核对收割加工与雇员自动化的识别度。",
+    "定位首次失败原因。",
+    "估计体素场景、作物加工和工人排程的投入。",
+    "确定是否适合进入后续验证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "自动化过早会让手动种植失去价值，先检查原型。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "从一块田和一条加工线验证瓶颈是否可理解"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "收割体素农场的作物，送入机器加工并出售，再提升工具和设备或雇用工人，扩展生产规模。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.advanced.farm&hl=en&gl=US"
+  },
+  {
+   "claim": "维度和成本是设计分析。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.advanced.farm&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Coco_Farm_36b50a"
+}

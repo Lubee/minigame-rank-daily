@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "算鸟算鸟-小鸟四季",
+ "updated_at": "2026-12-21",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "峻辰 狄",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 20
+  },
+  "platform_app_ids": {
+   "ios": "6844936087"
+  },
+  "first_seen": "2026-12-19",
+  "appearances": 2,
+  "best_rank": 20,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "画面维度按公开资料估计",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 3,
+   "physics": 2,
+   "logic": 3,
+   "data": 2,
+   "server": 1,
+   "audio": 3
+  },
+  "cost_score": 2.5,
+  "cost_level": "低",
+  "asset_notes": "四种输入规则、手绘素材和星级存档",
+  "notes": "玩法以同 ID 商店文字为依据，工程规模属于分析估计。"
+ },
+ "play": {
+  "core_loop": "分季体验圈虫、信使接力、看时机摇果和遮挡藏鸟，以关卡星星保存进度。",
+  "highlights": [
+   "绘本章节切换操作"
+  ],
+  "innovations": [
+   "设计判断：绘本章节切换操作"
+  ],
+  "target_user": "对绘本章节切换操作有兴趣的玩家。",
+  "monetization": "广告、付费表现与收入未核验。",
+  "lifecycle": "通过更新频率及重复参与情况评估持续性。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "优先验证绘本章节切换操作的体验价值。",
+  "suggestions": [
+   "比较圈选与时机点击的首关理解率"
+  ],
+  "risks": [
+   "每季重学规则会中断节奏"
+  ],
+  "effort": "按四种输入规则、手绘素材和星级存档估计单循环原型投入。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "绘本章节切换操作提供可理解的目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "比较圈选与时机点击的首关理解率。"
+    },
+    {
+     "lens": "业务",
+     "text": "主要投入为四种输入规则、手绘素材和星级存档。"
+    },
+    {
+     "lens": "业务",
+     "text": "每季重学规则会中断节奏。"
+    }
+   ],
+   "how": [
+    "比较圈选与时机点击的首关理解率",
+    "记录操作失误、完成率和制作工时。"
+   ],
+   "gain": [
+    "核对绘本章节切换操作的识别度。",
+    "定位首次失败原因。",
+    "估计四种输入规则、手绘素材和星级存档的投入。",
+    "确定是否适合进入后续验证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "每季重学规则会中断节奏，先检查原型。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "比较圈选与时机点击的首关理解率"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "分季体验圈虫、信使接力、看时机摇果和遮挡藏鸟，以关卡星星保存进度。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6844936087&country=cn"
+  },
+  {
+   "claim": "维度和成本是设计分析。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6844936087&country=cn"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "算鸟算鸟_小鸟四季_f2207c"
+}

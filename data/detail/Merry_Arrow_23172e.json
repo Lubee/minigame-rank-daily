@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "Merry Arrow",
+ "updated_at": "2026-12-21",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Koko Puzzle",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 69
+  },
+  "platform_app_ids": {
+   "android": "com.merry.arrow.puzzle"
+  },
+  "first_seen": "2026-12-20",
+  "appearances": 1,
+  "best_rank": 69,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "画面维度按公开资料估计",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 4,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.12,
+  "cost_level": "低",
+  "asset_notes": "路径检测、关卡校验和每日题库",
+  "notes": "玩法以同 ID 商店文字为依据，工程规模属于分析估计。"
+ },
+ "play": {
+  "core_loop": "识别箭头指向，点击沿途无阻挡的箭头移出盘面，为余下箭头腾出路径，清空即完成；含每日关卡。",
+  "highlights": [
+   "移除箭头逐步解锁路径"
+  ],
+  "innovations": [
+   "设计判断：移除箭头逐步解锁路径"
+  ],
+  "target_user": "对移除箭头逐步解锁路径有兴趣的玩家。",
+  "monetization": "广告、付费表现与收入未核验。",
+  "lifecycle": "通过更新频率及重复参与情况评估持续性。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "优先验证移除箭头逐步解锁路径的体验价值。",
+  "suggestions": [
+   "对比标尺提示对复杂盘面的帮助"
+  ],
+  "risks": [
+   "密集布局容易遮蔽方向信息"
+  ],
+  "effort": "按路径检测、关卡校验和每日题库估计单循环原型投入。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "移除箭头逐步解锁路径提供可理解的目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "对比标尺提示对复杂盘面的帮助。"
+    },
+    {
+     "lens": "业务",
+     "text": "主要投入为路径检测、关卡校验和每日题库。"
+    },
+    {
+     "lens": "业务",
+     "text": "密集布局容易遮蔽方向信息。"
+    }
+   ],
+   "how": [
+    "对比标尺提示对复杂盘面的帮助",
+    "记录操作失误、完成率和制作工时。"
+   ],
+   "gain": [
+    "核对移除箭头逐步解锁路径的识别度。",
+    "定位首次失败原因。",
+    "估计路径检测、关卡校验和每日题库的投入。",
+    "确定是否适合进入后续验证。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "密集布局容易遮蔽方向信息，先检查原型。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "对比标尺提示对复杂盘面的帮助"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "识别箭头指向，点击沿途无阻挡的箭头移出盘面，为余下箭头腾出路径，清空即完成；含每日关卡。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.merry.arrow.puzzle&hl=en&gl=US"
+  },
+  {
+   "claim": "维度和成本是设计分析。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.merry.arrow.puzzle&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Merry_Arrow_23172e"
+}
