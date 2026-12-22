@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "Spades - Offline Card Game",
+ "updated_at": "2026-12-22",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Hypervation",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 84
+  },
+  "platform_app_ids": {
+   "android": "com.hypervation.spades"
+  },
+  "first_seen": "2026-12-21",
+  "appearances": 1,
+  "best_rank": 84,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "依据商店描述估计表现维度",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 4,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.12,
+  "cost_level": "低",
+  "asset_notes": "牌局规则、离线对手和计分",
+  "notes": "以商店的同标识页面为基准。成本属原型估计。"
+ },
+ "play": {
+  "core_loop": "离线进行黑桃吃墩牌局，先估计并叫出预期赢墩数，再轮流出牌按墩结算，比较叫牌与实际赢墩。",
+  "highlights": [
+   "叫牌与赢墩目标"
+  ],
+  "innovations": [
+   "分析判断：叫牌与赢墩目标"
+  ],
+  "target_user": "偏好叫牌与赢墩目标的玩家。",
+  "monetization": "具体付费触发、广告频次和收入未核验。",
+  "lifecycle": "观察关卡或内容更新能否支持重复游玩。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "优先验证叫牌与赢墩目标的体验。",
+  "suggestions": [
+   "测试新手对叫牌目标的理解"
+  ],
+  "risks": [
+   "对手策略单一会削弱重复对局"
+  ],
+  "effort": "围绕牌局规则、离线对手和计分估算原型投入。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "叫牌与赢墩目标提供明确目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "测试新手对叫牌目标的理解。"
+    },
+    {
+     "lens": "业务",
+     "text": "制作重点为牌局规则、离线对手和计分。"
+    },
+    {
+     "lens": "业务",
+     "text": "对手策略单一会削弱重复对局。"
+    }
+   ],
+   "how": [
+    "测试新手对叫牌目标的理解",
+    "记录完成和重试情况及制作工时。"
+   ],
+   "gain": [
+    "判断叫牌与赢墩目标是否容易理解。",
+    "定位试错来源。",
+    "估算牌局规则、离线对手和计分的投入。",
+    "决定是否扩大原型。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "对手策略单一会削弱重复对局，先做样关。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "测试新手对叫牌目标的理解"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "离线进行黑桃吃墩牌局，先估计并叫出预期赢墩数，再轮流出牌按墩结算，比较叫牌与实际赢墩。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.hypervation.spades&hl=en&gl=US"
+  },
+  {
+   "claim": "投入和技术维度为分析估计。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.hypervation.spades&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Spades_Offline_Card_Game_5239d5"
+}

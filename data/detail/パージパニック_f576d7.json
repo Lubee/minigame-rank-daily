@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "パージパニック",
+ "updated_at": "2026-12-22",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "HABBY",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 89
+  },
+  "platform_app_ids": {
+   "ios": "6742404452"
+  },
+  "first_seen": "2026-12-19",
+  "appearances": 1,
+  "best_rank": 89,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "依据商店描述估计表现维度",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 2,
+   "logic": 5,
+   "data": 4,
+   "server": 2,
+   "audio": 3
+  },
+  "cost_score": 3.25,
+  "cost_level": "中",
+  "asset_notes": "英雄动作、波次、技能组合和长期成长",
+  "notes": "以商店的同标识页面为基准。成本属原型估计。"
+ },
+ "play": {
+  "core_loop": "从防御塔出发招募英雄应对怪物波次，英雄自动出击，组合技能改变当局策略，并通过地下城获取永久成长。",
+  "highlights": [
+   "自动守波与肉鸽技能组合"
+  ],
+  "innovations": [
+   "分析判断：自动守波与肉鸽技能组合"
+  ],
+  "target_user": "偏好自动守波与肉鸽技能组合的玩家。",
+  "monetization": "具体付费触发、广告频次和收入未核验。",
+  "lifecycle": "观察关卡或内容更新能否支持重复游玩。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "优先验证自动守波与肉鸽技能组合的体验。",
+  "suggestions": [
+   "用三类技能比较控场和输出打法"
+  ],
+  "risks": [
+   "技能组合会放大数值平衡成本"
+  ],
+  "effort": "围绕英雄动作、波次、技能组合和长期成长估算原型投入。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "自动守波与肉鸽技能组合提供明确目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "用三类技能比较控场和输出打法。"
+    },
+    {
+     "lens": "业务",
+     "text": "制作重点为英雄动作、波次、技能组合和长期成长。"
+    },
+    {
+     "lens": "业务",
+     "text": "技能组合会放大数值平衡成本。"
+    }
+   ],
+   "how": [
+    "用三类技能比较控场和输出打法",
+    "记录完成和重试情况及制作工时。"
+   ],
+   "gain": [
+    "判断自动守波与肉鸽技能组合是否容易理解。",
+    "定位试错来源。",
+    "估算英雄动作、波次、技能组合和长期成长的投入。",
+    "决定是否扩大原型。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "技能组合会放大数值平衡成本，先做样关。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "用三类技能比较控场和输出打法"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "从防御塔出发招募英雄应对怪物波次，英雄自动出击，组合技能改变当局策略，并通过地下城获取永久成长。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6742404452&country=jp"
+  },
+  {
+   "claim": "投入和技术维度为分析估计。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6742404452&country=jp"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "パージパニック_f576d7"
+}

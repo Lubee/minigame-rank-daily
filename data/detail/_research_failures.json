@@ -948,5 +948,57 @@
   "acceptance_stopped": true,
   "acceptance_stop_reason": "抽号工具，缺少独立游戏玩法。",
   "acceptance_task_id": "workbuddy-2026-12-21-20"
+ },
+ "消珠子": {
+  "name": "消珠子",
+  "rounds": {
+   "acceptance:2026-12-22:review1": {
+    "type": "acceptance_rejection",
+    "reason": "只有榜位及消除分类，未找到本作规则。",
+    "recorded_at": "2026-12-22"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "只有榜位及消除分类，未找到本作规则。",
+  "acceptance_task_id": "workbuddy-2026-12-22-20"
+ },
+ "嬛嬛也收纳": {
+  "name": "嬛嬛也收纳",
+  "rounds": {
+   "acceptance:2026-12-22:review1": {
+    "type": "acceptance_rejection",
+    "reason": "简介仅指消除，聚合线索不足以辨认实际操作。",
+    "recorded_at": "2026-12-22"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "简介仅指消除，聚合线索不足以辨认实际操作。",
+  "acceptance_task_id": "workbuddy-2026-12-22-20"
+ },
+ "解压五分钟": {
+  "name": "解压五分钟",
+  "rounds": {
+   "acceptance:2026-12-22:review1": {
+    "type": "acceptance_rejection",
+    "reason": "仅厂商矩阵，同名下载资料是其他产品。",
+    "recorded_at": "2026-12-22"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "仅厂商矩阵，同名下载资料是其他产品。",
+  "acceptance_task_id": "workbuddy-2026-12-22-20"
+ },
+ "梦幻解压馆": {
+  "name": "梦幻解压馆",
+  "rounds": {
+   "acceptance:2026-12-22:review1": {
+    "type": "acceptance_rejection",
+    "reason": "榜位与宣传语均未说明玩法。",
+    "recorded_at": "2026-12-22"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "榜位与宣传语均未说明玩法。",
+  "acceptance_task_id": "workbuddy-2026-12-22-20"
  }
 }

@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "饭店不打烊",
+ "updated_at": "2026-12-22",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "键辉 太",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 28
+  },
+  "platform_app_ids": {
+   "ios": "6778400505"
+  },
+  "first_seen": "2026-12-21",
+  "appearances": 1,
+  "best_rank": 28,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "依据商店描述估计表现维度",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.12,
+  "cost_level": "低",
+  "asset_notes": "订单、菜谱和剧情解锁",
+  "notes": "以商店的同标识页面为基准。成本属原型估计。"
+ },
+ "play": {
+  "core_loop": "接待夜间顾客、准备菜品、解锁菜谱并扩充店铺，随着接待进度阅读来客故事。",
+  "highlights": [
+   "顾客故事串联菜单"
+  ],
+  "innovations": [
+   "分析判断：顾客故事串联菜单"
+  ],
+  "target_user": "偏好顾客故事串联菜单的玩家。",
+  "monetization": "具体付费触发、广告频次和收入未核验。",
+  "lifecycle": "观察关卡或内容更新能否支持重复游玩。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "优先验证顾客故事串联菜单的体验。",
+  "suggestions": [
+   "比较同菜不同顾客能否产生记忆点"
+  ],
+  "risks": [
+   "剧情更新依赖持续写作"
+  ],
+  "effort": "围绕订单、菜谱和剧情解锁估算原型投入。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "顾客故事串联菜单提供明确目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "比较同菜不同顾客能否产生记忆点。"
+    },
+    {
+     "lens": "业务",
+     "text": "制作重点为订单、菜谱和剧情解锁。"
+    },
+    {
+     "lens": "业务",
+     "text": "剧情更新依赖持续写作。"
+    }
+   ],
+   "how": [
+    "比较同菜不同顾客能否产生记忆点",
+    "记录完成和重试情况及制作工时。"
+   ],
+   "gain": [
+    "判断顾客故事串联菜单是否容易理解。",
+    "定位试错来源。",
+    "估算订单、菜谱和剧情解锁的投入。",
+    "决定是否扩大原型。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "剧情更新依赖持续写作，先做样关。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "比较同菜不同顾客能否产生记忆点"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "接待夜间顾客、准备菜品、解锁菜谱并扩充店铺，随着接待进度阅读来客故事。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6778400505&country=cn"
+  },
+  {
+   "claim": "投入和技术维度为分析估计。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6778400505&country=cn"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "饭店不打烊_0ee6c2"
+}

@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "JigsortTM: Solitaire",
+ "updated_at": "2026-12-22",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "静 杜",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 61
+  },
+  "platform_app_ids": {
+   "ios": "6755670637"
+  },
+  "first_seen": "2026-12-21",
+  "appearances": 1,
+  "best_rank": 61,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "依据商店描述估计表现维度",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.12,
+  "cost_level": "低",
+  "asset_notes": "相邻匹配、组移动和照片题库",
+  "notes": "以商店的同标识页面为基准。成本属原型估计。"
+ },
+ "play": {
+  "core_loop": "滑动乱序拼图块到正确位置；匹配拼块相邻时吸附成组，可整体移动，直到完成图画。",
+  "highlights": [
+   "拼块成组移动"
+  ],
+  "innovations": [
+   "分析判断：拼块成组移动"
+  ],
+  "target_user": "偏好拼块成组移动的玩家。",
+  "monetization": "具体付费触发、广告频次和收入未核验。",
+  "lifecycle": "观察关卡或内容更新能否支持重复游玩。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "优先验证拼块成组移动的体验。",
+  "suggestions": [
+   "验证多组吸附时的撤销体验"
+  ],
+  "risks": [
+   "大组遮挡会降低读图效率"
+  ],
+  "effort": "围绕相邻匹配、组移动和照片题库估算原型投入。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "拼块成组移动提供明确目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "验证多组吸附时的撤销体验。"
+    },
+    {
+     "lens": "业务",
+     "text": "制作重点为相邻匹配、组移动和照片题库。"
+    },
+    {
+     "lens": "业务",
+     "text": "大组遮挡会降低读图效率。"
+    }
+   ],
+   "how": [
+    "验证多组吸附时的撤销体验",
+    "记录完成和重试情况及制作工时。"
+   ],
+   "gain": [
+    "判断拼块成组移动是否容易理解。",
+    "定位试错来源。",
+    "估算相邻匹配、组移动和照片题库的投入。",
+    "决定是否扩大原型。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "大组遮挡会降低读图效率，先做样关。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "验证多组吸附时的撤销体验"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "滑动乱序拼图块到正确位置；匹配拼块相邻时吸附成组，可整体移动，直到完成图画。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6755670637&country=jp"
+  },
+  {
+   "claim": "投入和技术维度为分析估计。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6755670637&country=jp"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "JigsortTM_Solitaire_b7d9e4"
+}

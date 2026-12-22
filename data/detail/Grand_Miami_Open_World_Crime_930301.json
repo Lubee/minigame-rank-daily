@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "name": "Grand Miami: Open World Crime",
+ "updated_at": "2026-12-22",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Litrenzy Studioz",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 98
+  },
+  "platform_app_ids": {
+   "android": "com.ltz.bombanana.banana.blast.arcade.adventure.game"
+  },
+  "first_seen": "2026-12-21",
+  "appearances": 1,
+  "best_rank": 98,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知；3D 开放世界城市动作，推断 Unity（中低端开放世界模板常见）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "低精度写实卡通：仿 GTA 的迈阿密街景、跑车、黑帮/警察角色，贴图与建模粗糙（低预算买量包）",
+  "dims": {
+   "engine": 4,
+   "art": 3,
+   "anim": 2,
+   "physics": 3,
+   "logic": 3,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "开放城市驾驶/步行、AI 行人车辆、通缉与战斗框架，即使低精度也很吃引擎与关卡工程",
+   "art": "需城市街区、车辆、角色与 UI，成本中高，但同类资产可复用/购买",
+   "physics": "车辆驾驶手感、碰撞与角色移动为门槛",
+   "server": "纯单机，无联网（推断）"
+  },
+  "asset_notes": "开放世界 3D 资产库规模大，中低精度也需要大量车辆/建筑/角色；包体约 206MB，素材主要来自资产商店/模板，原创含量低。",
+  "notes": "Android 美区免费新游榜 #98（2026-12-21），开发者 Litrenzy Studioz，包名 com.ltz.bombanana.banana.blast.arcade.adventure.game。Google Play 描述：开放城市黑帮动作，开跑车、探索、战斗、逃避警察追捕，3D 环境；分类为 GAME_SIMULATION，2026-12-08 更新，数据安全声明分享位置/应用活动等。AppBrain 显示同包名此前曾用名「Grand Theft City VI」（v0.3，约 206MB，含广告，约 3.3K 安装，免费）。应用市场还有 Grand Miami Gangster Crime Sim、Grand Miami Town City Open World 等近似名产品，均非本作，未合并。包名中带有 bombanana/banana/blast/arcade 等无关词，属典型换名换皮导量包（inferred）；「Grand Miami / Grand Theft」命名有攀附 GTA 商标之嫌，风险高。。表现维度估计：3D 开放世界（追尾/第三人称）",
+  "cost_score": 2.5,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "按同包名商店公开描述，主线为开放城市探索和任务，具体载具和战斗规则待验证。",
+  "highlights": [
+   "开放城市自由驾驶 + 抢车，满足 GTA 式「想去哪去哪」探索欲",
+   "与警察追逃的紧张感（通缉、甩警）",
+   "低门槛、免费即玩，当成「手机版 GTA 平替」的尝鲜体验"
+  ],
+  "innovations": [
+   "无实质创新：典型 GTA 复刻模板改包名/改标题换皮上架，无原创玩法；此前还曾用名 Grand Theft City VI"
+  ],
+  "target_user": "12–25 岁男性、GTA 类开放世界动作游戏爱好者/下沉市场用户（推断）",
+  "monetization": "IAA 为主（插屏、激励视频领钱/解锁车），可能夹杂素材质量差的高价内购（推断，AppBrain 显示含广告）",
+  "lifecycle": "极短：靠换名换包反复上架与买量洗用户，更新后随时换皮重发"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "3D 开放世界属重资产、长周期品类，小团队难以做出像样品质；本作本身是低质 GTA 复刻模板（换名/攀附 Grand Theft 商标），涉及商标侵权、平台审核与差评风险，商业模式依赖换皮买量，完全不适合作为复刻对象。",
+  "suggestions": [
+   "不要做开放世界 GTA：降维成 2D 俯视角城市驾驶/跑酷或「抢车—送货」小游戏",
+   "若做都市题材：聚焦单一玩法（如漂移追逃 / 特技飞跃 / 驾照考试），用轻量 3D 或 2D 表现",
+   "原创城市与命名，避免 Miami/Grand Theft 等与 GTA 联想词，降低审核/商标风险",
+   "参考其买量素材套路即可（低门槛、免费、开放城市），不要照搬其包名与名称"
+  ],
+  "risks": [
+   "GTA 系列商标与「Grand Theft/Miami」命名攀附风险，易被下架或诉讼",
+   "3D 开放世界开发成本高、优化难，小团队难在低端机跑流畅",
+   "此类产品评分/口碑差、用户留存低，依赖广告导量；模仿其换名换包会损害自有品牌"
+  ],
+  "effort": "不建议投入；如需都市题材小游戏，2D 轻量版约 40–60 人日"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户被吸引的只是「免费手机版 GTA」的尝鲜幻想，但低质画面、粗暴广告与短命更新很快消耗信任；我们的存量用户并不缺这类体验，迁移过去反而伤害口碑"
+    },
+    {
+     "lens": "用户",
+     "text": "开放世界自由探索的体验门槛与硬件要求高，小游戏用户更需要几十秒一局的轻反馈，而不是粗糙的 GTA 仿品"
+    },
+    {
+     "lens": "业务",
+     "text": "3D 开放城市基建（地图、车辆 AI、通缉、战斗、优化）投入大、回报不确定，与常规小游戏产品线不匹配"
+    },
+    {
+     "lens": "业务",
+     "text": "攀附 GTA 的命名与换名换包打法存在商标与平台合规风险，会波及自有品牌与渠道关系"
+    }
+   ],
+   "how": [
+    "如果只取可迁移的一层：仅保留「城市驾驶 + 追逃」主题做成 2D 俯视角 3 分钟小游戏，单局逃脱警车、按距离计分，不碰开放世界",
+    "用都市题材做活动位（如城市地标集章/驾车打卡），验证城市题材小游戏的留存再决定是否扩展"
+   ],
+   "gain": [
+    "规避 3D 开放世界重资产投入与长周期研发风险",
+    "避免 GTA 商标攀附与换皮买量的合规/品牌风险",
+    "仍可获得「城市驾驶/追逃」题材的低成本试水结论（2D 版）",
+    "明确不进入不擅长赛道，把资源留给轻量高周转玩法"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "Litrenzy Studioz 为海外低成本换皮/广告导量个人或小团队，包名含无关关键词、曾用名 Grand Theft City VI，合作价值与合规风险均差",
+    "无 IP 授权、无发行合作空间，仅作为买量换名套路的研究样本"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "城市文旅打卡",
+     "how": "把开放世界缩成 2D 城市地图，驾驶打卡真实地标/门店集章领券"
+    }
+   ]
+  },
+  "summary": "低质 GTA 换皮导量包，不建议搬也不建议接触"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "Android 美区免费新游榜 #98（2026-12-21），开发者 Litrenzy Studioz，包名 com.ltz.bombanana.banana.blast.arcade.adventure.game",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Google Play 描述：开放城市黑帮动作，开跑车、探索、战斗、逃避警察追捕，3D 环境，分类 GAME_SIMULATION，2026-12-08 更新，数据安全声明分享位置/应用活动",
+   "level": "confirmed"
+  },
+  {
+   "claim": "AppBrain 记录同包名曾用名 Grand Theft City VI，v0.3，约 206MB，含广告，约 3.3K 安装，免费",
+   "level": "confirmed"
+  },
+  {
+   "claim": "存在 Grand Miami Gangster Crime Sim、Grand Miami Town City Open World 等近似名产品，非同一款",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Unity 引擎推断、换名换皮导量团伙、商标攀附风险与 IAA 变现为推断",
+   "level": "inferred"
+  },
+  {
+   "claim": "按同包名商店公开描述，主线为开放城市探索和任务，具体载具和战斗规则待验证。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.ltz.bombanana.banana.blast.arcade.adventure.game"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Grand_Miami_Open_World_Crime_930301"
+}

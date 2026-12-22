@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "Magic Dancing Tiles",
+ "updated_at": "2026-12-22",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "PHY STUDIO",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费榜"
+  ],
+  "ranks": {
+   "android/美区免费榜": 87
+  },
+  "platform_app_ids": {
+   "android": "com.magic.dancing.tiles.game.piano"
+  },
+  "first_seen": "2026-12-21",
+  "appearances": 1,
+  "best_rank": 87,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "依据商店描述估计表现维度",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 4,
+   "server": 1,
+   "audio": 5
+  },
+  "cost_score": 2.5,
+  "cost_level": "低",
+  "asset_notes": "音频时钟、谱面和输入判定",
+  "notes": "以商店的同标识页面为基准。成本属原型估计。"
+ },
+ "play": {
+  "core_loop": "随音乐节奏点击出现的钢琴砖块，完成曲目挑战；支持离线游玩。",
+  "highlights": [
+   "节奏点击的即时反馈"
+  ],
+  "innovations": [
+   "分析判断：节奏点击的即时反馈"
+  ],
+  "target_user": "偏好节奏点击的即时反馈的玩家。",
+  "monetization": "具体付费触发、广告频次和收入未核验。",
+  "lifecycle": "观察关卡或内容更新能否支持重复游玩。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "优先验证节奏点击的即时反馈的体验。",
+  "suggestions": [
+   "比较不同设备的偏移校准效果"
+  ],
+  "risks": [
+   "延迟与谱面授权影响交付"
+  ],
+  "effort": "围绕音频时钟、谱面和输入判定估算原型投入。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "节奏点击的即时反馈提供明确目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "比较不同设备的偏移校准效果。"
+    },
+    {
+     "lens": "业务",
+     "text": "制作重点为音频时钟、谱面和输入判定。"
+    },
+    {
+     "lens": "业务",
+     "text": "延迟与谱面授权影响交付。"
+    }
+   ],
+   "how": [
+    "比较不同设备的偏移校准效果",
+    "记录完成和重试情况及制作工时。"
+   ],
+   "gain": [
+    "判断节奏点击的即时反馈是否容易理解。",
+    "定位试错来源。",
+    "估算音频时钟、谱面和输入判定的投入。",
+    "决定是否扩大原型。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "延迟与谱面授权影响交付，先做样关。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "比较不同设备的偏移校准效果"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "随音乐节奏点击出现的钢琴砖块，完成曲目挑战；支持离线游玩。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.magic.dancing.tiles.game.piano&hl=en&gl=US"
+  },
+  {
+   "claim": "投入和技术维度为分析估计。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.magic.dancing.tiles.game.piano&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Magic_Dancing_Tiles_652f54"
+}

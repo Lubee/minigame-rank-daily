@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "Snake Snack!",
+ "updated_at": "2026-12-22",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "CozyTap Studio",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 91
+  },
+  "platform_app_ids": {
+   "android": "com.gx.snake.snack"
+  },
+  "first_seen": "2026-12-21",
+  "appearances": 1,
+  "best_rank": 91,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "依据商店描述估计表现维度",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 2,
+   "logic": 4,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.25,
+  "cost_level": "低",
+  "asset_notes": "网格占位、推石和长度状态",
+  "notes": "以商店的同标识页面为基准。成本属原型估计。"
+ },
+ "play": {
+  "core_loop": "用方向键控制虫子吃苹果变长、推石块开路，避开电线等陷阱并抵达传送门。",
+  "highlights": [
+   "身体增长改变可达路径"
+  ],
+  "innovations": [
+   "分析判断：身体增长改变可达路径"
+  ],
+  "target_user": "偏好身体增长改变可达路径的玩家。",
+  "monetization": "具体付费触发、广告频次和收入未核验。",
+  "lifecycle": "观察关卡或内容更新能否支持重复游玩。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "优先验证身体增长改变可达路径的体验。",
+  "suggestions": [
+   "用三关验证增长的正反两种作用"
+  ],
+  "risks": [
+   "软锁若无撤销会放大试错成本"
+  ],
+  "effort": "围绕网格占位、推石和长度状态估算原型投入。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "身体增长改变可达路径提供明确目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "用三关验证增长的正反两种作用。"
+    },
+    {
+     "lens": "业务",
+     "text": "制作重点为网格占位、推石和长度状态。"
+    },
+    {
+     "lens": "业务",
+     "text": "软锁若无撤销会放大试错成本。"
+    }
+   ],
+   "how": [
+    "用三关验证增长的正反两种作用",
+    "记录完成和重试情况及制作工时。"
+   ],
+   "gain": [
+    "判断身体增长改变可达路径是否容易理解。",
+    "定位试错来源。",
+    "估算网格占位、推石和长度状态的投入。",
+    "决定是否扩大原型。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "软锁若无撤销会放大试错成本，先做样关。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "用三关验证增长的正反两种作用"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "用方向键控制虫子吃苹果变长、推石块开路，避开电线等陷阱并抵达传送门。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.gx.snake.snack&hl=en&gl=US"
+  },
+  {
+   "claim": "投入和技术维度为分析估计。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.gx.snake.snack&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Snake_Snack_ff597d"
+}

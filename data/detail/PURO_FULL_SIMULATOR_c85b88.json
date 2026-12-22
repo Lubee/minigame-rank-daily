@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "PURO FULL SIMULATOR",
+ "updated_at": "2026-12-22",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "OurLabs",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 95
+  },
+  "platform_app_ids": {
+   "android": "mx.purofull.simulator"
+  },
+  "first_seen": "2026-12-21",
+  "appearances": 1,
+  "best_rank": 95,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "依据商店描述估计表现维度",
+  "dims": {
+   "engine": 4,
+   "art": 5,
+   "anim": 4,
+   "physics": 5,
+   "logic": 4,
+   "data": 3,
+   "server": 1,
+   "audio": 4
+  },
+  "cost_score": 3.75,
+  "cost_level": "高",
+  "asset_notes": "道路场景、挂车操控与运输任务",
+  "notes": "以商店的同标识页面为基准。成本属原型估计。"
+ },
+ "play": {
+  "core_loop": "从厢式货车短途配送开始，提升驾驶资质与载具能力，再以双挂车跑山路和长途运输。",
+  "highlights": [
+   "载具升级对应路线难度"
+  ],
+  "innovations": [
+   "分析判断：载具升级对应路线难度"
+  ],
+  "target_user": "偏好载具升级对应路线难度的玩家。",
+  "monetization": "具体付费触发、广告频次和收入未核验。",
+  "lifecycle": "观察关卡或内容更新能否支持重复游玩。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "优先验证载具升级对应路线难度的体验。",
+  "suggestions": [
+   "先用一段弯道测试双挂稳定性"
+  ],
+  "risks": [
+   "长距离路网与驾驶手感投入较重"
+  ],
+  "effort": "围绕道路场景、挂车操控与运输任务估算原型投入。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "载具升级对应路线难度提供明确目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "先用一段弯道测试双挂稳定性。"
+    },
+    {
+     "lens": "业务",
+     "text": "制作重点为道路场景、挂车操控与运输任务。"
+    },
+    {
+     "lens": "业务",
+     "text": "长距离路网与驾驶手感投入较重。"
+    }
+   ],
+   "how": [
+    "先用一段弯道测试双挂稳定性",
+    "记录完成和重试情况及制作工时。"
+   ],
+   "gain": [
+    "判断载具升级对应路线难度是否容易理解。",
+    "定位试错来源。",
+    "估算道路场景、挂车操控与运输任务的投入。",
+    "决定是否扩大原型。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "长距离路网与驾驶手感投入较重，先做样关。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "先用一段弯道测试双挂稳定性"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "从厢式货车短途配送开始，提升驾驶资质与载具能力，再以双挂车跑山路和长途运输。",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=mx.purofull.simulator&hl=en&gl=US"
+  },
+  {
+   "claim": "投入和技术维度为分析估计。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=mx.purofull.simulator&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "PURO_FULL_SIMULATOR_c85b88"
+}

@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "name": "Tidy Room Buster: Clean Puzzle",
+ "updated_at": "2026-12-22",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "UNICO STUDIO",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 63
+  },
+  "platform_app_ids": {
+   "ios": "6835926109"
+  },
+  "first_seen": "2026-12-19",
+  "appearances": 3,
+  "best_rank": 63,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "依据商店描述估计表现维度",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "cost_score": 2.25,
+  "cost_level": "低",
+  "asset_notes": "物件辨识、遮挡布局和多房间素材",
+  "notes": "以商店的同标识页面为基准。成本属原型估计。"
+ },
+ "play": {
+  "core_loop": "在书桌和房间等杂物场景中辨识物品，按整理目标找出并归类，清除杂乱以完成场景。",
+  "highlights": [
+   "场景找物结合房间整理"
+  ],
+  "innovations": [
+   "分析判断：场景找物结合房间整理"
+  ],
+  "target_user": "偏好场景找物结合房间整理的玩家。",
+  "monetization": "具体付费触发、广告频次和收入未核验。",
+  "lifecycle": "观察关卡或内容更新能否支持重复游玩。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "优先验证场景找物结合房间整理的体验。",
+  "suggestions": [
+   "测不同遮挡层数下的误选率"
+  ],
+  "risks": [
+   "素材密度会影响识别公平性"
+  ],
+  "effort": "围绕物件辨识、遮挡布局和多房间素材估算原型投入。"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "场景找物结合房间整理提供明确目标。"
+    },
+    {
+     "lens": "用户",
+     "text": "测不同遮挡层数下的误选率。"
+    },
+    {
+     "lens": "业务",
+     "text": "制作重点为物件辨识、遮挡布局和多房间素材。"
+    },
+    {
+     "lens": "业务",
+     "text": "素材密度会影响识别公平性。"
+    }
+   ],
+   "how": [
+    "测不同遮挡层数下的误选率",
+    "记录完成和重试情况及制作工时。"
+   ],
+   "gain": [
+    "判断场景找物结合房间整理是否容易理解。",
+    "定位试错来源。",
+    "估算物件辨识、遮挡布局和多房间素材的投入。",
+    "决定是否扩大原型。"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "素材密度会影响识别公平性，先做样关。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "内部玩法评审",
+     "how": "测不同遮挡层数下的误选率"
+    }
+   ]
+  }
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "在书桌和房间等杂物场景中辨识物品，按整理目标找出并归类，清除杂乱以完成场景。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6835926109&country=us"
+  },
+  {
+   "claim": "投入和技术维度为分析估计。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6835926109&country=us"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Tidy_Room_Buster_Clean_Puzzle_c93fde"
+}
