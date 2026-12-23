@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "name": "明日特攻队2",
+ "updated_at": "2026-12-23",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Guangzhou Zhenge Huyu Network Technology Co., Ltd",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 43
+  },
+  "platform_app_ids": {
+   "ios": "6796665456"
+  },
+  "first_seen": "2026-12-22",
+  "appearances": 1,
+  "best_rank": 43,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "官方明确 3D 卡通末日射击；体量约1.78GB",
+  "dims": {
+   "engine": 4,
+   "art": 5,
+   "anim": 4,
+   "physics": 3,
+   "logic": 5,
+   "data": 5,
+   "server": 2,
+   "audio": 3
+  },
+  "dim_notes": {
+   "engine": "自动战斗、随机天赋与队伍模块",
+   "art": "约1.78GB，多个角色场景与演出",
+   "anim": "角色骨骼和群怪特效",
+   "physics": "群怪移动、命中与避障",
+   "logic": "随机天赋池、阵容与战斗技能",
+   "data": "英雄收集及天赋成长曲线",
+   "server": "是否在线未确认，存档需考虑",
+   "audio": "大量攻击与技能配音音效"
+  },
+  "cost_score": 3.88,
+  "cost_level": "高",
+  "asset_notes": "约1.78GB，多个角色场景与演出；角色骨骼和群怪特效",
+  "notes": "原作商店描述为主要依据，实际引擎及表现未确认时明确标注；成本为小团队原型估计。"
+ },
+ "play": {
+  "core_loop": "先选择输出、坦克、辅助角色组成小队，再单手控制走位、自动射击清理怪群。每个关卡提供三选一天赋，利用随机强化和角色羁绊形成当局流派，并持续收集培养英雄。",
+  "highlights": [
+   "自动射击配合单手走位",
+   "三选一天赋形成短局成长爆发",
+   "多定位英雄产生搭配收益"
+  ],
+  "innovations": [
+   "把单人割草与多角色小队定位组合；三选一为成熟机制"
+  ],
+  "target_user": "偏好三分钟战斗、肉鸽搭配及英雄养成的玩家",
+  "monetization": "免费下载安装，内购与广告形式未由本次商店 API 确认；IAA 原型可另测复活选择。",
+  "lifecycle": "局内短局与局外英雄成长结合，偏长期内容运营。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "射击割草已成熟，三人定位组合是可拆解重点；完整版包体和英雄量级不适合纯 IAA。应做少量英雄、单关组三选一。",
+  "suggestions": [
+   "保留三个角色定位并各给两种天赋，限制角色数量",
+   "把局外收集改为关间免费解锁，减少付费养成复杂度"
+  ],
+  "risks": [
+   "大量角色和特效造成帧率、包体压力",
+   "天赋叠加容易产生数值失衡"
+  ],
+  "effort": "30–45 人日（单图三职业原型，估算）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "走位与自动输出降低操作负担"
+    },
+    {
+     "lens": "用户",
+     "text": "每轮三选一让玩家即时改变打法"
+    },
+    {
+     "lens": "业务",
+     "text": "定位差异可接入已有射击游戏，省下整套英雄系统"
+    },
+    {
+     "lens": "业务",
+     "text": "原作素材量远高于小游戏预算，必须先验证最小组合"
+    }
+   ],
+   "how": [
+    "用三职业两类天赋搭出三分钟战斗，对比单人模式胜率及重玩",
+    "记录同时显示敌人和特效的帧耗，以性能预算决定上限"
+   ],
+   "gain": [
+    "复用随机天赋池",
+    "提升阵容选择可读性",
+    "验证低操作门槛",
+    "避免早期扩充角色资产"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "未查到联运或授权入口，适合作为短局小队战斗设计参考。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "轻量射击活动",
+     "how": "保留三选一增益并把局外升级限定在当前活动。"
+    }
+   ]
+  },
+  "summary": "验证小队割草，不复刻重养成。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "先选择输出、坦克、辅助角色组成小队，再单手控制走位、自动射击清理怪群。每个关卡提供三选一天赋，利用随机强化和角色羁绊形成当局流派，并持续收集培养英雄。（基于商店介绍，未实际试玩）",
+   "level": "confirmed",
+   "source": "https://apps.apple.com/cn/app/%E6%98%8E%E6%97%A5%E7%89%B9%E6%94%BB%E9%98%9F2/id6796665456?uo=4"
+  },
+  {
+   "claim": "Apple 商店包体 1780.9 MB；上线 2026-12-21，并非额外下载量。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6796665456&country=cn"
+  },
+  {
+   "claim": "美术表现未实机核验的部分、8维成本分、差异化和业务建议均为分析估计。原作商业化触发未核实。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/cn/app/%E6%98%8E%E6%97%A5%E7%89%B9%E6%94%BB%E9%98%9F2/id6796665456?uo=4",
+  "https://itunes.apple.com/lookup?id=6796665456&country=cn"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "明日特攻队2_f04672"
+}

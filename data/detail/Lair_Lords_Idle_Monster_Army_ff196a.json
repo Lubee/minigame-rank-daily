@@ -1,0 +1,160 @@
+{
+ "schema_version": 1,
+ "name": "Lair Lords: Idle Monster Army",
+ "updated_at": "2026-12-23",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "GameLeap",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 96
+  },
+  "platform_app_ids": {
+   "android": "com.lair.lords"
+  },
+  "first_seen": "2026-12-22",
+  "appearances": 1,
+  "best_rank": 96,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "怪物军团和地牢题材，3D 表现估计",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 4,
+   "physics": 2,
+   "logic": 4,
+   "data": 5,
+   "server": 1,
+   "audio": 3
+  },
+  "dim_notes": {
+   "engine": "自动军团战斗与大量单位优化",
+   "art": "九位领主与不同小怪",
+   "anim": "群体移动、技能与阵亡效果",
+   "physics": "群体碰撞和队列不必复杂刚体",
+   "logic": "波次、50地牢、二选一解锁",
+   "data": "星级、离线掉落与重生永久成长",
+   "server": "原型可离线，服务类型未核实",
+   "audio": "技能和大规模碰撞音效节流"
+  },
+  "cost_score": 3.12,
+  "cost_level": "中",
+  "asset_notes": "九位领主与不同小怪；群体移动、技能与阵亡效果",
+  "notes": "原作商店描述为主要依据，实际引擎及表现未确认时明确标注；成本为小团队原型估计。"
+ },
+ "play": {
+  "core_loop": "敌对英雄不断进攻地牢，玩家升级小怪军团并从二选一中解锁单位，挑选具独特技能的领主迎战波次与 Boss。离线获取战利品，重生赚取符文推进永久升级。",
+  "highlights": [
+   "以地牢怪物视角抵御英雄，题材反转",
+   "数百单位碰撞形成堆数量感",
+   "二选一兵种加领主技能形成路线差异"
+  ],
+  "innovations": [
+   "反向扮演地牢守方，将放置军团和领主主动技能结合",
+   "重生加强永久成长，属于成熟放置结构"
+  ],
+  "target_user": "喜欢放置升级、军团对碰、轻策略塔防的玩家",
+  "monetization": "Google Play 标注广告；飞行宝箱和离线资源增收可作广告候选，但原作触发未核实。",
+  "lifecycle": "50 个地牢和转生目标支持中长期循环，实际留存未知。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "反向题材及不断增加单位容易制作吸量素材；完整永久成长设计成本较高。先验证一条地牢和三类兵种。",
+  "suggestions": [
+   "用原创宠物守城题材，保留单位分支选择",
+   "压缩永久成长成每局三次选择，先验证短局及大规模性能"
+  ],
+  "risks": [
+   "同屏单位导致低端设备性能下降",
+   "离线收益、重生和广告倍增可能破坏数值平衡"
+  ],
+  "effort": "25–40 人日（单路军团样关及成长，估算）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "单位数量增长能被直接看见"
+    },
+    {
+     "lens": "用户",
+     "text": "领主技能提供主动参与点，区别纯放置挂机"
+    },
+    {
+     "lens": "业务",
+     "text": "若有群体战斗基建可复用波次与对象池"
+    },
+    {
+     "lens": "业务",
+     "text": "先测三兵种可确定是否值得做长期经济"
+    }
+   ],
+   "how": [
+    "做一条路线三兵种，并对20/100/200单位测帧耗",
+    "比较主动领主技能与纯挂机的重玩，测试离线奖励倍增入口"
+   ],
+   "gain": [
+    "沉淀群体对象池",
+    "验证军团画面吸量素材",
+    "获取兵种分支选择数据",
+    "缓解永久数值失衡风险"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "GameLeap 有公开商店页，尚无代理合作证据。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "塔防活动",
+     "how": "将转生永久奖励改为活动周期累计积分。"
+    }
+   ]
+  },
+  "summary": "军团反转和兵种分支值得研究。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "敌对英雄不断进攻地牢，玩家升级小怪军团并从二选一中解锁单位，挑选具独特技能的领主迎战波次与 Boss。离线获取战利品，重生赚取符文推进永久升级。（基于商店介绍，未实际试玩）",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.lair.lords&hl=en&gl=US"
+  },
+  {
+   "claim": "美术表现未实机核验的部分、8维成本分、差异化和业务建议均为分析估计。原作商业化触发未核实。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.lair.lords&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Lair_Lords_Idle_Monster_Army_ff196a"
+}

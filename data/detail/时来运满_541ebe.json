@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "name": "时来运满",
+ "updated_at": "2026-12-23",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "路阳 霍",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 14
+  },
+  "platform_app_ids": {
+   "ios": "6846915997"
+  },
+  "first_seen": "2026-12-22",
+  "appearances": 1,
+  "best_rank": 14,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "新春童子、福团、庭院题材；3D 是原型表现估计，未核实截图",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 2,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "常用场景交互和采集框架",
+   "art": "约221MB，多个庭院与角色道具",
+   "anim": "清扫反馈与伙伴动作",
+   "physics": "收集碰撞范围即可，物理未证实",
+   "logic": "清扫、解锁庭院及区域目标",
+   "data": "道具、伙伴、持续加成",
+   "server": "商店未说明联网",
+   "audio": "节庆 BGM 与清扫音效可简化"
+  },
+  "cost_score": 2.62,
+  "cost_level": "中",
+  "asset_notes": "约221MB，多个庭院与角色道具；清扫反馈与伙伴动作",
+  "notes": "原作商店描述为主要依据，实际引擎及表现未确认时明确标注；成本为小团队原型估计。"
+ },
+ "play": {
+  "core_loop": "在不同庭院清扫尘团、捡取平安珠与福气，积累资源解锁更合适的工具和小扫帚伙伴，并通过清扫点亮尘团获得持续加成。",
+  "highlights": [
+   "从杂乱到清洁的进度可见",
+   "工具与帮手提升清扫效率",
+   "多个新春房间的内容目标"
+  ],
+  "innovations": [
+   "把清洁与节庆祈福、伙伴自动化结合"
+  ],
+  "target_user": "喜欢轻松清洁、节日题材及积累成长的玩家",
+  "monetization": "免费下载；官方资料未说明广告或内购触发。建议另测激励视频加速，不当作原版机制。",
+  "lifecycle": "节庆主题拉新较强，长期留存依赖工具成长与场景更新。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "清扫和资源成长适合短局 IAA，春节题材有季节性。宜先砍掉多庭院内容，验证清理反馈和伙伴效率。",
+  "suggestions": [
+   "改成农场清扫、宠物护理等全年题材",
+   "每局仅一个小庭院，把清扫奖励用于下局自动帮手"
+  ],
+  "risks": [
+   "过度依赖节日素材会缩短生命周期",
+   "清扫速度提高后可能失去目标感"
+  ],
+  "effort": "15–25 人日（单庭院原型，估算）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "污渍被逐步移除有明确的进度提示"
+    },
+    {
+     "lens": "用户",
+     "text": "帮手减少重复操作，让长局积累可以被感知"
+    },
+    {
+     "lens": "业务",
+     "text": "小范围场景和采集检测可复用现有 3D 基建"
+    },
+    {
+     "lens": "业务",
+     "text": "先测单场景能分辨是清洁反馈还是节庆主题带来复访"
+    }
+   ],
+   "how": [
+    "制作两种工具和一个帮手，比较首局清理时间及复玩率",
+    "在清扫结束后测试可选的倍奖广告与无广告对照"
+   ],
+   "gain": [
+    "沉淀清扫状态组件",
+    "识别最有效清洁反馈",
+    "校准帮手升级曲线",
+    "减少多场景美术试错"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "尚无发行合作证据；先测试全年题材的可迁移性。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "节日活动",
+     "how": "将清扫对象换成节日限定物件，保留工具升级。"
+    }
+   ]
+  },
+  "summary": "清洁加伙伴成长值得小范围试验。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "在不同庭院清扫尘团、捡取平安珠与福气，积累资源解锁更合适的工具和小扫帚伙伴，并通过清扫点亮尘团获得持续加成。（基于商店介绍，未实际试玩）",
+   "level": "confirmed",
+   "source": "https://apps.apple.com/cn/app/%E6%97%B6%E6%9D%A5%E8%BF%90%E6%BB%A1/id6846915997?uo=4"
+  },
+  {
+   "claim": "Apple 商店包体 220.8 MB；上线 2026-12-14，并非额外下载量。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6846915997&country=cn"
+  },
+  {
+   "claim": "美术表现未实机核验的部分、8维成本分、差异化和业务建议均为分析估计。原作商业化触发未核实。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/cn/app/%E6%97%B6%E6%9D%A5%E8%BF%90%E6%BB%A1/id6846915997?uo=4",
+  "https://itunes.apple.com/lookup?id=6846915997&country=cn"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "时来运满_541ebe"
+}

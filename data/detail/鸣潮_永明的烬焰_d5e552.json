@@ -1,0 +1,171 @@
+{
+ "schema_version": 1,
+ "name": "鸣潮:永明的烬焰",
+ "updated_at": "2026-12-23",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "库洛游戏",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 62
+  },
+  "platform_app_ids": {
+   "ios": "6450693428"
+  },
+  "first_seen": "2026-12-22",
+  "appearances": 1,
+  "best_rank": 62,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unreal 4",
+  "engine_evidence": "confirmed",
+  "dimension": "3D",
+  "art_style": "官方描述的高品质末日科幻开放世界，包体约3.44GB",
+  "dims": {
+   "engine": 5,
+   "art": 5,
+   "anim": 5,
+   "physics": 5,
+   "logic": 5,
+   "data": 5,
+   "server": 5,
+   "audio": 5
+  },
+  "dim_notes": {
+   "engine": "大型 UE 跨端开放世界",
+   "art": "约3.44GB 安装包不含全部下载量",
+   "anim": "高品质角色、战斗、剧情动画",
+   "physics": "机甲、摩托及立体探索",
+   "logic": "开放世界探索和复杂战斗",
+   "data": "长线角色、装备与内容",
+   "server": "跨平台产品，服务端细节不详",
+   "audio": "剧情配乐与大量语音"
+  },
+  "cost_score": 5.0,
+  "cost_level": "极高",
+  "asset_notes": "约3.44GB 安装包不含全部下载量；高品质角色、战斗、剧情动画",
+  "notes": "原作商店描述为主要依据，实际引擎及表现未确认时明确标注；成本为小团队原型估计。"
+ },
+ "play": {
+  "core_loop": "在开放世界探索不同区域，利用飞行、摩托和机甲变换移动方式，遭遇敌人进入高速动作战斗，同时推进剧情与新区域内容。",
+  "highlights": [
+   "从移动探索到战斗的状态切换",
+   "高机动载具扩展探索路径",
+   "技能和剧情演出提升沉浸感"
+  ],
+  "innovations": [
+   "新增年度篇章将机甲飞行、潜水和战斗模式结合；不是新上线游戏"
+  ],
+  "target_user": "追求开放世界探索、角色动作和长期叙事的玩家",
+  "monetization": "免费下载；本次不核实抽取、付费设计或广告位，不能当 IAA 案例。",
+  "lifecycle": "2024 年上线，2026 年年度更新；典型长期内容运营。"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "高品质开放世界和角色表现与纯 IAA 的研发、分发及回收模型不匹配。仅可研究单个移动与战斗转换机制。",
+  "suggestions": [
+   "缩为一条封闭赛道，将移动形态切换做成可见能力",
+   "独立验证机甲变形前后的速度和战斗反馈，不使用原作角色或素材"
+  ],
+  "risks": [
+   "重资源与持续更新成本极高",
+   "品牌、角色及资产授权风险"
+  ],
+  "effort": "完整产品远超 2–3 人团队；单机制原型约15–25人日（估算）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "玩家期待开放世界和角色品质，删去内容后价值不等价"
+    },
+    {
+     "lens": "用户",
+     "text": "形态切换本身有即时反馈但不需全世界"
+    },
+    {
+     "lens": "业务",
+     "text": "完整产品需要大规模管线与长期运营"
+    },
+    {
+     "lens": "业务",
+     "text": "借单机制能避免把重 IP 产品当低成本 IAA 竞品"
+    }
+   ],
+   "how": [
+    "搭一条障碍路线验证两种移动形态的辨识度",
+    "用原创角色做一次切换战斗原型，比较操作成功率"
+   ],
+   "gain": [
+    "避免大型开放世界投入",
+    "保留形态切换反馈经验",
+    "沉淀速度与镜头调校方法",
+    "明确大作不属于轻量复刻机会"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "高成本品牌游戏，未核实任何小游戏授权或代理通道。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "变形跑酷",
+     "how": "将机甲形态简化成两种通过不同地面障碍的移动模式。"
+    }
+   ]
+  },
+  "summary": "不做全量，仅参考形态切换。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "在开放世界探索不同区域，利用飞行、摩托和机甲变换移动方式，遭遇敌人进入高速动作战斗，同时推进剧情与新区域内容。（基于商店介绍，未实际试玩）",
+   "level": "confirmed",
+   "source": "https://apps.apple.com/cn/app/%E9%B8%A3%E6%BD%AE-%E6%B0%B8%E6%98%8E%E7%9A%84%E7%83%AC%E7%84%B0/id6450693428?uo=4"
+  },
+  {
+   "claim": "Apple 商店包体 3437.9 MB；上线 2024-05-21，并非额外下载量。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6450693428&country=cn"
+  },
+  {
+   "claim": "Epic 官方开发者访谈确认原作采用 Unreal Engine 4；当前更新未另行验证引擎版本。",
+   "level": "confirmed",
+   "source": "https://www.unrealengine.com/developer-interviews/exploring-the-post-apocalyptic-charm-of-asg-open-worlds-in-wuthering-waves"
+  },
+  {
+   "claim": "美术表现未实机核验的部分、8维成本分、差异化和业务建议均为分析估计。原作商业化触发未核实。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/cn/app/%E9%B8%A3%E6%BD%AE-%E6%B0%B8%E6%98%8E%E7%9A%84%E7%83%AC%E7%84%B0/id6450693428?uo=4",
+  "https://itunes.apple.com/lookup?id=6450693428&country=cn",
+  "https://www.unrealengine.com/developer-interviews/exploring-the-post-apocalyptic-charm-of-asg-open-worlds-in-wuthering-waves"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "鸣潮_永明的烬焰_d5e552"
+}

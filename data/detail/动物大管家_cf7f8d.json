@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "name": "动物大管家",
+ "updated_at": "2026-12-23",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "深圳市星糖网络科技有限公司",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 56
+  },
+  "platform_app_ids": {
+   "ios": "6787017389"
+  },
+  "first_seen": "2026-12-22",
+  "appearances": 1,
+  "best_rank": 56,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "可爱宠物、手办拼装题材，表现维度估计；包体约830MB",
+  "dims": {
+   "engine": 3,
+   "art": 5,
+   "anim": 4,
+   "physics": 2,
+   "logic": 4,
+   "data": 4,
+   "server": 2,
+   "audio": 3
+  },
+  "dim_notes": {
+   "engine": "养成及收藏拼装系统可模块化",
+   "art": "约830MB，动物、手办及底座素材量大",
+   "anim": "动物成长和互动动画",
+   "physics": "拼装可能是吸附或 UI，未实测",
+   "logic": "养成、收集及拼装流程",
+   "data": "成长节奏、会员与广告权益",
+   "server": "订阅需要平台接入，在线范围未知",
+   "audio": "宠物互动与环境音"
+  },
+  "cost_score": 3.38,
+  "cost_level": "中",
+  "asset_notes": "约830MB，动物、手办及底座素材量大；动物成长和互动动画",
+  "notes": "原作商店描述为主要依据，实际引擎及表现未确认时明确标注；成本为小团队原型估计。"
+ },
+ "play": {
+  "core_loop": "救助、照料小动物并等待其健康成长，收集每只动物凝结的信物，与底座组合成专属手办，再记录收藏成果并继续照料新的动物。",
+  "highlights": [
+   "宠物成长后获得独特信物",
+   "拼装手办形成具体收藏目标",
+   "强调照料优先而非产量"
+  ],
+  "innovations": [
+   "用宠物成长产物连接手工收藏，不只做经营收益"
+  ],
+  "target_user": "偏好疗愈、宠物收藏与装饰的玩家",
+  "monetization": "商店描述列 VIP 月卡及30天免广告订阅，属于广告＋订阅混合；广告触发未核实。",
+  "lifecycle": "偏长期陪伴与收藏，依赖动物品种和手办系列更新。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "宠物信物与组合收藏具有明确差异，可迁移至轻量经营。原作约830MB且订阅体系较重，先做三只动物和少量手办。",
+  "suggestions": [
+   "每只宠物一种部件，以装配图鉴作为明确完成目标",
+   "去掉订阅，用可选广告获得装饰资源，避免强迫加速宠物"
+  ],
+  "risks": [
+   "宠物、动作及收藏素材成本",
+   "等待过长可能让纯 IAA 玩家流失"
+  ],
+  "effort": "30–45 人日（3种宠物及小收藏原型，估算）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "动物照料给予情感目标而非纯数值增长"
+    },
+    {
+     "lens": "用户",
+     "text": "信物拼装能让照料成果成为可展示资产"
+    },
+    {
+     "lens": "业务",
+     "text": "既有图鉴系统可复用，只新增部件组合"
+    },
+    {
+     "lens": "业务",
+     "text": "原作会员及素材规模较重，应先验证轻量循环"
+    }
+   ],
+   "how": [
+    "设计三种宠物到三个手办的收集路径，记录首件完成耗时",
+    "测试装饰部件自选和可选倍奖入口，不改变宠物照料节奏"
+   ],
+   "gain": [
+    "验证收藏转化的完成率",
+    "复用组合图鉴组件",
+    "区分装扮与成长激励",
+    "降低海量宠物资源投入"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "存在订阅与广告模式，未有合作资质或代理线索。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "宠物主题收藏活动",
+     "how": "照料活动宠物后收集部件，拼出限期纪念手办。"
+    }
+   ]
+  },
+  "summary": "照料到手办收藏是主要借鉴点。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "救助、照料小动物并等待其健康成长，收集每只动物凝结的信物，与底座组合成专属手办，再记录收藏成果并继续照料新的动物。（基于商店介绍，未实际试玩）",
+   "level": "confirmed",
+   "source": "https://apps.apple.com/cn/app/%E5%8A%A8%E7%89%A9%E5%A4%A7%E7%AE%A1%E5%AE%B6/id6787017389?uo=4"
+  },
+  {
+   "claim": "Apple 商店包体 829.6 MB；上线 2026-12-21，并非额外下载量。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6787017389&country=cn"
+  },
+  {
+   "claim": "美术表现未实机核验的部分、8维成本分、差异化和业务建议均为分析估计。原作商业化触发未核实。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/cn/app/%E5%8A%A8%E7%89%A9%E5%A4%A7%E7%AE%A1%E5%AE%B6/id6787017389?uo=4",
+  "https://itunes.apple.com/lookup?id=6787017389&country=cn"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "动物大管家_cf7f8d"
+}

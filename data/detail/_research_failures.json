@@ -1000,5 +1000,57 @@
   "acceptance_stopped": true,
   "acceptance_stop_reason": "榜位与宣传语均未说明玩法。",
   "acceptance_task_id": "workbuddy-2026-12-22-20"
+ },
+ "灵动闯一关": {
+  "name": "灵动闯一关",
+  "rounds": {
+   "acceptance:2026-12-23:review1": {
+    "type": "acceptance_rejection",
+    "reason": "原交回明确无法确认核心循环，复核仅榜位及泛闯关宣传，不能建立玩法档案。",
+    "recorded_at": "2026-12-23"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "原交回明确无法确认核心循环，复核仅榜位及泛闯关宣传，不能建立玩法档案。",
+  "acceptance_task_id": "workbuddy-2026-12-23-20"
+ },
+ "指尖狂点脑力狂飙": {
+  "name": "指尖狂点脑力狂飙",
+  "rounds": {
+   "acceptance:2026-12-23:review1": {
+    "type": "acceptance_rejection",
+    "reason": "只有超休闲类别与榜位，连点、答题或合集均无法判断。",
+    "recorded_at": "2026-12-23"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "只有超休闲类别与榜位，连点、答题或合集均无法判断。",
+  "acceptance_task_id": "workbuddy-2026-12-23-20"
+ },
+ "耍坏脑洞来闯关": {
+  "name": "耍坏脑洞来闯关",
+  "rounds": {
+   "acceptance:2026-12-23:review1": {
+    "type": "acceptance_rejection",
+    "reason": "仅同厂其他作品的脑洞玩法与本作榜位，无本作操作证据；不移植同厂机制。",
+    "recorded_at": "2026-12-23"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "仅同厂其他作品的脑洞玩法与本作榜位，无本作操作证据；不移植同厂机制。",
+  "acceptance_task_id": "workbuddy-2026-12-23-20"
+ },
+ "武器进化升级": {
+  "name": "武器进化升级",
+  "rounds": {
+   "acceptance:2026-12-23:review1": {
+    "type": "acceptance_rejection",
+    "reason": "情报站明写无专门介绍；只有名称和同厂其他作品，不足以支持打怪、开箱、武器进化路径等核心循环。",
+    "recorded_at": "2026-12-23"
+   }
+  },
+  "acceptance_stopped": true,
+  "acceptance_stop_reason": "情报站明写无专门介绍；只有名称和同厂其他作品，不足以支持打怪、开箱、武器进化路径等核心循环。",
+  "acceptance_task_id": "workbuddy-2026-12-23-20"
  }
 }

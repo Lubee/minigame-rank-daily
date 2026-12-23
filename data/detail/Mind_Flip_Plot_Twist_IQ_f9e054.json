@@ -1,0 +1,159 @@
+{
+ "schema_version": 1,
+ "name": "Mind Flip: Plot Twist IQ",
+ "updated_at": "2026-12-23",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Amobear Game Global",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 97
+  },
+  "platform_app_ids": {
+   "android": "com.trickylab2.mindflip.puzzle"
+  },
+  "first_seen": "2026-12-22",
+  "appearances": 1,
+  "best_rank": 97,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "视觉谜题与情境反转，二维表现估计",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 4,
+   "data": 1,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "常规点击拖拽框架",
+   "art": "反转剧情插图及角色场景",
+   "anim": "状态切换和成功动画",
+   "physics": "简单热区、拖拽与判定",
+   "logic": "每关异构谜题需配置或脚本",
+   "data": "成长线未确认",
+   "server": "原型单机可行，原作未实测",
+   "audio": "短局反馈和喜剧音效"
+  },
+  "cost_score": 2.0,
+  "cost_level": "低",
+  "asset_notes": "反转剧情插图及角色场景；状态切换和成功动画",
+  "notes": "原作商店描述为主要依据，实际引擎及表现未确认时明确标注；成本为小团队原型估计。"
+ },
+ "play": {
+  "core_loop": "阅读短场景或问题，寻找隐藏线索，尝试非直觉的点击、拖拽或其他交互解决逻辑、救援与迷你游戏谜题；通关进入下一种反转场景。",
+  "highlights": [
+   "第一直觉常是陷阱，正确解法使结果反转",
+   "点击拖拽易上手而题型持续变化",
+   "短局成功后的发现感"
+  ],
+  "innovations": [
+   "无实质全新品类，属于反套路脑洞题的多题型执行"
+  ],
+  "target_user": "碎片时间及喜爱反常识短谜题、搞笑反转的玩家",
+  "monetization": "Google Play 显示内购标记，具体付费内容与广告形式未核实。",
+  "lifecycle": "多题型短局，依赖持续供给新谜题。"
+ },
+ "clone": {
+  "verdict": "微创新",
+  "rationale": "脑洞闯关成熟且易同质化，真正难点是公平解答和题库生产。可借反转结构用于活动或素材测试，不宜先开完整项目。",
+  "suggestions": [
+   "先围绕一种原创场景做10个反套路谜题",
+   "每题提供可见线索和交互反馈，尽量避免隐藏热区猜测"
+  ],
+  "risks": [
+   "题目不可预测可能变成无依据试错",
+   "剧情反转需要持续创意生产"
+  ],
+  "effort": "12–20 人日（10–20个场景，估算）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "反转结果带来短视频式发现感"
+    },
+    {
+     "lens": "用户",
+     "text": "点击拖拽易于移植，难度主要靠题目设计"
+    },
+    {
+     "lens": "业务",
+     "text": "异构关卡可作为现有产品的每日活动"
+    },
+    {
+     "lens": "业务",
+     "text": "先测试少量场景能评估自有内容创作产能"
+    }
+   ],
+   "how": [
+    "制作10关的线索可见与隐藏对照，测错误点击次数",
+    "用3个反转素材测试点击率与实际通关落差"
+   ],
+   "gain": [
+    "沉淀热区与状态机模块",
+    "筛选可传播反转样例",
+    "避免大题库先行投入",
+    "建立题目公平性检查清单"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "未发现正式联运渠道，先分析素材和榜单走势。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "每日脑洞挑战",
+     "how": "每天轮换一题，以揭晓反转的动画作为结算反馈。"
+    }
+   ]
+  },
+  "summary": "借反转题做活动，先测公平性。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "阅读短场景或问题，寻找隐藏线索，尝试非直觉的点击、拖拽或其他交互解决逻辑、救援与迷你游戏谜题；通关进入下一种反转场景。（基于商店介绍，未实际试玩）",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.trickylab2.mindflip.puzzle&hl=en&gl=US"
+  },
+  {
+   "claim": "美术表现未实机核验的部分、8维成本分、差异化和业务建议均为分析估计。原作商业化触发未核实。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.trickylab2.mindflip.puzzle&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Mind_Flip_Plot_Twist_IQ_f9e054"
+}

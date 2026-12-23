@@ -1,0 +1,160 @@
+{
+ "schema_version": 1,
+ "name": "Her Solitaire: Sort & Stories",
+ "updated_at": "2026-12-23",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "PHOYOO",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 90
+  },
+  "platform_app_ids": {
+   "android": "com.her.solitaire.sort.story.makeover"
+  },
+  "first_seen": "2026-12-22",
+  "appearances": 1,
+  "best_rank": 90,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "彩色图片牌、换装和家居装饰；二维表现估计",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 4,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "牌列和分类槽可用常规框架",
+   "art": "主题图卡与改造插画",
+   "anim": "拖放、堆叠消失与装潢变化",
+   "physics": "规则驱动，无需刚体",
+   "logic": "隐藏牌、类别完成、步数和可解性",
+   "data": "通关奖励兑换装潢及剧情",
+   "server": "是否联网未说明，原型可本地",
+   "audio": "翻牌与完成反馈"
+  },
+  "cost_score": 2.25,
+  "cost_level": "低",
+  "asset_notes": "主题图卡与改造插画；拖放、堆叠消失与装潢变化",
+  "notes": "原作商店描述为主要依据，实际引擎及表现未确认时明确标注；成本为小团队原型估计。"
+ },
+ "play": {
+  "core_loop": "把类别牌放入上方空槽，将主题相同的图片牌拖放归类或在底部堆叠，用翻牌入口暴露未出现的牌，在步数上限内完成所有类别。通关奖励解锁换装、家具和剧情章节。",
+  "highlights": [
+   "类别槽将语义归类目标直接可视化",
+   "翻牌与同类暂存带来顺序决策",
+   "整理牌面得到奖励后改造房间"
+  ],
+  "innovations": [
+   "将图片语义分类与接龙牌堆、步数限制组合",
+   "通关驱动人物故事与空间改造"
+  ],
+  "target_user": "喜欢整理归类、轻度计划和装饰剧情的休闲玩家",
+  "monetization": "Google Play 标注广告及内购，具体广告位及奖励配置未核实。",
+  "lifecycle": "关卡短循环，换装装修和章节提供持续目标。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "分类牌槽与有限步数提供明确差异，适合纯 IAA 的短局。原作剧情装修资源较重，可先去掉故事线验证分类乐趣。",
+  "suggestions": [
+   "改为菜品、动物或工具的语义分类，不只颜色匹配",
+   "保留有限步数与翻牌，增加关卡生成可解性检查"
+  ],
+  "risks": [
+   "图标归类歧义导致非操作性失败",
+   "牌堆可解性和步数限制需要关卡校验"
+  ],
+  "effort": "15–25 人日（60个样关与图标素材，估算）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "图片语义匹配降低文字门槛"
+    },
+    {
+     "lens": "用户",
+     "text": "翻牌和同类暂存让玩家能主动规划"
+    },
+    {
+     "lens": "业务",
+     "text": "分类槽与堆叠模块可直接用于现有消除基建"
+    },
+    {
+     "lens": "业务",
+     "text": "比重装修更适合先用样关检验 IAA 素材和首局留存"
+    }
+   ],
+   "how": [
+    "用三类图片牌、两个分类槽做样关，测试类别误判和失败原因",
+    "对有限步数与无步数模式做首五关 A/B，再测可选加步广告"
+   ],
+   "gain": [
+    "沉淀类别槽模块",
+    "降低新题材换皮逻辑成本",
+    "获得加步广告触发依据",
+    "建立牌堆可解性验证器"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "PHOYOO 商店已上架，未获发行合作证据，先跟踪榜位。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "早教分类",
+     "how": "用物品归类和类别图标替换剧情改造奖励。"
+    }
+   ]
+  },
+  "summary": "语义分类牌槽值得优先立项验证。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "把类别牌放入上方空槽，将主题相同的图片牌拖放归类或在底部堆叠，用翻牌入口暴露未出现的牌，在步数上限内完成所有类别。通关奖励解锁换装、家具和剧情章节。（基于商店介绍，未实际试玩）",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.her.solitaire.sort.story.makeover&hl=en&gl=US"
+  },
+  {
+   "claim": "美术表现未实机核验的部分、8维成本分、差异化和业务建议均为分析估计。原作商业化触发未核实。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.her.solitaire.sort.story.makeover&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Her_Solitaire_Sort_Stories_8f0daf"
+}

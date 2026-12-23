@@ -1,0 +1,160 @@
+{
+ "schema_version": 1,
+ "name": "Tangle Puzzle - Untangle Lines",
+ "updated_at": "2026-12-23",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Easybrain",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 94
+  },
+  "platform_app_ids": {
+   "android": "com.easybrain.tangle.puzzle.game"
+  },
+  "first_seen": "2026-12-22",
+  "appearances": 1,
+  "best_rank": 94,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "彩色线条组成图案，二维表现由规则推断",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 4,
+   "data": 1,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "常规 2D 线条绘制",
+   "art": "彩线图画与线结图标",
+   "anim": "线结滑动动画",
+   "physics": "判定为路径阻塞，不需要模拟真实绳物理",
+   "logic": "依赖拓扑和可解性生成检查",
+   "data": "只有关卡、生命和提示",
+   "server": "原型无必需在线",
+   "audio": "滑线与清空反馈"
+  },
+  "cost_score": 1.88,
+  "cost_level": "低",
+  "asset_notes": "彩线图画与线结图标；线结滑动动画",
+  "notes": "原作商店描述为主要依据，实际引擎及表现未确认时明确标注；成本为小团队原型估计。"
+ },
+ "play": {
+  "core_loop": "点击绳子一端的结点，让它沿原路径滑向另一端并移除；只有其他绳结会阻挡，交叉线本身不会。错误移动损失一条生命，利用提示、缩放和正确顺序清空线图。",
+  "highlights": [
+   "交叉线不阻挡，只有结点才阻挡，规则有反直觉亮点",
+   "每条移除后图画更简洁",
+   "边缘到中心的拆解顺序形成策略"
+  ],
+  "innovations": [
+   "把解绳物理改成明确路径依赖与点选顺序",
+   "以彩线图画构成可读关卡而非真实绳结模拟"
+  ],
+  "target_user": "喜欢拔箭头、拆除顺序与低压力逻辑题的玩家",
+  "monetization": "商店有广告；官方说明三条生命、提示及额外生命，具体是否通过激励视频取得未核实。",
+  "lifecycle": "短局解谜，寿命由关卡生成和图案多样性决定。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "规则足够清楚、无需真实物理、可程序生成关卡，适合 IAA 研发。应借阻挡关系而非直接复制线图素材。",
+  "suggestions": [
+   "用管道、车道或彩绘线条做原创主题",
+   "以逆向生成依赖图确保每关有解，再逐步提升结点交叉密度"
+  ],
+  "risks": [
+   "线结与交叉的视觉区别必须明确",
+   "难度生成若不控制可能退化为随机试错"
+  ],
+  "effort": "10–18 人日（含生成器和首批样关，估算）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "每次拔除即减少障碍，形成连贯的清空反馈"
+    },
+    {
+     "lens": "用户",
+     "text": "规则强调结点优先，玩家能从错误学会观察"
+    },
+    {
+     "lens": "业务",
+     "text": "现有 2D 点击和路径动画足以承载原型"
+    },
+    {
+     "lens": "业务",
+     "text": "无需模拟绳物理，可把研发投入放在生成和难度"
+    }
+   ],
+   "how": [
+    "实现结点依赖图及逆向生成，输出50个有解样关",
+    "记录误触位置与三命耗尽点，测试提示或额外生命的自愿广告入口"
+   ],
+   "gain": [
+    "沉淀可解关卡生成器",
+    "减少真实物理调试",
+    "验证失败提示的清晰度",
+    "提取低成本可批量生成素材"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "Easybrain 已公开上架，未见合作开放信息；先跟踪榜单及试玩。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "轻量拆线谜题",
+     "how": "把线结替换为不同颜色的插头，保持只阻挡端点的核心。"
+    }
+   ]
+  },
+  "summary": "低成本高可读的顺序拆除优先验证。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "点击绳子一端的结点，让它沿原路径滑向另一端并移除；只有其他绳结会阻挡，交叉线本身不会。错误移动损失一条生命，利用提示、缩放和正确顺序清空线图。（基于商店介绍，未实际试玩）",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.easybrain.tangle.puzzle.game&hl=en&gl=US"
+  },
+  {
+   "claim": "美术表现未实机核验的部分、8维成本分、差异化和业务建议均为分析估计。原作商业化触发未核实。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.easybrain.tangle.puzzle.game&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Tangle_Puzzle_Untangle_Lines_f2736e"
+}

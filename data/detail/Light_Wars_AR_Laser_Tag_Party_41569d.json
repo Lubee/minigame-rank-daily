@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "name": "Light Wars AR Laser Tag Party",
+ "updated_at": "2026-12-23",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "MagicLabSolutions",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 11
+  },
+  "platform_app_ids": {
+   "ios": "6849102977"
+  },
+  "first_seen": "2026-12-22",
+  "appearances": 1,
+  "best_rank": 11,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "AR 实景叠加虚拟 3D 对手；材质风格以官方介绍为准，未看实机",
+  "dims": {
+   "engine": 5,
+   "art": 2,
+   "anim": 3,
+   "physics": 4,
+   "logic": 4,
+   "data": 2,
+   "server": 3,
+   "audio": 3
+  },
+  "dim_notes": {
+   "engine": "AR 平面扫描、真实场景遮挡与同室同步需专门实现",
+   "art": "约28MB，实景替代大量场景资源",
+   "anim": "无人机与坦克运动和命中反馈",
+   "physics": "真实表面遮挡与空间判定复杂",
+   "logic": "单机波次、合作与对战要分别设计",
+   "data": "分数和波次为主",
+   "server": "近距离设备直连、同室联机",
+   "audio": "空间音效与震感"
+  },
+  "cost_score": 3.25,
+  "cost_level": "中",
+  "asset_notes": "约28MB，实景替代大量场景资源；无人机与坦克运动和命中反馈",
+  "notes": "原作商店描述为主要依据，实际引擎及表现未确认时明确标注；成本为小团队原型估计。"
+ },
+ "play": {
+  "core_loop": "用手机摄像头扫描真实房间，在增强现实场景中躲避并点击射击来袭敌人；单人闯波次，也可同室合作计分或先得五分的对战。通过移动拾取能量补充资源。",
+  "highlights": [
+   "真实房间的障碍成为掩体",
+   "同一场景的协作得分与即时命中反馈",
+   "坐姿模式降低参与门槛"
+  ],
+  "innovations": [
+   "将真实空间几何融入关卡而非固定地图",
+   "无需帐号和公网的同室联机"
+  ],
+  "target_user": "家庭聚会和具备兼容 iPhone 的轻竞技玩家",
+  "monetization": "官方明确免费、无广告及内购；商业化并非现成 IAA 方案。",
+  "lifecycle": "短局社交驱动，长期活跃依赖设备覆盖与同室伙伴。"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "AR 遮挡和设备联机是产品核心，单纯复刻会承担平台适配成本。纯 IAA 应优先保留短局规则，而非重建 AR。",
+  "suggestions": [
+   "用虚拟房间替代实景扫描，固定障碍作为策略要素",
+   "保留合作积分及低门槛坐姿操作，测双人短局是否有价值"
+  ],
+  "risks": [
+   "AR 设备差异、空间安全与权限门槛",
+   "无现成变现经验且多人到场条件限制流量"
+  ],
+  "effort": "60–100 人日以上（含 AR 原型及多设备测试，估算）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "真实空间是新鲜感来源，拆掉 AR 后无法照搬体验"
+    },
+    {
+     "lens": "用户",
+     "text": "坐姿模式说明低操作负担仍可保留"
+    },
+    {
+     "lens": "业务",
+     "text": "同室联机与 AR 检测需要额外开发，不符合轻量小游戏验证成本"
+    },
+    {
+     "lens": "业务",
+     "text": "可先验证虚拟空间短局，避免为未经证实的 IAA 模型投入"
+    }
+   ],
+   "how": [
+    "实现固定虚拟房间的遮挡与波次原型，对比有无掩体的完成率",
+    "比较单人和本地双人积分挑战的重复开局意愿"
+   ],
+   "gain": [
+    "避开 AR 兼容成本",
+    "沉淀可读遮挡提示",
+    "复用短回合计分",
+    "保留低操作门槛验证路线"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "官方未显示广告或付费入口，尚无可确认的小游戏合作需求。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "家庭聚会小游戏",
+     "how": "把实景定位改成固定场景的同屏目标挑战。"
+    }
+   ]
+  },
+  "summary": "只借短局计分，不做完整 AR。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "用手机摄像头扫描真实房间，在增强现实场景中躲避并点击射击来袭敌人；单人闯波次，也可同室合作计分或先得五分的对战。通过移动拾取能量补充资源。（基于商店介绍，未实际试玩）",
+   "level": "confirmed",
+   "source": "https://apps.apple.com/jp/app/light-wars-ar-laser-tag-party/id6849102977?uo=4"
+  },
+  {
+   "claim": "Apple 商店包体 28.2 MB；上线 2026-12-20，并非额外下载量。",
+   "level": "confirmed",
+   "source": "https://itunes.apple.com/lookup?id=6849102977&country=jp"
+  },
+  {
+   "claim": "美术表现未实机核验的部分、8维成本分、差异化和业务建议均为分析估计。原作商业化触发未核实。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/jp/app/light-wars-ar-laser-tag-party/id6849102977?uo=4",
+  "https://itunes.apple.com/lookup?id=6849102977&country=jp"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Light_Wars_AR_Laser_Tag_Party_41569d"
+}

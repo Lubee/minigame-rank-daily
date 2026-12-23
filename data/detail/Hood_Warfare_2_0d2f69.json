@@ -1,0 +1,158 @@
+{
+ "schema_version": 1,
+ "name": "Hood Warfare 2",
+ "updated_at": "2026-12-23",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "SERNIO LLC",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 72
+  },
+  "platform_app_ids": {
+   "android": "com.serniollc.hoodwarfare"
+  },
+  "first_seen": "2026-12-22",
+  "appearances": 1,
+  "best_rank": 72,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "官方 3D 城市街区动作表现；具体画风未实机确认",
+  "dims": {
+   "engine": 4,
+   "art": 4,
+   "anim": 4,
+   "physics": 3,
+   "logic": 4,
+   "data": 3,
+   "server": 5,
+   "audio": 3
+  },
+  "dim_notes": {
+   "engine": "城市战斗及多人同步需要框架",
+   "art": "3D 城市、角色、装备",
+   "anim": "格斗射击反馈及受击",
+   "physics": "运动碰撞和命中",
+   "logic": "开放区域战斗和挑战",
+   "data": "技能、装备及声望",
+   "server": "描述明确有其他玩家；具体网络架构未核实",
+   "audio": "环境及战斗音效"
+  },
+  "cost_score": 3.75,
+  "cost_level": "高",
+  "asset_notes": "3D 城市、角色、装备；格斗射击反馈及受击",
+  "notes": "原作商店描述为主要依据，实际引擎及表现未确认时明确标注；成本为小团队原型估计。"
+ },
+ "play": {
+  "core_loop": "在多个城市区域探索并迎接战斗挑战，通过对抗敌人与其他玩家提升技能、收集装备并积累声望，再尝试更难的挑战。具体胜负与匹配规则未说明。",
+  "highlights": [
+   "城市区域探索与战斗转换",
+   "不同装备与技能提供成长动机"
+  ],
+  "innovations": [
+   "未确认超出成熟城市动作对战的实质创新"
+  ],
+  "target_user": "偏好城市动作、挑战和竞技的玩家",
+  "monetization": "谷歌页面标注含广告；具体广告位、内购和匹配规则尚未核实。",
+  "lifecycle": "可能依赖挑战与成长，长期是否有赛季未证实。"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "开放城市和多人战斗都超出轻量小游戏常规成本，玩法差异尚不突出。建议先独立验证可控的小场景战斗。",
+  "suggestions": [
+   "抽象为单场景、单目标挑战，原创题材避免同质",
+   "以 AI 敌人替代实时多人，同步成本留待后续验证"
+  ],
+  "risks": [
+   "多人同步和反作弊成本",
+   "城市暴力题材需注意平台审核"
+  ],
+  "effort": "40–65 人日（单场景原型，估算；不含真实多人）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "竞技吸引力可能来自真实对手，AI 替代未必成立"
+    },
+    {
+     "lens": "用户",
+     "text": "城市探索动机需要空间与任务设计支持"
+    },
+    {
+     "lens": "业务",
+     "text": "多人与大地图的开发支出明显高于轻玩法"
+    },
+    {
+     "lens": "业务",
+     "text": "可只取声望挑战，不需要立刻增加联网架构"
+    }
+   ],
+   "how": [
+    "以虚构封闭竞技场测试短局对抗和挑战任务",
+    "先用 AI 对手测试复玩率，达标才评估联网"
+   ],
+   "gain": [
+    "避免多人服务端早期投入",
+    "明确挑战任务是否能驱动复玩",
+    "保留可复用对手 AI 设计",
+    "规避大地图素材和审核风险"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "尚未找到合作入口或独特可迁移机制，不建议投入商务跟进。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "单人街区挑战",
+     "how": "将声望成长替换为完成限定挑战的星级评价。"
+    }
+   ]
+  },
+  "summary": "只试短局挑战，暂不做联网城市。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "在多个城市区域探索并迎接战斗挑战，通过对抗敌人与其他玩家提升技能、收集装备并积累声望，再尝试更难的挑战。具体胜负与匹配规则未说明。（基于商店介绍，未实际试玩）",
+   "level": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.serniollc.hoodwarfare&hl=en&gl=US"
+  },
+  {
+   "claim": "美术表现未实机核验的部分、8维成本分、差异化和业务建议均为分析估计。原作商业化触发未核实。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.serniollc.hoodwarfare&hl=en&gl=US"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Hood_Warfare_2_0d2f69"
+}
