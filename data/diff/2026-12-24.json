@@ -1,0 +1,2187 @@
+{
+  "date": "2026-12-24",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 100,
+          "name": "浇灭太阳正版游戏",
+          "category": "休闲",
+          "category_rank": 69,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "个人开发者",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/57922de6cb2d900c7b8a1aee9953b785",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 100,
+          "name": "热血江湖传",
+          "category": "角色",
+          "category_rank": 38,
+          "subcategory": "ARPG",
+          "slogan": "",
+          "publisher": "江西贪玩信息技术有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/5062b4be3ba4aff72307af7a10029028",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 89,
+          "name": "极速方块消",
+          "category": "休闲",
+          "category_rank": 79,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州雅禾信息科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/ec5d79427f72dd19cdc710f9edd30460",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 91,
+          "name": "怪奇传说",
+          "category": "角色",
+          "category_rank": 1,
+          "subcategory": "ARPG",
+          "slogan": "",
+          "publisher": "",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f503ccd66ab77535f4729f69cced5f45",
+          "change_direction": "flat"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 100,
+          "name": "箭头每一面",
+          "category": "休闲",
+          "category_rank": 88,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "北京创游互娱科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/79e1099499c19c3b3fc05cb32bd9f590",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 89,
+          "name": "极速方块消",
+          "category": "休闲",
+          "category_rank": 79,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州雅禾信息科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/ec5d79427f72dd19cdc710f9edd30460",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 100,
+          "name": "箭头每一面",
+          "category": "休闲",
+          "category_rank": 88,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "北京创游互娱科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/79e1099499c19c3b3fc05cb32bd9f590",
+          "change_direction": "flat"
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 1,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 89,
+          "name": "极速方块消",
+          "category": "休闲",
+          "category_rank": 79,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州雅禾信息科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/ec5d79427f72dd19cdc710f9edd30460",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 91,
+          "name": "怪奇传说",
+          "category": "角色",
+          "category_rank": 1,
+          "subcategory": "ARPG",
+          "slogan": "",
+          "publisher": "",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f503ccd66ab77535f4729f69cced5f45",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 9,
+          "name": "千年老二",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "每一个选择，都是一场脑力博弈！",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/a487d96b99523d7c47e24c9e7e79c4c7",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "我能玩通关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "一炮下去全碎了，这解压感谁懂啊！",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/65820ed998fd860ad4fcc57672e22b8d",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 51,
+          "name": "老六烧脑解谜",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "肆意宣判，法庭大乱斗",
+          "publisher": "北京互动天娱科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/205d05f1c6ad5ad48c09a1aec4612f1e",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 59,
+          "name": "闲趣时光",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "本想撸猫解压，结果被它拿捏！",
+          "publisher": "个人开发者",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f5a3febfa57c340f837e4b3a1e79d1e8",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 62,
+          "name": "游你好看",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "逻辑为王，真相只有一个！",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/fb3e836bf1c9e00e167ea6cf740c2203",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 77,
+          "name": "脑洞我在行",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "操控豆腐躲开大厨菜刀，擦边连躲冲完三米挑战！",
+          "publisher": "青岛发掘者网络技术有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/36d8e9ed6435f886668cb822bc9ed47d",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 99,
+          "name": "什么垃圾游戏",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "这是一款益智休闲解压剥蛋壳小游戏",
+          "publisher": "厦门益点网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/5f234fb852f89eefc12db4c9631779f0",
+          "change_direction": "flat"
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 37,
+          "name": "卷腿就跑",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "化身牛奶特工穿梭楼宇，开启魔性刺激的冒险闯关之旅！",
+          "publisher": "厦门冰柠科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/907c885d5c24bda582c6aaae378215dd",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 50,
+          "name": "奇妙脑洞大挑战",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "创意美发 DIY，解锁百变颜值！",
+          "publisher": "厦门猫咪游网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/9e3f2832cd6145b6f73a6de9236fea53",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 72,
+          "name": "机甲最终对决",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "一款趣味布偶物理刀剑动作小游戏",
+          "publisher": "厦门御钦网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/9a2595dcddfae380e4b1e43d9d6ed2c7",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 92,
+          "name": "造字英雄",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "造字为兵，合字成将！三国英雄齐上阵，激情对战很上头！",
+          "publisher": "广州市舒文岛网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/33b5157277216f5049d8ef0410426df7",
+          "change_direction": "flat"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 4,
+          "name": "啤酒饮料矿泉水嘞",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "麻烦把腿收一收!",
+          "publisher": "北京起跃文化有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/897b4575dae897cf24fe606fa5cbbbe4",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 5,
+          "name": "我不是菜鸟",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "疯狂的鸽子，无限体力畅玩版！！！",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/4727789a78959bfcde8fb60833bce275",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 8,
+          "name": "这把有点秀",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "这边有点难！",
+          "publisher": "重庆希鲁鲁克科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/b140ab8a4ab212b4f3494e99f9d33642",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 22,
+          "name": "加油小球球",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "物理碰撞球球",
+          "publisher": "重庆希鲁鲁克科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f21d30f662714be3ae930cdefde8866f",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 23,
+          "name": "掌勺人生",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "小游戏是休闲益智类游戏",
+          "publisher": "长沙指色网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/66e9f12004b47ce101d322fe1e5c6d07",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 58,
+          "name": "我养龙贼6",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "是一款可以体验恐龙放置养成的游戏。",
+          "publisher": "成都鱼游濠上科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/bd11b55a034720b913e5a32c29eba5d9",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 82,
+          "name": "云屿巧寻通路",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "吃苹果变长身体，巧寻路线抵达出口！",
+          "publisher": "杭州马尔比斯奶糖网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/947306e1670605220ddc70eb13f2fec4",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 85,
+          "name": "灵画师",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "RPG赛道头部产品，近期月均流水在千万以上级别，有稳定的玩家群体",
+          "publisher": "广州光游网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/09dcdbad4d4ebe195a2c33ad64fd1ff2",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 88,
+          "name": "全能高玩",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "这关太难了！",
+          "publisher": "重庆希鲁鲁克科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/b294fd6b8781fb0aa01d4e5013641c1c",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 90,
+          "name": "子弹落下来",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "是一款趣味十足的休闲益智小游戏",
+          "publisher": "深圳市指点天下科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/aac883a96955d6ddf7fe78be68920124",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 93,
+          "name": "巨鲲大亨",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "一款轻松休闲的养鲲合成手游",
+          "publisher": "日照燊林网络科技服务有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/b73165150f36b479d54e1b525c397574",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 96,
+          "name": "解压火锅店",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "超好玩的消除小游戏。",
+          "publisher": "成都木木互娱科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/de9c987b74c060c3c666b66966bed0f8",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 98,
+          "name": "镇邪人",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "地下古城探险游戏",
+          "publisher": "安徽雷虎网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/e44a3855f6ebac20882acf6c2cbb4656",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 51,
+          "name": "老六烧脑解谜",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "肆意宣判，法庭大乱斗",
+          "publisher": "北京互动天娱科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/205d05f1c6ad5ad48c09a1aec4612f1e",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 92,
+          "name": "造字英雄",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "造字为兵，合字成将！三国英雄齐上阵，激情对战很上头！",
+          "publisher": "广州市舒文岛网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/33b5157277216f5049d8ef0410426df7",
+          "change_direction": "flat"
+        }
+      ],
+      "totals": {
+        "new_to_board": 11,
+        "returning": 13,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 9,
+          "name": "千年老二",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "每一个选择，都是一场脑力博弈！",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/a487d96b99523d7c47e24c9e7e79c4c7",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "我能玩通关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "一炮下去全碎了，这解压感谁懂啊！",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/65820ed998fd860ad4fcc57672e22b8d",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 37,
+          "name": "卷腿就跑",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "化身牛奶特工穿梭楼宇，开启魔性刺激的冒险闯关之旅！",
+          "publisher": "厦门冰柠科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/907c885d5c24bda582c6aaae378215dd",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 50,
+          "name": "奇妙脑洞大挑战",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "创意美发 DIY，解锁百变颜值！",
+          "publisher": "厦门猫咪游网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/9e3f2832cd6145b6f73a6de9236fea53",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 51,
+          "name": "老六烧脑解谜",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "肆意宣判，法庭大乱斗",
+          "publisher": "北京互动天娱科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/205d05f1c6ad5ad48c09a1aec4612f1e",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 59,
+          "name": "闲趣时光",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "本想撸猫解压，结果被它拿捏！",
+          "publisher": "个人开发者",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f5a3febfa57c340f837e4b3a1e79d1e8",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 62,
+          "name": "游你好看",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "逻辑为王，真相只有一个！",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/fb3e836bf1c9e00e167ea6cf740c2203",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 72,
+          "name": "机甲最终对决",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "一款趣味布偶物理刀剑动作小游戏",
+          "publisher": "厦门御钦网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/9a2595dcddfae380e4b1e43d9d6ed2c7",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 77,
+          "name": "脑洞我在行",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "操控豆腐躲开大厨菜刀，擦边连躲冲完三米挑战！",
+          "publisher": "青岛发掘者网络技术有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/36d8e9ed6435f886668cb822bc9ed47d",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 92,
+          "name": "造字英雄",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "造字为兵，合字成将！三国英雄齐上阵，激情对战很上头！",
+          "publisher": "广州市舒文岛网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/33b5157277216f5049d8ef0410426df7",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 99,
+          "name": "什么垃圾游戏",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "这是一款益智休闲解压剥蛋壳小游戏",
+          "publisher": "厦门益点网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/5f234fb852f89eefc12db4c9631779f0",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 82,
+          "name": "龙胆破军",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "《龙胆破军》是一款文字合成三国武将的塔防游戏",
+          "publisher": "广州游伦网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/1c92aaf4128a7cef54f64b3b15093859",
+          "change_direction": "flat"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 23,
+          "name": "蔚蓝远征",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "《蔚蓝远征》是一款休闲合成游戏。",
+          "publisher": "广州游伦网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/0c1be76efc7dbce5f6ce2dec8c1c0403",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 36,
+          "name": "斗罗大陆：传承",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "正版IP授权的放置RPG手游，让你畅享原汁原味的斗罗冒险体验。",
+          "publisher": "广州盈心网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/967091dbba31b2adf53404396ab68dfc",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 83,
+          "name": "风暴之争",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "经典复古传奇1.76版本，带来原汁原味的正统玩法。",
+          "publisher": "杭州火之网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/169944f532359b3accaba8695d3bc0a9",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 92,
+          "name": "战影破穹",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "重温热血激情，再战经典",
+          "publisher": "杭州悦忻网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/aad39b5accaab6889e5de04563b7a92f",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 94,
+          "name": "杜拉拉升职记",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "正版都市职场养成手游",
+          "publisher": "苏州沁游网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/0b007b71d2ff4238be0b2d6d9bfc63fd",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 98,
+          "name": "战将传说",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "重温热血激情，再战经典",
+          "publisher": "杭州悦昭网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f0dd1c573897708ecb6a696044dc030b",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 99,
+          "name": "这关消一消",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "这也太解压了！",
+          "publisher": "福州联创乐游网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/2637eefeaa487d55c387d21d50934c13",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 7,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 82,
+          "name": "龙胆破军",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "《龙胆破军》是一款文字合成三国武将的塔防游戏",
+          "publisher": "广州游伦网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/1c92aaf4128a7cef54f64b3b15093859",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 7,
+          "name": "搬运达人",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "挑选货箱，规划装货，穿越风浪，做海上货运达人！",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/5132b19ba9600ade988270e41a31bb0a",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 14,
+          "name": "第二关王者",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "扑克化身战场军团，巧搭牌型，智取胜利！",
+          "publisher": "上海流彦网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/a023498808dfd5d9dc4f699e5de4e885",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "战垒传说",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "改装房车，收留幸存者，一路冲破尸潮驶向废土深处。\n",
+          "publisher": "北京智诚互娱科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/0d25f1bb8c4a985f7c5021a1b6f28f1e",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 18,
+          "name": "世界战争模拟",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "红蓝热血团战，据点争夺、夺旗对战，组队冲锋！",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f3220b81741eab5eccae3f05fbd6ae7b",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 53,
+          "name": "忍者刺客行动",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "每次挥剑都会让你变强。成为传说中的樱花剑士!\n",
+          "publisher": "北京二加二信息科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/19252312ce9bf4d7251885dd544e9423",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 54,
+          "name": "峡谷竞技大师",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "5分钟上王者，谁敢挑战？",
+          "publisher": "广州市一盯科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/185b021571bd9fe48e0bc91d6ed8b682",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 59,
+          "name": "智闯数字阵",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "别看第一关随便过，第九关直接卡住！看看你能闯到第几关！",
+          "publisher": "深圳市优智信息技术有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/6531ceda77b61654c49e0baaec14e250",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 61,
+          "name": "滑动消消消",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "滑动消消消",
+          "publisher": "北京泰格青川网络技术有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/aaade57723c570dede6c12bbc966a9d6",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 67,
+          "name": "疯狂冲关王",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "《疯狂冲关王》是一款非常好玩的休闲娱乐小游戏",
+          "publisher": "广州奇冀网络信息有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/5c4ec4895a6d4138bf245b6fba8c7282",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 72,
+          "name": "通关糕手",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "一款休闲小游戏",
+          "publisher": "广州雅禾信息科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/0f880c01389751c8e866e9a04c2fd534",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 77,
+          "name": "完美经营",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "哈？高价拍破烂。看我逆风翻盘！",
+          "publisher": "广州绿之洲科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/42480a2334d41854561aee709b57fe2f",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 78,
+          "name": "这关我最牛",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "一箭射穿靶心！",
+          "publisher": "成都畅游宇宙科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/3c524d8417c1f27ebf82a60cdef19f7e",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 85,
+          "name": "皮皮小镇休闲时光",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "皮皮小镇带着全新版本来啦！超多玩法！快来DIY你的专属人物吧！",
+          "publisher": "厦门萌动互娱网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/4479c7149e17dd6ab2d7959223c3c337",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 93,
+          "name": "这关真轻松",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "上头的毛线消除，无需下载，快来试试!",
+          "publisher": "广州灵桃网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/b583e4c3d5771ebfb8423f2c1ee5a1ca",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 96,
+          "name": "疯狂拼拼消",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "超解压的订单消除小游戏！",
+          "publisher": "长沙指色网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/246823812197729ac9b8db9ba6d2eed4",
+          "change_direction": "flat"
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 45,
+          "name": "花开时见你",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "一款以种花为核心的女性向模拟经营手游",
+          "publisher": "广州春芒网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/afaa8c0375f25514ad7b867ab4e4ec38",
+          "change_direction": "flat"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 62,
+          "name": "流放地牢",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "装备自由搭配，纯靠肝就能毕业！",
+          "publisher": "海南千初网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/28328871860ce75e49d5b5a268a44458",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 70,
+          "name": "超强清洁达人",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "指尖清洁达人模拟，超多护理关卡，沉浸式解压治愈！",
+          "publisher": "个人开发者",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/91e74c706135158068b5b5a321dfa1d0",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 86,
+          "name": "黑石启示",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "再战怀旧纪元，开荒副本爆神装，并肩对抗燃烧军团！",
+          "publisher": "广州战梦网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/4e709c29966e634ec5e3839490ed02f7",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 91,
+          "name": "剥个大蒜",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "点击小炮剥开大蒜，消除同色方块，体验超解压乐趣！",
+          "publisher": "上海像素境网络有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/85b4281cead425e20d9c161dbbff7c20",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 99,
+          "name": "蛋仔冒险",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "Q版仔开启冒险之旅闯过各式机关多人欢乐对战享受轻松休闲乐趣。",
+          "publisher": "个人开发者",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/92f684e18d2803cac230d8de836c1327",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 45,
+          "name": "花开时见你",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "一款以种花为核心的女性向模拟经营手游",
+          "publisher": "广州春芒网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/afaa8c0375f25514ad7b867ab4e4ec38",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 53,
+          "name": "忍者刺客行动",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "每次挥剑都会让你变强。成为传说中的樱花剑士!\n",
+          "publisher": "北京二加二信息科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/19252312ce9bf4d7251885dd544e9423",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 61,
+          "name": "滑动消消消",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "滑动消消消",
+          "publisher": "北京泰格青川网络技术有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/aaade57723c570dede6c12bbc966a9d6",
+          "change_direction": "flat"
+        }
+      ],
+      "totals": {
+        "new_to_board": 16,
+        "returning": 5,
+        "new_publishers": 3
+      },
+      "new_to_board": [
+        {
+          "rank": 7,
+          "name": "搬运达人",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "挑选货箱，规划装货，穿越风浪，做海上货运达人！",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/5132b19ba9600ade988270e41a31bb0a",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 14,
+          "name": "第二关王者",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "扑克化身战场军团，巧搭牌型，智取胜利！",
+          "publisher": "上海流彦网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/a023498808dfd5d9dc4f699e5de4e885",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "战垒传说",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "改装房车，收留幸存者，一路冲破尸潮驶向废土深处。\n",
+          "publisher": "北京智诚互娱科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/0d25f1bb8c4a985f7c5021a1b6f28f1e",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 18,
+          "name": "世界战争模拟",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "红蓝热血团战，据点争夺、夺旗对战，组队冲锋！",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f3220b81741eab5eccae3f05fbd6ae7b",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 45,
+          "name": "花开时见你",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "一款以种花为核心的女性向模拟经营手游",
+          "publisher": "广州春芒网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/afaa8c0375f25514ad7b867ab4e4ec38",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 53,
+          "name": "忍者刺客行动",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "每次挥剑都会让你变强。成为传说中的樱花剑士!\n",
+          "publisher": "北京二加二信息科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/19252312ce9bf4d7251885dd544e9423",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 54,
+          "name": "峡谷竞技大师",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "5分钟上王者，谁敢挑战？",
+          "publisher": "广州市一盯科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/185b021571bd9fe48e0bc91d6ed8b682",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 59,
+          "name": "智闯数字阵",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "别看第一关随便过，第九关直接卡住！看看你能闯到第几关！",
+          "publisher": "深圳市优智信息技术有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/6531ceda77b61654c49e0baaec14e250",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 61,
+          "name": "滑动消消消",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "滑动消消消",
+          "publisher": "北京泰格青川网络技术有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/aaade57723c570dede6c12bbc966a9d6",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 67,
+          "name": "疯狂冲关王",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "《疯狂冲关王》是一款非常好玩的休闲娱乐小游戏",
+          "publisher": "广州奇冀网络信息有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/5c4ec4895a6d4138bf245b6fba8c7282",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 72,
+          "name": "通关糕手",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "一款休闲小游戏",
+          "publisher": "广州雅禾信息科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/0f880c01389751c8e866e9a04c2fd534",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 77,
+          "name": "完美经营",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "哈？高价拍破烂。看我逆风翻盘！",
+          "publisher": "广州绿之洲科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/42480a2334d41854561aee709b57fe2f",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 78,
+          "name": "这关我最牛",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "一箭射穿靶心！",
+          "publisher": "成都畅游宇宙科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/3c524d8417c1f27ebf82a60cdef19f7e",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 85,
+          "name": "皮皮小镇休闲时光",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "皮皮小镇带着全新版本来啦！超多玩法！快来DIY你的专属人物吧！",
+          "publisher": "厦门萌动互娱网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/4479c7149e17dd6ab2d7959223c3c337",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 93,
+          "name": "这关真轻松",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "上头的毛线消除，无需下载，快来试试!",
+          "publisher": "广州灵桃网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/b583e4c3d5771ebfb8423f2c1ee5a1ca",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 96,
+          "name": "疯狂拼拼消",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "超解压的订单消除小游戏！",
+          "publisher": "长沙指色网络科技有限公司",
+          "change": "新进榜",
+          "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/246823812197729ac9b8db9ba6d2eed4",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 10,
+          "name": "斗罗大陆：第十魂环",
+          "app_id": "1173157",
+          "url": "https://www.taptap.cn/app/1173157",
+          "category": "卡牌",
+          "subcategory": "角色扮演、放置、回合制"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 2,
+          "name": "秘境夺金",
+          "app_id": "837841",
+          "url": "https://www.taptap.cn/app/837841",
+          "category": "动作",
+          "subcategory": "搜打撤、多人联机、地牢、角色扮演、刷宝"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 10,
+          "name": "斗罗大陆：第十魂环",
+          "app_id": "1173157",
+          "url": "https://www.taptap.cn/app/1173157",
+          "category": "卡牌",
+          "subcategory": "角色扮演、放置、回合制"
+        }
+      ]
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 49,
+          "name": "82-0.com™",
+          "publisher": "Vaulty Studios Inc.",
+          "category": "Games",
+          "app_id": "6780195090",
+          "url": "https://apps.apple.com/us/app/82-0-com/id6780195090?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/b2/87/0db2877f-5a71-c4e9-8c85-84a76bcf9d5c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Can you build the perfect lineup and go 82-0?\n\n82-0 is the viral basketball rost"
+        },
+        {
+          "rank": 76,
+          "name": "All Dubs: 17-0™",
+          "publisher": "Vaulty Studios Inc.",
+          "category": "Games",
+          "app_id": "6797929772",
+          "url": "https://apps.apple.com/us/app/all-dubs-17-0/id6797929772?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/b7/ee/48b7eed7-4259-7376-ae9b-455285f36d27/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Can you build the perfect team and finish the season undefeated? \n\nALL DUBS is t"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 90,
+          "name": "Royal Match",
+          "publisher": "Dream Games",
+          "category": "Games",
+          "app_id": "1482155847",
+          "url": "https://apps.apple.com/us/app/royal-match/id1482155847?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/c3/f7/89c3f737-d36b-105c-a5ac-a07291c5742d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "King Robert needs your help to restore Royal Castle’s former glory. Break the ob"
+        },
+        {
+          "rank": 91,
+          "name": "Kingshot",
+          "publisher": "Century Games Pte. Ltd.",
+          "category": "Games",
+          "app_id": "6739554056",
+          "url": "https://apps.apple.com/us/app/kingshot/id6739554056?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/d5/64/40d56458-de59-b7de-d819-94c3c0a4469c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Kingshot is an innovative idle medieval survival game that combines strategic ga"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 49,
+          "name": "82-0.com™",
+          "publisher": "Vaulty Studios Inc.",
+          "category": "Games",
+          "app_id": "6780195090",
+          "url": "https://apps.apple.com/us/app/82-0-com/id6780195090?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/b2/87/0db2877f-5a71-c4e9-8c85-84a76bcf9d5c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Can you build the perfect lineup and go 82-0?\n\n82-0 is the viral basketball rost"
+        },
+        {
+          "rank": 76,
+          "name": "All Dubs: 17-0™",
+          "publisher": "Vaulty Studios Inc.",
+          "category": "Games",
+          "app_id": "6797929772",
+          "url": "https://apps.apple.com/us/app/all-dubs-17-0/id6797929772?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/b7/ee/48b7eed7-4259-7376-ae9b-455285f36d27/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Can you build the perfect team and finish the season undefeated? \n\nALL DUBS is t"
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 14,
+          "name": "地铁跑酷 - 冬日奇缘",
+          "publisher": "iDreamSky Technology Limited",
+          "category": "游戏",
+          "app_id": "995122577",
+          "url": "https://apps.apple.com/cn/app/%E5%9C%B0%E9%93%81%E8%B7%91%E9%85%B7-%E5%86%AC%E6%97%A5%E5%A5%87%E7%BC%98/id995122577?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/80/bf/5680bff4-b7b4-f908-e8ad-b64584f848ed/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "【游戏特色】\n《地铁跑酷》哈尔滨版本开启！探索冰雪奇观，邂逅全新角色，参与哈尔滨联动挖宝，赢取角色冰雕杰克！无尽积分礼惊喜上线，同时首充最低1元解锁七日好礼，更"
+        },
+        {
+          "rank": 54,
+          "name": "Curfew: 多人联机恐怖游戏",
+          "publisher": "Shreyan Narula",
+          "category": "游戏",
+          "app_id": "6827351694",
+          "url": "https://apps.apple.com/cn/app/curfew-%E5%A4%9A%E4%BA%BA%E8%81%94%E6%9C%BA%E6%81%90%E6%80%96%E6%B8%B8%E6%88%8F/id6827351694?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/ef/19/f2ef1975-7440-03be-49de-367089d98554/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Curfew 是一款免费的多人恐怖游戏：可以单人游玩，也可以和最多 3 位好友联机，一起逃离一座闹鬼的宅邸。\n\n据说，这座房子从不放走任何进去的人。你还是进去了"
+        },
+        {
+          "rank": 88,
+          "name": "云·恋与深空",
+          "publisher": "Paper Games",
+          "category": "游戏",
+          "app_id": "6747174061",
+          "url": "https://apps.apple.com/cn/app/%E4%BA%91-%E6%81%8B%E4%B8%8E%E6%B7%B1%E7%A9%BA/id6747174061?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/5c/41/6a5c4137-d14e-190c-7761-cbf8d11c3cfb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "《云·恋与深空》是《恋与深空》官方云游戏版本。通过云端加载，实现游戏秒启动、免更新，超小包体即可畅享超高画质！\n\n“心动无需下载，相见不再等待”，首次登录可获6"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 90,
+          "name": "美职篮全明星",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "6711336814",
+          "url": "https://apps.apple.com/cn/app/%E7%BE%8E%E8%81%8C%E7%AF%AE%E5%85%A8%E6%98%8E%E6%98%9F/id6711336814?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/87/87/f38787b5-fd07-8c01-badc-9b87d71f6de1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《NBA2K All Star》（美职篮全明星）是由NBA正版授权、2K团队携手腾讯联合打造的竞技篮球手游。游戏采用全新的2K引擎研发，沿袭了NBA2K系列在画"
+        },
+        {
+          "rank": 95,
+          "name": "香肠派对",
+          "publisher": "X.D. Network Inc.",
+          "category": "游戏",
+          "app_id": "1326730621",
+          "url": "https://apps.apple.com/cn/app/%E9%A6%99%E8%82%A0%E6%B4%BE%E5%AF%B9/id1326730621?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/4b/b5/d14bb517-3446-df45-5aa5-22f5b72f5d99/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "SS28赛季：颤抖吧！僵尸。恐怖来袭，赛季最强武力就在迷雾之中\n\n经典派对新增伯爵身份卡，化身蝙蝠群自由飞行，攻击命中回血！新防具—僵尸头盔＆僵尸护甲，脱战回复"
+        },
+        {
+          "rank": 96,
+          "name": "消灭星星全新版",
+          "publisher": "ZPLAY (Beijing) Information Technology Co.,Ltd.",
+          "category": "游戏",
+          "app_id": "834878585",
+          "url": "https://apps.apple.com/cn/app/%E6%B6%88%E7%81%AD%E6%98%9F%E6%98%9F%E5%85%A8%E6%96%B0%E7%89%88/id834878585?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/de/26/c7de266b-e3ba-2246-f5c7-17833deb2c9f/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "消灭星星全新版——5亿人都在玩的解压神器，经典回味，爽感加倍！\n【经典点消 回味永恒】 轻轻一点，星星爆破，经典音效瞬间迸发！简单到3岁会上手，上瘾到3小时停不"
+        },
+        {
+          "rank": 97,
+          "name": "JJ象棋-经典中国象棋游戏",
+          "publisher": "JJWorld(Beijing) Network Technology Company Limited",
+          "category": "游戏",
+          "app_id": "979859989",
+          "url": "https://apps.apple.com/cn/app/jj%E8%B1%A1%E6%A3%8B-%E7%BB%8F%E5%85%B8%E4%B8%AD%E5%9B%BD%E8%B1%A1%E6%A3%8B%E6%B8%B8%E6%88%8F/id979859989?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/02/c3/3402c33f-9ed6-3755-a118-64f4e0c14bc5/AppIcon_chess-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "《JJ象棋》汇聚经典象棋、趣味揭棋、残局闯关、人机对战等多种玩法。无论是休闲切磋、赛事竞技，还是学棋练棋，都能找到适合自己的对局体验。\n【精彩赛事，参与赛季赢奖"
+        },
+        {
+          "rank": 98,
+          "name": "我的汤姆猫2-地下探险万圣主题派对",
+          "publisher": "Outfit7 Limited",
+          "category": "游戏",
+          "app_id": "1337578317",
+          "url": "https://apps.apple.com/cn/app/%E6%88%91%E7%9A%84%E6%B1%A4%E5%A7%86%E7%8C%AB2-%E5%9C%B0%E4%B8%8B%E6%8E%A2%E9%99%A9%E4%B8%87%E5%9C%A3%E4%B8%BB%E9%A2%98%E6%B4%BE%E5%AF%B9/id1337578317?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/13/24/6b132478-ad4e-6e0d-afa6-066f03e532b3/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/100x100bb.png",
+          "slogan": "超级明星虚拟猫咪将踏上终极宠物冒险之旅，有了你，这将比以往任何时候都更有趣！你最喜爱的有趣朋友已经准备好用他的新服装、惊人技能和特殊功能让你大开眼界。\n\n你能做"
+        },
+        {
+          "rank": 99,
+          "name": "烹饪环游记",
+          "publisher": "Shenzhenshi Qixunxinyou Technology Co.,Ltd",
+          "category": "游戏",
+          "app_id": "6743786389",
+          "url": "https://apps.apple.com/cn/app/%E7%83%B9%E9%A5%AA%E7%8E%AF%E6%B8%B8%E8%AE%B0/id6743786389?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/56/72/6956722a-28e4-45a3-9592-c5ae7254f742/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "欢迎来到《烹饪环游记》。\n\n《烹饪环游记》是一款竖版模拟美食烹饪游戏。全新的竖屏设计，让你轻松单手握持设备进行烹饪，排队、挤公交地铁再也不会无聊啦！现在就和我们"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 54,
+          "name": "Curfew: 多人联机恐怖游戏",
+          "publisher": "Shreyan Narula",
+          "category": "游戏",
+          "app_id": "6827351694",
+          "url": "https://apps.apple.com/cn/app/curfew-%E5%A4%9A%E4%BA%BA%E8%81%94%E6%9C%BA%E6%81%90%E6%80%96%E6%B8%B8%E6%88%8F/id6827351694?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/ef/19/f2ef1975-7440-03be-49de-367089d98554/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Curfew 是一款免费的多人恐怖游戏：可以单人游玩，也可以和最多 3 位好友联机，一起逃离一座闹鬼的宅邸。\n\n据说，这座房子从不放走任何进去的人。你还是进去了"
+        }
+      ],
+      "totals": {
+        "new_to_board": 3,
+        "returning": 6,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 14,
+          "name": "地铁跑酷 - 冬日奇缘",
+          "publisher": "iDreamSky Technology Limited",
+          "category": "游戏",
+          "app_id": "995122577",
+          "url": "https://apps.apple.com/cn/app/%E5%9C%B0%E9%93%81%E8%B7%91%E9%85%B7-%E5%86%AC%E6%97%A5%E5%A5%87%E7%BC%98/id995122577?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/80/bf/5680bff4-b7b4-f908-e8ad-b64584f848ed/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "【游戏特色】\n《地铁跑酷》哈尔滨版本开启！探索冰雪奇观，邂逅全新角色，参与哈尔滨联动挖宝，赢取角色冰雕杰克！无尽积分礼惊喜上线，同时首充最低1元解锁七日好礼，更"
+        },
+        {
+          "rank": 54,
+          "name": "Curfew: 多人联机恐怖游戏",
+          "publisher": "Shreyan Narula",
+          "category": "游戏",
+          "app_id": "6827351694",
+          "url": "https://apps.apple.com/cn/app/curfew-%E5%A4%9A%E4%BA%BA%E8%81%94%E6%9C%BA%E6%81%90%E6%80%96%E6%B8%B8%E6%88%8F/id6827351694?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/ef/19/f2ef1975-7440-03be-49de-367089d98554/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Curfew 是一款免费的多人恐怖游戏：可以单人游玩，也可以和最多 3 位好友联机，一起逃离一座闹鬼的宅邸。\n\n据说，这座房子从不放走任何进去的人。你还是进去了"
+        },
+        {
+          "rank": 88,
+          "name": "云·恋与深空",
+          "publisher": "Paper Games",
+          "category": "游戏",
+          "app_id": "6747174061",
+          "url": "https://apps.apple.com/cn/app/%E4%BA%91-%E6%81%8B%E4%B8%8E%E6%B7%B1%E7%A9%BA/id6747174061?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/5c/41/6a5c4137-d14e-190c-7761-cbf8d11c3cfb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "《云·恋与深空》是《恋与深空》官方云游戏版本。通过云端加载，实现游戏秒启动、免更新，超小包体即可畅享超高画质！\n\n“心动无需下载，相见不再等待”，首次登录可获6"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 29,
+          "name": "[グリパチ]Lパチスロ 革命機ヴァルヴレイヴ2",
+          "publisher": "CommSeed Corporation",
+          "category": "ゲーム",
+          "app_id": "6792955907",
+          "url": "https://apps.apple.com/jp/app/%E3%82%B0%E3%83%AA%E3%83%91%E3%83%81-l%E3%83%91%E3%83%81%E3%82%B9%E3%83%AD-%E9%9D%A9%E5%91%BD%E6%A9%9F%E3%83%B4%E3%82%A1%E3%83%AB%E3%83%B4%E3%83%AC%E3%82%A4%E3%83%B42/id6792955907?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/8d/a0/7f8da043-84f9-68a7-afc9-3c9025f2ad3a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "■初代を継承し進化を遂げた革命が、ここに始まる!!\n2025年にホールデビューした人気機種『Lパチスロ 革命機ヴァルヴレイヴ2』がグリパチに登場！\n『ハラキリダ"
+        },
+        {
+          "rank": 61,
+          "name": "ひらめき事件簿",
+          "publisher": "ONIGIRI GAMES",
+          "category": "ゲーム",
+          "app_id": "6808048592",
+          "url": "https://apps.apple.com/jp/app/%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D%E4%BA%8B%E4%BB%B6%E7%B0%BF/id6808048592?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/05/d5/5105d566-0865-92c4-3eda-35d5d8f0a1a7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "ひらめき一つで、ピンチをひっくり返せ！\n「ひらめき事件簿」は、3種類の謎解きパズルが遊べる会話ゲームです。\n\n▼クレーマー撃退\nコンビニ、ファミレス、病院の受付"
+        },
+        {
+          "rank": 70,
+          "name": "Fit to Pop — Number Puzzle",
+          "publisher": "SayGames LTD",
+          "category": "ゲーム",
+          "app_id": "6818143682",
+          "url": "https://apps.apple.com/jp/app/fit-to-pop-number-puzzle/id6818143682?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/7e/dc/ee7edc49-c6fc-4b19-9f15-71c8aff4eb0c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "► EXPAND YOUR MIND WITH PURE LOGIC\n\nStep into the elegant world of Japanese grid"
+        },
+        {
+          "rank": 74,
+          "name": "夫シリーズ：浮気した夫はどこまで逃げられるか",
+          "publisher": "YOSHITAKE HIROTA",
+          "category": "ゲーム",
+          "app_id": "6842259143",
+          "url": "https://apps.apple.com/jp/app/%E5%A4%AB%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E6%B5%AE%E6%B0%97%E3%81%97%E3%81%9F%E5%A4%AB%E3%81%AF%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E9%80%83%E3%81%92%E3%82%89%E3%82%8C%E3%82%8B%E3%81%8B/id6842259143?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/d6/df/2bd6dfed-21ea-05ff-130b-773d4d20565f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "浮気がばれた夜。夫は家を飛び出した。\n夜の町を走って、妻から逃げるゲームです。\n\n■ 走って、よける\n前へは自動で走ります。左右にスワイプで車線を移る、上で飛ぶ"
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 87,
+          "name": "Dino Dig Tycoon",
+          "publisher": "SF NET",
+          "category": "ゲーム",
+          "app_id": "6835367272",
+          "url": "https://apps.apple.com/jp/app/dino-dig-tycoon/id6835367272?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/5a/e6/7d5ae661-1991-8312-d581-8feafe9d2a96/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Ready to dig up the past? Welcome to Dino Dig Tycoon!\nGrab your tools and start "
+        }
+      ],
+      "returning": [
+        {
+          "rank": 84,
+          "name": "ふつうのビンゴ 人気のパーティーゲームで使える抽選アプリ",
+          "publisher": "BAIBAI, Inc.",
+          "category": "ゲーム",
+          "app_id": "1082797006",
+          "url": "https://apps.apple.com/jp/app/%E3%81%B5%E3%81%A4%E3%81%86%E3%81%AE%E3%83%93%E3%83%B3%E3%82%B4-%E4%BA%BA%E6%B0%97%E3%81%AE%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%A7%E4%BD%BF%E3%81%88%E3%82%8B%E6%8A%BD%E9%81%B8%E3%82%A2%E3%83%97%E3%83%AA/id1082797006?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/ab/52/51ab5263-632d-0ce6-cbcb-6cfae6800c75/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+          "slogan": "ふつうシリーズ第11弾！！\nふつうのビンゴです。\nふつうに楽しみましょう。\n\nパーティーで使えるビンゴアプリの決定版！\nこれさえ入れときゃ間違いない！\n\n便利な"
+        },
+        {
+          "rank": 89,
+          "name": "EGINQUEST エギンクエスト",
+          "publisher": "SOVIE, K.K.",
+          "category": "ゲーム",
+          "app_id": "6838561498",
+          "url": "https://apps.apple.com/jp/app/eginquest-%E3%82%A8%E3%82%AE%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88/id6838561498?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/ee/9a/5dee9ab8-c56a-4d5f-c2a4-9f57d344873a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+          "slogan": "ありそうでなかった！本格ショアエギングゲーム。\n釣り場は実在。潮は本物。イカは見切る。\n\n■ エギングを、そのまま遊べる\n投げる、沈める、シャクる、抱かせる、合"
+        },
+        {
+          "rank": 90,
+          "name": "Top Force: 最強指揮官",
+          "publisher": "Century Games Innovation Pte. Ltd.",
+          "category": "ゲーム",
+          "app_id": "6761893238",
+          "url": "https://apps.apple.com/jp/app/top-force-%E6%9C%80%E5%BC%B7%E6%8C%87%E6%8F%AE%E5%AE%98/id6761893238?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/b2/83/28b2832a-f179-9bad-37ae-7e0f179d99ed/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Top Forceへようこそ！気軽に楽しめる、爽快な軍事ストラテジーゲームです！\n最前線に軍事基地を建設し、兵士を武装させ、支援を行いながら敵を撃破しましょう！"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 74,
+          "name": "夫シリーズ：浮気した夫はどこまで逃げられるか",
+          "publisher": "YOSHITAKE HIROTA",
+          "category": "ゲーム",
+          "app_id": "6842259143",
+          "url": "https://apps.apple.com/jp/app/%E5%A4%AB%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E6%B5%AE%E6%B0%97%E3%81%97%E3%81%9F%E5%A4%AB%E3%81%AF%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E9%80%83%E3%81%92%E3%82%89%E3%82%8C%E3%82%8B%E3%81%8B/id6842259143?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/d6/df/2bd6dfed-21ea-05ff-130b-773d4d20565f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "浮気がばれた夜。夫は家を飛び出した。\n夜の町を走って、妻から逃げるゲームです。\n\n■ 走って、よける\n前へは自動で走ります。左右にスワイプで車線を移る、上で飛ぶ"
+        },
+        {
+          "rank": 87,
+          "name": "Dino Dig Tycoon",
+          "publisher": "SF NET",
+          "category": "ゲーム",
+          "app_id": "6835367272",
+          "url": "https://apps.apple.com/jp/app/dino-dig-tycoon/id6835367272?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/5a/e6/7d5ae661-1991-8312-d581-8feafe9d2a96/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Ready to dig up the past? Welcome to Dino Dig Tycoon!\nGrab your tools and start "
+        }
+      ],
+      "totals": {
+        "new_to_board": 5,
+        "returning": 3,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 29,
+          "name": "[グリパチ]Lパチスロ 革命機ヴァルヴレイヴ2",
+          "publisher": "CommSeed Corporation",
+          "category": "ゲーム",
+          "app_id": "6792955907",
+          "url": "https://apps.apple.com/jp/app/%E3%82%B0%E3%83%AA%E3%83%91%E3%83%81-l%E3%83%91%E3%83%81%E3%82%B9%E3%83%AD-%E9%9D%A9%E5%91%BD%E6%A9%9F%E3%83%B4%E3%82%A1%E3%83%AB%E3%83%B4%E3%83%AC%E3%82%A4%E3%83%B42/id6792955907?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/8d/a0/7f8da043-84f9-68a7-afc9-3c9025f2ad3a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "■初代を継承し進化を遂げた革命が、ここに始まる!!\n2025年にホールデビューした人気機種『Lパチスロ 革命機ヴァルヴレイヴ2』がグリパチに登場！\n『ハラキリダ"
+        },
+        {
+          "rank": 61,
+          "name": "ひらめき事件簿",
+          "publisher": "ONIGIRI GAMES",
+          "category": "ゲーム",
+          "app_id": "6808048592",
+          "url": "https://apps.apple.com/jp/app/%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D%E4%BA%8B%E4%BB%B6%E7%B0%BF/id6808048592?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/05/d5/5105d566-0865-92c4-3eda-35d5d8f0a1a7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "ひらめき一つで、ピンチをひっくり返せ！\n「ひらめき事件簿」は、3種類の謎解きパズルが遊べる会話ゲームです。\n\n▼クレーマー撃退\nコンビニ、ファミレス、病院の受付"
+        },
+        {
+          "rank": 70,
+          "name": "Fit to Pop — Number Puzzle",
+          "publisher": "SayGames LTD",
+          "category": "ゲーム",
+          "app_id": "6818143682",
+          "url": "https://apps.apple.com/jp/app/fit-to-pop-number-puzzle/id6818143682?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/7e/dc/ee7edc49-c6fc-4b19-9f15-71c8aff4eb0c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "► EXPAND YOUR MIND WITH PURE LOGIC\n\nStep into the elegant world of Japanese grid"
+        },
+        {
+          "rank": 74,
+          "name": "夫シリーズ：浮気した夫はどこまで逃げられるか",
+          "publisher": "YOSHITAKE HIROTA",
+          "category": "ゲーム",
+          "app_id": "6842259143",
+          "url": "https://apps.apple.com/jp/app/%E5%A4%AB%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E6%B5%AE%E6%B0%97%E3%81%97%E3%81%9F%E5%A4%AB%E3%81%AF%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E9%80%83%E3%81%92%E3%82%89%E3%82%8C%E3%82%8B%E3%81%8B/id6842259143?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/d6/df/2bd6dfed-21ea-05ff-130b-773d4d20565f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "浮気がばれた夜。夫は家を飛び出した。\n夜の町を走って、妻から逃げるゲームです。\n\n■ 走って、よける\n前へは自動で走ります。左右にスワイプで車線を移る、上で飛ぶ"
+        },
+        {
+          "rank": 87,
+          "name": "Dino Dig Tycoon",
+          "publisher": "SF NET",
+          "category": "ゲーム",
+          "app_id": "6835367272",
+          "url": "https://apps.apple.com/jp/app/dino-dig-tycoon/id6835367272?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/5a/e6/7d5ae661-1991-8312-d581-8feafe9d2a96/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Ready to dig up the past? Welcome to Dino Dig Tycoon!\nGrab your tools and start "
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 94,
+          "name": "Piano Cat: Music Games",
+          "package": "com.piano.cat.rhythm.tiles.music.games",
+          "publisher": "Agile Lion Games",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.piano.cat.rhythm.tiles.music.games&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/apS79i40aYsknP76U5_s17eLmZcKkelpZ8zFvRauAcE3IcXCLJVCSJK_mTFEbW26c4haaBZKwmyaXZ_f-VQGiA",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 90,
+          "name": "Word Spot!",
+          "package": "com.agavegames.wordspot",
+          "publisher": "Agave Plus",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.agavegames.wordspot&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ51g4ngPMljU3A3I0nkNKinzWWdUZMYg9zJzXTchHd7hwhAjK0Dl2vQP_UBz0FDZjB7xIlpINPp1JphtSQOQT6YwV0o-29",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 74,
+          "name": "Kingshot",
+          "package": "com.run.tower.defense",
+          "publisher": "Century Games PTE. LTD.",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.run.tower.defense&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbUP-i0I3W9IBFOrLTfgXjPR5PTia8UeLJVXL5NAxWiQe0Ue4ZzTPdOB9pi-_Cn6hkzycGvWUp-x4MYQxT4Yp_-m4z7rlQ",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 92,
+          "name": "Merge Bubbles",
+          "package": "com.games.mergebubbles",
+          "publisher": "Cheer Games",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.games.mergebubbles&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/woljjb93G27V0Q6m2axoeTauOg8PimFJgXIiheNgoIxVXczW0AEDweJebvW76Dq2VdiyioG9jrjSfge4I3LaXQ",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 95,
+          "name": "Frost Valley™: Merge & Story",
+          "package": "com.liteorange.hometopia",
+          "publisher": "Tuyoo Games (HK) Limited",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.liteorange.hometopia&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/qfH1hezXgw-0E6kkcdq0VUKepQGj543iTA0XUrwLW0FlMOwdM08Ean_TrVvCJ0F86VZ-n5sasuZVxf1ajLNA6A",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 98,
+          "name": "Hole it!",
+          "package": "com.rocket.holeit",
+          "publisher": "Supersonic Studios LTD",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.rocket.holeit&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/cobjoSw12bKF6VS1SqVxb6E9mRCDQ0sbQsOC3NhTanleIB1PCkMgOZlCmwUtEKokKnBFR6qqHel4cdrPKM4QzSo",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 100,
+          "name": "Satisfying Toys : Calm Games",
+          "package": "com.kkz.antistress.satisfying.relax.toys.games",
+          "publisher": "Koko Zone",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.kkz.antistress.satisfying.relax.toys.games&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/YHR_cP7EwPqqaWOBuHhRXpwXMyy82z5eg0e0HV4kOEZYl8t8kVM-T2WRkh6wM0VtuFfHwkwKaON2nFbsxXSLnA",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 5,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 90,
+          "name": "Word Spot!",
+          "package": "com.agavegames.wordspot",
+          "publisher": "Agave Plus",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.agavegames.wordspot&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ51g4ngPMljU3A3I0nkNKinzWWdUZMYg9zJzXTchHd7hwhAjK0Dl2vQP_UBz0FDZjB7xIlpINPp1JphtSQOQT6YwV0o-29",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 94,
+          "name": "Piano Cat: Music Games",
+          "package": "com.piano.cat.rhythm.tiles.music.games",
+          "publisher": "Agile Lion Games",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.piano.cat.rhythm.tiles.music.games&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/apS79i40aYsknP76U5_s17eLmZcKkelpZ8zFvRauAcE3IcXCLJVCSJK_mTFEbW26c4haaBZKwmyaXZ_f-VQGiA",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        }
+      ]
+    },
+    "android/美区免费新游榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费新游榜",
+      "first_anywhere": [
+        {
+          "rank": 36,
+          "name": "Ratfall — Plague Survival",
+          "package": "io.whitesharx.nebula",
+          "publisher": "SayGames Ltd",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=io.whitesharx.nebula&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/FjB6fk-vwxzEZwnrXaV4cyyHuEb8aQB1BYGLfWuD3pTVk8FOPR6ZEu2u7EWz409wiFl_TZpwjxCiF3EpnGZk7A",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 70,
+          "name": "Tap Grill!",
+          "package": "puzzle.grill.party",
+          "publisher": "Brave Labs",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=puzzle.grill.party&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZa-wpFbd5aMkS7ti49Vi6lxqz5HpHh8AeUcAXrFbuaVypYeTMMIeEv14iQ_UmVaeK-DOcGrIXYk53s383kiv3F-AXqyyo",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 75,
+          "name": "Charm Sort: Nut Stack",
+          "package": "com.aurapuregame.nutstack",
+          "publisher": "AURAPURE LLC",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.aurapuregame.nutstack&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbHEGnLB6GVmYE24SWyGB5DlDSX534DqGQSBU80jd7BO69KWV0f-VenvriUtrt6dyeM4DkgWwmj83xP-QV7qrVQQcgpxNM",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 77,
+          "name": "Sort Animals",
+          "package": "com.pocketspark.sortanimals",
+          "publisher": "Pocket Spark Games",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.pocketspark.sortanimals&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/lV-rAbPpFOL4-2_hGrCCf2YhqtiDMuW4joRiZr-RbDsw9b7xFardG8mbERv_YD_8PLBx2w7TVldxKcoGbCy6mQ",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 84,
+          "name": "Fidget Toys: Dumpling Trade",
+          "package": "com.fidget.dumpling.trade.master.squishy.toys",
+          "publisher": "CAT Studio",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.fidget.dumpling.trade.master.squishy.toys&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ0RtYorMqk_z3LBcJOS8tsVMsLk-xcbQVCX6MuwUzpt2RxWKD8NnzmhagMjHmZ85DaP_yKMb1Scl4FmX7290xUhkavXQ",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 88,
+          "name": "Rogue Goblin: Roguelike RPG",
+          "package": "com.whaleplayed.roguegoblin",
+          "publisher": "Whale Played",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.whaleplayed.roguegoblin&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ2R4cC68nZk6KW2Rim42fVlPUaQSalq4x3kDdkIL8-C1ybyxil2YaYomd5rykQSwDzuSIkz7oPK1PhD8P5VQnhy2vLRVo",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 90,
+          "name": "I Am Cat: Vacation",
+          "package": "com.NewFolderGames.IAmCatVacation",
+          "publisher": "Estoty",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.NewFolderGames.IAmCatVacation&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphazifMVtuIOV6-Suk8nayWZ5XKpGycf6TSNrR_K5Rb-T1Zt4SJScE6R4rz25uNnnIxFizYuIQjwxfKWwm5qO5f5JzvBs9uF",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 92,
+          "name": "POV: You're Dead - Horror FPS",
+          "package": "com.newgames.shootdierepeat",
+          "publisher": "Onebutton Games",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.newgames.shootdierepeat&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbZ5MyGokIRFarDh3TTKr8hyTj1IFBeoH1Zelr96KrWYFsUndWHb-jKTfP90f-mOG1FkJ9qGlzIynTmErt4ghbSnb5SiZI",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 94,
+          "name": "Differences: Find & Spot It II",
+          "package": "com.gurupuzzle.differences.find.spot",
+          "publisher": "Guru Puzzle Game",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.gurupuzzle.differences.find.spot&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYjkLRIxmTA35VwH5-FuhTKwEYX0OOq8Twno_iPAYAZxnptP3-jpnex9we7skF1va4dbf5emTP3LgR_kbj5_BpNm4MaEJw",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 96,
+          "name": "Ant Front",
+          "package": "com.hending.eighteen",
+          "publisher": "Casual Games For Fun",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.hending.eighteen&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbbTxYuyCo81pevdbvAF_f8M3r6cTP0YmYxtYjw4UNEij39DTEmI4Vx3ZPZnGFrKydE49ShueIAQntPPaBl4-gyN4VvkQ",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 98,
+          "name": "Sand Art: ASMR Coloring Game",
+          "package": "com.sand.art",
+          "publisher": "JIKU GAMES",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.sand.art&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZble-KayGjCP9xCDaprfbbx7RHNO2p9xrzHJahDeRh4wphIKy3hgT-vBOZeL5_NriGrDUzsGXwpK20McBbZBaBYltCqAQ",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 99,
+          "name": "Corner Pharmacy",
+          "package": "com.corner.pharmacy",
+          "publisher": "Little Hugo",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.corner.pharmacy&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYJVvcKgyL8cCKIi6nkBVR_wVzH2c7t2LygZWt0HIzPL-dRAS5WDTg83tqrhfJKSsgr_FcYg1QyL83hnZWSAUjGqvzxDJs",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 97,
+          "name": "Bunker Life: Tidy Up & Sort",
+          "package": "com.bunker.tidy.up",
+          "publisher": "Peri Games",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.bunker.tidy.up&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/UrV3ZoWkBiTiaHddCk-1NzLCFFF44a6kE_uZIBfXOH5AUq_AtE_XbB-lZ8jcP7zyv_nb1IKAs4_CsR2NPv-b",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 100,
+          "name": "Blob Clashers",
+          "package": "com.blobclashers.bc",
+          "publisher": "Narat Games",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.blobclashers.bc&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/NmgwjPDLhKQ1rRhp3sDLlJrUwlvlniKxpPFZuhUpPA_TUgGzY89Th2mEGlnHjFHJxWbDAOzhRTU9oX4hYms-R-Y",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 75,
+          "name": "Charm Sort: Nut Stack",
+          "package": "com.aurapuregame.nutstack",
+          "publisher": "AURAPURE LLC",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.aurapuregame.nutstack&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbHEGnLB6GVmYE24SWyGB5DlDSX534DqGQSBU80jd7BO69KWV0f-VenvriUtrt6dyeM4DkgWwmj83xP-QV7qrVQQcgpxNM",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 88,
+          "name": "Rogue Goblin: Roguelike RPG",
+          "package": "com.whaleplayed.roguegoblin",
+          "publisher": "Whale Played",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.whaleplayed.roguegoblin&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ2R4cC68nZk6KW2Rim42fVlPUaQSalq4x3kDdkIL8-C1ybyxil2YaYomd5rykQSwDzuSIkz7oPK1PhD8P5VQnhy2vLRVo",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 98,
+          "name": "Sand Art: ASMR Coloring Game",
+          "package": "com.sand.art",
+          "publisher": "JIKU GAMES",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.sand.art&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZble-KayGjCP9xCDaprfbbx7RHNO2p9xrzHJahDeRh4wphIKy3hgT-vBOZeL5_NriGrDUzsGXwpK20McBbZBaBYltCqAQ",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        }
+      ],
+      "totals": {
+        "new_to_board": 12,
+        "returning": 2,
+        "new_publishers": 3
+      },
+      "new_to_board": [
+        {
+          "rank": 36,
+          "name": "Ratfall — Plague Survival",
+          "package": "io.whitesharx.nebula",
+          "publisher": "SayGames Ltd",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=io.whitesharx.nebula&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/FjB6fk-vwxzEZwnrXaV4cyyHuEb8aQB1BYGLfWuD3pTVk8FOPR6ZEu2u7EWz409wiFl_TZpwjxCiF3EpnGZk7A",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 70,
+          "name": "Tap Grill!",
+          "package": "puzzle.grill.party",
+          "publisher": "Brave Labs",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=puzzle.grill.party&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZa-wpFbd5aMkS7ti49Vi6lxqz5HpHh8AeUcAXrFbuaVypYeTMMIeEv14iQ_UmVaeK-DOcGrIXYk53s383kiv3F-AXqyyo",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 75,
+          "name": "Charm Sort: Nut Stack",
+          "package": "com.aurapuregame.nutstack",
+          "publisher": "AURAPURE LLC",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.aurapuregame.nutstack&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbHEGnLB6GVmYE24SWyGB5DlDSX534DqGQSBU80jd7BO69KWV0f-VenvriUtrt6dyeM4DkgWwmj83xP-QV7qrVQQcgpxNM",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 77,
+          "name": "Sort Animals",
+          "package": "com.pocketspark.sortanimals",
+          "publisher": "Pocket Spark Games",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.pocketspark.sortanimals&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/lV-rAbPpFOL4-2_hGrCCf2YhqtiDMuW4joRiZr-RbDsw9b7xFardG8mbERv_YD_8PLBx2w7TVldxKcoGbCy6mQ",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 84,
+          "name": "Fidget Toys: Dumpling Trade",
+          "package": "com.fidget.dumpling.trade.master.squishy.toys",
+          "publisher": "CAT Studio",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.fidget.dumpling.trade.master.squishy.toys&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ0RtYorMqk_z3LBcJOS8tsVMsLk-xcbQVCX6MuwUzpt2RxWKD8NnzmhagMjHmZ85DaP_yKMb1Scl4FmX7290xUhkavXQ",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 88,
+          "name": "Rogue Goblin: Roguelike RPG",
+          "package": "com.whaleplayed.roguegoblin",
+          "publisher": "Whale Played",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.whaleplayed.roguegoblin&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ2R4cC68nZk6KW2Rim42fVlPUaQSalq4x3kDdkIL8-C1ybyxil2YaYomd5rykQSwDzuSIkz7oPK1PhD8P5VQnhy2vLRVo",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 90,
+          "name": "I Am Cat: Vacation",
+          "package": "com.NewFolderGames.IAmCatVacation",
+          "publisher": "Estoty",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.NewFolderGames.IAmCatVacation&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphazifMVtuIOV6-Suk8nayWZ5XKpGycf6TSNrR_K5Rb-T1Zt4SJScE6R4rz25uNnnIxFizYuIQjwxfKWwm5qO5f5JzvBs9uF",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 92,
+          "name": "POV: You're Dead - Horror FPS",
+          "package": "com.newgames.shootdierepeat",
+          "publisher": "Onebutton Games",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.newgames.shootdierepeat&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbZ5MyGokIRFarDh3TTKr8hyTj1IFBeoH1Zelr96KrWYFsUndWHb-jKTfP90f-mOG1FkJ9qGlzIynTmErt4ghbSnb5SiZI",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 94,
+          "name": "Differences: Find & Spot It II",
+          "package": "com.gurupuzzle.differences.find.spot",
+          "publisher": "Guru Puzzle Game",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.gurupuzzle.differences.find.spot&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYjkLRIxmTA35VwH5-FuhTKwEYX0OOq8Twno_iPAYAZxnptP3-jpnex9we7skF1va4dbf5emTP3LgR_kbj5_BpNm4MaEJw",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 96,
+          "name": "Ant Front",
+          "package": "com.hending.eighteen",
+          "publisher": "Casual Games For Fun",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.hending.eighteen&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbbTxYuyCo81pevdbvAF_f8M3r6cTP0YmYxtYjw4UNEij39DTEmI4Vx3ZPZnGFrKydE49ShueIAQntPPaBl4-gyN4VvkQ",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 98,
+          "name": "Sand Art: ASMR Coloring Game",
+          "package": "com.sand.art",
+          "publisher": "JIKU GAMES",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.sand.art&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZble-KayGjCP9xCDaprfbbx7RHNO2p9xrzHJahDeRh4wphIKy3hgT-vBOZeL5_NriGrDUzsGXwpK20McBbZBaBYltCqAQ",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "rank": 99,
+          "name": "Corner Pharmacy",
+          "package": "com.corner.pharmacy",
+          "publisher": "Little Hugo",
+          "category": "Games",
+          "url": "https://play.google.com/store/apps/details?id=com.corner.pharmacy&gl=US&hl=en",
+          "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYJVvcKgyL8cCKIi6nkBVR_wVzH2c7t2LygZWt0HIzPL-dRAS5WDTg83tqrhfJKSsgr_FcYg1QyL83hnZWSAUjGqvzxDJs",
+          "free": true,
+          "price": 0,
+          "currency": "USD"
+        }
+      ]
+    }
+  }
+}
