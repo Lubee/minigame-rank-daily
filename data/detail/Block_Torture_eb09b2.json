@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "name": "Block Torture",
+  "updated_at": "2026-12-24",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Nouxi",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 94
+    },
+    "platform_app_ids": {
+      "android": "com.nouxi.BlockTorture"
+    },
+    "first_seen": "2026-12-23",
+    "appearances": 1,
+    "best_rank": 94,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "2.5D",
+    "art_style": "拟人方块、塔楼、剪刀和垃圾桶；官方称有近景/经典简化表现",
+    "dims": {
+      "engine": 3,
+      "art": 3,
+      "anim": 3,
+      "physics": 1,
+      "logic": 4,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "格点放置、形状切分、撤销与重启可用成熟引擎。",
+      "art": "拟人方块形状和情绪、塔楼场景及两种展示样式。",
+      "anim": "奔跑、跌倒、表情与剪切反馈，原作展示丰富。",
+      "physics": "规则为格点几何，原型不需真实刚体。",
+      "logic": "有限剪切、拼满、丢剩余件、5000关可行性及提示需要算法验证。",
+      "data": "关卡解锁与有限工具、提示配置。",
+      "server": "官方称本地保存，联网不是核心。",
+      "audio": "官方称落子钢琴声、剪刀/垃圾桶专用音；实际音频未播放。"
+    },
+    "asset_notes": "首版仅实现方块切分和20关编辑/验证，禁用血腥拟人表现。包体未核实。",
+    "notes": "Google Play评级Mature 17+含暴力血腥标签，国内小游戏改造必须用中性物件、避免原作血腥呈现。",
+    "cost_score": 2.38,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "拖动或点选方块填满棋盘所有空格，形状不合可沿边横划剪开，剪切次数有限且本轮不可逆；棋盘满后还要把多余件拖进垃圾桶，全部处理后关卡完成并形成塔楼新一层；可撤销放置、重开或用提示。",
+    "highlights": [
+      "找到能填最后一个空格的剪切方案与放置顺序，有明显推理回报。",
+      "剪切虚线预览、有限剪切次数使动作需要权衡。",
+      "清空剩余件与塔楼累计提供第二阶段的完成反馈。"
+    ],
+    "innovations": [
+      "在传统多格拼图之上增加可改变形状的有限剪切与丢弃规则。",
+      "完成棋盘后仍有剩余件处理目标，结果同时累积塔楼。"
+    ],
+    "target_user": "喜爱拼图、切割与空间规划的益智用户，原作成人评级需注意。",
+    "monetization": "Google Play明确广告及内购；官方提到提示和额外帮助，但未确认是否通过广告发放。原型可测试主动提示。",
+    "lifecycle": "官方称5000关，本地进度和难度选择支撑长线关卡。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "有限剪切增加了传统拼图的状态空间，值得做中性题材。原作成人标签与拟人受伤表现不合国内发行要求，应避开，而非复刻视觉。",
+    "suggestions": [
+      "改题材为裁剪布料或纸板，形状切分无伤害拟人。",
+      "关卡生成从可解拼图反向组合，保证可在限定切数内解。",
+      "设计剪切预览、撤销和二次确认，降低误操作。"
+    ],
+    "risks": [
+      "原作成人评级与血腥标签不可复制。",
+      "剪切候选增加解空间，题库和提示求解难度高。"
+    ],
+    "effort": "25–42 人日（20关、中性题材与切分校验）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "Google Play五万以上下载及约4.5星/1560评价说明存在玩家兴趣，但不等于适配国内发行。"
+        },
+        {
+          "lens": "用户",
+          "text": "有限剪切让玩家有主动塑形的控制权，若移除拟人痛苦仍可保留核心推理。"
+        },
+        {
+          "lens": "业务",
+          "text": "若有方块拼图基建，增加切分、废料区及校验即可实验。"
+        },
+        {
+          "lens": "业务",
+          "text": "成人标签是明确风险，应先做非暴力小样，再判断点击吸引力和通关。"
+        }
+      ],
+      "how": [
+        "做同题的固定形状/限定切割两版本，测解题耗时、重复尝试、提示点击。",
+        "测试剪切剩余件为收集再生材料的中性反馈，比较完成率及体验问卷。"
+      ],
+      "gain": [
+        "形成可复用的格点切分与多解检查工具。",
+        "获取初关剪切理解成本及难度梯度。",
+        "保留拼图变种价值同时规避成人表现。",
+        "免去原作拟人表情及大量动画制作。"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Google Play列Nouxi，未发现适合国内发行的授权意向。",
+        "合作需先确认无成人内容的地区版本与素材许可。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "织物排版益智",
+          "how": "将剪刀作用对象改为布料，用有限切数填满拼布图案。"
+        }
+      ]
+    },
+    "summary": "保留限定剪切，舍弃原作成人表现"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play com.nouxi.BlockTorture，Nouxi发行；描述确认限定且不可逆剪切、填满棋盘、处理剩余件、5000关、提示及本地存档；标记广告、内购和Mature 17+。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术路线、表现维度及研发成本为估计；未体验实际玩法或音效。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.nouxi.BlockTorture&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Block_Torture_eb09b2"
+}

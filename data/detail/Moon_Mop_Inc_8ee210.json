@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "name": "Moon Mop Inc.",
+  "updated_at": "2026-12-24",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "No Visa Games",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 96
+    },
+    "platform_app_ids": {
+      "android": "com.moonmop.inc"
+    },
+    "first_seen": "2026-12-23",
+    "appearances": 1,
+    "best_rank": 96,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "月球清洁、彩色太空尘、宇航员与自动化设施（维度推断）",
+    "dims": {
+      "engine": 3,
+      "art": 3,
+      "anim": 3,
+      "physics": 3,
+      "logic": 4,
+      "data": 4,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "一指操控、区域资源状态、基地自动化需独立模块。",
+      "art": "吸尘工具、机器人、传送带、月球区域模块可复用。",
+      "anim": "吸尘粒子、装瓶、运输、设备升级需持续反馈。",
+      "physics": "可网格资源吸取加简单移动碰撞，不必真实粉尘模拟。",
+      "logic": "采集、回基地加工、扩区、自动工人及传送带逻辑耦合。",
+      "data": "容量、速度、尘埃价值、升级价格与离线收益配平。",
+      "server": "官方未提在线社交，MVP本地模拟。",
+      "audio": "吸尘及处理音效适合短循环，未实测。"
+    },
+    "asset_notes": "单区域尘埃以材质遮罩与对象池实现，基地和5级工具作最小原型；包体未知。",
+    "notes": "官方确认一指清理+放置基地自动化；资源重生、离线收益具体计算及是否内购未确认。",
+    "cost_score": 2.88,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "操控宇航员移动吸走彩色月尘并装入容器，带回基地加工换取信用点；投资更大容量、更快工具，雇机器人与铺传送带自动收集和运输，解锁更稀有区域；火箭发运获得额外奖励，离线可有收益。",
+    "highlights": [
+      "肉眼可见的彩尘清理变化与满容器回基地构成明确往返。",
+      "工具从牙刷到大型车、自动工人将手动劳动逐步替换。",
+      "新区域稀有尘埃和火箭发运形成升级动机。"
+    ],
+    "innovations": [
+      "将清洁动作的即时反馈接入采集—加工—自动化的放置经营链。",
+      "移动收集、仓储容量和机器人/传送带让节奏具有真实流程感。"
+    ],
+    "target_user": "喜欢清洁解压、采集经营及自动化增收的玩家。",
+    "monetization": "Google Play标注含广告；本轮无内购标记，不确认原作激励入口。建议测试主动加速或离线收益翻倍。",
+    "lifecycle": "以工具升级、区域稀有资源、机器人和自动化规模提供中期成长。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "动作型放置经营常见，但可见清洁进度与自动搬运组合有表现价值。需要验证往返动线与升级频率，避免经济把玩家拖成刷广告。",
+    "suggestions": [
+      "改为清理破旧村庄，材料可回收为修建道具。",
+      "一张地图只做吸取、回基地和一个机器人，先测三段耗时。",
+      "把传送带作为第五次升级解锁，对照自动化出现早晚。"
+    ],
+    "risks": [
+      "高颗粒数量和多机器人容易增加帧耗。",
+      "升级停滞会造成强广告依赖和退出。"
+    ],
+    "effort": "30–45 人日（单区、工具与一套自动化）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "Google Play约19评价、1000以上下载，证据还薄，需观察实际增长而非预判爆款。"
+        },
+        {
+          "lens": "用户",
+          "text": "玩家既有即时清洁的满足，也有未来自动化替代手工的期待。"
+        },
+        {
+          "lens": "业务",
+          "text": "已有移动采集和经济基建就能复用；机器人任务队列可先简化。"
+        },
+        {
+          "lens": "业务",
+          "text": "先测试往返流程何时开始厌烦，而不是铺满资源类型和长线内容。"
+        }
+      ],
+      "how": [
+        "制作一条收集回仓路线，测前5分钟的回仓次数、升级速度、主动重开。",
+        "对照机器人第2级与第5级解锁，记录留存代理及升速视频接受度。"
+      ],
+      "gain": [
+        "沉淀资源遮罩、对象池和清理进度。",
+        "获得往返距离/容量对节奏的影响。",
+        "提供自动化升级买量表现素材。",
+        "避免全量月球区域与多个灾害系统的前期投入。"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Google Play显示No Visa Games发行；暂无对外合作证据。",
+        "若后续榜单持续上升，可询问地区发行需求。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "环保回收互动",
+          "how": "把月尘换成可分类回收物，满载返回处理站解锁工具。"
+        }
+      ]
+    },
+    "summary": "验证清洁反馈与自动化升级节奏"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play com.moonmop.inc，No Visa Games，官方列吸尘、装瓶、加工、自动机器人、传送带、区域解锁、离线收益及含广告。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "更新时间2026-12-24，评价约19条；并非首次上线日期或收入证据。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "引擎、3D表现与成本为推断，未实机。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.moonmop.inc&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Moon_Mop_Inc_8ee210"
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "name": "Coffee Tile: Brew & Match!",
+  "updated_at": "2026-12-24",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "ByteTiger Games",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 71
+    },
+    "platform_app_ids": {
+      "android": "lg.coffee.triple.tile.match.tap.puzzle"
+    },
+    "first_seen": "2026-12-20",
+    "appearances": 4,
+    "best_rank": 71,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "3D 写实甜品质感咖啡道具（咖啡杯/羊角包/法压壶/咖啡豆）+ 明亮木质 UI + 地标城市背景",
+    "dims": {
+      "engine": 3,
+      "art": 4,
+      "anim": 3,
+      "physics": 2,
+      "logic": 4,
+      "data": 3,
+      "server": 2,
+      "audio": 2
+    },
+    "dim_notes": {
+      "art": "3D 咖啡道具模型 + 全球地标城市背景，是主要成本",
+      "logic": "tile match 的牌序、遮挡与关卡布局需要关卡工具，数千手造关卡意味着内容成本",
+      "anim": "道具飞入槽位、三消消除与城市解锁动画",
+      "data": "道具（提示/洗牌/撤销）+ 城市收集 + 每日奖励与活动，轻养成",
+      "engine": "3D 休闲常用 Unity，需适配包体与中低端机性能",
+      "physics": "无物理模拟，点击与补间为主"
+    },
+    "asset_notes": "3D 咖啡道具模型与贴图、城市背景图；可改用 2D 立绘替代 3D 以压低成本与包体",
+    "notes": "Google Play 一手：ByteTiger Games（开发者页 leogame.co，8 款 App 共约 50K 安装，平均 4.40），包名 lg.coffee.triple.tile.match.tap.puzzle，分类 Board（Puzzle/Board），含广告，免费，Everyone；2026-11-27 发布，版本 0.1.7（2026-11-30 更新）。第三方数据：10K+ 安装、4.9 分/189 评（apkapi.top），todaygems 记录 364 评 4.9 分、12 城市/156 关、离线可玩、IAP $1.99–$99.99；125 国 125 榜、最高 #22（2026-12-16）；appbrain 记录澳洲近 30 天 Board 新游安装 21K（#4）。",
+    "cost_score": 2.88,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "从散落的 3D 咖啡主题牌堆里点选当前可点的牌，送入下方收集槽，凑齐 3 张同款即消除；槽位被占满则失败，用洗牌/撤销/提示道具续命；过关解锁纽约、巴黎、首尔等地标城市快照，进入下一城。",
+    "highlights": [
+      "3D 咖啡道具的甜品质感与点击消除的清脆反馈",
+      "收集槽「差一张就爆槽」的紧张与惊险过关",
+      "解锁全球地标城市的收集目标感",
+      "离线可玩，随时开一局"
+    ],
+    "innovations": [
+      "在 triple tile match 框架上把题材锁定咖啡甜品，用「解锁全球地标城市」把单局接到收集线上"
+    ],
+    "target_user": "25-55 岁女性为主的三消/tile match 用户，欧美市场为主",
+    "monetization": "混合：IAA（失败续命、加槽位、洗牌）+ IAP $1.99–$99.99（去广告、道具包、金币包）",
+    "lifecycle": "短平快到长线：上线不足 1 个月、10K+ 安装、4.9 分，已进 125 国榜单，属新游冲榜期，长线取决于关卡与活动更新"
+  },
+  "clone": {
+    "verdict": "换肤",
+    "rationale": "triple tile match 机制完全成熟，代码量中等，瓶颈在题材与 3D 素材；换题材（茶饮/烘焙/火锅食材/中药柜）即可差异化，且 2D 化能显著降本。该赛道同类多，需靠题材与素材质感取胜。",
+    "suggestions": [
+      "换题材：中式茶点、火锅食材、中药柜抓药，做出本土辨识度",
+      "用 2D 立绘替代 3D 模型，包体与美术成本可降一半以上",
+      "把「全球地标城市」换成「中国城市美食图鉴」，做本地化收集线",
+      "槽位固定 7 格，首关只给 6 种牌，把爆槽点后移到第 5 关后"
+    ],
+    "risks": [
+      "赛道拥挤（Goods Puzzle、Beast's Shelf 等大量同类）",
+      "3D 素材与关卡内容成本高",
+      "海外 IAP 定价与本地化需要投入"
+    ],
+    "effort": "20–30 人日（1 前端 + 1 美术 + 0.5 策划，2D 版）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "上线不足 1 个月就进 125 国榜单、4.9 分，说明「三同消除 + 槽位爆满」的紧张感在欧美市场仍能打"
+        },
+        {
+          "lens": "用户",
+          "text": "规则一句话讲得清（三个一样就消掉，槽位满了就输），存量用户零教学成本"
+        },
+        {
+          "lens": "业务",
+          "text": "7 格槽位 + 洗牌/撤销/提示三个道具与广告位是完整可拆模块，不依赖 IP，接进活动位即可"
+        },
+        {
+          "lens": "业务",
+          "text": "不做的话，这类「爆槽紧张感」的广告位模板就只能看着同类吃；现在搬过来一周可验证"
+        }
+      ],
+      "how": [
+        "搬「7 格槽位 + 洗牌/撤销/提示三道具」做活动关：只做 15 关，入口挂活动位，一周内看人均广告次数与通过率",
+        "把「解锁城市」换成「解锁品牌门店/城市地标」，做本地化收集线"
+      ],
+      "gain": [
+        "拿到「槽位爆满—道具救场」的广告位模板，可复用到所有消除类玩法",
+        "拿到 7 格槽位的难度标尺，省掉一轮关卡难度实验",
+        "低美术成本（2D 化）即可验证，失败不占排期",
+        "沉淀槽位/牌堆数据结构，可复用到其他收集消除玩法"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "ByteTiger Games 为小体量自研自发团队（8 款 App 共约 50K 安装），有换皮/联运合作空间但体量小",
+        "上线不足 1 个月，先观察能否连续在榜再决定是否接触"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "茶饮品牌新品推广",
+          "how": "把咖啡牌换成新品饮品与小料，凑齐三件解锁第二杯半价"
+        }
+      ]
+    },
+    "summary": "槽位三消框架可直接复用，换题材与 2D 化降本"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play：ByteTiger Games，包名 lg.coffee.triple.tile.match.tap.puzzle，分类 Board，含广告，免费，Everyone；2026-11-27 发布，0.1.7（2026-11-30 更新）",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方描述：点选 3 张相同咖啡牌消除，收集槽满则失败，道具有提示/洗牌/撤销，3D 咖啡道具，过关解锁全球地标城市，数千手造关卡，可离线，每日奖励",
+      "level": "confirmed"
+    },
+    {
+      "claim": "WorkBuddy 转述第三方估算或统计（未留对应链接，非实时官方数值）：第三方数据：10K+ 安装、4.9 分/189 评；todaygems 记录 364 评 4.9 分、12 城市/156 关、IAP $1.99–$99.99；125 国 125 榜、最高 #22（2026-12-16）",
+      "level": "inferred"
+    },
+    {
+      "claim": "WorkBuddy 转述第三方估算或统计（未留对应链接，非实时官方数值）：开发者页显示 8 款 App 共约 50K 安装、平均 4.40",
+      "level": "inferred"
+    },
+    {
+      "claim": "引擎为 Unity、3D 渲染（未找到官方确认）",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=lg.coffee.triple.tile.match.tap.puzzle"
+  ],
+  "notes": " 联合验收：网络资料分析，未实机试玩；未核验项（局时、广告位、技术、数值）均为估算或推演，不是官方实测。",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Coffee_Tile_Brew_Match_77ae76"
+}

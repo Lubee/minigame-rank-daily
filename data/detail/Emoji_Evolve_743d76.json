@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "name": "Emoji Evolve",
+  "updated_at": "2026-12-24",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Tripledot Studios Limited",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 89
+    },
+    "platform_app_ids": {
+      "android": "com.tripledot.mythosbasilisk"
+    },
+    "first_seen": "2026-12-23",
+    "appearances": 1,
+    "best_rank": 89,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "表情化角色、彩色村庄、峡谷与雪地（渲染维度推断）",
+    "dims": {
+      "engine": 3,
+      "art": 3,
+      "anim": 3,
+      "physics": 4,
+      "logic": 3,
+      "data": 3,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "弹弓发射与镜头追随需稳定的移动端物理框架。",
+      "art": "多个地貌、表情角色、弹弓及障碍模型，场景可模块化。",
+      "anim": "飞行、碰撞破碎、金币和升级表现需快反馈。",
+      "physics": "发射曲线、转向、动量与碰撞需要精调，原作算法未知。",
+      "logic": "障碍选择、飞行路径和距离记录可配置。",
+      "data": "力量、弹弓解锁、收入提升之间需控制倍率。",
+      "server": "未提实时社交，MVP本地记录。",
+      "audio": "破碎和发射音有价值，原声未听。"
+    },
+    "asset_notes": "以单条地形、一个弹弓、三类障碍为原型；包体与截图未核实。",
+    "notes": "Google Play官方描述明确拉弓、拖动转向、破坏和距离升级；3D与细节为推断。",
+    "cost_score": 2.75,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "拉动弹弓瞄准再松手将表情发射出去，飞行中拖动转向，躲避或打碎障碍并收集金币、争取飞得更远；金币用于增强发射力、提高收入、解锁新弹弓和表情，重复刷新距离记录。",
+    "highlights": [
+      "发射蓄力与长距离飞行形成即刻目标。",
+      "在飞行过程中既躲障碍又主动碰撞可破坏物体。",
+      "金币与距离双反馈，升级后能明显挑战前次纪录。"
+    ],
+    "innovations": [
+      "将弹弓距离挑战和飞行中的主动转向相结合。",
+      "角色与弹弓双线解锁，不只堆启动数值。"
+    ],
+    "target_user": "喜欢物理碰撞、破坏、刷距离与短回合成长的用户。",
+    "monetization": "Google Play直接标注广告与内购；具体触发场景未核实，建议原型测试结算自选收益翻倍。",
+    "lifecycle": "反复破纪录及新地貌和角色解锁支撑中期内容。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "距离升级玩法成熟，主动转向和碰撞抉择值得独立验证。需要手感与障碍差异，不建议仅换表情素材。",
+    "suggestions": [
+      "把角色换成纸飞机/滑翔物，给碰撞减速与闪避赚取不同奖励。",
+      "首版锁定相同发射功率，对照纯自动飞行与拖动转向。",
+      "距离记录、碰撞反馈和金币分开埋点，再逐步加成长。"
+    ],
+    "risks": [
+      "物理步长不稳定会导致奖励和距离不可预期。",
+      "强制广告打断短回合容易增退出。"
+    ],
+    "effort": "25–40 人日（单地图、3类障碍、发射升级MVP）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "Google Play约4.7星314评价、1万以上下载，显示已有用户反馈，非收入证据。"
+        },
+        {
+          "lens": "用户",
+          "text": "玩家在每次发射后直接比较距离，目标比复杂养成容易理解。"
+        },
+        {
+          "lens": "业务",
+          "text": "已有物理或跑酷项目可复用转向与距离记录，不必移植完整角色系统。"
+        },
+        {
+          "lens": "业务",
+          "text": "先测试不升级时的纯操作乐趣，避免数值膨胀掩盖机制弱点。"
+        }
+      ],
+      "how": [
+        "以固定场景做自动与手控两版本，对照首局距离、碰撞次数、重开率。",
+        "追加一档可选结算视频倍增，对照自愿观看率与后续开局退出。"
+      ],
+      "gain": [
+        "沉淀弹弓与飞行镜头模块。",
+        "获取距离与成长倍率的平衡曲线。",
+        "测试破坏素材的买量表现。",
+        "不需投入多地图和全量角色库就能止损。"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Tripledot Studios Limited为Google Play发行主体；未见本次授权需求。",
+        "只有确认地区及商务意向才考虑引进。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "轻量闯关挑战活动",
+          "how": "将距离奖励换成跨越不同主题地标的里程任务。"
+        }
+      ]
+    },
+    "summary": "验证主动转向与距离成长的结合"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play com.tripledot.mythosbasilisk，Tripledot发行；官方明确拉弓、拖控、破坏、金币与发射升级，标注广告和内购。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "3D渲染、实际碰撞规则与原型工期是推断，未体验或看截图。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.tripledot.mythosbasilisk&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Emoji_Evolve_743d76"
+}

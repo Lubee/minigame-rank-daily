@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "name": "Bushi Fight",
+  "updated_at": "2026-12-24",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "KAYAC Inc.",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费榜"
+    ],
+    "ranks": {
+      "android/美区免费榜": 99
+    },
+    "platform_app_ids": {
+      "android": "com.Kayac.BushiFight"
+    },
+    "first_seen": "2026-12-23",
+    "appearances": 1,
+    "best_rank": 99,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "低模卡通渲染 3D 武士与和风场景，简洁高对比，处决演出带血腥断肢",
+    "dims": {
+      "engine": 3,
+      "art": 3,
+      "anim": 4,
+      "physics": 4,
+      "logic": 3,
+      "data": 3,
+      "server": 2,
+      "audio": 3
+    },
+    "dim_notes": {
+      "anim": "挥刀、受击、斩首/介错处决动画是核心卖点，需要多套骨骼动画与断肢表现",
+      "physics": "拖拽挥刀的轨迹判定、命中与断肢布娃娃，是手感与成本的核心",
+      "art": "低模 3D 武士/敌人与场景，量级中等",
+      "logic": "关卡波次 + 武器解锁与升级，中等复杂度",
+      "data": "武器/技能解锁与金币，轻养成",
+      "audio": "刀剑音效与和风 BGM，需定制"
+    },
+    "asset_notes": "低模 3D 角色、武器与场景 + 骨骼动画；断肢/处决演出需专门制作，血腥表现会带来审核风险",
+    "notes": "Google Play 一手：KAYAC Inc.，包名 com.Kayac.BushiFight，分类 Action，含广告，1M+ 下载，US 区 4.2★/3.54K 评，2026-12-05 更新；USK 16+ / 青少年级（暴力及血腥）。iOS 版（id 6760280333）4.7★/463 评、90.8MB、18+、动作榜 #158，支持简中/日/英/韩/法/德/西/繁中。StoreTally 记录 2,198,374 安装、版本 031。玩家评论提到武器 4-5 种（刀/大剑/链锯/双剑等）、每 3-5 关有广告、可离线玩，后期难度不平衡。",
+    "cost_score": 3.12,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "Google Play 与 Apple 官方描述确认拖拽挥舞武士刀、击败敌人。武器变体、格挡、阶段解锁与处决来自交回评论转述，具体关卡与奖励规则待实测。",
+    "highlights": [
+      "拖拽挥刀的方向感与「一刀两断」的断肢/介错演出",
+      "不同武器的攻击节奏差异（刀快、大剑重、链锯持续）",
+      "低血量处决的仪式感（切腹、介错）",
+      "短关卡快节奏，每 3-5 关一次广告，离线也能玩"
+    ],
+    "innovations": [
+      "把「一刀斩」的触屏拖拽操作与和风武士处决演出做成核心爽点，单指即可完成",
+      "用武器切换改变攻击节奏，延长单局重复可玩性"
+    ],
+    "target_user": "16-35 岁动作/解压向男性用户，日本武士与冷兵器题材爱好者",
+    "monetization": "IAA 为主（关卡间插屏每 3-5 关、激励视频解锁武器/复活/去广告），可能含内购去广告",
+    "lifecycle": "短平快到中度，靠武器解锁与关卡更新；1M+ 下载、4.2 分，后期难度曲线被玩家评不平衡"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "拖拽斩击的手感与处决演出是核心，但血腥断肢与武士题材照抄会撞车且有暴力审核风险；需要换题材并改判定/表现模型才能成立。手感调优周期长，适合有一定动作积累的团队。",
+    "suggestions": [
+      "换非血腥题材：切寿司、斩妖气、斩断绳索，把断肢演出换成粒子消散",
+      "把拖拽判定做成「方向 + 长度 = 攻击范围」，用可视化刀光提示降低学习成本",
+      "补 Boss 与无尽模式（玩家评论明确指出缺失）",
+      "武器解锁做成赛季通行证，替代一次性内购"
+    ],
+    "risks": [
+      "暴力血腥审核风险（USK 16+、iOS 18+，国内平台更严）",
+      "拖拽判定手感需要大量调参，周期长",
+      "买量素材同质，动作类小游戏竞争激烈"
+    ],
+    "effort": "25–40 人日（1 前端 + 1 美术 + 0.5 策划）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "1M+ 下载、4.2 分，说明「单指拖拽挥刀 + 处决演出」的即时爽感成立，用户要的是斩击反馈不是剧情"
+        },
+        {
+          "lens": "用户",
+          "text": "拖拽挥刀规则一句话讲得清，但血腥表现会限制受众，换非血腥题材后迁移接受度更高"
+        },
+        {
+          "lens": "业务",
+          "text": "拖拽斩击判定与处决演出可拆，但血腥表现与常规休闲产品线冲突，必须改造表现层"
+        },
+        {
+          "lens": "业务",
+          "text": "现在缺的是「一局 30 秒、纯手感」的动作类活动，用它比新做 3D 动作便宜"
+        }
+      ],
+      "how": [
+        "只取「拖拽斩击判定 + 连击反馈」做成 2D 切物活动关（切水果/切寿司），去掉血腥，10 关，一周看人均局数",
+        "把「每 3-5 关一次插屏」的广告节奏复刻到活动位，校准插屏频次"
+      ],
+      "gain": [
+        "拿到拖拽斩击判定组件，可复用到切物/划线类玩法",
+        "拿到插屏频次的参考标尺（每 3-5 关）",
+        "规避血腥审核风险与 3D 动画成本",
+        "用 2D 版本低成本验证动作手感的用户接受度"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "KAYAC Inc. 为日本上市集团自研自发，无代理或联运需求",
+        "可关注其买量素材与海外动作小游戏打法，暂无合作入口"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "餐饮品牌切菜互动",
+          "how": "把拖拽斩击换成切寿司/切牛排，切得越准解锁优惠券"
+        }
+      ]
+    },
+    "summary": "拖拽斩击判定可拆用，需去血腥换题材"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play：KAYAC Inc.，包名 com.Kayac.BushiFight，分类 Action，含广告，1M+ 下载，US 区 4.2★/3.54K 评，2026-12-05 更新",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方描述：You are a BUSHI. You can swing your KATANA by dragging. Slash and defeat the enemies!",
+      "level": "confirmed"
+    },
+    {
+      "claim": "USK 16+ / 青少年级（暴力及血腥）；iOS 版 4.7★/463 评、90.8MB、18+、动作榜 #158",
+      "level": "confirmed"
+    },
+    {
+      "claim": "玩家评论：武器 4-5 种、格挡/角度可调、斩首/介错处决动画、每 3-5 关有广告、可离线玩、后期难度不平衡",
+      "level": "confirmed"
+    },
+    {
+      "claim": "引擎为 Unity、3D 低模卡通渲染（未找到官方确认）",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.Kayac.BushiFight",
+    "https://apps.apple.com/app/id6760280333"
+  ],
+  "notes": " 联合验收：网络资料分析，未实机试玩；未核验项（局时、广告位、技术、数值）均为估算或推演，不是官方实测。",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Bushi_Fight_aa3bca"
+}

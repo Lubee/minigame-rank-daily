@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "name": "Pocket Loop",
+  "updated_at": "2026-12-24",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Fortune Mine Games",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 100
+    },
+    "platform_app_ids": {
+      "android": "com.FortuneMine.PocketLoop"
+    },
+    "first_seen": "2026-12-23",
+    "appearances": 1,
+    "best_rank": 100,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "2.5D",
+    "art_style": "移动传送带、数字金币、分道与口袋反馈（维度推断）",
+    "dims": {
+      "engine": 2,
+      "art": 3,
+      "anim": 2,
+      "physics": 1,
+      "logic": 4,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "点击队列、循环轨道与数字分道可复用成熟框架。",
+      "art": "金币数字、各分道、带子、合并与出口素材可参数化。",
+      "anim": "滚动、入道及合并上一级需要稳定动画队列。",
+      "physics": "逻辑队列与路径插值即可，无需刚体模拟。",
+      "logic": "传送带容量5、按编号入道、满道合并、满载循环与关卡可解性是关键。",
+      "data": "目标数字、各分道容量、关卡初始排列决定难度。",
+      "server": "官方未提联网，原型本地状态即可。",
+      "audio": "滚动、合并、入袋节奏适合反馈音，未听原声。"
+    },
+    "asset_notes": "最小原型仅3条候发队列、4种数字、容量5的循环带、口袋目标；包体未核实。",
+    "notes": "Google Play官方给出操作和胜利规则，明确无计时、有容量压力；满载具体失败/结算规则未核实。",
+    "cost_score": 2.12,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "点队列让队首金币进入不停转动的传送带，金币自动掉入对应数字分道，同编号填满分道即合并为一个更高编号金币；合到顶部编号进入口袋，填满口袋获胜。带上最多5个金币，若无匹配分道可进入则继续循环，需要规划送入顺序。",
+    "highlights": [
+      "单击送币后自动寻位，玩家只需规划下一次点击。",
+      "一条分道满员合并成更高数值，视觉进度和数字成长同步。",
+      "五格有限跑道使选错顺序的机会成本即时可见，无计时压力。"
+    ],
+    "innovations": [
+      "在循环跑道/颜色分拣框架中叠加逐级数字合并和口袋目标。",
+      "无可落分道的金币持续占用跑道容量，形成等待/合并顺序的双层规划。"
+    ],
+    "target_user": "喜欢排序、合成数字、跑道解谜的泛休闲玩家。",
+    "monetization": "官方明确免费、广告及可选内购，一次性购买可移除广告；官方称有救援道具，但投放、费用与实际位置未确认。",
+    "lifecycle": "关卡变化、数字合并和容量限制可通过配置持续扩展。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "最值得研究：将成熟循环分拣直接叠加等级合成，数字本身推进目标。核心循环与现有排序项目高度可共享，必须设计原生差异化目标。",
+    "suggestions": [
+      "改题材为矿石熔炼，将编号合并改成不同纯度的三件合成，而非原样金币。",
+      "用同一容量5布局做普通分拣/升级合成对照，测玩家对路线和合并的理解。",
+      "明确满载后能否自动入道、合并时腾位，以及无可操作时的救援规则，避免死局。"
+    ],
+    "risks": [
+      "满载、合并和自动入道同时发生时易出现占位错误或死局。",
+      "高难关只能靠道具会损害公平体验。",
+      "与成熟跑道排序产品同质化需差异。"
+    ],
+    "effort": "24–38 人日（核心跑道、合并队列、30关校验）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "Google Play一万以上下载、141条评价约4.5星，为早期玩家反馈线索，未见收入数据。"
+        },
+        {
+          "lens": "用户",
+          "text": "点击前排即可送币，五格容量限制容易理解，增加合并层使清空不再是唯一目标。"
+        },
+        {
+          "lens": "业务",
+          "text": "若自有跑道排序框架已有容量和自动路径，只需增加数字等级及每道合并规则。"
+        },
+        {
+          "lens": "业务",
+          "text": "关卡可解性和异步占位是验证重点，先跑边界测试避免后期大量返工。"
+        }
+      ],
+      "how": [
+        "做30关配置小样，模拟满载、合并连锁、无法落道及回圈时序，统计死局。",
+        "制作固定五格及六格对照，再测主动救援广告而非默认强插，观察通关和退出。"
+      ],
+      "gain": [
+        "复用循环带和入道组件并增加合并事件。",
+        "得到容量与等级的难度调参曲线。",
+        "可产出多段合并的买量素材，测试区别于纯颜色排序。",
+        "预先识别满载触发/动画结算问题，降低实机死局风险。"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Fortune Mine Games为Google Play发行主体；官方支持邮箱用于产品支持，非授权邀请。",
+        "先观察后续规模与地区表现，确认正式商务通道再接洽。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "物流模拟分拣",
+          "how": "将数字金币改为同规格货箱，合并打包后填满目标托盘。"
+        }
+      ]
+    },
+    "summary": "优先试跑道分拣加数字合并，严格验死局"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play com.FortuneMine.PocketLoop，Fortune Mine Games；官方明确五格跑道、数字入道、满道升一级、入袋获胜、无计时及广告/IAP。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方没有完整满载失败规则；此处不自行补写，原型应定向验证。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "渲染维度、技术成本及推荐题材为推断，未实机。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.FortuneMine.PocketLoop&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Pocket_Loop_2e972c"
+}

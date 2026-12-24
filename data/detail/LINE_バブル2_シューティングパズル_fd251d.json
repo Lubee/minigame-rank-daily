@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "name": "LINE バブル2 - シューティングパズル",
+  "updated_at": "2026-12-24",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "LINE Corporation",
+    "category_l1": "ゲーム",
+    "category_l2": "",
+    "boards": [
+      "ios/日区免费榜"
+    ],
+    "ranks": {
+      "ios/日区免费榜": 64
+    },
+    "platform_app_ids": {
+      "ios": "895761422"
+    },
+    "first_seen": "2026-12-23",
+    "appearances": 1,
+    "best_rank": 64,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "LINE FRIENDS 卡通角色 + 明亮糖果色泡泡，2D 预渲染贴图与高饱和 UI",
+    "dims": {
+      "engine": 3,
+      "art": 4,
+      "anim": 4,
+      "physics": 3,
+      "logic": 4,
+      "data": 5,
+      "server": 4,
+      "audio": 4
+    },
+    "dim_notes": {
+      "data": "角色收集培育（なかま）+ 抽卡箱 + 体力 + 章节，多线养成 + 经济循环，最重的一块",
+      "server": "LINE 账号登录、好友分数排行、云存档与活动都需要强联网",
+      "art": "LINE FRIENDS 角色与数百关场景，成体系 IP 美术资产",
+      "logic": "数百关泡泡布局 + 章节 Boss + 机关，需要关卡编辑器与难度曲线",
+      "anim": "角色表情、Boss 演出与连锁特效，序列帧/骨骼动画量大",
+      "audio": "角色语音 + 定制 BGM，全定制配乐量级",
+      "physics": "泡泡弹射碰撞与吸附判定，手感需要调优"
+    },
+    "asset_notes": "IP 角色美术、数百关背景、角色语音与配乐；均为 LINE 自持资产，不可复用",
+    "notes": "App Store 日区一手元数据：seller LY Corporation，artist LINE Corporation，bundle com.linecorp.LGBB2，分类 ゲーム/カジュアル/パズル，免费，4+，支持 EN/ID/JA/KO/TH/ZH，releaseDate 2015-04-24，version 5.7.0（2026-12-14 更新），fileSizeBytes 176070656（约 168MB），评分 4.32 / 247,487 条评价，advisories 含 ルートボックス（抽卡箱）与轻度竞赛。描述称「LINE バブル」系列世界累计 7000 万下载。",
+    "cost_score": 3.88,
+    "cost_level": "高"
+  },
+  "play": {
+    "core_loop": "从底部发射台瞄准并发射泡泡，同色 3 个以上相连即消除，悬空的泡泡会掉落形成大连锁 Combo；每章末尾有强力 Boss；通关获得金币与角色「なかま」，培育角色获得技能与加成，再挑战更高章节并与 LINE 好友比分数。",
+    "highlights": [
+      "连锁掉落的长 Combo 与分数飙升的音画反馈",
+      "章节 Boss 战的阶段变化与压迫感",
+      "LINE 好友分数排行带来的社交比较",
+      "「なかま」收集培育，卡关时角色技能救场"
+    ],
+    "innovations": [
+      "在经典泡泡龙上加入章节 Boss、角色收集培育与好友排行，把单局解谜拉成长线养成",
+      "用 LINE 好友关系链做分数比较，天然社交传播"
+    ],
+    "target_user": "20-50 岁泛休闲用户（日本/东南亚/中文区），LINE 生态用户与系列老玩家",
+    "monetization": "IAA + IAP 混合：体力/续关/道具（瞄准线、换球、+3 泡泡）内购，角色抽卡箱（advisories 标注ルートボックス）",
+    "lifecycle": "长线运营型，2015 年上线至今 11 年，版本 5.7.0 仍在更新，靠章节、角色与联动活动维持"
+  },
+  "clone": {
+    "verdict": "不建议",
+    "rationale": "核心爽点与留存高度依赖 LINE FRIENDS IP 与 LINE 好友关系链，角色素材、语音与社交关系都无法复用；泡泡龙玩法本身已饱和，纯换皮无差异化。若只取框架，应换原创角色并去掉抽卡箱。",
+    "suggestions": [
+      "只取「泡泡射击 + 章节 Boss」框架，换原创角色与世界观，不碰 LINE 任何元素",
+      "用微信好友分数排行替代 LINE 排行，做熟人比较",
+      "用 2-3 个原创角色替代抽卡箱，降低审核与合规风险",
+      "把章节 Boss 做成 10 关一次的节点，给长线目标感"
+    ],
+    "risks": [
+      "LINE 商标与角色 IP 不可使用",
+      "抽卡箱需概率公示，且日本/国内审核趋严",
+      "泡泡龙品类饱和，日本市场买量成本高"
+    ],
+    "effort": "45–70 人日（1 前端 + 1 美术 + 0.5 策划，原创角色换皮版）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "不建议搬",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "用户被 LINE 好友分数排行与「なかま」收集锁在 LINE 生态里，247,487 条评价 4.32 分是 11 年 IP 积累的结果，不是玩法本身"
+        },
+        {
+          "lens": "用户",
+          "text": "我们的用户不缺泡泡龙，微信小游戏里同类已很多，去掉 LINE 角色后体验会明显掉档"
+        },
+        {
+          "lens": "业务",
+          "text": "依赖 LINE IP、LINE 账号与好友关系链，需要重资本与授权，与常规产品线冲突"
+        },
+        {
+          "lens": "业务",
+          "text": "照搬抽卡箱还会引入概率公示与合规成本，不值得为泡泡龙背这条线"
+        }
+      ],
+      "how": [
+        "只取「章节 Boss + 好友分数排行 + 续关广告位」三层：把章节 Boss 做进现有消除玩法的 10 关节点，好友排行接微信关系链，一周看分享率",
+        "不搬角色收集与抽卡箱，用固定 3 个原创技能角色替代"
+      ],
+      "gain": [
+        "规避 IP 授权与抽卡合规两块高成本投入",
+        "拿到「章节 Boss + 好友排行」的轻量框架，可复用到其他消除玩法",
+        "省掉数百关关卡与角色养成的内容成本",
+        "明确不做 IP 换皮泡泡龙，避免团队反复讨论"
+      ]
+    },
+    "opportunity": {
+      "fit": "不建议接触",
+      "points": [
+        "LY Corporation（LINE）自研自发、IP 自持，系列累计 7000 万下载，没有对外授权或联运入口",
+        "「LINE バブル」商标与角色不可授权，无换皮合作空间"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "品牌会员日弹球抽奖",
+          "how": "把泡泡射击换成「发射品牌元素球击中同色 3 个」，命中即得抽奖券"
+        }
+      ]
+    },
+    "summary": "LINE IP 不可复用；只取章节 Boss 与好友排行框架"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "App Store 日区：seller LY Corporation，artist LINE Corporation，bundle com.linecorp.LGBB2，分类 ゲーム/カジュアル/パズル，4+",
+      "level": "confirmed"
+    },
+    {
+      "claim": "2015-04-24 上线，version 5.7.0（2026-12-14 更新），包体 176,070,656 字节（约 168MB）",
+      "level": "confirmed"
+    },
+    {
+      "claim": "评分 4.32 / 247,487 条评价；advisories 含 ルートボックス（抽卡箱）与轻度竞赛",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方描述：世界累计 7000 万下载的 LINE バブル续作，泡泡射击解谜，3 个以上同色消除，大连锁 Combo，LINE 好友分数排行，章节末 Boss，收集培育「なかま」",
+      "level": "confirmed"
+    },
+    {
+      "claim": "引擎为 Unity（未找到官方确认）",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://apps.apple.com/jp/app/id895761422"
+  ],
+  "notes": " 联合验收：网络资料分析，未实机试玩；未核验项（局时、广告位、技术、数值）均为估算或推演，不是官方实测。",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "LINE_バブル2_シューティングパズル_fd251d"
+}

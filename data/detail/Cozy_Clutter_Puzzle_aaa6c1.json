@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "name": "Cozy Clutter Puzzle",
+  "updated_at": "2026-12-24",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "EASY HESY TECHNOLOGY LIMITED",
+    "category_l1": "ゲーム",
+    "category_l2": "",
+    "boards": [
+      "ios/日区免费榜"
+    ],
+    "ranks": {
+      "ios/日区免费榜": 85
+    },
+    "platform_app_ids": {
+      "ios": "6841274880"
+    },
+    "first_seen": "2026-12-22",
+    "appearances": 2,
+    "best_rank": 85,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity（包名含 unity，仅线索，未证实）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "手绘室内及操场场景，日常衣物玩具",
+    "dims": {
+      "engine": 2,
+      "art": 4,
+      "anim": 2,
+      "physics": 1,
+      "logic": 3,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "遮挡物命中、清单与分类可用成熟UI/2D框架。",
+      "art": "323.8MB商店包体且逐关手绘场景，素材复用有限。",
+      "anim": "找到物件后分类入盒、整理前后反馈。",
+      "physics": "未声明真实物理，原型用分层点击。",
+      "logic": "清单、遮挡关系、搜寻顺序及难度要校验。",
+      "data": "每关独立清单和场景变化，成长压力低。",
+      "server": "官方支持离线，无需实时服务。",
+      "audio": "可用轻交互音效，原声未观察。"
+    },
+    "asset_notes": "以可交互分层场景、物件图鉴和目标清单为主；包体为安装包代理值，不等同源资产。",
+    "notes": "仅依据官方英文描述，未实机或观看截图；包名 com.cozyclutterpuzzle.unity 不足以证明引擎。",
+    "cost_score": 2.12,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "每关呈现凌乱房间或操场和目标清单，在衣物与玩具堆中找出目标，再把物件归入正确的箱子；找齐即完成关卡，场景越忙乱越难，原作无计时。",
+    "highlights": [
+      "清单最后一件形成可预期的完成感。",
+      "从混乱到整齐的可见状态变化。",
+      "手绘场景细节提高搜寻乐趣，而非限时压迫。"
+    ],
+    "innovations": [
+      "把寻物与分类入盒接成两步，不只是找出隐藏物。",
+      "无时间限制，将难度放在视觉遮挡和清单识别。"
+    ],
+    "target_user": "偏爱找物、收纳及低压力解谜的泛休闲玩家。",
+    "monetization": "iTunes显示免费；实际广告、内购及道具投放未确认，建议原型只在主动提示时试激励视频，不能视为原作广告位。",
+    "lifecycle": "依赖持续新增场景和清单，适合关卡型长期更新。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "寻找目标和归类反馈有明确的两步循环，开发可控但手绘资产是持续成本。建议改主题与遮挡规则，而非照搬画面。",
+    "suggestions": [
+      "改主题为露营桌面：找到工具再放入用途不同的箱。",
+      "首版只制作3场景、每场景多套清单，验证目标重组能否降低内容成本。",
+      "加入可选的局部提示而不改变无计时主体验。"
+    ],
+    "risks": [
+      "重复场景可能被熟记，削弱重玩。",
+      "高龄/小屏玩家对小物件可辨识度敏感。"
+    ],
+    "effort": "24–38 人日（3场景可玩原型及清单工具，不含全量美术）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "用户在最后一件物品找到时有明确闭环，日区iOS约218条评分可作为初期验证线索。"
+        },
+        {
+          "lens": "用户",
+          "text": "无计时让玩家能随时放下，迁移到碎片化产品时应保留节奏。"
+        },
+        {
+          "lens": "业务",
+          "text": "若已有整理类素材，分层交互和清单模块可独立试做，不需新建全套成长。"
+        },
+        {
+          "lens": "业务",
+          "text": "场景制作是成本，先量化一个房间支持多少不同目标清单再扩产。"
+        }
+      ],
+      "how": [
+        "制作三套场景共15个清单，测通关时长、提示使用和退出位置。",
+        "对照收纳入盒/只点击目标两种完成反馈，测次局意愿和素材点击率。"
+      ],
+      "gain": [
+        "获得遮挡命中与清单配置组件。",
+        "复用同场景素材，控制单位关卡成本。",
+        "明确非限时用户是否愿看主动提示广告。",
+        "避免一开始采购大量手绘关卡。"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "艺名 EASY HESY TECHNOLOGY LIMITED 与 seller EASY HEAT TECHNOLOGY LIMITED 均见同一 iTunes 记录；暂无合作意向证据。",
+        "如有本地化发行价值，先确认授权主体与可谈区域。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "家居品牌整理互动",
+          "how": "将清单换成房间收纳物件，分类完成解锁虚拟陈列。"
+        }
+      ]
+    },
+    "summary": "先验证寻物加归类，控制手绘场景成本"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "iTunes 日区 ID6841274880，323772416字节、2026-12-09上线，官方描述确认清单、找物、入盒和无计时。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "包名含unity仅线索；未播放视频或观察截图，2D与成本为原型估算。",
+      "level": "inferred"
+    },
+    {
+      "claim": "商店免费；日区页面直读跳转，广告或内购未确认。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=6841274880&country=jp"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Cozy_Clutter_Puzzle_aaa6c1"
+}

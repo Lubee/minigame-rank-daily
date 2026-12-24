@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "name": "Beast's Shelf Challenge",
+  "updated_at": "2026-12-24",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Aswan apps",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 17
+    },
+    "platform_app_ids": {
+      "android": "com.aswan.beasts.shelf.challenge"
+    },
+    "first_seen": "2026-12-19",
+    "appearances": 5,
+    "best_rank": 12,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "明亮卡通 3D 货架 + 零食/饮料/小物模型，层叠遮挡明显，休闲欧美风",
+    "dims": {
+      "engine": 3,
+      "art": 3,
+      "anim": 2,
+      "physics": 2,
+      "logic": 4,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "logic": "货架遮挡与可点选判定 + 关卡布局，是核心复杂度",
+      "art": "3D 货架与商品模型，量级中等，可 2D 化",
+      "data": "仅三个道具与关卡进度，无长线养成",
+      "server": "可纯单机",
+      "anim": "取物、消除与道具动效，常规补间",
+      "engine": "3D 休闲常用 Unity，需适配包体与性能"
+    },
+    "asset_notes": "3D 货架与商品模型 + 货架背景；可改用 2D 分层贴图替代 3D 以大幅降本",
+    "notes": "Google Play 一手：Aswan apps，包名 com.aswan.beasts.shelf.challenge，分类 Puzzle，含广告，2026-12-21 更新；数据安全标注可能分享位置/个人信息、不收集数据、加密传输。Google Play 美区免费新游榜 #17（2026-12-23），在榜 5 天、最高 #12（2026-12-19 首见）。与 Goods Puzzle（SCZ Enterprises）、Coffee Tile 同属 shelf/triple-match 品类。",
+    "cost_score": 2.38,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "货架上摆满零食、饮料与小物，只有未被遮挡、处于可点层的商品能取；点击送入下方有限槽位，凑齐 3 件同款消除；槽位满则失败，用 Move（移入临时存储）、Rollback（退回槽位物品）、Refresh（刷新货架排列）三个道具救场；货架越来越拥挤，过关进下一关。",
+    "highlights": [
+      "货架层叠遮挡带来的「先取哪个」的规划感",
+      "三件消除的清爽反馈",
+      "Move/Rollback/Refresh 三个道具各有用途的救场时刻",
+      "货架越来越拥挤的压迫感与过关释放"
+    ],
+    "innovations": [
+      "无实质创新，属 shelf/triple-match 品类的执行优化，把「货架遮挡」做成核心空间谜题"
+    ],
+    "target_user": "25-55 岁泛休闲消除用户，欧美市场为主",
+    "monetization": "IAA 为主（失败续命、道具、加槽位激励视频），可能含去广告内购（未证实）",
+    "lifecycle": "短平快，靠买量与关卡量；5 天在榜、最高 #12，属新游冲榜期"
+  },
+  "clone": {
+    "verdict": "换肤",
+    "rationale": "与 Coffee Tile、Goods Puzzle 同一框架，换货架题材（美妆货架/冰箱食材/中药柜）即可差异化；瓶颈在关卡布局与素材，2D 分层贴图可把成本压到很低。该框架已极度拥挤，需靠题材与关卡质量取胜。",
+    "suggestions": [
+      "换题材：冰箱食材、美妆货架、中药柜，用本土题材避开欧美同质化",
+      "用 2D 分层贴图 + 遮挡排序替代 3D 模型，成本降一半以上",
+      "把关卡布局做成可配置的货架生成器，保证每关有解且难度递增",
+      "把 Move/Rollback/Refresh 做成激励视频触发点，卡槽满时弹出"
+    ],
+    "risks": [
+      "同类极多（Goods Puzzle、Coffee Tile 等），买量成本高",
+      "数据安全条款（可能分享位置/个人信息）需自查合规",
+      "关卡内容消耗快，需持续更新"
+    ],
+    "effort": "15–25 人日（1 前端 + 1 美术 + 0.5 策划，2D 版）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "首见 5 天就冲到美区免费新游榜 #12，说明「货架遮挡 + 三件消除」的空间规划感能快速抓住消除用户"
+        },
+        {
+          "lens": "用户",
+          "text": "规则一句话讲得清（三个一样就消掉，槽位满了就输），存量用户零教学成本"
+        },
+        {
+          "lens": "业务",
+          "text": "货架遮挡判定 + 槽位 + 三道具是完整可拆模块，不依赖 IP，接进活动位即可"
+        },
+        {
+          "lens": "业务",
+          "text": "不做的话，这类「遮挡规划」的广告位模板就只能看着同类吃；现在搬过来一周可验证"
+        }
+      ],
+      "how": [
+        "搬「货架遮挡 + 槽位 + Move/Rollback/Refresh」做 15 关活动关，入口挂活动位，一周内看人均广告次数与通过率",
+        "用 2D 分层贴图实现遮挡排序，先验证手感与广告转化，再决定是否投入 3D"
+      ],
+      "gain": [
+        "拿到「遮挡规划 + 槽位 + 三道具」的广告位模板，可复用到其他消除玩法",
+        "零 3D 成本即可验证，失败不占排期",
+        "沉淀货架遮挡数据结构与关卡生成器",
+        "明确 2D 化路线，避免为 3D 模型投入过多"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Aswan apps 为小体量独立开发者（多款同框架换皮），无发行合作价值",
+        "在榜 5 天、最高 #12，可观察其买量素材与题材选择，暂无可谈点"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "商超便利店铺货活动",
+          "how": "把货架换成真实商品，集齐三件同品类解锁满减券"
+        }
+      ]
+    },
+    "summary": "货架三消框架可直接复用，换题材与 2D 化降本"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play：Aswan apps，包名 com.aswan.beasts.shelf.challenge，分类 Puzzle，含广告，2026-12-21 更新",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方描述：彩色货架摆满零食/饮料/小物，点选可点物品送入槽位，凑齐 3 件同款消除，槽位有限；道具有 Move（移到临时存储）、Rollback（退回槽位物品）、Refresh（刷新货架排列）；货架越来越拥挤",
+      "level": "confirmed"
+    },
+    {
+      "claim": "数据安全标注可能分享位置/个人信息、不收集数据、加密传输",
+      "level": "confirmed"
+    },
+    {
+      "claim": "Google Play 美区免费新游榜 #17（2026-12-23），在榜 5 天、最高 #12（2026-12-19 首见）",
+      "level": "confirmed"
+    },
+    {
+      "claim": "引擎为 Unity、3D 低模渲染（未找到官方确认）",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.aswan.beasts.shelf.challenge"
+  ],
+  "notes": " 联合验收：网络资料分析，未实机试玩；未核验项（局时、广告位、技术、数值）均为估算或推演，不是官方实测。",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Beast_s_Shelf_Challenge_0890a2"
+}

@@ -1,1056 +1,1186 @@
 {
- "小兵有前途": {
-  "name": "小兵有前途",
-  "rounds": {
-   "initial:2026-11-18": {
-    "reason": "缺少可信的完整玩法说明，贸易/SLG循环仅为线索。",
-    "recorded_at": "2026-11-18 10:23"
-   }
+  "小兵有前途": {
+    "name": "小兵有前途",
+    "rounds": {
+      "initial:2026-11-18": {
+        "reason": "缺少可信的完整玩法说明，贸易/SLG循环仅为线索。",
+        "recorded_at": "2026-11-18 10:23"
+      }
+    }
+  },
+  "斗罗大陆:传承": {
+    "name": "斗罗大陆:传承",
+    "rounds": {
+      "initial:2026-11-18": {
+        "reason": "同名商店与榜单小游戏身份未确认。",
+        "recorded_at": "2026-11-18 10:23"
+      },
+      "retry:2026-11-18": {
+        "reason": "本轮复核App Store、小米商店及37官方隐私页；运营商同名，但缺少榜单小游戏AppID/包名交叉证明，且小游戏ARPG标签与商店放置RPG存在差异。",
+        "recorded_at": "2026-11-18 10:23"
+      }
+    }
+  },
+  "上课偷吃模拟器": {
+    "name": "上课偷吃模拟器",
+    "rounds": {
+      "daily:2026-11-19": {
+        "reason": "AppID wx4c6dcdd1b62f2897可匹配榜单摘要，但详细资料混入多款同名PC移植，尚不能确认本小游戏规则与开发者身份。",
+        "recorded_at": "2026-11-19 13:56"
+      },
+      "daily:2026-11-20": {
+        "reason": "2026-11-20独立轮次全网复核雷电微信入口、MomoRank、方舟鸿蒙商店及当游Steam移植攻略；微信介绍仅双人偷吃，鸿蒙为合肥微乐老师视角，Steam为8人非对称，版本关系无法证实，无法可靠归属完整胜负规则。",
+        "recorded_at": "2026-11-20 12:35"
+      }
+    }
+  },
+  "不停找找找": {
+    "name": "不停找找找",
+    "rounds": {
+      "daily:2026-11-19": {
+        "reason": "能核对长沙指色与榜单名称，但尚未取得可定位该AppID的完整官方规则；不以同类房间整理玩法替代。",
+        "recorded_at": "2026-11-19 13:56"
+      }
+    }
+  },
+  "偷吃模拟器": {
+    "name": "偷吃模拟器",
+    "rounds": {
+      "daily:2026-11-19": {
+        "reason": "AppID wx3660f44959587167与上课偷吃模拟器不同；聚合站常混为同名产品，缺少身份对应与完整规则。",
+        "recorded_at": "2026-11-19 13:56"
+      },
+      "daily:2026-11-20": {
+        "reason": "2026-11-20独立轮次检索名称、微信与AppID并复核MomoRank页面、TapTap课堂作品、Steam移植攻略；榜单产品仅有短描述，检索内容属于不同发行商和角色规则作品，尚无法可靠描述本产品核心循环及胜负条件。",
+        "recorded_at": "2026-11-20 12:35"
+      }
+    }
+  },
+  "毛线织织": {
+    "name": "毛线织织",
+    "rounds": {
+      "daily:2026-11-20": {
+        "reason": "已全网检索并读取18183编织模拟介绍、有柴玩法解析；前者混入天气与精灵等大量无佐证功能，后者明确为品类推测，无法形成可靠核心循环；MomoRank访问超时不计次数，仅记录实际来源不足。",
+        "recorded_at": "2026-11-20 16:04"
+      }
+    }
+  },
+  "糕手大作战": {
+    "name": "糕手大作战",
+    "rounds": {
+      "daily:2026-11-20": {
+        "reason": "已检索视频、攻略、厦门营火线索并读取18183正文，仅IO海战短介绍；视频标题显示战舰但未观看，不据标题推定完整拾取、升级和胜负规则，仍缺可靠玩法分析基准。",
+        "recorded_at": "2026-11-20 16:04"
+      }
+    }
+  },
+  "闯关也疯狂": {
+    "name": "闯关也疯狂",
+    "rounds": {
+      "daily:2026-11-20": {
+        "reason": "已检索名称、广州宝可梦、AppID、攻略及玩法，仅找到榜单与入口索引，无可读具体循环说明；入口超时为工具故障不计，资料不足仅据实际检索内容。",
+        "recorded_at": "2026-11-20 16:04"
+      },
+      "daily:2026-11-23": {
+        "reason": "Codex本轮实际读取应用宝只有脑洞宣传语，扩大名称攻略检索未获具体操作；保留来源https://sj.qq.com/appdetail/wx6554a15711811d08。",
+        "recorded_at": "2026-11-23T13:00:40.092411+08:00"
+      }
+    }
+  },
+  "益智闯一关": {
+    "name": "益智闯一关",
+    "rounds": {
+      "acceptance:2026-11-20:review2": {
+        "reason": "验收未通过；正文仍只有整理房间宣传语，无可核实核心循环。 用户授权按停止重试处理，非新增资料不足检索轮次。",
+        "recorded_at": "2026-11-20",
+        "type": "acceptance_rejection"
+      },
+      "acceptance:2026-11-20:review3": {
+        "reason": "验收未通过；正文仍只有整理房间宣传语，无可核实核心循环。 用户授权按停止重试处理，非新增资料不足检索轮次。",
+        "recorded_at": "2026-11-20",
+        "type": "acceptance_rejection"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "正文仍只有整理房间宣传语，无可核实核心循环。"
+  },
+  "毛线通关": {
+    "name": "毛线通关",
+    "rounds": {
+      "acceptance:2026-11-20:review2": {
+        "reason": "验收未通过；多轮交付未取得本作核心循环。 用户授权按停止重试处理，非新增资料不足检索轮次。",
+        "recorded_at": "2026-11-20",
+        "type": "acceptance_rejection"
+      },
+      "acceptance:2026-11-20:review3": {
+        "reason": "验收未通过；多轮交付未取得本作核心循环。 用户授权按停止重试处理，非新增资料不足检索轮次。",
+        "recorded_at": "2026-11-20",
+        "type": "acceptance_rejection"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "多轮交付未取得本作核心循环。"
+  },
+  "挪个不停": {
+    "name": "挪个不停",
+    "rounds": {
+      "acceptance:2026-11-20:review2": {
+        "reason": "验收未通过；多轮交付仍仅品类归纳。 用户授权按停止重试处理，非新增资料不足检索轮次。",
+        "recorded_at": "2026-11-20",
+        "type": "acceptance_rejection"
+      },
+      "acceptance:2026-11-20:review3": {
+        "reason": "验收未通过；多轮交付仍仅品类归纳。 用户授权按停止重试处理，非新增资料不足检索轮次。",
+        "recorded_at": "2026-11-20",
+        "type": "acceptance_rejection"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "多轮交付仍仅品类归纳。"
+  },
+  "挪了个啥": {
+    "name": "挪了个啥",
+    "rounds": {
+      "acceptance:2026-11-20:review2": {
+        "reason": "验收未通过；多轮调研无可靠具体玩法，未交档案。 用户授权按停止重试处理，非新增资料不足检索轮次。",
+        "recorded_at": "2026-11-20",
+        "type": "acceptance_rejection"
+      },
+      "acceptance:2026-11-20:review3": {
+        "reason": "验收未通过；多轮调研无可靠具体玩法，未交档案。 用户授权按停止重试处理，非新增资料不足检索轮次。",
+        "recorded_at": "2026-11-20",
+        "type": "acceptance_rejection"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "多轮调研无可靠具体玩法，未交档案。"
+  },
+  "消除小火锅": {
+    "name": "消除小火锅",
+    "rounds": {},
+    "acceptance_stopped": false,
+    "acceptance_task_id": "workbuddy-2026-11-21-20",
+    "research_insufficient_count": 0,
+    "acceptance_stop_revoked": {
+      "reason": "用户人工认可并要求按放宽后的网络分析口径接收",
+      "at": "2026-11-21T14:17:37.062945+08:00",
+      "task_id": "workbuddy-2026-11-21-20"
+    },
+    "previous_acceptance_stop_reason": "主要玩法依据实际是同厂《解压火锅店》页面；提交将推断的三份入碟、锅底图鉴、四类广告道具写成本作事实，非仅引擎未知。",
+    "revoked_acceptance_rounds": {
+      "acceptance:2026-11-21:review1": {
+        "type": "acceptance_rejection",
+        "reason": "主要玩法依据实际是同厂《解压火锅店》页面；提交将推断的三份入碟、锅底图鉴、四类广告道具写成本作事实，非仅引擎未知。",
+        "recorded_at": "2026-11-21T13:57:00.454859+08:00"
+      }
+    }
+  },
+  "解压超给力": {
+    "name": "解压超给力",
+    "rounds": {},
+    "acceptance_stopped": false,
+    "acceptance_task_id": "workbuddy-2026-11-21-20",
+    "research_insufficient_count": 0,
+    "acceptance_stop_revoked": {
+      "reason": "用户人工认可并要求按放宽后的网络分析口径接收",
+      "at": "2026-11-21T14:17:37.062945+08:00",
+      "task_id": "workbuddy-2026-11-21-20"
+    },
+    "previous_acceptance_stop_reason": "可读17yoo只有国风麻将配对简介，提交追加限步/限时、暂存槽、内购和广告位，且证据标推断而正文按事实叙述，未提供对应依据。",
+    "revoked_acceptance_rounds": {
+      "acceptance:2026-11-21:review1": {
+        "type": "acceptance_rejection",
+        "reason": "可读17yoo只有国风麻将配对简介，提交追加限步/限时、暂存槽、内购和广告位，且证据标推断而正文按事实叙述，未提供对应依据。",
+        "recorded_at": "2026-11-21T13:57:00.454859+08:00"
+      }
+    }
+  },
+  "吃碰大消除": {
+    "name": "吃碰大消除",
+    "rounds": {},
+    "acceptance_stopped": false,
+    "acceptance_task_id": "workbuddy-2026-11-21-20",
+    "research_insufficient_count": 0,
+    "acceptance_stop_revoked": {
+      "reason": "用户人工认可并要求按放宽后的网络分析口径接收",
+      "at": "2026-11-21T14:17:37.062945+08:00",
+      "task_id": "workbuddy-2026-11-21-20"
+    },
+    "previous_acceptance_stop_reason": "引用拆解明确没有查到本作公开介绍，提交仍以竞品规律填写吃碰杠和槽满失败，并由畅销榜推断付费转化。",
+    "revoked_acceptance_rounds": {
+      "acceptance:2026-11-21:review1": {
+        "type": "acceptance_rejection",
+        "reason": "引用拆解明确没有查到本作公开介绍，提交仍以竞品规律填写吃碰杠和槽满失败，并由畅销榜推断付费转化。",
+        "recorded_at": "2026-11-21T13:57:00.454859+08:00"
+      }
+    }
+  },
+  "营救小猫": {
+    "name": "营救小猫",
+    "rounds": {},
+    "acceptance_stopped": false,
+    "acceptance_task_id": "workbuddy-2026-11-21-20",
+    "research_insufficient_count": 0,
+    "acceptance_stop_revoked": {
+      "reason": "用户人工认可并要求按放宽后的网络分析口径接收",
+      "at": "2026-11-21T14:17:37.062945+08:00",
+      "task_id": "workbuddy-2026-11-21-20"
+    },
+    "previous_acceptance_stop_reason": "提交自己承认已排除同名卷线产品，但仍保留该来源；把拔销/绕线/移压块和30关后广告频次写为本作事实，与打螺丝简介不一致。",
+    "revoked_acceptance_rounds": {
+      "acceptance:2026-11-21:review1": {
+        "type": "acceptance_rejection",
+        "reason": "提交自己承认已排除同名卷线产品，但仍保留该来源；把拔销/绕线/移压块和30关后广告频次写为本作事实，与打螺丝简介不一致。",
+        "recorded_at": "2026-11-21T13:57:00.454859+08:00"
+      }
+    }
+  },
+  "挑战连连消": {
+    "name": "挑战连连消",
+    "rounds": {},
+    "acceptance_stopped": false,
+    "acceptance_task_id": "workbuddy-2026-11-21-20",
+    "research_insufficient_count": 0,
+    "acceptance_stop_revoked": {
+      "reason": "用户人工认可并要求按放宽后的网络分析口径接收",
+      "at": "2026-11-21T14:17:37.062945+08:00",
+      "task_id": "workbuddy-2026-11-21-20"
+    },
+    "previous_acceptance_stop_reason": "提交称17yoo支持两次拐弯，实际该页只有一起挑战连连消；另一可读来源为毛线归柱，未说明为何连连看来源更可靠，直接选择未经支撑规则。",
+    "revoked_acceptance_rounds": {
+      "acceptance:2026-11-21:review1": {
+        "type": "acceptance_rejection",
+        "reason": "提交称17yoo支持两次拐弯，实际该页只有一起挑战连连消；另一可读来源为毛线归柱，未说明为何连连看来源更可靠，直接选择未经支撑规则。",
+        "recorded_at": "2026-11-21T13:57:00.454859+08:00"
+      }
+    }
+  },
+  "消消水果": {
+    "name": "消消水果",
+    "rounds": {},
+    "acceptance_stopped": false,
+    "acceptance_task_id": "workbuddy-2026-11-21-20",
+    "research_insufficient_count": 0,
+    "acceptance_stop_revoked": {
+      "reason": "用户人工认可并要求按放宽后的网络分析口径接收",
+      "at": "2026-11-21T14:17:37.062945+08:00",
+      "task_id": "workbuddy-2026-11-21-20"
+    },
+    "previous_acceptance_stop_reason": "主要拆解明确本作沿用同类机制属推断，另一可读资料仅水果消除概述；正文却确认相邻两颗、悬浮下落及具体广告内购，未有本作证据。",
+    "revoked_acceptance_rounds": {
+      "acceptance:2026-11-21:review1": {
+        "type": "acceptance_rejection",
+        "reason": "主要拆解明确本作沿用同类机制属推断，另一可读资料仅水果消除概述；正文却确认相邻两颗、悬浮下落及具体广告内购，未有本作证据。",
+        "recorded_at": "2026-11-21T13:57:00.454859+08:00"
+      }
+    }
+  },
+  "文字趣闯关": {
+    "name": "文字趣闯关",
+    "rounds": {},
+    "acceptance_stopped": false,
+    "acceptance_task_id": "workbuddy-2026-11-21-20",
+    "research_insufficient_count": 0,
+    "acceptance_stop_revoked": {
+      "reason": "用户人工认可并要求按放宽后的网络分析口径接收",
+      "at": "2026-11-21T14:17:37.062945+08:00",
+      "task_id": "workbuddy-2026-11-21-20"
+    },
+    "previous_acceptance_stop_reason": "应用宝仅趣味拼成语简介，提交额外确认错字扣步、金币、跳关去字广告及广告差评，未提供具体依据；主体冲突虽标注但未限制正文。",
+    "revoked_acceptance_rounds": {
+      "acceptance:2026-11-21:review1": {
+        "type": "acceptance_rejection",
+        "reason": "应用宝仅趣味拼成语简介，提交额外确认错字扣步、金币、跳关去字广告及广告差评，未提供具体依据；主体冲突虽标注但未限制正文。",
+        "recorded_at": "2026-11-21T13:57:00.454859+08:00"
+      }
+    }
+  },
+  "休闲来一局": {
+    "name": "休闲来一局",
+    "rounds": {
+      "daily:2026-11-23": {
+        "reason": "WorkBuddy检索只有榜单及主体信息，同名维修店与榜单主体无关联，未形成有用核心循环；本次不因缺官方而失败。",
+        "recorded_at": "2026-11-23T13:00:40.092411+08:00"
+      },
+      "acceptance:2026-12-11:review1": {
+        "type": "acceptance_rejection",
+        "reason": "交付缺少档案，交接说明仍无可识别本作核心循环，既有记录和本轮只有推断稿及无关同名作品。按验收空缺停止，不认定所谓不足3轮，不伪造历史次数。",
+        "recorded_at": "2026-12-11"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "交付缺少档案，交接说明仍无可识别本作核心循环，既有记录和本轮只有推断稿及无关同名作品。按验收空缺停止，不认定所谓不足3轮，不伪造历史次数。",
+    "acceptance_task_id": "workbuddy-2026-12-11-20"
+  },
+  "通关八百关": {
+    "name": "通关八百关",
+    "rounds": {
+      "acceptance:2026-12-02:review1": {
+        "type": "acceptance_rejection",
+        "reason": "可归属的榜单资料只有作品身份，交付转述的应用宝短句仅给出异兽蛋题材；搜索未取得能支撑合成孵化、战斗或800关目标的材料。剔除这些猜测后缺少可用核心循环，按本次验收停止，不记调研不足轮次。",
+        "recorded_at": "2026-12-02T13:26:16+08:00"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_task_id": "workbuddy-2026-12-02-20",
+    "research_insufficient_count": 0
+  },
+  "这局有点秀": {
+    "name": "这局有点秀",
+    "rounds": {
+      "acceptance:2026-12-07:review1": {
+        "type": "acceptance_rejection",
+        "reason": "来源为同厂《这可太秀了》《解个毛线》，未证明同作；本作仅榜单身份，尚无具体可用玩法依据。",
+        "recorded_at": "2026-12-07"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "来源为同厂《这可太秀了》《解个毛线》，未证明同作；本作仅榜单身份，尚无具体可用玩法依据。",
+    "acceptance_task_id": "workbuddy-2026-12-07-20"
+  },
+  "玩到秀翻天": {
+    "name": "玩到秀翻天",
+    "rounds": {
+      "acceptance:2026-12-07:review1": {
+        "type": "acceptance_rejection",
+        "reason": "交付及所引拆解均明确没有本作玩法披露，仅凭命名填入手速挑战、评分和复活，剔除后无可用核心循环。",
+        "recorded_at": "2026-12-07"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "交付及所引拆解均明确没有本作玩法披露，仅凭命名填入手速挑战、评分和复活，剔除后无可用核心循环。",
+    "acceptance_task_id": "workbuddy-2026-12-07-20"
+  },
+  "大神也破防": {
+    "name": "大神也破防",
+    "rounds": {
+      "acceptance:2026-12-07:review1": {
+        "type": "acceptance_rejection",
+        "reason": "交付自己明确核心循环无法确认，仅名称和榜位，无法形成具体玩法分析。",
+        "recorded_at": "2026-12-07"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "交付自己明确核心循环无法确认，仅名称和榜位，无法形成具体玩法分析。",
+    "acceptance_task_id": "workbuddy-2026-12-07-20"
+  },
+  "脑洞叠叠乐解谜": {
+    "name": "脑洞叠叠乐解谜",
+    "rounds": {
+      "acceptance:2026-12-07:review1": {
+        "type": "acceptance_rejection",
+        "reason": "主要玩法来自近名《脑洞叠叠乐》等微信/安卓作品，存在火柴人格斗与杂物平衡不同版本；无本作归属证据，不能选其中规则冒充当前抖音目标。",
+        "recorded_at": "2026-12-07"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "主要玩法来自近名《脑洞叠叠乐》等微信/安卓作品，存在火柴人格斗与杂物平衡不同版本；无本作归属证据，不能选其中规则冒充当前抖音目标。",
+    "acceptance_task_id": "workbuddy-2026-12-07-20"
+  },
+  "盒子解谜": {
+    "name": "盒子解谜",
+    "rounds": {
+      "acceptance:2026-12-07:review1": {
+        "type": "acceptance_rejection",
+        "reason": "主要规则来自安卓包com.tavintsev.insidethebox.bnn；本作抖音主体上海阳笙、AppID对应另一脑洞题条目，旋转3D盒与陀螺仪等不可归属本作。",
+        "recorded_at": "2026-12-07"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "主要规则来自安卓包com.tavintsev.insidethebox.bnn；本作抖音主体上海阳笙、AppID对应另一脑洞题条目，旋转3D盒与陀螺仪等不可归属本作。",
+    "acceptance_task_id": "workbuddy-2026-12-07-20"
+  },
+  "啤酒饮料矿泉水嘞": {
+    "name": "啤酒饮料矿泉水嘞",
+    "rounds": {
+      "acceptance:2026-12-08:review1": {
+        "type": "acceptance_rejection",
+        "reason": "本作来源只给名称、榜位与饮料配对/推车经营两类猜测，无法选定核心循环；旧安卓火车餐厅不是已证实同作。",
+        "recorded_at": "2026-12-08"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "本作来源只给名称、榜位与饮料配对/推车经营两类猜测，无法选定核心循环；旧安卓火车餐厅不是已证实同作。",
+    "acceptance_task_id": "workbuddy-2026-12-08-20"
+  },
+  "我要考眼力": {
+    "name": "我要考眼力",
+    "rounds": {
+      "acceptance:2026-12-08:review1": {
+        "type": "acceptance_rejection",
+        "reason": "没有本作具体玩法资料；双图找不同、计时扣罚均由标题推演，删除后无可用核心循环。",
+        "recorded_at": "2026-12-08"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "没有本作具体玩法资料；双图找不同、计时扣罚均由标题推演，删除后无可用核心循环。",
+    "acceptance_task_id": "workbuddy-2026-12-08-20"
+  },
+  "这把直接赢": {
+    "name": "这把直接赢",
+    "rounds": {
+      "acceptance:2026-12-08:review1": {
+        "type": "acceptance_rejection",
+        "reason": "本作只有榜单身份与宽泛品类，具体操作、目标及胜负规则无可用来源；并非因publisher差异停止。",
+        "recorded_at": "2026-12-08"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "本作只有榜单身份与宽泛品类，具体操作、目标及胜负规则无可用来源；并非因publisher差异停止。",
+    "acceptance_task_id": "workbuddy-2026-12-08-20"
+  },
+  "炮台一发入魂": {
+    "name": "炮台一发入魂",
+    "rounds": {
+      "acceptance:2026-12-08:review1": {
+        "type": "acceptance_rejection",
+        "reason": "拆解明确只由名称推断炮台射击或塔防；其他来源为近名作品，视频文案未说明规则，缺少可用本作循环。",
+        "recorded_at": "2026-12-08"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "拆解明确只由名称推断炮台射击或塔防；其他来源为近名作品，视频文案未说明规则，缺少可用本作循环。",
+    "acceptance_task_id": "workbuddy-2026-12-08-20"
+  },
+  "指尖闲趣": {
+    "name": "指尖闲趣",
+    "rounds": {
+      "acceptance:2026-12-10:review1": {
+        "type": "acceptance_rejection",
+        "reason": "交付只有点按/拖拽、过关、广告等任意短局可套用描述，仍无具体操作对象、目标与规则；本轮扩大检索仅见榜单及按名称猜测的同一拆解，不能形成可识别核心循环。属空壳验收停止，非访问故障、非缺官方资料。",
+        "recorded_at": "2026-12-10"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "交付只有点按/拖拽、过关、广告等任意短局可套用描述，仍无具体操作对象、目标与规则；本轮扩大检索仅见榜单及按名称猜测的同一拆解，不能形成可识别核心循环。属空壳验收停止，非访问故障、非缺官方资料。",
+    "acceptance_task_id": "workbuddy-2026-12-10-20"
+  },
+  "最牛大冒险": {
+    "name": "最牛大冒险",
+    "rounds": {
+      "acceptance:2026-12-12:review1": {
+        "type": "acceptance_rejection",
+        "reason": "扩大检索仍只有榜单与不一致的推图养成/冒险解谜猜测，没有可识别的局内规则，无法形成具体分析；非缺官方资料。",
+        "recorded_at": "2026-12-12"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "扩大检索仍只有榜单与不一致的推图养成/冒险解谜猜测，没有可识别的局内规则，无法形成具体分析；非缺官方资料。",
+    "acceptance_task_id": "workbuddy-2026-12-12-20"
+  },
+  "就你能消": {
+    "name": "就你能消",
+    "rounds": {
+      "acceptance:2026-12-12:review1": {
+        "type": "acceptance_rejection",
+        "reason": "原稿槽位三消来源为近名《就你还能消》，同作关系未建立；扩大检索未取得目标作品可用核心规则。",
+        "recorded_at": "2026-12-12"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "原稿槽位三消来源为近名《就你还能消》，同作关系未建立；扩大检索未取得目标作品可用核心规则。",
+    "acceptance_task_id": "workbuddy-2026-12-12-20"
+  },
+  "益智来动脑": {
+    "name": "益智来动脑",
+    "rounds": {
+      "acceptance:2026-12-14:review1": {
+        "type": "acceptance_rejection",
+        "reason": "来源为通用动脑合集而非目标作品；扩大精确名称检索仅有榜单，删去泛化解谜后没有可描述的具体操作对象或规则。",
+        "recorded_at": "2026-12-14"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "来源为通用动脑合集而非目标作品；扩大精确名称检索仅有榜单，删去泛化解谜后没有可描述的具体操作对象或规则。",
+    "acceptance_task_id": "workbuddy-2026-12-14-20"
+  },
+  "脑瓜空空": {
+    "name": "脑瓜空空",
+    "rounds": {
+      "acceptance:2026-12-14:review1": {
+        "type": "acceptance_rejection",
+        "reason": "引用为创意思维游戏合集，具体图文题、拖动输入和失败规则均无目标来源，扩大检索后仍为空壳分析。",
+        "recorded_at": "2026-12-14"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "引用为创意思维游戏合集，具体图文题、拖动输入和失败规则均无目标来源，扩大检索后仍为空壳分析。",
+    "acceptance_task_id": "workbuddy-2026-12-14-20"
+  },
+  "解压通关王": {
+    "name": "解压通关王",
+    "rounds": {
+      "acceptance:2026-12-14:review1": {
+        "type": "acceptance_rejection",
+        "reason": "原稿只给清空/归位/连通等互斥可能目标，没有识别到具体对象与核心规则，扩大检索仍无法选定可用基准。",
+        "recorded_at": "2026-12-14"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "原稿只给清空/归位/连通等互斥可能目标，没有识别到具体对象与核心规则，扩大检索仍无法选定可用基准。",
+    "acceptance_task_id": "workbuddy-2026-12-14-20"
+  },
+  "闯关随心消": {
+    "name": "闯关随心消",
+    "rounds": {
+      "acceptance:2026-12-14:review1": {
+        "type": "acceptance_rejection",
+        "reason": "交换相邻或点击连片两种玩法未能确定，引用TapTap《随心消》为其他作品；去除串作后无明确核心规则。",
+        "recorded_at": "2026-12-14"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "交换相邻或点击连片两种玩法未能确定，引用TapTap《随心消》为其他作品；去除串作后无明确核心规则。",
+    "acceptance_task_id": "workbuddy-2026-12-14-20"
+  },
+  "致富经模拟器": {
+    "name": "致富经模拟器",
+    "rounds": {
+      "acceptance:2026-12-14:review1": {
+        "type": "acceptance_rejection",
+        "reason": "主玩法引用实际为《钱多到没地花》，企业备案不提供目标游戏规则；扩大同名检索仍不能支持生产/出售/离线收益等核心循环。",
+        "recorded_at": "2026-12-14"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "主玩法引用实际为《钱多到没地花》，企业备案不提供目标游戏规则；扩大同名检索仍不能支持生产/出售/离线收益等核心循环。",
+    "acceptance_task_id": "workbuddy-2026-12-14-20"
+  },
+  "吞噬我无敌": {
+    "name": "吞噬我无敌",
+    "rounds": {
+      "acceptance:2026-12-15:review1": {
+        "type": "acceptance_rejection",
+        "reason": "原引用实际为《欢乐嗨玩》，招聘页不能证明局内规则；扩大名称检索后黑洞、小兵、Boss与升级属性仍无本作可用来源。",
+        "recorded_at": "2026-12-15"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "原引用实际为《欢乐嗨玩》，招聘页不能证明局内规则；扩大名称检索后黑洞、小兵、Boss与升级属性仍无本作可用来源。",
+    "acceptance_task_id": "workbuddy-2026-12-15-20"
+  },
+  "营救橡皮人": {
+    "name": "营救橡皮人",
+    "rounds": {
+      "acceptance:2026-12-15:review1": {
+        "type": "acceptance_rejection",
+        "reason": "引用实际为《救救橡皮人》等近名作品；原稿绳索、伸长肢体和断裂拼接多个可能框架，删去后无本作可用规则。",
+        "recorded_at": "2026-12-15"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "引用实际为《救救橡皮人》等近名作品；原稿绳索、伸长肢体和断裂拼接多个可能框架，删去后无本作可用规则。",
+    "acceptance_task_id": "workbuddy-2026-12-15-20"
+  },
+  "滚圆的球球": {
+    "name": "滚圆的球球",
+    "rounds": {
+      "acceptance:2026-12-15:review1": {
+        "type": "acceptance_rejection",
+        "reason": "引用为近名滚球作品和同主体清单；扩大精确检索后无法支持本作平台控制、倾斜或终点规则，仍为空壳。",
+        "recorded_at": "2026-12-15"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "引用为近名滚球作品和同主体清单；扩大精确检索后无法支持本作平台控制、倾斜或终点规则，仍为空壳。",
+    "acceptance_task_id": "workbuddy-2026-12-15-20"
+  },
+  "满满来解压": {
+    "name": "满满来解压",
+    "rounds": {
+      "acceptance:2026-12-15:review1": {
+        "type": "acceptance_rejection",
+        "reason": "来源仅同主体列表和其他解压作品，装满/推开/清理等互斥泛化描述未形成具体循环，扩大检索未找到可用同名基准。",
+        "recorded_at": "2026-12-15"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "来源仅同主体列表和其他解压作品，装满/推开/清理等互斥泛化描述未形成具体循环，扩大检索未找到可用同名基准。",
+    "acceptance_task_id": "workbuddy-2026-12-15-20"
+  },
+  "料理餐厅经营": {
+    "name": "料理餐厅经营",
+    "rounds": {
+      "acceptance:2026-12-15:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅有主体小程序清单，未发现本作页；订单、烹饪、营业额与升级均为任意餐厅可套用描述，无法形成具体分析。",
+        "recorded_at": "2026-12-15"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "仅有主体小程序清单，未发现本作页；订单、烹饪、营业额与升级均为任意餐厅可套用描述，无法形成具体分析。",
+    "acceptance_task_id": "workbuddy-2026-12-15-20"
+  },
+  "爽完就走": {
+    "name": "爽完就走",
+    "rounds": {
+      "acceptance:2026-12-16:review1": {
+        "type": "acceptance_rejection",
+        "reason": "同名页和榜单仅为「不是，这游戏也太好玩了吧」口号，与其他作品简介相同不能证明同作；扩大检索后无可用具体操作与目标，移除推测后为空壳。",
+        "recorded_at": "2026-12-16"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "同名页和榜单仅为「不是，这游戏也太好玩了吧」口号，与其他作品简介相同不能证明同作；扩大检索后无可用具体操作与目标，移除推测后为空壳。",
+    "acceptance_task_id": "workbuddy-2026-12-16-20"
+  },
+  "爆单工厂": {
+    "name": "爆单工厂",
+    "rounds": {
+      "acceptance:2026-12-16:review1": {
+        "type": "acceptance_rejection",
+        "reason": "引用实际是《碾碎面前的一切》及近名《爆款工厂》，原稿种植加工、20级订单与红包金额无本作证据；扩大检索仍无法选定目标基准。",
+        "recorded_at": "2026-12-16"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "引用实际是《碾碎面前的一切》及近名《爆款工厂》，原稿种植加工、20级订单与红包金额无本作证据；扩大检索仍无法选定目标基准。",
+    "acceptance_task_id": "workbuddy-2026-12-16-20"
+  },
+  "数字谜境": {
+    "name": "数字谜境",
+    "rounds": {
+      "acceptance:2026-12-16:review1": {
+        "type": "acceptance_rejection",
+        "reason": "只有企业身份和数字迷宫/排序/填格/合成等互斥猜测，扩大检索未找到本作具体循环；不能形成有用玩法分析。",
+        "recorded_at": "2026-12-16"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "只有企业身份和数字迷宫/排序/填格/合成等互斥猜测，扩大检索未找到本作具体循环；不能形成有用玩法分析。",
+    "acceptance_task_id": "workbuddy-2026-12-16-20"
+  },
+  "探路小小队": {
+    "name": "探路小小队",
+    "rounds": {
+      "acceptance:2026-12-17:review1": {
+        "type": "acceptance_rejection",
+        "reason": "只有榜单和主体背景，未找到可对应本作的玩法说明或素材。",
+        "recorded_at": "2026-12-17"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "只有榜单和主体背景，未找到可对应本作的玩法说明或素材。",
+    "acceptance_task_id": "workbuddy-2026-12-17-20"
+  },
+  "一路狂飙到底": {
+    "name": "一路狂飙到底",
+    "rounds": {
+      "acceptance:2026-12-17:review1": {
+        "type": "acceptance_rejection",
+        "reason": "只有榜单身份，近名作品无法对应，无法判断核心循环。",
+        "recorded_at": "2026-12-17"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "只有榜单身份，近名作品无法对应，无法判断核心循环。",
+    "acceptance_task_id": "workbuddy-2026-12-17-20"
+  },
+  "全民打恐龙": {
+    "name": "全民打恐龙",
+    "rounds": {
+      "acceptance:2026-12-17:review1": {
+        "type": "acceptance_rejection",
+        "reason": "同名合成挂机和横版射击资料对应的作品不同，未能绑定本批抖音目标。",
+        "recorded_at": "2026-12-17"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "同名合成挂机和横版射击资料对应的作品不同，未能绑定本批抖音目标。",
+    "acceptance_task_id": "workbuddy-2026-12-17-20"
+  },
+  "吞噬进化世界": {
+    "name": "吞噬进化世界",
+    "rounds": {
+      "acceptance:2026-12-17:review1": {
+        "type": "acceptance_rejection",
+        "reason": "同名榜单仅给出冒险类别，近名安卓资料无法绑定，核心循环仍无依据。",
+        "recorded_at": "2026-12-17"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "同名榜单仅给出冒险类别，近名安卓资料无法绑定，核心循环仍无依据。",
+    "acceptance_task_id": "workbuddy-2026-12-17-20"
+  },
+  "轻松来一关": {
+    "name": "轻松来一关",
+    "rounds": {
+      "acceptance:2026-12-17:review1": {
+        "type": "acceptance_rejection",
+        "reason": "只找到榜单、运营主体与近名异作，无法建立本作玩法。",
+        "recorded_at": "2026-12-17"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "只找到榜单、运营主体与近名异作，无法建立本作玩法。",
+    "acceptance_task_id": "workbuddy-2026-12-17-20"
+  },
+  "未逢敌手": {
+    "name": "未逢敌手",
+    "rounds": {
+      "acceptance:2026-12-18:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅榜单和主体矩阵，无法支持本作核心循环。",
+        "recorded_at": "2026-12-18"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "仅榜单和主体矩阵，无法支持本作核心循环。",
+    "acceptance_task_id": "workbuddy-2026-12-18-20"
+  },
+  "荣耀战将": {
+    "name": "荣耀战将",
+    "rounds": {
+      "acceptance:2026-12-18:review1": {
+        "type": "acceptance_rejection",
+        "reason": "只有科幻题材文案，近名三国卡牌为异作。",
+        "recorded_at": "2026-12-18"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "只有科幻题材文案，近名三国卡牌为异作。",
+    "acceptance_task_id": "workbuddy-2026-12-18-20"
+  },
+  "今天打怪没": {
+    "name": "今天打怪没",
+    "rounds": {
+      "acceptance:2026-12-18:review1": {
+        "type": "acceptance_rejection",
+        "reason": "只有榜单与主体作品，无法判断本作操作。",
+        "recorded_at": "2026-12-18"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "只有榜单与主体作品，无法判断本作操作。",
+    "acceptance_task_id": "workbuddy-2026-12-18-20"
+  },
+  "超级火柴人战": {
+    "name": "超级火柴人战",
+    "rounds": {
+      "acceptance:2026-12-18:review1": {
+        "type": "acceptance_rejection",
+        "reason": "宣传口号不足以支持玩法，近名安卓款尚未建立关联。",
+        "recorded_at": "2026-12-18"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "宣传口号不足以支持玩法，近名安卓款尚未建立关联。",
+    "acceptance_task_id": "workbuddy-2026-12-18-20"
+  },
+  "跳跳闯关王": {
+    "name": "跳跳闯关王",
+    "rounds": {
+      "acceptance:2026-12-18:review1": {
+        "type": "acceptance_rejection",
+        "reason": "同名安卓资料玩法互斥，均无法绑定抖音目标。",
+        "recorded_at": "2026-12-18"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "同名安卓资料玩法互斥，均无法绑定抖音目标。",
+    "acceptance_task_id": "workbuddy-2026-12-18-20"
+  },
+  "整活拿第一": {
+    "name": "整活拿第一",
+    "rounds": {
+      "acceptance:2026-12-19:review1": {
+        "type": "acceptance_rejection",
+        "reason": "只有排队上车宣传语，玩法规则缺证据。",
+        "recorded_at": "2026-12-19"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "只有排队上车宣传语，玩法规则缺证据。",
+    "acceptance_task_id": "workbuddy-2026-12-19-20"
+  },
+  "成为消除高手": {
+    "name": "成为消除高手",
+    "rounds": {
+      "acceptance:2026-12-19:review1": {
+        "type": "acceptance_rejection",
+        "reason": "只有宣传语和消除分类，无法描述本作循环。",
+        "recorded_at": "2026-12-19"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "只有宣传语和消除分类，无法描述本作循环。",
+    "acceptance_task_id": "workbuddy-2026-12-19-20"
+  },
+  "无敌通关高高手": {
+    "name": "无敌通关高高手",
+    "rounds": {
+      "acceptance:2026-12-19:review1": {
+        "type": "acceptance_rejection",
+        "reason": "只有榜单及主体矩阵，无本作玩法素材。",
+        "recorded_at": "2026-12-19"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "只有榜单及主体矩阵，无本作玩法素材。",
+    "acceptance_task_id": "workbuddy-2026-12-19-20"
+  },
+  "神枪无敌手": {
+    "name": "神枪无敌手",
+    "rounds": {
+      "acceptance:2026-12-19:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅确认第一人称射击分类，无法从公开资料判断目标和循环。",
+        "recorded_at": "2026-12-19"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "仅确认第一人称射击分类，无法从公开资料判断目标和循环。",
+    "acceptance_task_id": "workbuddy-2026-12-19-20"
+  },
+  "火力争霸模拟": {
+    "name": "火力争霸模拟",
+    "rounds": {
+      "acceptance:2026-12-21:review1": {
+        "type": "acceptance_rejection",
+        "reason": "只有备案及同厂商矩阵，缺少本作玩法资料。",
+        "recorded_at": "2026-12-21"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "只有备案及同厂商矩阵，缺少本作玩法资料。",
+    "acceptance_task_id": "workbuddy-2026-12-21-20"
+  },
+  "双人竞技大挑战": {
+    "name": "双人竞技大挑战",
+    "rounds": {
+      "acceptance:2026-12-21:review1": {
+        "type": "acceptance_rejection",
+        "reason": "只找到泛合集，无法定位本作玩法。",
+        "recorded_at": "2026-12-21"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "只找到泛合集，无法定位本作玩法。",
+    "acceptance_task_id": "workbuddy-2026-12-21-20"
+  },
+  "撤凳子": {
+    "name": "撤凳子",
+    "rounds": {
+      "acceptance:2026-12-21:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅有榜位及主体。",
+        "recorded_at": "2026-12-21"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "仅有榜位及主体。",
+    "acceptance_task_id": "workbuddy-2026-12-21-20"
+  },
+  "手慢一步就出局": {
+    "name": "手慢一步就出局",
+    "rounds": {
+      "acceptance:2026-12-21:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅有榜位及主体。",
+        "recorded_at": "2026-12-21"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "仅有榜位及主体。",
+    "acceptance_task_id": "workbuddy-2026-12-21-20"
+  },
+  "动物喂食模拟器": {
+    "name": "动物喂食模拟器",
+    "rounds": {
+      "acceptance:2026-12-21:review1": {
+        "type": "acceptance_rejection",
+        "reason": "同名页面文案描述整蛊邻居，无法建立本作玩法。",
+        "recorded_at": "2026-12-21"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "同名页面文案描述整蛊邻居，无法建立本作玩法。",
+    "acceptance_task_id": "workbuddy-2026-12-21-20"
+  },
+  "动物开枪模拟器": {
+    "name": "动物开枪模拟器",
+    "rounds": {
+      "acceptance:2026-12-21:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅榜单，玩法来自近名其他产品。",
+        "recorded_at": "2026-12-21"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "仅榜单，玩法来自近名其他产品。",
+    "acceptance_task_id": "workbuddy-2026-12-21-20"
+  },
+  "挪车派对": {
+    "name": "挪车派对",
+    "rounds": {
+      "acceptance:2026-12-21:review1": {
+        "type": "acceptance_rejection",
+        "reason": "同厂产品不能证明本作玩法。",
+        "recorded_at": "2026-12-21"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "同厂产品不能证明本作玩法。",
+    "acceptance_task_id": "workbuddy-2026-12-21-20"
+  },
+  "巧拼碎片寻藏小秘密": {
+    "name": "巧拼碎片寻藏小秘密",
+    "rounds": {
+      "acceptance:2026-12-21:review1": {
+        "type": "acceptance_rejection",
+        "reason": "同厂商另一作品无法支持本作核心循环。",
+        "recorded_at": "2026-12-21"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "同厂商另一作品无法支持本作核心循环。",
+    "acceptance_task_id": "workbuddy-2026-12-21-20"
+  },
+  "ふつうのビンゴ 人気のパーティーゲームで使える抽選アプリ": {
+    "name": "ふつうのビンゴ 人気のパーティーゲームで使える抽選アプリ",
+    "rounds": {
+      "acceptance:2026-12-21:review1": {
+        "type": "acceptance_rejection",
+        "reason": "抽号工具，缺少独立游戏玩法。",
+        "recorded_at": "2026-12-21"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "抽号工具，缺少独立游戏玩法。",
+    "acceptance_task_id": "workbuddy-2026-12-21-20"
+  },
+  "消珠子": {
+    "name": "消珠子",
+    "rounds": {
+      "acceptance:2026-12-22:review1": {
+        "type": "acceptance_rejection",
+        "reason": "只有榜位及消除分类，未找到本作规则。",
+        "recorded_at": "2026-12-22"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "只有榜位及消除分类，未找到本作规则。",
+    "acceptance_task_id": "workbuddy-2026-12-22-20"
+  },
+  "嬛嬛也收纳": {
+    "name": "嬛嬛也收纳",
+    "rounds": {
+      "acceptance:2026-12-22:review1": {
+        "type": "acceptance_rejection",
+        "reason": "简介仅指消除，聚合线索不足以辨认实际操作。",
+        "recorded_at": "2026-12-22"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "简介仅指消除，聚合线索不足以辨认实际操作。",
+    "acceptance_task_id": "workbuddy-2026-12-22-20"
+  },
+  "解压五分钟": {
+    "name": "解压五分钟",
+    "rounds": {
+      "acceptance:2026-12-22:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅厂商矩阵，同名下载资料是其他产品。",
+        "recorded_at": "2026-12-22"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "仅厂商矩阵，同名下载资料是其他产品。",
+    "acceptance_task_id": "workbuddy-2026-12-22-20"
+  },
+  "梦幻解压馆": {
+    "name": "梦幻解压馆",
+    "rounds": {
+      "acceptance:2026-12-22:review1": {
+        "type": "acceptance_rejection",
+        "reason": "榜位与宣传语均未说明玩法。",
+        "recorded_at": "2026-12-22"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "榜位与宣传语均未说明玩法。",
+    "acceptance_task_id": "workbuddy-2026-12-22-20"
+  },
+  "灵动闯一关": {
+    "name": "灵动闯一关",
+    "rounds": {
+      "acceptance:2026-12-23:review1": {
+        "type": "acceptance_rejection",
+        "reason": "原交回明确无法确认核心循环，复核仅榜位及泛闯关宣传，不能建立玩法档案。",
+        "recorded_at": "2026-12-23"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "原交回明确无法确认核心循环，复核仅榜位及泛闯关宣传，不能建立玩法档案。",
+    "acceptance_task_id": "workbuddy-2026-12-23-20"
+  },
+  "指尖狂点脑力狂飙": {
+    "name": "指尖狂点脑力狂飙",
+    "rounds": {
+      "acceptance:2026-12-23:review1": {
+        "type": "acceptance_rejection",
+        "reason": "只有超休闲类别与榜位，连点、答题或合集均无法判断。",
+        "recorded_at": "2026-12-23"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "只有超休闲类别与榜位，连点、答题或合集均无法判断。",
+    "acceptance_task_id": "workbuddy-2026-12-23-20"
+  },
+  "耍坏脑洞来闯关": {
+    "name": "耍坏脑洞来闯关",
+    "rounds": {
+      "acceptance:2026-12-23:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅同厂其他作品的脑洞玩法与本作榜位，无本作操作证据；不移植同厂机制。",
+        "recorded_at": "2026-12-23"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "仅同厂其他作品的脑洞玩法与本作榜位，无本作操作证据；不移植同厂机制。",
+    "acceptance_task_id": "workbuddy-2026-12-23-20"
+  },
+  "武器进化升级": {
+    "name": "武器进化升级",
+    "rounds": {
+      "acceptance:2026-12-23:review1": {
+        "type": "acceptance_rejection",
+        "reason": "情报站明写无专门介绍；只有名称和同厂其他作品，不足以支持打怪、开箱、武器进化路径等核心循环。",
+        "recorded_at": "2026-12-23"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "情报站明写无专门介绍；只有名称和同厂其他作品，不足以支持打怪、开箱、武器进化路径等核心循环。",
+    "acceptance_task_id": "workbuddy-2026-12-23-20"
+  },
+  "森林大冒险": {
+    "name": "森林大冒险",
+    "rounds": {
+      "acceptance:2026-12-24:review1": {
+        "type": "acceptance_rejection",
+        "reason": "真实商品页仅志怪宣传和榜单卡牌分类；交回提及兑换码文章但无文章链接或原文，不能确认战斗、推图和抽卡成长核心循环；同名像素游戏排除。",
+        "recorded_at": "2026-12-24"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "真实商品页仅志怪宣传和榜单卡牌分类；交回提及兑换码文章但无文章链接或原文，不能确认战斗、推图和抽卡成长核心循环；同名像素游戏排除。",
+    "acceptance_task_id": "workbuddy-2026-12-24-20"
+  },
+  "沙子解压馆": {
+    "name": "沙子解压馆",
+    "rounds": {
+      "acceptance:2026-12-24:review1": {
+        "type": "acceptance_rejection",
+        "reason": "同名商品页仅说明流沙消除；倒入容器、同色满瓶、撤销等来自其他流沙游戏，不能确认本作具体玩法。",
+        "recorded_at": "2026-12-24"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "同名商品页仅说明流沙消除；倒入容器、同色满瓶、撤销等来自其他流沙游戏，不能确认本作具体玩法。",
+    "acceptance_task_id": "workbuddy-2026-12-24-20"
+  },
+  "的确很解压": {
+    "name": "的确很解压",
+    "rounds": {
+      "acceptance:2026-12-24:review1": {
+        "type": "acceptance_rejection",
+        "reason": "同名聚合页仅挑战标语和解压/消除标签，无实际操作与目标。",
+        "recorded_at": "2026-12-24"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "同名聚合页仅挑战标语和解压/消除标签，无实际操作与目标。",
+    "acceptance_task_id": "workbuddy-2026-12-24-20"
+  },
+  "好玩不能停": {
+    "name": "好玩不能停",
+    "rounds": {
+      "acceptance:2026-12-24:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅名称、榜位和超休闲类目，无法确定本作操作和目标。",
+        "recorded_at": "2026-12-24"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "仅名称、榜位和超休闲类目，无法确定本作操作和目标。",
+    "acceptance_task_id": "workbuddy-2026-12-24-20"
+  },
+  "又闯多一关": {
+    "name": "又闯多一关",
+    "rounds": {
+      "acceptance:2026-12-24:review1": {
+        "type": "acceptance_rejection",
+        "reason": "只有榜单和同公司作品；近名纸牌游戏身份未确认，不能据此归类。",
+        "recorded_at": "2026-12-24"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "只有榜单和同公司作品；近名纸牌游戏身份未确认，不能据此归类。",
+    "acceptance_task_id": "workbuddy-2026-12-24-20"
+  },
+  "烧脑你不行": {
+    "name": "烧脑你不行",
+    "rounds": {
+      "acceptance:2026-12-24:review1": {
+        "type": "acceptance_rejection",
+        "reason": "只见塔防类目与名称，具体单位、机关、目标全为猜测。",
+        "recorded_at": "2026-12-24"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "只见塔防类目与名称，具体单位、机关、目标全为猜测。",
+    "acceptance_task_id": "workbuddy-2026-12-24-20"
+  },
+  "模拟器大挑战": {
+    "name": "模拟器大挑战",
+    "rounds": {
+      "acceptance:2026-12-24:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅超休闲标签；挖机、卡车、吊机等操作无本作证据。",
+        "recorded_at": "2026-12-24"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "仅超休闲标签；挖机、卡车、吊机等操作无本作证据。",
+    "acceptance_task_id": "workbuddy-2026-12-24-20"
+  },
+  "小院御敌": {
+    "name": "小院御敌",
+    "rounds": {
+      "acceptance:2026-12-24:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅塔防类目和同厂其他作品，不能确认庭院单位与波次循环。",
+        "recorded_at": "2026-12-24"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "仅塔防类目和同厂其他作品，不能确认庭院单位与波次循环。",
+    "acceptance_task_id": "workbuddy-2026-12-24-20"
+  },
+  "欢乐数字谜题": {
+    "name": "欢乐数字谜题",
+    "rounds": {
+      "acceptance:2026-12-24:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅超休闲类目，填数、排序、合并等完全不同机制无法确认。",
+        "recorded_at": "2026-12-24"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "仅超休闲类目，填数、排序、合并等完全不同机制无法确认。",
+    "acceptance_task_id": "workbuddy-2026-12-24-20"
+  },
+  "快乐解压屋": {
+    "name": "快乐解压屋",
+    "rounds": {
+      "acceptance:2026-12-24:review1": {
+        "type": "acceptance_rejection",
+        "reason": "抖音榜与微信近似条目无同作证明；揉捏、切割等玩法均为推断。",
+        "recorded_at": "2026-12-24"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "抖音榜与微信近似条目无同作证明；揉捏、切割等玩法均为推断。",
+    "acceptance_task_id": "workbuddy-2026-12-24-20"
   }
- },
- "斗罗大陆:传承": {
-  "name": "斗罗大陆:传承",
-  "rounds": {
-   "initial:2026-11-18": {
-    "reason": "同名商店与榜单小游戏身份未确认。",
-    "recorded_at": "2026-11-18 10:23"
-   },
-   "retry:2026-11-18": {
-    "reason": "本轮复核App Store、小米商店及37官方隐私页；运营商同名，但缺少榜单小游戏AppID/包名交叉证明，且小游戏ARPG标签与商店放置RPG存在差异。",
-    "recorded_at": "2026-11-18 10:23"
-   }
-  }
- },
- "上课偷吃模拟器": {
-  "name": "上课偷吃模拟器",
-  "rounds": {
-   "daily:2026-11-19": {
-    "reason": "AppID wx4c6dcdd1b62f2897可匹配榜单摘要，但详细资料混入多款同名PC移植，尚不能确认本小游戏规则与开发者身份。",
-    "recorded_at": "2026-11-19 13:56"
-   },
-   "daily:2026-11-20": {
-    "reason": "2026-11-20独立轮次全网复核雷电微信入口、MomoRank、方舟鸿蒙商店及当游Steam移植攻略；微信介绍仅双人偷吃，鸿蒙为合肥微乐老师视角，Steam为8人非对称，版本关系无法证实，无法可靠归属完整胜负规则。",
-    "recorded_at": "2026-11-20 12:35"
-   }
-  }
- },
- "不停找找找": {
-  "name": "不停找找找",
-  "rounds": {
-   "daily:2026-11-19": {
-    "reason": "能核对长沙指色与榜单名称，但尚未取得可定位该AppID的完整官方规则；不以同类房间整理玩法替代。",
-    "recorded_at": "2026-11-19 13:56"
-   }
-  }
- },
- "偷吃模拟器": {
-  "name": "偷吃模拟器",
-  "rounds": {
-   "daily:2026-11-19": {
-    "reason": "AppID wx3660f44959587167与上课偷吃模拟器不同；聚合站常混为同名产品，缺少身份对应与完整规则。",
-    "recorded_at": "2026-11-19 13:56"
-   },
-   "daily:2026-11-20": {
-    "reason": "2026-11-20独立轮次检索名称、微信与AppID并复核MomoRank页面、TapTap课堂作品、Steam移植攻略；榜单产品仅有短描述，检索内容属于不同发行商和角色规则作品，尚无法可靠描述本产品核心循环及胜负条件。",
-    "recorded_at": "2026-11-20 12:35"
-   }
-  }
- },
- "毛线织织": {
-  "name": "毛线织织",
-  "rounds": {
-   "daily:2026-11-20": {
-    "reason": "已全网检索并读取18183编织模拟介绍、有柴玩法解析；前者混入天气与精灵等大量无佐证功能，后者明确为品类推测，无法形成可靠核心循环；MomoRank访问超时不计次数，仅记录实际来源不足。",
-    "recorded_at": "2026-11-20 16:04"
-   }
-  }
- },
- "糕手大作战": {
-  "name": "糕手大作战",
-  "rounds": {
-   "daily:2026-11-20": {
-    "reason": "已检索视频、攻略、厦门营火线索并读取18183正文，仅IO海战短介绍；视频标题显示战舰但未观看，不据标题推定完整拾取、升级和胜负规则，仍缺可靠玩法分析基准。",
-    "recorded_at": "2026-11-20 16:04"
-   }
-  }
- },
- "闯关也疯狂": {
-  "name": "闯关也疯狂",
-  "rounds": {
-   "daily:2026-11-20": {
-    "reason": "已检索名称、广州宝可梦、AppID、攻略及玩法，仅找到榜单与入口索引，无可读具体循环说明；入口超时为工具故障不计，资料不足仅据实际检索内容。",
-    "recorded_at": "2026-11-20 16:04"
-   },
-   "daily:2026-11-23": {
-    "reason": "Codex本轮实际读取应用宝只有脑洞宣传语，扩大名称攻略检索未获具体操作；保留来源https://sj.qq.com/appdetail/wx6554a15711811d08。",
-    "recorded_at": "2026-11-23T13:00:40.092411+08:00"
-   }
-  }
- },
- "益智闯一关": {
-  "name": "益智闯一关",
-  "rounds": {
-   "acceptance:2026-11-20:review2": {
-    "reason": "验收未通过；正文仍只有整理房间宣传语，无可核实核心循环。 用户授权按停止重试处理，非新增资料不足检索轮次。",
-    "recorded_at": "2026-11-20",
-    "type": "acceptance_rejection"
-   },
-   "acceptance:2026-11-20:review3": {
-    "reason": "验收未通过；正文仍只有整理房间宣传语，无可核实核心循环。 用户授权按停止重试处理，非新增资料不足检索轮次。",
-    "recorded_at": "2026-11-20",
-    "type": "acceptance_rejection"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "正文仍只有整理房间宣传语，无可核实核心循环。"
- },
- "毛线通关": {
-  "name": "毛线通关",
-  "rounds": {
-   "acceptance:2026-11-20:review2": {
-    "reason": "验收未通过；多轮交付未取得本作核心循环。 用户授权按停止重试处理，非新增资料不足检索轮次。",
-    "recorded_at": "2026-11-20",
-    "type": "acceptance_rejection"
-   },
-   "acceptance:2026-11-20:review3": {
-    "reason": "验收未通过；多轮交付未取得本作核心循环。 用户授权按停止重试处理，非新增资料不足检索轮次。",
-    "recorded_at": "2026-11-20",
-    "type": "acceptance_rejection"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "多轮交付未取得本作核心循环。"
- },
- "挪个不停": {
-  "name": "挪个不停",
-  "rounds": {
-   "acceptance:2026-11-20:review2": {
-    "reason": "验收未通过；多轮交付仍仅品类归纳。 用户授权按停止重试处理，非新增资料不足检索轮次。",
-    "recorded_at": "2026-11-20",
-    "type": "acceptance_rejection"
-   },
-   "acceptance:2026-11-20:review3": {
-    "reason": "验收未通过；多轮交付仍仅品类归纳。 用户授权按停止重试处理，非新增资料不足检索轮次。",
-    "recorded_at": "2026-11-20",
-    "type": "acceptance_rejection"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "多轮交付仍仅品类归纳。"
- },
- "挪了个啥": {
-  "name": "挪了个啥",
-  "rounds": {
-   "acceptance:2026-11-20:review2": {
-    "reason": "验收未通过；多轮调研无可靠具体玩法，未交档案。 用户授权按停止重试处理，非新增资料不足检索轮次。",
-    "recorded_at": "2026-11-20",
-    "type": "acceptance_rejection"
-   },
-   "acceptance:2026-11-20:review3": {
-    "reason": "验收未通过；多轮调研无可靠具体玩法，未交档案。 用户授权按停止重试处理，非新增资料不足检索轮次。",
-    "recorded_at": "2026-11-20",
-    "type": "acceptance_rejection"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "多轮调研无可靠具体玩法，未交档案。"
- },
- "消除小火锅": {
-  "name": "消除小火锅",
-  "rounds": {},
-  "acceptance_stopped": false,
-  "acceptance_task_id": "workbuddy-2026-11-21-20",
-  "research_insufficient_count": 0,
-  "acceptance_stop_revoked": {
-   "reason": "用户人工认可并要求按放宽后的网络分析口径接收",
-   "at": "2026-11-21T14:17:37.062945+08:00",
-   "task_id": "workbuddy-2026-11-21-20"
-  },
-  "previous_acceptance_stop_reason": "主要玩法依据实际是同厂《解压火锅店》页面；提交将推断的三份入碟、锅底图鉴、四类广告道具写成本作事实，非仅引擎未知。",
-  "revoked_acceptance_rounds": {
-   "acceptance:2026-11-21:review1": {
-    "type": "acceptance_rejection",
-    "reason": "主要玩法依据实际是同厂《解压火锅店》页面；提交将推断的三份入碟、锅底图鉴、四类广告道具写成本作事实，非仅引擎未知。",
-    "recorded_at": "2026-11-21T13:57:00.454859+08:00"
-   }
-  }
- },
- "解压超给力": {
-  "name": "解压超给力",
-  "rounds": {},
-  "acceptance_stopped": false,
-  "acceptance_task_id": "workbuddy-2026-11-21-20",
-  "research_insufficient_count": 0,
-  "acceptance_stop_revoked": {
-   "reason": "用户人工认可并要求按放宽后的网络分析口径接收",
-   "at": "2026-11-21T14:17:37.062945+08:00",
-   "task_id": "workbuddy-2026-11-21-20"
-  },
-  "previous_acceptance_stop_reason": "可读17yoo只有国风麻将配对简介，提交追加限步/限时、暂存槽、内购和广告位，且证据标推断而正文按事实叙述，未提供对应依据。",
-  "revoked_acceptance_rounds": {
-   "acceptance:2026-11-21:review1": {
-    "type": "acceptance_rejection",
-    "reason": "可读17yoo只有国风麻将配对简介，提交追加限步/限时、暂存槽、内购和广告位，且证据标推断而正文按事实叙述，未提供对应依据。",
-    "recorded_at": "2026-11-21T13:57:00.454859+08:00"
-   }
-  }
- },
- "吃碰大消除": {
-  "name": "吃碰大消除",
-  "rounds": {},
-  "acceptance_stopped": false,
-  "acceptance_task_id": "workbuddy-2026-11-21-20",
-  "research_insufficient_count": 0,
-  "acceptance_stop_revoked": {
-   "reason": "用户人工认可并要求按放宽后的网络分析口径接收",
-   "at": "2026-11-21T14:17:37.062945+08:00",
-   "task_id": "workbuddy-2026-11-21-20"
-  },
-  "previous_acceptance_stop_reason": "引用拆解明确没有查到本作公开介绍，提交仍以竞品规律填写吃碰杠和槽满失败，并由畅销榜推断付费转化。",
-  "revoked_acceptance_rounds": {
-   "acceptance:2026-11-21:review1": {
-    "type": "acceptance_rejection",
-    "reason": "引用拆解明确没有查到本作公开介绍，提交仍以竞品规律填写吃碰杠和槽满失败，并由畅销榜推断付费转化。",
-    "recorded_at": "2026-11-21T13:57:00.454859+08:00"
-   }
-  }
- },
- "营救小猫": {
-  "name": "营救小猫",
-  "rounds": {},
-  "acceptance_stopped": false,
-  "acceptance_task_id": "workbuddy-2026-11-21-20",
-  "research_insufficient_count": 0,
-  "acceptance_stop_revoked": {
-   "reason": "用户人工认可并要求按放宽后的网络分析口径接收",
-   "at": "2026-11-21T14:17:37.062945+08:00",
-   "task_id": "workbuddy-2026-11-21-20"
-  },
-  "previous_acceptance_stop_reason": "提交自己承认已排除同名卷线产品，但仍保留该来源；把拔销/绕线/移压块和30关后广告频次写为本作事实，与打螺丝简介不一致。",
-  "revoked_acceptance_rounds": {
-   "acceptance:2026-11-21:review1": {
-    "type": "acceptance_rejection",
-    "reason": "提交自己承认已排除同名卷线产品，但仍保留该来源；把拔销/绕线/移压块和30关后广告频次写为本作事实，与打螺丝简介不一致。",
-    "recorded_at": "2026-11-21T13:57:00.454859+08:00"
-   }
-  }
- },
- "挑战连连消": {
-  "name": "挑战连连消",
-  "rounds": {},
-  "acceptance_stopped": false,
-  "acceptance_task_id": "workbuddy-2026-11-21-20",
-  "research_insufficient_count": 0,
-  "acceptance_stop_revoked": {
-   "reason": "用户人工认可并要求按放宽后的网络分析口径接收",
-   "at": "2026-11-21T14:17:37.062945+08:00",
-   "task_id": "workbuddy-2026-11-21-20"
-  },
-  "previous_acceptance_stop_reason": "提交称17yoo支持两次拐弯，实际该页只有一起挑战连连消；另一可读来源为毛线归柱，未说明为何连连看来源更可靠，直接选择未经支撑规则。",
-  "revoked_acceptance_rounds": {
-   "acceptance:2026-11-21:review1": {
-    "type": "acceptance_rejection",
-    "reason": "提交称17yoo支持两次拐弯，实际该页只有一起挑战连连消；另一可读来源为毛线归柱，未说明为何连连看来源更可靠，直接选择未经支撑规则。",
-    "recorded_at": "2026-11-21T13:57:00.454859+08:00"
-   }
-  }
- },
- "消消水果": {
-  "name": "消消水果",
-  "rounds": {},
-  "acceptance_stopped": false,
-  "acceptance_task_id": "workbuddy-2026-11-21-20",
-  "research_insufficient_count": 0,
-  "acceptance_stop_revoked": {
-   "reason": "用户人工认可并要求按放宽后的网络分析口径接收",
-   "at": "2026-11-21T14:17:37.062945+08:00",
-   "task_id": "workbuddy-2026-11-21-20"
-  },
-  "previous_acceptance_stop_reason": "主要拆解明确本作沿用同类机制属推断，另一可读资料仅水果消除概述；正文却确认相邻两颗、悬浮下落及具体广告内购，未有本作证据。",
-  "revoked_acceptance_rounds": {
-   "acceptance:2026-11-21:review1": {
-    "type": "acceptance_rejection",
-    "reason": "主要拆解明确本作沿用同类机制属推断，另一可读资料仅水果消除概述；正文却确认相邻两颗、悬浮下落及具体广告内购，未有本作证据。",
-    "recorded_at": "2026-11-21T13:57:00.454859+08:00"
-   }
-  }
- },
- "文字趣闯关": {
-  "name": "文字趣闯关",
-  "rounds": {},
-  "acceptance_stopped": false,
-  "acceptance_task_id": "workbuddy-2026-11-21-20",
-  "research_insufficient_count": 0,
-  "acceptance_stop_revoked": {
-   "reason": "用户人工认可并要求按放宽后的网络分析口径接收",
-   "at": "2026-11-21T14:17:37.062945+08:00",
-   "task_id": "workbuddy-2026-11-21-20"
-  },
-  "previous_acceptance_stop_reason": "应用宝仅趣味拼成语简介，提交额外确认错字扣步、金币、跳关去字广告及广告差评，未提供具体依据；主体冲突虽标注但未限制正文。",
-  "revoked_acceptance_rounds": {
-   "acceptance:2026-11-21:review1": {
-    "type": "acceptance_rejection",
-    "reason": "应用宝仅趣味拼成语简介，提交额外确认错字扣步、金币、跳关去字广告及广告差评，未提供具体依据；主体冲突虽标注但未限制正文。",
-    "recorded_at": "2026-11-21T13:57:00.454859+08:00"
-   }
-  }
- },
- "休闲来一局": {
-  "name": "休闲来一局",
-  "rounds": {
-   "daily:2026-11-23": {
-    "reason": "WorkBuddy检索只有榜单及主体信息，同名维修店与榜单主体无关联，未形成有用核心循环；本次不因缺官方而失败。",
-    "recorded_at": "2026-11-23T13:00:40.092411+08:00"
-   },
-   "acceptance:2026-12-11:review1": {
-    "type": "acceptance_rejection",
-    "reason": "交付缺少档案，交接说明仍无可识别本作核心循环，既有记录和本轮只有推断稿及无关同名作品。按验收空缺停止，不认定所谓不足3轮，不伪造历史次数。",
-    "recorded_at": "2026-12-11"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "交付缺少档案，交接说明仍无可识别本作核心循环，既有记录和本轮只有推断稿及无关同名作品。按验收空缺停止，不认定所谓不足3轮，不伪造历史次数。",
-  "acceptance_task_id": "workbuddy-2026-12-11-20"
- },
- "通关八百关": {
-  "name": "通关八百关",
-  "rounds": {
-   "acceptance:2026-12-02:review1": {
-    "type": "acceptance_rejection",
-    "reason": "可归属的榜单资料只有作品身份，交付转述的应用宝短句仅给出异兽蛋题材；搜索未取得能支撑合成孵化、战斗或800关目标的材料。剔除这些猜测后缺少可用核心循环，按本次验收停止，不记调研不足轮次。",
-    "recorded_at": "2026-12-02T13:26:16+08:00"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_task_id": "workbuddy-2026-12-02-20",
-  "research_insufficient_count": 0
- },
- "这局有点秀": {
-  "name": "这局有点秀",
-  "rounds": {
-   "acceptance:2026-12-07:review1": {
-    "type": "acceptance_rejection",
-    "reason": "来源为同厂《这可太秀了》《解个毛线》，未证明同作；本作仅榜单身份，尚无具体可用玩法依据。",
-    "recorded_at": "2026-12-07"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "来源为同厂《这可太秀了》《解个毛线》，未证明同作；本作仅榜单身份，尚无具体可用玩法依据。",
-  "acceptance_task_id": "workbuddy-2026-12-07-20"
- },
- "玩到秀翻天": {
-  "name": "玩到秀翻天",
-  "rounds": {
-   "acceptance:2026-12-07:review1": {
-    "type": "acceptance_rejection",
-    "reason": "交付及所引拆解均明确没有本作玩法披露，仅凭命名填入手速挑战、评分和复活，剔除后无可用核心循环。",
-    "recorded_at": "2026-12-07"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "交付及所引拆解均明确没有本作玩法披露，仅凭命名填入手速挑战、评分和复活，剔除后无可用核心循环。",
-  "acceptance_task_id": "workbuddy-2026-12-07-20"
- },
- "大神也破防": {
-  "name": "大神也破防",
-  "rounds": {
-   "acceptance:2026-12-07:review1": {
-    "type": "acceptance_rejection",
-    "reason": "交付自己明确核心循环无法确认，仅名称和榜位，无法形成具体玩法分析。",
-    "recorded_at": "2026-12-07"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "交付自己明确核心循环无法确认，仅名称和榜位，无法形成具体玩法分析。",
-  "acceptance_task_id": "workbuddy-2026-12-07-20"
- },
- "脑洞叠叠乐解谜": {
-  "name": "脑洞叠叠乐解谜",
-  "rounds": {
-   "acceptance:2026-12-07:review1": {
-    "type": "acceptance_rejection",
-    "reason": "主要玩法来自近名《脑洞叠叠乐》等微信/安卓作品，存在火柴人格斗与杂物平衡不同版本；无本作归属证据，不能选其中规则冒充当前抖音目标。",
-    "recorded_at": "2026-12-07"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "主要玩法来自近名《脑洞叠叠乐》等微信/安卓作品，存在火柴人格斗与杂物平衡不同版本；无本作归属证据，不能选其中规则冒充当前抖音目标。",
-  "acceptance_task_id": "workbuddy-2026-12-07-20"
- },
- "盒子解谜": {
-  "name": "盒子解谜",
-  "rounds": {
-   "acceptance:2026-12-07:review1": {
-    "type": "acceptance_rejection",
-    "reason": "主要规则来自安卓包com.tavintsev.insidethebox.bnn；本作抖音主体上海阳笙、AppID对应另一脑洞题条目，旋转3D盒与陀螺仪等不可归属本作。",
-    "recorded_at": "2026-12-07"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "主要规则来自安卓包com.tavintsev.insidethebox.bnn；本作抖音主体上海阳笙、AppID对应另一脑洞题条目，旋转3D盒与陀螺仪等不可归属本作。",
-  "acceptance_task_id": "workbuddy-2026-12-07-20"
- },
- "啤酒饮料矿泉水嘞": {
-  "name": "啤酒饮料矿泉水嘞",
-  "rounds": {
-   "acceptance:2026-12-08:review1": {
-    "type": "acceptance_rejection",
-    "reason": "本作来源只给名称、榜位与饮料配对/推车经营两类猜测，无法选定核心循环；旧安卓火车餐厅不是已证实同作。",
-    "recorded_at": "2026-12-08"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "本作来源只给名称、榜位与饮料配对/推车经营两类猜测，无法选定核心循环；旧安卓火车餐厅不是已证实同作。",
-  "acceptance_task_id": "workbuddy-2026-12-08-20"
- },
- "我要考眼力": {
-  "name": "我要考眼力",
-  "rounds": {
-   "acceptance:2026-12-08:review1": {
-    "type": "acceptance_rejection",
-    "reason": "没有本作具体玩法资料；双图找不同、计时扣罚均由标题推演，删除后无可用核心循环。",
-    "recorded_at": "2026-12-08"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "没有本作具体玩法资料；双图找不同、计时扣罚均由标题推演，删除后无可用核心循环。",
-  "acceptance_task_id": "workbuddy-2026-12-08-20"
- },
- "这把直接赢": {
-  "name": "这把直接赢",
-  "rounds": {
-   "acceptance:2026-12-08:review1": {
-    "type": "acceptance_rejection",
-    "reason": "本作只有榜单身份与宽泛品类，具体操作、目标及胜负规则无可用来源；并非因publisher差异停止。",
-    "recorded_at": "2026-12-08"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "本作只有榜单身份与宽泛品类，具体操作、目标及胜负规则无可用来源；并非因publisher差异停止。",
-  "acceptance_task_id": "workbuddy-2026-12-08-20"
- },
- "炮台一发入魂": {
-  "name": "炮台一发入魂",
-  "rounds": {
-   "acceptance:2026-12-08:review1": {
-    "type": "acceptance_rejection",
-    "reason": "拆解明确只由名称推断炮台射击或塔防；其他来源为近名作品，视频文案未说明规则，缺少可用本作循环。",
-    "recorded_at": "2026-12-08"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "拆解明确只由名称推断炮台射击或塔防；其他来源为近名作品，视频文案未说明规则，缺少可用本作循环。",
-  "acceptance_task_id": "workbuddy-2026-12-08-20"
- },
- "指尖闲趣": {
-  "name": "指尖闲趣",
-  "rounds": {
-   "acceptance:2026-12-10:review1": {
-    "type": "acceptance_rejection",
-    "reason": "交付只有点按/拖拽、过关、广告等任意短局可套用描述，仍无具体操作对象、目标与规则；本轮扩大检索仅见榜单及按名称猜测的同一拆解，不能形成可识别核心循环。属空壳验收停止，非访问故障、非缺官方资料。",
-    "recorded_at": "2026-12-10"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "交付只有点按/拖拽、过关、广告等任意短局可套用描述，仍无具体操作对象、目标与规则；本轮扩大检索仅见榜单及按名称猜测的同一拆解，不能形成可识别核心循环。属空壳验收停止，非访问故障、非缺官方资料。",
-  "acceptance_task_id": "workbuddy-2026-12-10-20"
- },
- "最牛大冒险": {
-  "name": "最牛大冒险",
-  "rounds": {
-   "acceptance:2026-12-12:review1": {
-    "type": "acceptance_rejection",
-    "reason": "扩大检索仍只有榜单与不一致的推图养成/冒险解谜猜测，没有可识别的局内规则，无法形成具体分析；非缺官方资料。",
-    "recorded_at": "2026-12-12"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "扩大检索仍只有榜单与不一致的推图养成/冒险解谜猜测，没有可识别的局内规则，无法形成具体分析；非缺官方资料。",
-  "acceptance_task_id": "workbuddy-2026-12-12-20"
- },
- "就你能消": {
-  "name": "就你能消",
-  "rounds": {
-   "acceptance:2026-12-12:review1": {
-    "type": "acceptance_rejection",
-    "reason": "原稿槽位三消来源为近名《就你还能消》，同作关系未建立；扩大检索未取得目标作品可用核心规则。",
-    "recorded_at": "2026-12-12"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "原稿槽位三消来源为近名《就你还能消》，同作关系未建立；扩大检索未取得目标作品可用核心规则。",
-  "acceptance_task_id": "workbuddy-2026-12-12-20"
- },
- "益智来动脑": {
-  "name": "益智来动脑",
-  "rounds": {
-   "acceptance:2026-12-14:review1": {
-    "type": "acceptance_rejection",
-    "reason": "来源为通用动脑合集而非目标作品；扩大精确名称检索仅有榜单，删去泛化解谜后没有可描述的具体操作对象或规则。",
-    "recorded_at": "2026-12-14"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "来源为通用动脑合集而非目标作品；扩大精确名称检索仅有榜单，删去泛化解谜后没有可描述的具体操作对象或规则。",
-  "acceptance_task_id": "workbuddy-2026-12-14-20"
- },
- "脑瓜空空": {
-  "name": "脑瓜空空",
-  "rounds": {
-   "acceptance:2026-12-14:review1": {
-    "type": "acceptance_rejection",
-    "reason": "引用为创意思维游戏合集，具体图文题、拖动输入和失败规则均无目标来源，扩大检索后仍为空壳分析。",
-    "recorded_at": "2026-12-14"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "引用为创意思维游戏合集，具体图文题、拖动输入和失败规则均无目标来源，扩大检索后仍为空壳分析。",
-  "acceptance_task_id": "workbuddy-2026-12-14-20"
- },
- "解压通关王": {
-  "name": "解压通关王",
-  "rounds": {
-   "acceptance:2026-12-14:review1": {
-    "type": "acceptance_rejection",
-    "reason": "原稿只给清空/归位/连通等互斥可能目标，没有识别到具体对象与核心规则，扩大检索仍无法选定可用基准。",
-    "recorded_at": "2026-12-14"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "原稿只给清空/归位/连通等互斥可能目标，没有识别到具体对象与核心规则，扩大检索仍无法选定可用基准。",
-  "acceptance_task_id": "workbuddy-2026-12-14-20"
- },
- "闯关随心消": {
-  "name": "闯关随心消",
-  "rounds": {
-   "acceptance:2026-12-14:review1": {
-    "type": "acceptance_rejection",
-    "reason": "交换相邻或点击连片两种玩法未能确定，引用TapTap《随心消》为其他作品；去除串作后无明确核心规则。",
-    "recorded_at": "2026-12-14"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "交换相邻或点击连片两种玩法未能确定，引用TapTap《随心消》为其他作品；去除串作后无明确核心规则。",
-  "acceptance_task_id": "workbuddy-2026-12-14-20"
- },
- "致富经模拟器": {
-  "name": "致富经模拟器",
-  "rounds": {
-   "acceptance:2026-12-14:review1": {
-    "type": "acceptance_rejection",
-    "reason": "主玩法引用实际为《钱多到没地花》，企业备案不提供目标游戏规则；扩大同名检索仍不能支持生产/出售/离线收益等核心循环。",
-    "recorded_at": "2026-12-14"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "主玩法引用实际为《钱多到没地花》，企业备案不提供目标游戏规则；扩大同名检索仍不能支持生产/出售/离线收益等核心循环。",
-  "acceptance_task_id": "workbuddy-2026-12-14-20"
- },
- "吞噬我无敌": {
-  "name": "吞噬我无敌",
-  "rounds": {
-   "acceptance:2026-12-15:review1": {
-    "type": "acceptance_rejection",
-    "reason": "原引用实际为《欢乐嗨玩》，招聘页不能证明局内规则；扩大名称检索后黑洞、小兵、Boss与升级属性仍无本作可用来源。",
-    "recorded_at": "2026-12-15"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "原引用实际为《欢乐嗨玩》，招聘页不能证明局内规则；扩大名称检索后黑洞、小兵、Boss与升级属性仍无本作可用来源。",
-  "acceptance_task_id": "workbuddy-2026-12-15-20"
- },
- "营救橡皮人": {
-  "name": "营救橡皮人",
-  "rounds": {
-   "acceptance:2026-12-15:review1": {
-    "type": "acceptance_rejection",
-    "reason": "引用实际为《救救橡皮人》等近名作品；原稿绳索、伸长肢体和断裂拼接多个可能框架，删去后无本作可用规则。",
-    "recorded_at": "2026-12-15"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "引用实际为《救救橡皮人》等近名作品；原稿绳索、伸长肢体和断裂拼接多个可能框架，删去后无本作可用规则。",
-  "acceptance_task_id": "workbuddy-2026-12-15-20"
- },
- "滚圆的球球": {
-  "name": "滚圆的球球",
-  "rounds": {
-   "acceptance:2026-12-15:review1": {
-    "type": "acceptance_rejection",
-    "reason": "引用为近名滚球作品和同主体清单；扩大精确检索后无法支持本作平台控制、倾斜或终点规则，仍为空壳。",
-    "recorded_at": "2026-12-15"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "引用为近名滚球作品和同主体清单；扩大精确检索后无法支持本作平台控制、倾斜或终点规则，仍为空壳。",
-  "acceptance_task_id": "workbuddy-2026-12-15-20"
- },
- "满满来解压": {
-  "name": "满满来解压",
-  "rounds": {
-   "acceptance:2026-12-15:review1": {
-    "type": "acceptance_rejection",
-    "reason": "来源仅同主体列表和其他解压作品，装满/推开/清理等互斥泛化描述未形成具体循环，扩大检索未找到可用同名基准。",
-    "recorded_at": "2026-12-15"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "来源仅同主体列表和其他解压作品，装满/推开/清理等互斥泛化描述未形成具体循环，扩大检索未找到可用同名基准。",
-  "acceptance_task_id": "workbuddy-2026-12-15-20"
- },
- "料理餐厅经营": {
-  "name": "料理餐厅经营",
-  "rounds": {
-   "acceptance:2026-12-15:review1": {
-    "type": "acceptance_rejection",
-    "reason": "仅有主体小程序清单，未发现本作页；订单、烹饪、营业额与升级均为任意餐厅可套用描述，无法形成具体分析。",
-    "recorded_at": "2026-12-15"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "仅有主体小程序清单，未发现本作页；订单、烹饪、营业额与升级均为任意餐厅可套用描述，无法形成具体分析。",
-  "acceptance_task_id": "workbuddy-2026-12-15-20"
- },
- "爽完就走": {
-  "name": "爽完就走",
-  "rounds": {
-   "acceptance:2026-12-16:review1": {
-    "type": "acceptance_rejection",
-    "reason": "同名页和榜单仅为「不是，这游戏也太好玩了吧」口号，与其他作品简介相同不能证明同作；扩大检索后无可用具体操作与目标，移除推测后为空壳。",
-    "recorded_at": "2026-12-16"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "同名页和榜单仅为「不是，这游戏也太好玩了吧」口号，与其他作品简介相同不能证明同作；扩大检索后无可用具体操作与目标，移除推测后为空壳。",
-  "acceptance_task_id": "workbuddy-2026-12-16-20"
- },
- "爆单工厂": {
-  "name": "爆单工厂",
-  "rounds": {
-   "acceptance:2026-12-16:review1": {
-    "type": "acceptance_rejection",
-    "reason": "引用实际是《碾碎面前的一切》及近名《爆款工厂》，原稿种植加工、20级订单与红包金额无本作证据；扩大检索仍无法选定目标基准。",
-    "recorded_at": "2026-12-16"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "引用实际是《碾碎面前的一切》及近名《爆款工厂》，原稿种植加工、20级订单与红包金额无本作证据；扩大检索仍无法选定目标基准。",
-  "acceptance_task_id": "workbuddy-2026-12-16-20"
- },
- "数字谜境": {
-  "name": "数字谜境",
-  "rounds": {
-   "acceptance:2026-12-16:review1": {
-    "type": "acceptance_rejection",
-    "reason": "只有企业身份和数字迷宫/排序/填格/合成等互斥猜测，扩大检索未找到本作具体循环；不能形成有用玩法分析。",
-    "recorded_at": "2026-12-16"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "只有企业身份和数字迷宫/排序/填格/合成等互斥猜测，扩大检索未找到本作具体循环；不能形成有用玩法分析。",
-  "acceptance_task_id": "workbuddy-2026-12-16-20"
- },
- "探路小小队": {
-  "name": "探路小小队",
-  "rounds": {
-   "acceptance:2026-12-17:review1": {
-    "type": "acceptance_rejection",
-    "reason": "只有榜单和主体背景，未找到可对应本作的玩法说明或素材。",
-    "recorded_at": "2026-12-17"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "只有榜单和主体背景，未找到可对应本作的玩法说明或素材。",
-  "acceptance_task_id": "workbuddy-2026-12-17-20"
- },
- "一路狂飙到底": {
-  "name": "一路狂飙到底",
-  "rounds": {
-   "acceptance:2026-12-17:review1": {
-    "type": "acceptance_rejection",
-    "reason": "只有榜单身份，近名作品无法对应，无法判断核心循环。",
-    "recorded_at": "2026-12-17"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "只有榜单身份，近名作品无法对应，无法判断核心循环。",
-  "acceptance_task_id": "workbuddy-2026-12-17-20"
- },
- "全民打恐龙": {
-  "name": "全民打恐龙",
-  "rounds": {
-   "acceptance:2026-12-17:review1": {
-    "type": "acceptance_rejection",
-    "reason": "同名合成挂机和横版射击资料对应的作品不同，未能绑定本批抖音目标。",
-    "recorded_at": "2026-12-17"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "同名合成挂机和横版射击资料对应的作品不同，未能绑定本批抖音目标。",
-  "acceptance_task_id": "workbuddy-2026-12-17-20"
- },
- "吞噬进化世界": {
-  "name": "吞噬进化世界",
-  "rounds": {
-   "acceptance:2026-12-17:review1": {
-    "type": "acceptance_rejection",
-    "reason": "同名榜单仅给出冒险类别，近名安卓资料无法绑定，核心循环仍无依据。",
-    "recorded_at": "2026-12-17"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "同名榜单仅给出冒险类别，近名安卓资料无法绑定，核心循环仍无依据。",
-  "acceptance_task_id": "workbuddy-2026-12-17-20"
- },
- "轻松来一关": {
-  "name": "轻松来一关",
-  "rounds": {
-   "acceptance:2026-12-17:review1": {
-    "type": "acceptance_rejection",
-    "reason": "只找到榜单、运营主体与近名异作，无法建立本作玩法。",
-    "recorded_at": "2026-12-17"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "只找到榜单、运营主体与近名异作，无法建立本作玩法。",
-  "acceptance_task_id": "workbuddy-2026-12-17-20"
- },
- "未逢敌手": {
-  "name": "未逢敌手",
-  "rounds": {
-   "acceptance:2026-12-18:review1": {
-    "type": "acceptance_rejection",
-    "reason": "仅榜单和主体矩阵，无法支持本作核心循环。",
-    "recorded_at": "2026-12-18"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "仅榜单和主体矩阵，无法支持本作核心循环。",
-  "acceptance_task_id": "workbuddy-2026-12-18-20"
- },
- "荣耀战将": {
-  "name": "荣耀战将",
-  "rounds": {
-   "acceptance:2026-12-18:review1": {
-    "type": "acceptance_rejection",
-    "reason": "只有科幻题材文案，近名三国卡牌为异作。",
-    "recorded_at": "2026-12-18"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "只有科幻题材文案，近名三国卡牌为异作。",
-  "acceptance_task_id": "workbuddy-2026-12-18-20"
- },
- "今天打怪没": {
-  "name": "今天打怪没",
-  "rounds": {
-   "acceptance:2026-12-18:review1": {
-    "type": "acceptance_rejection",
-    "reason": "只有榜单与主体作品，无法判断本作操作。",
-    "recorded_at": "2026-12-18"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "只有榜单与主体作品，无法判断本作操作。",
-  "acceptance_task_id": "workbuddy-2026-12-18-20"
- },
- "超级火柴人战": {
-  "name": "超级火柴人战",
-  "rounds": {
-   "acceptance:2026-12-18:review1": {
-    "type": "acceptance_rejection",
-    "reason": "宣传口号不足以支持玩法，近名安卓款尚未建立关联。",
-    "recorded_at": "2026-12-18"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "宣传口号不足以支持玩法，近名安卓款尚未建立关联。",
-  "acceptance_task_id": "workbuddy-2026-12-18-20"
- },
- "跳跳闯关王": {
-  "name": "跳跳闯关王",
-  "rounds": {
-   "acceptance:2026-12-18:review1": {
-    "type": "acceptance_rejection",
-    "reason": "同名安卓资料玩法互斥，均无法绑定抖音目标。",
-    "recorded_at": "2026-12-18"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "同名安卓资料玩法互斥，均无法绑定抖音目标。",
-  "acceptance_task_id": "workbuddy-2026-12-18-20"
- },
- "整活拿第一": {
-  "name": "整活拿第一",
-  "rounds": {
-   "acceptance:2026-12-19:review1": {
-    "type": "acceptance_rejection",
-    "reason": "只有排队上车宣传语，玩法规则缺证据。",
-    "recorded_at": "2026-12-19"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "只有排队上车宣传语，玩法规则缺证据。",
-  "acceptance_task_id": "workbuddy-2026-12-19-20"
- },
- "成为消除高手": {
-  "name": "成为消除高手",
-  "rounds": {
-   "acceptance:2026-12-19:review1": {
-    "type": "acceptance_rejection",
-    "reason": "只有宣传语和消除分类，无法描述本作循环。",
-    "recorded_at": "2026-12-19"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "只有宣传语和消除分类，无法描述本作循环。",
-  "acceptance_task_id": "workbuddy-2026-12-19-20"
- },
- "无敌通关高高手": {
-  "name": "无敌通关高高手",
-  "rounds": {
-   "acceptance:2026-12-19:review1": {
-    "type": "acceptance_rejection",
-    "reason": "只有榜单及主体矩阵，无本作玩法素材。",
-    "recorded_at": "2026-12-19"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "只有榜单及主体矩阵，无本作玩法素材。",
-  "acceptance_task_id": "workbuddy-2026-12-19-20"
- },
- "神枪无敌手": {
-  "name": "神枪无敌手",
-  "rounds": {
-   "acceptance:2026-12-19:review1": {
-    "type": "acceptance_rejection",
-    "reason": "仅确认第一人称射击分类，无法从公开资料判断目标和循环。",
-    "recorded_at": "2026-12-19"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "仅确认第一人称射击分类，无法从公开资料判断目标和循环。",
-  "acceptance_task_id": "workbuddy-2026-12-19-20"
- },
- "火力争霸模拟": {
-  "name": "火力争霸模拟",
-  "rounds": {
-   "acceptance:2026-12-21:review1": {
-    "type": "acceptance_rejection",
-    "reason": "只有备案及同厂商矩阵，缺少本作玩法资料。",
-    "recorded_at": "2026-12-21"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "只有备案及同厂商矩阵，缺少本作玩法资料。",
-  "acceptance_task_id": "workbuddy-2026-12-21-20"
- },
- "双人竞技大挑战": {
-  "name": "双人竞技大挑战",
-  "rounds": {
-   "acceptance:2026-12-21:review1": {
-    "type": "acceptance_rejection",
-    "reason": "只找到泛合集，无法定位本作玩法。",
-    "recorded_at": "2026-12-21"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "只找到泛合集，无法定位本作玩法。",
-  "acceptance_task_id": "workbuddy-2026-12-21-20"
- },
- "撤凳子": {
-  "name": "撤凳子",
-  "rounds": {
-   "acceptance:2026-12-21:review1": {
-    "type": "acceptance_rejection",
-    "reason": "仅有榜位及主体。",
-    "recorded_at": "2026-12-21"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "仅有榜位及主体。",
-  "acceptance_task_id": "workbuddy-2026-12-21-20"
- },
- "手慢一步就出局": {
-  "name": "手慢一步就出局",
-  "rounds": {
-   "acceptance:2026-12-21:review1": {
-    "type": "acceptance_rejection",
-    "reason": "仅有榜位及主体。",
-    "recorded_at": "2026-12-21"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "仅有榜位及主体。",
-  "acceptance_task_id": "workbuddy-2026-12-21-20"
- },
- "动物喂食模拟器": {
-  "name": "动物喂食模拟器",
-  "rounds": {
-   "acceptance:2026-12-21:review1": {
-    "type": "acceptance_rejection",
-    "reason": "同名页面文案描述整蛊邻居，无法建立本作玩法。",
-    "recorded_at": "2026-12-21"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "同名页面文案描述整蛊邻居，无法建立本作玩法。",
-  "acceptance_task_id": "workbuddy-2026-12-21-20"
- },
- "动物开枪模拟器": {
-  "name": "动物开枪模拟器",
-  "rounds": {
-   "acceptance:2026-12-21:review1": {
-    "type": "acceptance_rejection",
-    "reason": "仅榜单，玩法来自近名其他产品。",
-    "recorded_at": "2026-12-21"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "仅榜单，玩法来自近名其他产品。",
-  "acceptance_task_id": "workbuddy-2026-12-21-20"
- },
- "挪车派对": {
-  "name": "挪车派对",
-  "rounds": {
-   "acceptance:2026-12-21:review1": {
-    "type": "acceptance_rejection",
-    "reason": "同厂产品不能证明本作玩法。",
-    "recorded_at": "2026-12-21"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "同厂产品不能证明本作玩法。",
-  "acceptance_task_id": "workbuddy-2026-12-21-20"
- },
- "巧拼碎片寻藏小秘密": {
-  "name": "巧拼碎片寻藏小秘密",
-  "rounds": {
-   "acceptance:2026-12-21:review1": {
-    "type": "acceptance_rejection",
-    "reason": "同厂商另一作品无法支持本作核心循环。",
-    "recorded_at": "2026-12-21"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "同厂商另一作品无法支持本作核心循环。",
-  "acceptance_task_id": "workbuddy-2026-12-21-20"
- },
- "ふつうのビンゴ 人気のパーティーゲームで使える抽選アプリ": {
-  "name": "ふつうのビンゴ 人気のパーティーゲームで使える抽選アプリ",
-  "rounds": {
-   "acceptance:2026-12-21:review1": {
-    "type": "acceptance_rejection",
-    "reason": "抽号工具，缺少独立游戏玩法。",
-    "recorded_at": "2026-12-21"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "抽号工具，缺少独立游戏玩法。",
-  "acceptance_task_id": "workbuddy-2026-12-21-20"
- },
- "消珠子": {
-  "name": "消珠子",
-  "rounds": {
-   "acceptance:2026-12-22:review1": {
-    "type": "acceptance_rejection",
-    "reason": "只有榜位及消除分类，未找到本作规则。",
-    "recorded_at": "2026-12-22"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "只有榜位及消除分类，未找到本作规则。",
-  "acceptance_task_id": "workbuddy-2026-12-22-20"
- },
- "嬛嬛也收纳": {
-  "name": "嬛嬛也收纳",
-  "rounds": {
-   "acceptance:2026-12-22:review1": {
-    "type": "acceptance_rejection",
-    "reason": "简介仅指消除，聚合线索不足以辨认实际操作。",
-    "recorded_at": "2026-12-22"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "简介仅指消除，聚合线索不足以辨认实际操作。",
-  "acceptance_task_id": "workbuddy-2026-12-22-20"
- },
- "解压五分钟": {
-  "name": "解压五分钟",
-  "rounds": {
-   "acceptance:2026-12-22:review1": {
-    "type": "acceptance_rejection",
-    "reason": "仅厂商矩阵，同名下载资料是其他产品。",
-    "recorded_at": "2026-12-22"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "仅厂商矩阵，同名下载资料是其他产品。",
-  "acceptance_task_id": "workbuddy-2026-12-22-20"
- },
- "梦幻解压馆": {
-  "name": "梦幻解压馆",
-  "rounds": {
-   "acceptance:2026-12-22:review1": {
-    "type": "acceptance_rejection",
-    "reason": "榜位与宣传语均未说明玩法。",
-    "recorded_at": "2026-12-22"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "榜位与宣传语均未说明玩法。",
-  "acceptance_task_id": "workbuddy-2026-12-22-20"
- },
- "灵动闯一关": {
-  "name": "灵动闯一关",
-  "rounds": {
-   "acceptance:2026-12-23:review1": {
-    "type": "acceptance_rejection",
-    "reason": "原交回明确无法确认核心循环，复核仅榜位及泛闯关宣传，不能建立玩法档案。",
-    "recorded_at": "2026-12-23"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "原交回明确无法确认核心循环，复核仅榜位及泛闯关宣传，不能建立玩法档案。",
-  "acceptance_task_id": "workbuddy-2026-12-23-20"
- },
- "指尖狂点脑力狂飙": {
-  "name": "指尖狂点脑力狂飙",
-  "rounds": {
-   "acceptance:2026-12-23:review1": {
-    "type": "acceptance_rejection",
-    "reason": "只有超休闲类别与榜位，连点、答题或合集均无法判断。",
-    "recorded_at": "2026-12-23"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "只有超休闲类别与榜位，连点、答题或合集均无法判断。",
-  "acceptance_task_id": "workbuddy-2026-12-23-20"
- },
- "耍坏脑洞来闯关": {
-  "name": "耍坏脑洞来闯关",
-  "rounds": {
-   "acceptance:2026-12-23:review1": {
-    "type": "acceptance_rejection",
-    "reason": "仅同厂其他作品的脑洞玩法与本作榜位，无本作操作证据；不移植同厂机制。",
-    "recorded_at": "2026-12-23"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "仅同厂其他作品的脑洞玩法与本作榜位，无本作操作证据；不移植同厂机制。",
-  "acceptance_task_id": "workbuddy-2026-12-23-20"
- },
- "武器进化升级": {
-  "name": "武器进化升级",
-  "rounds": {
-   "acceptance:2026-12-23:review1": {
-    "type": "acceptance_rejection",
-    "reason": "情报站明写无专门介绍；只有名称和同厂其他作品，不足以支持打怪、开箱、武器进化路径等核心循环。",
-    "recorded_at": "2026-12-23"
-   }
-  },
-  "acceptance_stopped": true,
-  "acceptance_stop_reason": "情报站明写无专门介绍；只有名称和同厂其他作品，不足以支持打怪、开箱、武器进化路径等核心循环。",
-  "acceptance_task_id": "workbuddy-2026-12-23-20"
- }
 }

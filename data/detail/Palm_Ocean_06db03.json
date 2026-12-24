@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "name": "Palm Ocean",
+  "updated_at": "2026-12-24",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "KAYAC Inc.",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 93
+    },
+    "platform_app_ids": {
+      "android": "com.kayac.PalmOcean"
+    },
+    "first_seen": "2026-12-23",
+    "appearances": 1,
+    "best_rank": 93,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "玻璃球海洋、海滩、昼夜光照和鱼群（3D推断）",
+    "dims": {
+      "engine": 3,
+      "art": 4,
+      "anim": 3,
+      "physics": 3,
+      "logic": 2,
+      "data": 2,
+      "server": 1,
+      "audio": 3
+    },
+    "dim_notes": {
+      "engine": "球体可旋转、水下视角与环境光需成熟3D渲染。",
+      "art": "三十多种海洋生物、玻璃与水体、海滩洞穴。",
+      "anim": "群游、昼夜、涟漪与沙尘动效是主要感知成本。",
+      "physics": "点水驱散鱼群、点沙掀尘可用粒子与简化群游。",
+      "logic": "放置金币、吸引动物及扩图逻辑简单。",
+      "data": "币产出、物种解锁和海洋范围单线成长。",
+      "server": "描述为个人海洋，联网未确认。",
+      "audio": "官方明确海浪声，声音为核心体验。"
+    },
+    "asset_notes": "MVP采用单球体、5种鱼、轻量循环群游与水面波纹，不必制作30多种生物。包体未核实。",
+    "notes": "官方描述旋转球体、海洋鱼群、昼夜及触碰反馈，未实机确认渲染引擎或广告形式。",
+    "cost_score": 2.62,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "打开随身玻璃海洋球观赏鱼群和自然景色，点击水面产生涟漪使鱼散开或点击沙子卷尘；放松过程中累积金币，用币吸引新生物、扩大海洋，探索海滩深处，形成持续收集与放置循环。未见传统失败判定。",
+    "highlights": [
+      "三十多种海洋生物提供收藏目标。",
+      "旋转球体可从不同角度观看，海浪和昼夜形成陪伴体验。",
+      "触水而鱼群散开反馈直接，而非纯静态壁纸。"
+    ],
+    "innovations": [
+      "将玻璃球观赏、真实感触碰反馈与放置金币结合。",
+      "弱目标且无明确失败压力，区别于以关卡消除为主的IAA。"
+    ],
+    "target_user": "偏爱桌面宠物、水族观赏及助眠类低压力用户。",
+    "monetization": "Google Play标注含广告，无本轮内购标记；真实广告位置、变现规模未知。广告可能破坏放松体验，谨慎用自选广告。",
+    "lifecycle": "物种解锁与海洋扩张形成慢节奏复访；评分约2.7，需验证体验质量。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "场景氛围是价值核心，用户主动广告动机较弱，不适合盲目全量复刻。可验证互动微景观能否转化为轻收集。",
+    "suggestions": [
+      "改为桌面生态花瓶，收集昆虫与天气元素。",
+      "以简化群游、点击涟漪和5物种做20分钟试玩原型。",
+      "广告只在自愿获得新生物机会时测试，不能打断观赏。"
+    ],
+    "risks": [
+      "2.7星/82评价提示可能存在产品体验问题，原因未查实。",
+      "透明水体及粒子容易影响低端机性能。",
+      "放置低频互动使纯IAA广告曝光有限。"
+    ],
+    "effort": "25–40 人日（单个生态球和五种生物）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "Google Play一万以上下载但约2.7星，说明要进一步调查留存和负面反馈，不能仅凭榜位判断价值。"
+        },
+        {
+          "lens": "用户",
+          "text": "用户价值来自可随时打开的低压场景，插屏会破坏核心感觉。"
+        },
+        {
+          "lens": "业务",
+          "text": "若已有3D轻场景，可将生物收集和触摸反馈做成休闲副模块。"
+        },
+        {
+          "lens": "业务",
+          "text": "先用最低端目标机验证鱼群和水面表现，避免高画质投入挤压IAA回收。"
+        }
+      ],
+      "how": [
+        "原型做点击涟漪/无触摸对照，记录互动次数、驻留及次日回访。",
+        "比较无广告与自愿解锁视频，测退出及任务完成，不以强插屏测试。"
+      ],
+      "gain": [
+        "复用群游和涟漪互动模块。",
+        "获得环境陪伴与短关卡玩法的留存差异。",
+        "提前计算低端设备渲染负担。",
+        "避免为30多物种提前制作资产。"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "KAYAC Inc.为Google Play主体，未见授权合作信息。",
+        "如果团队有生态类产品线，可观察其后续更新而非马上接触。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "海洋科普互动",
+          "how": "将生物解锁转成物种图鉴和自然观察任务。"
+        }
+      ]
+    },
+    "summary": "先测低压生态互动与IAA兼容性"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play com.kayac.PalmOcean，KAYAC发行，官方确认球体旋转、鱼群、金币、新物种、昼夜与涟漪，标记含广告。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未实机，维度、物理方案、成本与广告策略为设计推断；原作具体广告点位未知。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.kayac.PalmOcean&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Palm_Ocean_06db03"
+}
