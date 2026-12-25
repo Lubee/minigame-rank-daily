@@ -1182,5 +1182,41 @@
     "acceptance_stopped": true,
     "acceptance_stop_reason": "抖音榜与微信近似条目无同作证明；揉捏、切割等玩法均为推断。",
     "acceptance_task_id": "workbuddy-2026-12-24-20"
+  },
+  "毛孩子模拟器": {
+    "name": "毛孩子模拟器",
+    "rounds": {
+      "acceptance:2026-12-25:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅名称和生存分类，核心操作未知。",
+        "recorded_at": "2026-12-25"
+      },
+      "acceptance:2026-12-25:review2": {
+        "type": "acceptance_rejection",
+        "reason": "独立检索复核 MomoRank 抖音新游 https://www.momorank.com/douyin/games/87491?date=2026-12-21&type=new_game ，仅能证明本作生存品类；另见 https://www.douyin.com/video/7720832252619621199 的标签混有罗布乐思，未观看也不可确认本作操作。仍无可核验核心循环。",
+        "recorded_at": "2026-12-25"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "独立检索复核 MomoRank 抖音新游 https://www.momorank.com/douyin/games/87491?date=2026-12-21&type=new_game ，仅能证明本作生存品类；另见 https://www.douyin.com/video/7720832252619621199 的标签混有罗布乐思，未观看也不可确认本作操作。仍无可核验核心循环。",
+    "acceptance_task_id": "workbuddy-2026-12-25-20"
+  },
+  "创意解密王": {
+    "name": "创意解密王",
+    "rounds": {
+      "acceptance:2026-12-25:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅解谜定位，操作和关卡目标来自同类推测。",
+        "recorded_at": "2026-12-25"
+      },
+      "acceptance:2026-12-25:review2": {
+        "type": "acceptance_rejection",
+        "reason": "独立读取 https://rank.gravity-engine.com/douyin/week/ 和 https://www.momorank.com/douyin/games/87770?date=2026-12-19&type=new_game ，确认石家庄主体及脑洞谜题简介，具体动作、判定及关卡机制仍不明，不能把点击/拖拽/组合猜测写作本作玩法。",
+        "recorded_at": "2026-12-25"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "独立读取 https://rank.gravity-engine.com/douyin/week/ 和 https://www.momorank.com/douyin/games/87770?date=2026-12-19&type=new_game ，确认石家庄主体及脑洞谜题简介，具体动作、判定及关卡机制仍不明，不能把点击/拖拽/组合猜测写作本作玩法。",
+    "acceptance_task_id": "workbuddy-2026-12-25-20"
   }
 }

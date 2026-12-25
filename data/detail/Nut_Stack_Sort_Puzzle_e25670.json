@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "name": "Nut Stack: Sort Puzzle",
+  "updated_at": "2026-12-25",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Nova Games Technology Limited",
+    "category_l1": "ゲーム",
+    "category_l2": "",
+    "boards": [
+      "ios/日区免费榜",
+      "ios/美区免费榜"
+    ],
+    "ranks": {
+      "ios/日区免费榜": 10,
+      "ios/美区免费榜": 48
+    },
+    "platform_app_ids": {
+      "ios": "6791946629"
+    },
+    "first_seen": "2026-12-08",
+    "appearances": 17,
+    "best_rank": 10,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未确认（无官方引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "2.5D",
+    "art_style": "彩色螺母与螺栓的堆叠视觉；实际渲染方式未核",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 1,
+      "logic": 3,
+      "data": 1,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "成熟排序模版",
+      "art": "螺栓与螺母可按颜色复用",
+      "anim": "堆叠移动与落位动画",
+      "physics": "抽象栈规则可不用真实物理",
+      "logic": "关卡须验证可解及空杆数量",
+      "data": "逐关难度曲线即可",
+      "server": "无需实时交互的原型",
+      "audio": "商店描述轻柔音效，需打磨点击"
+    },
+    "asset_notes": "iTunes文件大小389.8MB（安装包不等于源素材）；彩色螺母与螺栓的堆叠视觉；实际渲染方式未核；未下载截图。",
+    "notes": "官方商店文字与版本关系为实证；呈现维度、开发成本及实现路线为推断。",
+    "cost_score": 1.75,
+    "cost_level": "极低"
+  },
+  "play": {
+    "core_loop": "选择螺杆顶部螺母，移到空杆或栈顶同色杆，规划有限空位以整理混色栈；每根杆为单色完整栈则完成。官方称无计时和失败状态，可撤回，后续颜色及螺母增加。",
+    "highlights": [
+      "螺母入栈和最终单色柱有清晰完成反馈。",
+      "每步的空杆及顶色约束形成前瞻规划。",
+      "撤回和无倒计时降低挫败。"
+    ],
+    "innovations": [
+      "把水排序的栈约束换成实体感螺母，未见根本新规则。"
+    ],
+    "target_user": "偏好排序解谜、手部解压和低压力碎片化游戏的人群。",
+    "monetization": "免费、有内购；美国商店评论报告广告和去广告购买，以及增加杆操作问题；并非本轮实测，具体广告频次不确定。",
+    "lifecycle": "关卡驱动；增加颜色和限制空杆能延展但需避免无解。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "成熟栈排序容易复用；实体手感与可解性才是区别，不宜依赖重复换肤。",
+    "suggestions": [
+      "做螺母同色栈与水排序的两套素材原型。",
+      "用逆向生成保证初中期可解，测试空杆带来的难度。",
+      "撤回保持独立，激励广告仅在玩家主动求助时验证。"
+    ],
+    "risks": [
+      "同品竞争成熟，换肤易撞车。",
+      "评论提到点击过密及加杆故障，先保点击区域和存档。"
+    ],
+    "effort": "12–20 人日（核心栈、可解关卡生成及10关原型，不含量产）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "单色栈最终从杂乱变整齐，玩家每次移动都能看到状态变化。"
+        },
+        {
+          "lens": "用户",
+          "text": "允许撤回降低误操作成本，符合碎片时间。"
+        },
+        {
+          "lens": "业务",
+          "text": "已有排序框架只需换视觉，不需要新增重型成长系统。"
+        },
+        {
+          "lens": "业务",
+          "text": "评论出现道具扣币却没生效，先确保变现流程不破坏核心信任。"
+        }
+      ],
+      "how": [
+        "搭建8–12关、两种空杆容量，统计有效移动数、撤回次数和首关完成率。",
+        "对比原型的杆落位音及仅位移动画，记录广告素材CTR与首局留存；主动提示位单独A/B。"
+      ],
+      "gain": [
+        "沉淀栈规则和可解生成器。",
+        "复用螺母皮肤、减少场景量产。",
+        "得到撤回及可解性基线。",
+        "降低小屏点击与求助道具付费投诉风险。"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Nova Games Technology Limited 为官方iTunes seller；暂无合作意向证据。",
+        "同名其他 Nut Stack 产品ID不同，不混用。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "工具柜整理",
+          "how": "把彩色螺母换成不同规格零件，同规格归入支架并解锁工具。"
+        }
+      ]
+    },
+    "summary": "验证排序手感，重点检查误触和可解性"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "官方iTunes：Nut Stack: Sort Puzzle，ID 6791946629，bundle nut.sort.color.puzzle.screw.stack.organize，seller Nova Games Technology Limited，2026-08-05上线，版本0.1.0，安装包389752832字节；实际读取描述。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "美国 App Store 页面显示IAP；有玩家报告广告、误触及购买道具问题。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未作实机、视频或截图观察；引擎未知，除官方明确3D外的维度和开发成本为原型推断，业务建议并非原版功能。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=6791946629&country=jp",
+    "https://apps.apple.com/jp/app/nut-stack-sort-puzzle/id6791946629?uo=4",
+    "https://apps.apple.com/us/app/nut-stack-sort-puzzle/id6791946629"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Nut_Stack_Sort_Puzzle_e25670",
+  "actual_researcher": "Dot"
+}

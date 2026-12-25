@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "name": "Animal Makeover: ASMR Cleaning",
+  "updated_at": "2026-12-25",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "CAT Studio",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜",
+      "android/美区免费榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 2,
+      "android/美区免费榜": 37
+    },
+    "platform_app_ids": {
+      "android": "com.animal.makeover.asmr.cleaning.pet"
+    },
+    "first_seen": "2026-12-12",
+    "appearances": 13,
+    "best_rank": 2,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "卡通 3D 宠物，色彩明亮，清洁前后对比鲜明",
+    "dims": {
+      "engine": 2,
+      "art": 4,
+      "anim": 3,
+      "physics": 1,
+      "logic": 2,
+      "data": 3,
+      "server": 2,
+      "audio": 4
+    },
+    "dim_notes": {
+      "engine": "无官方信息；按 3D 宠物造型品类常见方案推断 Unity",
+      "art": "多品种宠物模型、毛发与配饰是核心资产，量级偏高",
+      "anim": "洗浴、修剪、化妆与换装的宠物动作和前后对比动画",
+      "physics": "无物理或仅简单点击反馈",
+      "logic": "按步骤完成护理与造型，点击即可，逻辑简单",
+      "data": "宠物品种、配饰与关卡解锁构成收集线",
+      "server": "含广告与内购，推断需联网加载广告",
+      "audio": "ASMR 水声、剪刀、梳毛与环境音是卖点，音频权重高"
+    },
+    "asset_notes": "无包体信息；按品类推断以 3D 宠物模型、毛发贴图、配饰与 ASMR 音效为主，美术与音频成本高，适合模板复用",
+    "notes": "Google Play 美区免费新游 #2、免费榜 #37（包名 com.animal.makeover.asmr.cleaning.pet，发布者 CAT Studio），2026-12-12 首见榜，13 天在榜，最高新游 #2；商店页 4.3 星（约 6.62K 评）、1M+ 下载、含广告与应用内购买、2026-12-15 更新，并在模拟类免费榜最高第 3。官方描述：宠物清洁护理与造型 ASMR，含洗澡洗毛、修剪梳毛发型、护肤 spa、爪甲护理上色、宠物化妆与换装带配饰；点击式操作、单局短小。；3D 为美术表现推断，未确认渲染技术；Google Play官方描述确认清洗、修剪、护理、换装流程。",
+    "cost_score": 2.62,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "每关给一只脏乱或造型普通的宠物，玩家按步骤点击完成洗澡洗毛、修剪梳毛、护肤 spa、爪甲护理上色、化妆与换装配饰，把宠物打理成光鲜造型，完成后展示前后对比进入下一只。",
+    "highlights": [
+      "水声、剪刀与梳毛的 ASMR 音画解压感",
+      "脏乱到精致的造型前后对比，成就感直观",
+      "换装与配饰搭配满足装扮欲，宠物品种提供新鲜感"
+    ],
+    "innovations": [
+      "把成熟的人类 ASMR 清洁与美妆模板整体移到宠物身上，靠题材与音频包装，无机制创新"
+    ],
+    "target_user": "美区泛休闲、宠物爱好者与 ASMR 解压用户，偏女性",
+    "monetization": "免费下载，含广告与应用内购买（Google Play 标注），1M+ 下载",
+    "lifecycle": "2026-12-12 首见，13 天在榜，最高新游 #2，免费榜 #37，模拟类免费最高 #3，长榜能力较强"
+  },
+  "clone": {
+    "verdict": "换肤",
+    "rationale": "点击式清洁与造型 ASMR 是成熟模板，把对象换成宠物并强化 ASMR 音效即可成立；壁垒在美术、音频与买量素材，不在玩法，适合做换皮活动而非独立产品。",
+    "suggestions": [
+      "做成宠物医院或宠物粮品牌的换装活动，宠物形象用品牌 IP",
+      "把 ASMR 音频做成可单独回放的卖点，强化解压标签",
+      "增加前后对比分享卡，借宠物可爱属性做自然传播"
+    ],
+    "risks": [
+      "3D 宠物模型与 ASMR 音频成本高，模板化才能摊薄",
+      "ASMR 清洁品类极卷，买量素材同质",
+      "宠物造型涉及动物形象与音频版权需注意"
+    ],
+    "effort": "20–30 人日（3D 宠物美术 + 音频 + 前端）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "点击即得清洁与造型反馈，ASMR 音画带来直接解压，1M+ 下载验证需求"
+        },
+        {
+          "lens": "用户",
+          "text": "玩法本身没有挑战，靠素材和新鲜感驱动，单用户留存可能较短"
+        },
+        {
+          "lens": "业务",
+          "text": "结构可复用，换成品牌吉祥物或宠物形象即可做营销活动"
+        },
+        {
+          "lens": "业务",
+          "text": "美术与音频成本高，不适合当主线，适合与宠物或母婴品牌联名摊薄"
+        }
+      ],
+      "how": [
+        "用现成换装框架做宠物造型活动，测前后对比图分享率",
+        "把 ASMR 音效独立成短视频素材，测买量点击"
+      ],
+      "gain": [
+        "一套可换 IP 的清洁换装活动模板",
+        "验证 ASMR 音画素材的传播效率",
+        "沉淀 3D 宠物美术与音频外包成本参考",
+        "不占主线研发与美术排期"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "CAT Studio 为休闲小游戏发行方，暂无公开合作信息",
+        "产品数据强，但属成熟模板品类，合作价值主要在素材而非机制"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "宠物品牌会员活动",
+          "how": "用户给品牌虚拟宠物洗澡造型，完成后领宠物用品券"
+        },
+        {
+          "scene": "儿童生活自理教学",
+          "how": "把宠物护理步骤做成刷牙洗脸洗手等日常任务，配 ASMR 音效"
+        }
+      ]
+    },
+    "summary": "宠物清洁换装 ASMR，模板化易复制"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play 官方描述：宠物清洁护理与造型 ASMR，含洗澡洗毛、修剪梳毛、护肤 spa、爪甲护理上色、化妆、换装带配饰，点击操作、短小游戏",
+      "level": "confirmed"
+    },
+    {
+      "claim": "Google Play 元数据：4.3 星（约 6.62K 评）、1M+ 下载、含广告与应用内购买、2026-12-15 更新，发布者 CAT Studio，模拟类免费最高第 3",
+      "level": "confirmed"
+    },
+    {
+      "claim": "美区免费新游 #2、免费榜 #37，2026-12-12 首见，13 天在榜",
+      "level": "confirmed"
+    },
+    {
+      "claim": "引擎、3D 资产构成与音频权重为推断",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.animal.makeover.asmr.cleaning.pet&hl=en_US"
+  ],
+  "notes": "网络资料验收，非实机；引擎/成本及商业建议为推断。",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Animal_Makeover_ASMR_Cleaning_c9a1ec",
+  "actual_researcher": "WorkBuddy"
+}

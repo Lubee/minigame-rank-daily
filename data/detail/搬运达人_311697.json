@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "name": "搬运达人",
+  "updated_at": "2026-12-25",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "南京狐伦网络科技有限公司",
+    "category_l1": "",
+    "category_l2": "",
+    "boards": [
+      "douyin/新游榜"
+    ],
+    "ranks": {
+      "douyin/新游榜": 7
+    },
+    "platform_app_ids": {},
+    "first_seen": "2026-12-24",
+    "appearances": 1,
+    "best_rank": 7,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（可用 Unity 或 Cocos Creator 实现，非实际引擎）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "货柜及船只的立体美术推断",
+    "dims": {
+      "engine": 3,
+      "art": 3,
+      "anim": 2,
+      "physics": 3,
+      "logic": 3,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "成熟3D或2.5D均可做",
+      "art": "需要货箱船舱与海面",
+      "anim": "装箱和水面过渡",
+      "physics": "约束或水面表现成本取决于实际设计",
+      "logic": "装货与运输两个状态",
+      "data": "运输奖励结构未知",
+      "server": "本地关卡即可验证",
+      "audio": "装卸与海浪音效"
+    },
+    "asset_notes": "先用规则货箱和船舱代理测试布局，海浪表现后接",
+    "notes": "榜单引力引擎同名条目明确货箱选择、装货规划及风浪航运，南京狐伦网络科技有限公司；MomoRank 92850 同名抖音榜单。未取得实机。",
+    "cost_score": 2.38,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "公开简介明确选择货箱、规划装货，再进行海运并应对风浪。具体装舱操作、箱体规则和风浪造成的失败判定尚未确认；装货规划与航行反馈为核心。",
+    "highlights": [
+      "把货箱组合成装载方案",
+      "有限空间的规划反馈（容量细节待核）",
+      "从装货到海运形成结果反馈"
+    ],
+    "innovations": [
+      "货物装载与海运挑战的组合，独创机制待实机"
+    ],
+    "target_user": "轻度空间规划和模拟经营玩家",
+    "monetization": "IAA 或混合变现均未确认",
+    "lifecycle": "12月24日首次进入新游榜，25日仍在榜，长线待验证"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "两段循环值得作为候选原型，不能把未知的平衡/拖拽机制当本作事实。先验证装货策略是否有趣。",
+    "suggestions": [
+      "采用货箱目的地匹配作为原型变量",
+      "海运风浪只在阶段二验证，不先做复杂模拟"
+    ],
+    "risks": [
+      "真实规则可能不同",
+      "复杂物理成本容易超出休闲品类"
+    ],
+    "effort": "15–30 人日（前端、美术、玩法）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "选择货箱有明确行动目标"
+        },
+        {
+          "lens": "用户",
+          "text": "装满到启航可形成一局可见反馈"
+        },
+        {
+          "lens": "业务",
+          "text": "布局模块可以程序化生成"
+        },
+        {
+          "lens": "业务",
+          "text": "先做低成本规则版本降低物理制作风险"
+        }
+      ],
+      "how": [
+        "制作有限船舱装箱测试关并记录卡局率",
+        "加入一段低成本航行结果演示测完成率"
+      ],
+      "gain": [
+        "积累容器规划组件",
+        "知道装载冲突发生频次",
+        "降低复杂船体制作投入",
+        "避免追随未经证实的原作规则"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "当前仅有公开介绍及榜单资料，尚无明确联运或授权意向。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "物流装箱练习",
+          "how": "以不同货物类型与体积约束做可选短局"
+        }
+      ]
+    },
+    "summary": "补查同名官方榜单介绍后确认装货规划和航运目标，去掉无依据的精确玩法"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "榜单引力引擎同名条目明确货箱选择、装货规划及风浪航运，南京狐伦网络科技有限公司；MomoRank 92850 同名抖音榜单。未取得实机。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "实际操作细节与成本、变现和商业建议均为资料综合推断，未实机。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://rank.gravity-engine.com/douyin/day/",
+    "https://www.momorank.com/douyin/games/92850?date=2026-12-25&type=new_game"
+  ],
+  "notes": "独立补查修正原稿；补查同名官方榜单介绍后确认装货规划和航运目标，去掉无依据的精确玩法",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "搬运达人_311697",
+  "actual_researcher": "Dot",
+  "initial_researcher": "WorkBuddy"
+}

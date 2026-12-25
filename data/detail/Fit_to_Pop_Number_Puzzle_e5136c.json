@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "name": "Fit to Pop — Number Puzzle",
+  "updated_at": "2026-12-25",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "SayGames LTD",
+    "category_l1": "ゲーム",
+    "category_l2": "",
+    "boards": [
+      "ios/日区免费榜"
+    ],
+    "ranks": {
+      "ios/日区免费榜": 70
+    },
+    "platform_app_ids": {
+      "ios": "6818143682"
+    },
+    "first_seen": "2026-12-24",
+    "appearances": 1,
+    "best_rank": 70,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未确认（无官方引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "方格矩形、彩色逻辑区域与数字线索",
+    "dims": {
+      "engine": 2,
+      "art": 1,
+      "anim": 2,
+      "physics": 1,
+      "logic": 4,
+      "data": 2,
+      "server": 1,
+      "audio": 1
+    },
+    "dim_notes": {
+      "engine": "用常规格子UI即可",
+      "art": "模块化矩形与文字资源少",
+      "anim": "拉伸吸附与区域上色",
+      "physics": "数学矩形边界无需刚体",
+      "logic": "唯一解生成及求解器为核心",
+      "data": "局尺寸和数字分布管理",
+      "server": "官方支持离线",
+      "audio": "提示音原型可复用"
+    },
+    "asset_notes": "iTunes文件大小309.5MB（安装包不等于源素材）；方格矩形、彩色逻辑区域与数字线索；未下载截图。",
+    "notes": "官方商店文字与版本关系为实证；呈现维度、开发成本及实现路线为推断。",
+    "cost_score": 1.75,
+    "cost_level": "极低"
+  },
+  "play": {
+    "core_loop": "观察网格数字，用拖拽拉出互不重叠矩形，每个矩形仅包含一个数字且面积等于该数字；全部格子按规则覆盖则通关，随着网格复杂程度提高增加推理难度。官方未披露错误惩罚。",
+    "highlights": [
+      "拉出面积匹配的彩色矩形即时得到几何反馈。",
+      "同一数字可分解为多组长宽，形成空间试探。",
+      "整盘由零散数字变成满格拼图，完成目标清晰。"
+    ],
+    "innovations": [
+      "传统 Shikaku 面积矩形分割用拖拽上色表达，非原创新规则。"
+    ],
+    "target_user": "数字、空间逻辑及无压力益智人群。",
+    "monetization": "App Store 免费并含内购；具体广告方式、内购品类与收益未确认。",
+    "lifecycle": "关卡制适合持续补题，玩家评论反映出现重复关卡，量产必须防重复。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "传统四角数独规则通用且素材轻，主要成本在可解唯一题生成和布局手感，需要差异化主题。",
+    "suggestions": [
+      "数字改为城市地块预算，矩形成片开发。",
+      "首测两种拖拽纠错反馈，加入非惩罚型撤回。",
+      "自动生成可解题并用解空间验证重复度。"
+    ],
+    "risks": [
+      "题目重复、无解或多解会伤害信任。",
+      "数字太密时小屏拖拽与误触要验证。"
+    ],
+    "effort": "15–25 人日（含矩形求解及20题验证）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "面积与单个数字对应，规则不需长教程。"
+        },
+        {
+          "lens": "用户",
+          "text": "色块吸附给玩家持续把局面整理清楚的掌控感。"
+        },
+        {
+          "lens": "业务",
+          "text": "现成棋盘框架只新增矩形判定及解题器。"
+        },
+        {
+          "lens": "业务",
+          "text": "官方评论有重复关卡问题，先控生成器比采购美术更重要。"
+        }
+      ],
+      "how": [
+        "生成并核验20题，测误划、首次成功时间、至少一解和同构重复。",
+        "用无提示/可选提示两版做小规模A/B，测首十关完成与自愿提示率。"
+      ],
+      "gain": [
+        "沉淀面积校验及矩形求解器。",
+        "题库生成可适配不同尺寸屏幕。",
+        "明确提示价值而不臆定原版广告位。",
+        "减少重复关卡和不可解关卡返工。"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "SayGames LTD 是官方seller。",
+        "未有合作意向证据，只研究公共逻辑机制。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "户型规划互动",
+          "how": "按给定面积预算划分房间，所有区域占满后生成一张布局图。"
+        }
+      ]
+    },
+    "summary": "轻美术逻辑题，核心投入在关卡生成"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "官方iTunes：Fit to Pop — Number Puzzle，ID 6818143682，bundle com.playstrom.shikblock，seller SayGames LTD，2026-12-17上线，版本1.0.6，安装包309466112字节；实际读取描述。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "App Store 页面披露内购；美国有玩家反映题目重复。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未作实机、视频或截图观察；引擎未知，除官方明确3D外的维度和开发成本为原型推断，业务建议并非原版功能。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=6818143682&country=jp",
+    "https://apps.apple.com/jp/app/fit-to-pop-number-puzzle/id6818143682?uo=4",
+    "https://apps.apple.com/us/app/fit-to-pop-number-puzzle/id6818143682?platform=ipad"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Fit_to_Pop_Number_Puzzle_e5136c",
+  "actual_researcher": "Dot"
+}

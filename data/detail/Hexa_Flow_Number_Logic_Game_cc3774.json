@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "name": "Hexa Flow - Number Logic Game",
+  "updated_at": "2026-12-25",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Easybrain",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 67
+    },
+    "platform_app_ids": {
+      "android": "com.easybrain.hexa.number.puzzle"
+    },
+    "first_seen": "2026-12-12",
+    "appearances": 6,
+    "best_rank": 36,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未确认（无官方引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "六角格、数字彩轨、列车驶过的轻动画",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 1,
+      "logic": 4,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "六角网格可复用",
+      "art": "轨道色块及列车小图",
+      "anim": "列车完成连线后的运行反馈",
+      "physics": "格子吸附无刚体",
+      "logic": "数字序列、形状、多色连通及题库可解性",
+      "data": "难度由格数及形状变化控制",
+      "server": "无需实时联网的原型",
+      "audio": "可复用短提示与列车启动音，原声未核"
+    },
+    "asset_notes": "六角格、数字彩轨、列车驶过的轻动画；Android实际包体大小未核实，未下载截图。",
+    "notes": "官方Google Play文字与主体为证据；渲染维度、成本和原型实现路线为推断，不等同实机观察。",
+    "cost_score": 2.0,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "观察六角棋盘及下方待放置的数字拼块，把不同形状片段放入空格，使同色数字连续递增且连通；每条路线完成即播放列车行驶，所有格填满并完成全部路线获胜。官方未披露失败限制。",
+    "highlights": [
+      "完成一个数序线路立刻看到列车运行，分段完成反馈清楚。",
+      "拼块有形状约束，颜色与顺序同时决定解。",
+      "数字更像线路编码，不要求复杂计算。"
+    ],
+    "innovations": [
+      "将六角拼块、顺序连线和实际列车反馈结合，部分完成能立即呈现目标。"
+    ],
+    "target_user": "喜欢数序、连线、六角拼图及轻逻辑休闲用户。",
+    "monetization": "Google Play标注含广告；广告具体频次与位置、内购未经确认。",
+    "lifecycle": "题库可持续更新，难度随格数和片段形状变化，需验证小屏数字辨识度。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "相对单纯连线多了形状约束与列车通行反馈，可借作独立机制原型，成本主要是多色可解关卡生成。",
+    "suggestions": [
+      "将列车线路改成动物沿色路回对应谷仓，保留递增线索和六角拼块。",
+      "做独立求解器保证所有轨道连通且无重叠。",
+      "移动端至少两种数字字号，避免后期棋盘变密导致误读。"
+    ],
+    "risks": [
+      "可解及唯一解验证开销。",
+      "评论指出蜂窝格变多后数字偏小。"
+    ],
+    "effort": "18–30 人日（20题、六角吸附与求解器）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "每条线路完成后便能得到可见的即时奖励，不必等全局结束。"
+        },
+        {
+          "lens": "用户",
+          "text": "颜色数字双线索减轻单纯空间试错压力。"
+        },
+        {
+          "lens": "业务",
+          "text": "路径完成动作可作为已有动物归类项目的反馈参考。"
+        },
+        {
+          "lens": "业务",
+          "text": "官方仅标广告，先测可选提示的使用率，不能据此推算收入。"
+        }
+      ],
+      "how": [
+        "制作20题，记录错误拼块退回率、连接顺序与首组线路完成时长。",
+        "测试列车运行和直接变色两种反馈，对比次关点击与素材表现。"
+      ],
+      "gain": [
+        "复用六角拼块、数字序列判定。",
+        "获得分段目标与动画反馈数据。",
+        "构建可扩充题库生成及校验器。",
+        "验证高密度数字的最小可辨尺寸。"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Easybrain 为商店开发者；暂无授权开放信息。",
+        "同名 Kidga Hexa Flow 包名不同，不采用其玩法。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "交通规划小游戏",
+          "how": "将路网编号按次序连接，每条线路完成后给出运营演示。"
+        }
+      ]
+    },
+    "summary": "六角序列拼图有明确阶段反馈，优先原型验证"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play包名 com.easybrain.hexa.number.puzzle，商店主体：Easybrain；官方页确认将带颜色与数字的六边拼块放入棋盘，同色数字由低到高连续成线路；线路完成列车运行，填满所有格并完成全部线路即过关；含广告。12月8日玩家称错序拼块会退回，属玩家评价。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未实机试玩、观看视频或观察截图；引擎未确认，维度和成本为原型推断，商店评价不等同独立实测。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.easybrain.hexa.number.puzzle",
+    "https://play.google.com/store/apps/details?gl=us&id=com.easybrain.hexa.number.puzzle"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Hexa_Flow_Number_Logic_Game_cc3774",
+  "actual_researcher": "Dot"
+}

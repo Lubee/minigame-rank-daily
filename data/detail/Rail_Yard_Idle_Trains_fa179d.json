@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "name": "Rail Yard: Idle Trains",
+  "updated_at": "2026-12-25",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "MTAG PUBLISHING LTD",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 47
+    },
+    "platform_app_ids": {
+      "android": "rail.yard.trains"
+    },
+    "first_seen": "2026-12-17",
+    "appearances": 8,
+    "best_rank": 47,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未确认（无官方引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "彩色轨道、站点、列车与多地点；渲染维度为推断",
+    "dims": {
+      "engine": 3,
+      "art": 3,
+      "anim": 3,
+      "physics": 2,
+      "logic": 4,
+      "data": 4,
+      "server": 2,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "通用场景与路径管理需组合",
+      "art": "模块化车站与车辆可复用但地点需量产",
+      "anim": "列车循环运行和站点反馈",
+      "physics": "可用样条路径而非真实铁路物理",
+      "logic": "线路、站点、车辆运营状态",
+      "data": "经理与离线经济、扩建节奏",
+      "server": "离线收入需时间与存档防异常",
+      "audio": "短列车和收入音即可，原声未核"
+    },
+    "asset_notes": "彩色轨道、站点、列车与多地点；渲染维度为推断；Android实际包体大小未核实，未下载截图。",
+    "notes": "官方Google Play文字与主体为证据；渲染维度、成本和原型实现路线为推断，不等同实机观察。",
+    "cost_score": 2.88,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "从空车场建立轨道与站点，让首列车运营获取收入；增加线路及服务、安排经理持续运营，收益用于解锁区域继续扩建，离开后仍累计收入。具体铺轨交互、冲突处理、失败条件不详。",
+    "highlights": [
+      "线路铺开、列车运行给数值增长具体视觉载体。",
+      "多线路与新地区形成中长期扩张目标。",
+      "离开时经理代管，回来获得收益。"
+    ],
+    "innovations": [
+      "在放置经营中以可见的轨道网络代替抽象产值，但未见正式新机制。"
+    ],
+    "target_user": "轻经营、列车题材、挂机成长与建设类人群。",
+    "monetization": "官方披露广告及内购；无具体激励场景和价格实测；建议本地化试主动离线收益加成。",
+    "lifecycle": "线路及地点持续扩张，官方12月24日更新新增地点，内容和经济成长依赖长期更新。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "列车路径与可见产能适合经营题材，首版可缩成单桌面线路并验证经理自动化，不直接复刻庞大地图。",
+    "suggestions": [
+      "仅做两条固定可扩线路和两站，先验证运营反馈。",
+      "经理自动化用设施升级替代复杂卡池。",
+      "新增支线前先做离线收入结算和存档边界测试。"
+    ],
+    "risks": [
+      "多线路状态同步与性能复杂。",
+      "离线经济可能跳过太多可玩环节。"
+    ],
+    "effort": "25–40 人日（两线路、经理与离线收入，资产简化）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "看见列车运动比纯数字变化更清楚，提供经营掌控感。"
+        },
+        {
+          "lens": "用户",
+          "text": "每个新站和线路给回访玩家可预期的下一步。"
+        },
+        {
+          "lens": "业务",
+          "text": "列车运营路径可从既有轨道移动项目复用。"
+        },
+        {
+          "lens": "业务",
+          "text": "正式广告位置未知，先验证离线收益与广告的真实边际价值。"
+        }
+      ],
+      "how": [
+        "两线原型测新增线路前后的吞吐、资产数和单局帧率。",
+        "设计15分钟成长与离线回来流程，比较主动收入加成是否损害长期目标。"
+      ],
+      "gain": [
+        "沉淀路径与经营设施模块。",
+        "验证是否需要自主铺轨才好玩。",
+        "获得基础离线经济测试曲线。",
+        "避免一次性量产大量轨道地区。"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "MTAG PUBLISHING LTD 是官方Google Play主体，有独立支持邮箱。",
+        "未见发行合作或授权开放的证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "景区观光小火车管理",
+          "how": "以两条固定路线配置观光站点，模拟游客与班次收益。"
+        }
+      ]
+    },
+    "summary": "轻量列车运营原型，检验离线经济与路径反馈"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play包名 rail.yard.trains，商店主体：MTAG PUBLISHING LTD；官方Google Play确认建设轨道、开站运营列车、多线路、经理、地点解锁、离线收入；含广告与内购；12月24日更新新增Redrock地点。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未实机试玩、观看视频或观察截图；引擎未确认，维度和成本为原型推断，商店评价不等同独立实测。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?gl=US&hl=en-US&id=rail.yard.trains"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Rail_Yard_Idle_Trains_fa179d",
+  "actual_researcher": "Dot"
+}

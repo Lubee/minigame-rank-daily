@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "name": "安静书手工",
+  "updated_at": "2026-12-25",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "厦门市晨曦光年科技有限公司",
+    "category_l1": "",
+    "category_l2": "",
+    "boards": [
+      "douyin/新游榜",
+      "douyin/热门榜"
+    ],
+    "ranks": {
+      "douyin/新游榜": 37,
+      "douyin/热门榜": 20
+    },
+    "platform_app_ids": {},
+    "first_seen": "2026-12-19",
+    "appearances": 4,
+    "best_rank": 20,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（可用 Unity 或 Cocos Creator 实现，非实际引擎）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "木工素材和工具；立体表现为推断",
+    "dims": {
+      "engine": 3,
+      "art": 3,
+      "anim": 3,
+      "physics": 3,
+      "logic": 2,
+      "data": 1,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "可用成熟3D引擎和网格处理",
+      "art": "木坯、凿子、颜料与成品模型",
+      "anim": "旋转、削切和磨砂粒子",
+      "physics": "轮廓判定和加工手感需要调校",
+      "logic": "三阶段顺序流程",
+      "data": "以关卡成品为主，成长未知",
+      "server": "本地玩法可实现",
+      "audio": "加工反馈适合定制音效"
+    },
+    "asset_notes": "木坯用简单旋转体加轮廓变形生产，木纹和工具贴图可复用",
+    "notes": "12月24日市场动态引用该作木工车床、削木塑形、打磨上色介绍，并明确没有本作实机；MomoRank同名抖音条目87593。原稿贴纸手工推断错误，已撤销。",
+    "cost_score": 2.25,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "按本作公开介绍，经削木塑形、打磨、着色制作家具小摆件。市场拆解以旋转木坯与凿子塑形为类比推断，具体触控、目标轮廓判定与交货流程尚未实机确认。",
+    "highlights": [
+      "木坯逐步变成轮廓的视觉反馈",
+      "削切与打磨的连续加工感",
+      "颜色与成品展示形成完成奖励"
+    ],
+    "innovations": [
+      "成熟木工解压模拟的换题材包装，未发现实质创新"
+    ],
+    "target_user": "喜爱制作与解压短局的休闲用户",
+    "monetization": "IAA 可能性高，具体广告位未确认",
+    "lifecycle": "12月19日初见、23日热门榜第20，短期波动，长线待观察"
+  },
+  "clone": {
+    "verdict": "换肤",
+    "rationale": "木工加工反馈成熟，复刻重点是轮廓手感而非安静书贴纸。建议先原型而非直接量产。",
+    "suggestions": [
+      "用目标轮廓误差评价完成度",
+      "加工工具逐个解锁，减少新手操作负担"
+    ],
+    "risks": [
+      "名称与实际玩法不符会损害留存",
+      "切削手感不好会失去爽感"
+    ],
+    "effort": "15–25 人日（前端、美术、关卡）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "木坯到木雕的变化无需长教程即可理解"
+        },
+        {
+          "lens": "用户",
+          "text": "加工反馈可以在碎片时间完成一个小目标"
+        },
+        {
+          "lens": "业务",
+          "text": "三步加工可抽出独立活动模块"
+        },
+        {
+          "lens": "业务",
+          "text": "先验证旋转体切削可减少美术和复杂物理投资"
+        }
+      ],
+      "how": [
+        "实现削木与轮廓匹配原型，测首件完成耗时",
+        "在打磨和上色间设置可选外观奖励，测试广告意愿"
+      ],
+      "gain": [
+        "沉淀轮廓雕刻组件",
+        "获得单局操作停留数据",
+        "复用木纹和工具素材",
+        "避免按贴纸玩法投入无效研发"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "当前仅有公开介绍及榜单资料，尚无明确联运或授权意向。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "家具制作展示",
+          "how": "把成品换成桌角摆件和不同纹理，形成收藏展示"
+        }
+      ]
+    },
+    "summary": "原稿题材串错，补查公开介绍和图标报道后更正为木工模拟"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "12月24日市场动态引用该作木工车床、削木塑形、打磨上色介绍，并明确没有本作实机；MomoRank同名抖音条目87593。原稿贴纸手工推断错误，已撤销。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "实际操作细节与成本、变现和商业建议均为资料综合推断，未实机。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://stringers.io/news/minigame-34970750.html",
+    "https://www.momorank.com/douyin/games/87593"
+  ],
+  "notes": "独立补查修正原稿；原稿题材串错，补查公开介绍和图标报道后更正为木工模拟",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "安静书手工_9ee521",
+  "actual_researcher": "Dot",
+  "initial_researcher": "WorkBuddy"
+}

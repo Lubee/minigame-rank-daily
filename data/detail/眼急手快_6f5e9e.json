@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "name": "眼急手快",
+  "updated_at": "2026-12-25",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "重庆宸启互娱科技有限公司",
+    "category_l1": "",
+    "category_l2": "",
+    "boards": [
+      "douyin/新游榜",
+      "douyin/热门榜"
+    ],
+    "ranks": {
+      "douyin/热门榜": 93,
+      "douyin/新游榜": 58
+    },
+    "platform_app_ids": {
+      "douyin": "ttd229a4944c52153e07"
+    },
+    "first_seen": "2026-12-19",
+    "appearances": 6,
+    "best_rank": 4,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（可用 Unity 或 Cocos Creator 实现，非实际引擎）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "2D手绘题面推断",
+    "dims": {
+      "engine": 2,
+      "art": 3,
+      "anim": 2,
+      "physics": 1,
+      "logic": 3,
+      "data": 1,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "成熟2D点击拖拽",
+      "art": "题面素材需持续生产",
+      "anim": "拖拽反馈和成功演出",
+      "physics": "几何命中即可",
+      "logic": "题目变化需配置并验证",
+      "data": "长期数值不明",
+      "server": "本地关卡即可实现",
+      "audio": "通用提示与交互音效"
+    },
+    "asset_notes": "优先复用可拖动对象、命中区、题目配置和结果动画",
+    "notes": "引力引擎确认拖拽烧脑益智及重庆宸启主体；同名市场文章分析同厂两款同简介产品，明确无本作实机，具体解谜方式是综合推断。",
+    "cost_score": 1.88,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "官方榜单明确是拖拽操作的益智游戏。12月19日同名报道对比同厂同简介的脑洞关卡，推断玩家拖动画面物件解决反常识题面，再进入下一关；具体本作题目与提示机制仍待实机确认。",
+    "highlights": [
+      "拖动场景道具激发探索",
+      "反常识解法可能产生意外反馈",
+      "短题关卡便于独立挑战"
+    ],
+    "innovations": [
+      "本作独创题目未确认，可能沿用同厂拖拽解谜模板"
+    ],
+    "target_user": "短视频入口泛休闲解谜玩家",
+    "monetization": "IAA 提示位仅为同厂模式推断",
+    "lifecycle": "12月22日热门榜第4，短期测试信号，不代表留存"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "玩法类别有依据但题面细节不确定。先只抽通用拖拽关卡模板，避免按未经验证的关卡原样复刻。",
+    "suggestions": [
+      "先做10道不同题面试验",
+      "错解反馈提示范围而非直接答案"
+    ],
+    "risks": [
+      "题面创意不足会流失",
+      "同厂模板与本作未完全确认"
+    ],
+    "effort": "10–20 人日（前端、题面设计、美术）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "拖拽交互降低输入门槛"
+        },
+        {
+          "lens": "用户",
+          "text": "若脑洞题成立，意外结果可增强分享动机"
+        },
+        {
+          "lens": "业务",
+          "text": "可抽拖拽命中和关卡题面配置"
+        },
+        {
+          "lens": "业务",
+          "text": "先做短测试避免跟风投放过早"
+        }
+      ],
+      "how": [
+        "做10道拖拽题关卡测首题通过率",
+        "A/B 测试提示按钮与重试分布"
+      ],
+      "gain": [
+        "沉淀题面配置器",
+        "拿到卡关分布",
+        "减少一次玩法搭建",
+        "避免未经确认的原作细节"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "当前仅有公开介绍及榜单资料，尚无明确联运或授权意向。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "科普闯关",
+          "how": "把拖动物件改成日常安全判断题"
+        }
+      ]
+    },
+    "summary": "补查同名市场报道及榜单，将拖拽脑洞循环限定为证据支持的推断"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "引力引擎确认拖拽烧脑益智及重庆宸启主体；同名市场文章分析同厂两款同简介产品，明确无本作实机，具体解谜方式是综合推断。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "实际操作细节与成本、变现和商业建议均为资料综合推断，未实机。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://rank.gravity-engine.com/douyin/week/",
+    "https://stringers.io/news/minigame-34970748.html",
+    "https://gamehot.makegame.store/en/minigames/douyin/ttd229a4944c52153e07"
+  ],
+  "notes": "独立补查修正原稿；补查同名市场报道及榜单，将拖拽脑洞循环限定为证据支持的推断",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "眼急手快_6f5e9e",
+  "actual_researcher": "Dot",
+  "initial_researcher": "WorkBuddy"
+}

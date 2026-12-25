@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "name": "Everybody Through: Idle Tycoon",
+  "updated_at": "2026-12-25",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Rockbite Games",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 87
+    },
+    "platform_app_ids": {
+      "android": "com.rockbite.everybodythrough"
+    },
+    "first_seen": "2026-12-13",
+    "appearances": 7,
+    "best_rank": 14,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未确认（无官方引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "乘客群、旋转门、公交/列车车站；渲染方式为推断",
+    "dims": {
+      "engine": 3,
+      "art": 3,
+      "anim": 3,
+      "physics": 4,
+      "logic": 3,
+      "data": 4,
+      "server": 2,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "旋转群体可用现成3D框架及合批",
+      "art": "角色和门口车站场景",
+      "anim": "人群飞出、进出及流水结算",
+      "physics": "旋转门吞吐和碰撞手感",
+      "logic": "人群排队、升级和吞吐瓶颈",
+      "data": "收入、等级、经理和离线数值",
+      "server": "不需实时对战，存档待核实",
+      "audio": "人群反馈音原型可复用"
+    },
+    "asset_notes": "乘客群、旋转门、公交/列车车站；渲染方式为推断；Android实际包体大小未核实，未下载截图。",
+    "notes": "官方Google Play文字与主体为证据；渲染维度、成本和原型实现路线为推断，不等同实机观察。",
+    "cost_score": 3.0,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "滑动使旋转门转动，乘客通过后获得环形货币；观察队伍拥堵时扩大门宽，空间空余时升级站点增加客流，装电机让门在不滑动时自动转，解锁新场馆与经理卡并积累离线收入。无明确终局或失败条件。",
+    "highlights": [
+      "滑动门将乘客批量送离，单位反馈可累积。",
+      "排队长度直接提示供给或通行瓶颈。",
+      "从手动转到自动化，看得见效率提升。"
+    ],
+    "innovations": [
+      "将放置升级的产能差异具象成旋转门和真实排队，而非仅数字计数。"
+    ],
+    "target_user": "偏好增量经营、群体趣味表现和轻自动化模拟玩家。",
+    "monetization": "官方同时标注广告与内购；部分用户评价广告为可选且未频繁遇到，实际比例和位置未亲测。",
+    "lifecycle": "开新站、经理与自动化、长期离线累计；早期评测提出后期内容不足。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "视觉吞吐指标比一般点击放置更直观，适合轻量原型；碰撞模拟和后期数值是风险。",
+    "suggestions": [
+      "以动物闸门或货物旋转盘替换乘客，保持入流与通行产能分离。",
+      "每次升级将进门数/秒直接显示，避免仅加浮夸数字。",
+      "角色采用对象池与简化碰撞，不模拟复杂刚体群。"
+    ],
+    "risks": [
+      "人群过多引发帧率下降。",
+      "内容耗尽后缺乏目标，广告可能加速耗尽。"
+    ],
+    "effort": "22–35 人日（一个场馆、轻物理、人流经济，不含后期内容）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "排队成为直观升级信号，玩家能自己选择改善哪个瓶颈。"
+        },
+        {
+          "lens": "用户",
+          "text": "电机让滑动转为挂机，获得收入自动增长的掌控感。"
+        },
+        {
+          "lens": "业务",
+          "text": "可借用现有跑道动物与对象池，测试吞吐视觉机制。"
+        },
+        {
+          "lens": "业务",
+          "text": "用户评价反馈后期目标不足，设计经济消费与阶段目标应早验证。"
+        }
+      ],
+      "how": [
+        "用单门和双升级参数，记录吞吐率、帧率及升级选择分布。",
+        "先验证15分钟消费循环，再测试离线收益和主动加速广告。"
+      ],
+      "gain": [
+        "得到吞吐瓶颈可视化组件。",
+        "验证群体展示与移动端性能。",
+        "获得手动转自动的经济节奏样本。",
+        "提前避免经济内容耗尽与变现反噬。"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "同包名页面出现Rockbite Games及AppQuantum两个主体；保留实际来源，不认定冲突。",
+        "未确认授权关系和合作意向。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "物流转盘互动",
+          "how": "由人群换成货物箱，通过提升旋转分拣效率展示物流流程。"
+        }
+      ]
+    },
+    "summary": "研究吞吐可视化和自动化经济节奏"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play包名 com.rockbite.everybodythrough，商店主体：AppQuantum（12月22日更新页，较早缓存为Rockbite Games；同包名，主体关系未证实）；官方页确认旋转门、乘客通行获环货币、扩大门、升级站点、装电机、开场馆、经理卡和离线收入；含广告及内购。美国评价称早期内容耗尽后缺目标，开发者12月23日回复将扩充内容。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未实机试玩、观看视频或观察截图；引擎未确认，维度和成本为原型推断，商店评价不等同独立实测。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.rockbite.everybodythrough",
+    "https://play.google.com/store/apps/details?gl=us&id=com.rockbite.everybodythrough"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Everybody_Through_Idle_Tycoon_99cbce",
+  "actual_researcher": "Dot"
+}

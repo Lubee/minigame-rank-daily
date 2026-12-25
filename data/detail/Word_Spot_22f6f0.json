@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "name": "Word Spot!",
+  "updated_at": "2026-12-25",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Agave Plus",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜",
+      "android/美区免费榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 7,
+      "android/美区免费榜": 90
+    },
+    "platform_app_ids": {
+      "android": "com.agavegames.wordspot"
+    },
+    "first_seen": "2026-12-17",
+    "appearances": 8,
+    "best_rank": 7,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（推断 Unity 或原生 Android）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "彩色扁平字母网格与主题背景，清爽休闲",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 1,
+      "logic": 2,
+      "data": 3,
+      "server": 2,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "纯 2D 文字网格，无官方引擎信息",
+      "art": "字母为主，辅以主题背景与完成动画，资产轻",
+      "anim": "划词高亮与单词完成的小动效",
+      "physics": "无物理模拟",
+      "logic": "网格寻词与划线判定，逻辑简单；难度在词库与关卡排布",
+      "data": "主题词库与关卡数据是核心资产，需持续扩充",
+      "server": "含广告与内购，推断需联网加载广告，游戏本体可离线",
+      "audio": "划词与完成音效，轻量"
+    },
+    "asset_notes": "无包体信息；按品类推断以字母网格、主题背景与词库数据为主，美术成本低，词库与关卡编排是主要投入",
+    "notes": "Google Play 美区免费新游 #7、免费榜 #90（包名 com.agavegames.wordspot，发布者 Agave Plus），2026-12-17 首见榜，8 天在榜，最高新游 #7；商店页 4.9 星（约 2.15K 评）、50K+ 下载、含广告与应用内购买、2026-12-18 更新。官方描述：彩色单词搜索，每关给主题与藏在乱字母网格里的词表，玩家找出并标记；有主题关卡、易学放松、脑训练与提示功能。",
+    "cost_score": 2.0,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "每关给出一个主题和若干藏在乱字母网格里的单词，玩家在彩色字母格中划出并标记对应单词，全部找齐过关；有主题关卡、提示等辅助，随关卡推进词表变长变难。",
+    "highlights": [
+      "找到隐藏单词并划掉的即时确认感",
+      "主题关卡加彩色网格，视觉比传统黑白找词轻松",
+      "规则零学习成本，适合放松与脑训练"
+    ],
+    "innovations": [
+      "单词搜索属经典品类，本作以主题词库、彩色网格与关卡包装做微创新，未见新机制"
+    ],
+    "target_user": "美区泛休闲、单词游戏与脑训练用户，含中老年与英语学习者",
+    "monetization": "免费下载，含广告与应用内购买（Google Play 标注）",
+    "lifecycle": "2026-12-17 首见，8 天在榜，新游 #7、免费总榜 #90，处于新品冲榜期"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "找词玩法公开且实现简单，4.9 分靠的是主题词库、关卡节奏与提示分寸；机制可直接复用，适合做学习或品牌互动改造，不适合独立立项做泛休闲。",
+    "suggestions": [
+      "把词库换成品牌产品名或行业术语，做企业培训找词活动",
+      "加入拼音、成语或英语分级词库，面向亲子与学习场景",
+      "用主题赛季与每日挑战拉长留存，减少单纯广告依赖"
+    ],
+    "risks": [
+      "玩法太经典，买量与留存都难建立壁垒",
+      "词库版权与内容合规需自查，尤其儿童向",
+      "同类找词产品极多，广告变现 ARPU 低"
+    ],
+    "effort": "10–15 人日（1 前端 + 词库与关卡数据）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "划词即确认的反馈清晰，零门槛，4.9 星说明基础体验做得顺"
+        },
+        {
+          "lens": "用户",
+          "text": "玩法认知度太高，缺少独有记忆点，用户难以说出为什么选它"
+        },
+        {
+          "lens": "业务",
+          "text": "网格找词框架可复用，换词库与主题即可做学习或品牌活动"
+        },
+        {
+          "lens": "业务",
+          "text": "泛休闲找词广告价值低，需要绑定学习或企业场景才有商业空间"
+        }
+      ],
+      "how": [
+        "做一个行业术语找词活动页，测完成率与分享率",
+        "把英语分级词库接入现有产品做学习小游戏，看次日留存"
+      ],
+      "gain": [
+        "一套可换词库的找词活动模板",
+        "验证学习向小游戏的留存潜力",
+        "沉淀找词类提示与广告点位设计",
+        "投入小，不占主线排期"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Agave Plus 为中小休闲发行商，自研自发，暂无对外合作信息",
+        "产品处于冲榜期，可在榜单稳定后评估"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "企业培训找词活动",
+          "how": "把产品名、安全术语或价值观词藏进网格，员工找齐后提交成绩"
+        },
+        {
+          "scene": "英语学习每日挑战",
+          "how": "按分级词库每日一关，连续打卡解锁徽章"
+        }
+      ]
+    },
+    "summary": "主题找词加提示，学习向可改造"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play 官方描述：彩色单词搜索，每关给主题与藏在字母网格里的词表，找出并标记；有主题关卡、脑训练与提示",
+      "level": "confirmed"
+    },
+    {
+      "claim": "Google Play 元数据：4.9 星（约 2.15K 评）、50K+ 下载、含广告与应用内购买、2026-12-18 更新，发布者 Agave Plus",
+      "level": "confirmed"
+    },
+    {
+      "claim": "美区免费新游 #7、免费榜 #90，2026-12-17 首见，8 天在榜",
+      "level": "confirmed"
+    },
+    {
+      "claim": "引擎、资产构成与变现细节为推断",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.agavegames.wordspot&hl=en_US"
+  ],
+  "notes": "网络资料验收，非实机；引擎/成本及商业建议为推断。",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Word_Spot_22f6f0",
+  "actual_researcher": "WorkBuddy"
+}

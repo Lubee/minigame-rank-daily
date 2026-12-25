@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "name": "Tidy Fever: Room Sort Puzzle",
+  "updated_at": "2026-12-25",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Oakever Games",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 32
+    },
+    "platform_app_ids": {
+      "android": "com.oakever.sortobject"
+    },
+    "first_seen": "2026-12-18",
+    "appearances": 7,
+    "best_rank": 32,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未确认（无官方引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "2.5D",
+    "art_style": "日常房间、层叠物件与分类箱，呈现维度为推断",
+    "dims": {
+      "engine": 2,
+      "art": 4,
+      "anim": 2,
+      "physics": 1,
+      "logic": 4,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "分层点击和归箱可用既有框架",
+      "art": "不同房间与大量可辨物件为内容瓶颈",
+      "anim": "移入盒和遮挡解除反馈",
+      "physics": "分层命中无需真实物理",
+      "logic": "遮挡依赖和临时槽、箱序及可解性",
+      "data": "关卡配置及分类词汇",
+      "server": "官方离线，无实时服务",
+      "audio": "物件打包与箱子完成短音，原声未核"
+    },
+    "asset_notes": "日常房间、层叠物件与分类箱，呈现维度为推断；Android实际包体大小未核实，未下载截图。",
+    "notes": "官方Google Play文字与主体为证据；渲染维度、成本和原型实现路线为推断，不等同实机观察。",
+    "cost_score": 2.25,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "看当前箱的分类标签，在散乱房间点击同类物件归箱，若被其他物挡住则先拿走遮挡物；暂不匹配的物件先进入暂存槽，对应箱出现后自动转入。全部箱填满过关，无计时；长按显示物件分类。槽满惩罚具体规则未公开。",
+    "highlights": [
+      "遮挡物移除后露出目标，搜寻与排序相互促进。",
+      "暂存槽配合当前箱的先后顺序，增加规划而不只找物。",
+      "长按分类能缓解近似物件的理解困难。"
+    ],
+    "innovations": [
+      "将寻物遮挡与动态分类箱/自动归箱组合，形成视觉与顺序两层挑战。"
+    ],
+    "target_user": "整理收纳、找物和非计时解谜玩家，尤其短时放松用户。",
+    "monetization": "官方Google Play披露含广告；具体广告位和频率不详，建议测试自愿临时槽或主动提示，而非假称原作。",
+    "lifecycle": "不同主题房间及大量物品类别驱动长期题库；场景和分类语义扩产成本高。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "与简单寻物不同，暂存及遮挡给排序约束，值得研究到现有分类游戏；需要先验证槽满与可解性。",
+    "suggestions": [
+      "复用3套场景各5清单，优先验证遮挡依赖图与箱出现顺序。",
+      "采用一致分类标签、长按确认，降低歧义错误。",
+      "对暂存槽容量和可选提示进行两组A/B，保持无计时特色。"
+    ],
+    "risks": [
+      "低清小物件/类别歧义造成非策略失败。",
+      "槽被占满时若解不可达会变成强迫广告。"
+    ],
+    "effort": "24–38 人日（3房间、15关、遮挡与归箱规则，不含全美术）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "从遮挡和杂乱中找出目标，整理后的可见变化给出成就感。"
+        },
+        {
+          "lens": "用户",
+          "text": "临时槽自动归箱使玩家可规划后续，不必精确顺序硬记。"
+        },
+        {
+          "lens": "业务",
+          "text": "该规则与已有动物分类、候场容量有共同可理解的slot分配问题。"
+        },
+        {
+          "lens": "业务",
+          "text": "场景美术重，必须先验证复用清单的单位成本。"
+        }
+      ],
+      "how": [
+        "做15个有遮挡关系的关卡，收集分类分歧、暂存占满与找不到物品退出率。",
+        "比较搜寻单玩法和搜寻归箱双循环，测试提示/加槽选择及次关点击。"
+      ],
+      "gain": [
+        "复用遮挡命中、临时槽和归类控制。",
+        "获得场景与清单复用比。",
+        "建立可解性防死锁规则。",
+        "降低无意误触和道具强迫感。"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Oakever Games 与法定开发者在同官方页；官方支持渠道明确。",
+        "未见独立授权意向，不将同类Room Sort标题混为一款。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "家庭收纳教学互动",
+          "how": "按日用品类别点选归箱，允许暂放以及长按分类说明。"
+        }
+      ]
+    },
+    "summary": "遮挡搜寻与动态归箱结合，优先验证槽容量"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play包名 com.oakever.sortobject，商店主体：Oakever Games（法定开发者 OAKEVER GAMES PTE. LTD.）；官方页确认房间遮挡的物件、按箱类别点选、长按看分类、先移开遮挡、临时槽待对应箱出现自动入盒、填满所有箱通关、无倒计时且可离线；Google Play标注广告。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未实机试玩、观看视频或观察截图；引擎未确认，维度和成本为原型推断，商店评价不等同独立实测。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?gl=US&hl=en&id=com.oakever.sortobject",
+    "https://play.google.com/store/apps/details?id=com.oakever.sortobject"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Tidy_Fever_Room_Sort_Puzzle_81e7e5",
+  "actual_researcher": "Dot"
+}

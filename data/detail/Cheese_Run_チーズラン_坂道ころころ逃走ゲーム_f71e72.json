@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "name": "Cheese Run チーズラン:坂道ころころ逃走ゲーム",
+  "updated_at": "2026-12-25",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Mustafa Bugra Sozeri",
+    "category_l1": "ゲーム",
+    "category_l2": "",
+    "boards": [
+      "ios/日区免费榜"
+    ],
+    "ranks": {
+      "ios/日区免费榜": 97
+    },
+    "platform_app_ids": {
+      "ios": "6837705456"
+    },
+    "first_seen": "2026-12-02",
+    "appearances": 11,
+    "best_rank": 35,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未确认（无官方引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "彩色低门槛3D下坡场景及可解锁奶酪、追逐者",
+    "dims": {
+      "engine": 3,
+      "art": 4,
+      "anim": 3,
+      "physics": 4,
+      "logic": 3,
+      "data": 3,
+      "server": 3,
+      "audio": 3
+    },
+    "dim_notes": {
+      "engine": "成熟3D跑酷框架加追逐状态",
+      "art": "11主题场景与奶酪差异需量产",
+      "anim": "滚动、碰撞、追逐动作和特效",
+      "physics": "坡度、速度、障碍碰撞和摄像机手感",
+      "logic": "追逐距离、道具、随机障碍生成",
+      "data": "收集解锁、速度抓地和特殊能力",
+      "server": "官方全球排名及账户保存；离线可玩",
+      "audio": "官方多地原创音乐，完整复刻内容重"
+    },
+    "asset_notes": "iTunes文件大小24.5MB（安装包不等于源素材）；彩色低门槛3D下坡场景及可解锁奶酪、追逐者；未下载截图。",
+    "notes": "官方商店文字与版本关系为实证；呈现维度、开发成本及实现路线为推断。",
+    "cost_score": 3.25,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "左右滑动控制滚动奶酪下坡，拾取奶酪币，躲障碍、借跳台与加速盾牌磁铁逃离村民；撞障碍减速，被追上结束。用收集物与最佳距离解锁地图、不同奶酪能力，冲击日/周/总榜；每1000米出现鼠群。",
+    "highlights": [
+      "滚动主角和村民追逐把碰撞直接变为被追上压力。",
+      "不同奶酪能力让跑酷路线和道具选择可变化。",
+      "地形、坡度和区域主题共同提供感官新鲜感。"
+    ],
+    "innovations": [
+      "把无尽跑酷的即时失误惩罚改成追兵距离压力，并用奶酪被吃的喜剧主题承接。"
+    ],
+    "target_user": "喜欢单手跑酷、轻成长、距离挑战和趣味主题的泛休闲用户。",
+    "monetization": "官方描述明确：跑后视频广告，自愿续跑、奶酪翻倍和免费奶酪奖励，月订阅去广告及可选奶酪包；未经实机核频次。",
+    "lifecycle": "距离与收集双循环，全球榜单及节日限定内容；完整11场景量产较重。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "核心跑酷可迁移，追逐压力比普通障碍死亡更值得借鉴；不要照搬11张地图或角色资产。",
+    "suggestions": [
+      "先做单张草坡，主角改成逃跑面包球，碰撞减速而非即时死。",
+      "用追兵距离条表现压力，测试连续小失误与极限救场。",
+      "仅保留一种盾和一次自愿复活，验证跑后广告和二次开局意愿。"
+    ],
+    "risks": [
+      "滚动镜头眩晕及碰撞判定手感不佳。",
+      "大地图、榜单、角色特效抬高小游戏包体与维护成本。"
+    ],
+    "effort": "30–45 人日（一个3D场景、追逐与3道具原型，不含11地）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "被追上才结束允许小失误恢复，较瞬死更具紧张感。"
+        },
+        {
+          "lens": "用户",
+          "text": "每次跑距离与解锁角色能力形成短长双目标。"
+        },
+        {
+          "lens": "业务",
+          "text": "官方明确续跑和跑后视频，能用于IAA广告位置实验。"
+        },
+        {
+          "lens": "业务",
+          "text": "地图制作昂贵，先用单场景验证追兵距离机制再扩。"
+        }
+      ],
+      "how": [
+        "实现一条坡道及障碍、追兵距离、一次护盾，测平均时长与被追上原因。",
+        "对照立即死和减速追兵两版；测续跑自愿观看比例及跑后再开率。"
+      ],
+      "gain": [
+        "获得可复用的追逐容错机制。",
+        "掌握摄像机和速度曲线的舒适阈值。",
+        "验证可选复活的真实价值。",
+        "避免盲目制作大量地方场景。"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Mustafa Bugra Sozeri 是官方seller；Mobtive网站为条款链接。",
+        "合作/发行关系未核实，先研究机制。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "景区坡道竞速活动",
+          "how": "将跑道换成原创地标下坡，按距离记录解锁纪念币。"
+        }
+      ]
+    },
+    "summary": "先验追逐型跑酷，再验证复活点IAA"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "官方iTunes：Cheese Run チーズラン：坂道ころころ逃走ゲーム，ID 6837705456，bundle com.cheeserun，seller Mustafa Bugra Sozeri，2026-11-21上线，版本2.4.0，安装包24531968字节；实际读取描述。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方 iTunes 文案明确3D、广告与订阅、地图和能力；未亲测。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未作实机、视频或截图观察；引擎未知，除官方明确3D外的维度和开发成本为原型推断，业务建议并非原版功能。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=6837705456&country=jp",
+    "https://apps.apple.com/jp/app/cheese-run-%E3%83%81%E3%83%BC%E3%82%BA%E3%83%A9%E3%83%B3-%E5%9D%82%E9%81%93%E3%81%93%E3%82%8D%E3%81%93%E3%82%8D%E9%80%83%E8%B5%B0%E3%82%B2%E3%83%BC%E3%83%A0/id6837705456?uo=4"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Cheese_Run_チーズラン_坂道ころころ逃走ゲーム_f71e72",
+  "actual_researcher": "Dot"
+}

@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "name": "Arrow Match - Color Pop Puzzle",
+  "updated_at": "2026-12-25",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Easybrain",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 95
+    },
+    "platform_app_ids": {
+      "android": "com.easybrain.arrow.match.puzzle"
+    },
+    "first_seen": "2026-12-17",
+    "appearances": 7,
+    "best_rank": 51,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未确认（无官方引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "二维彩色箭头方块棋盘与消块效果",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 3,
+      "physics": 1,
+      "logic": 4,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "普通格子框架即可",
+      "art": "色块、箭头和机关可模块化",
+      "anim": "飞箭、色块消失和分裂表现",
+      "physics": "路径离散，不需真实物理",
+      "logic": "直线/转向/分裂/钥匙、可解和死局校验",
+      "data": "生命、炸弹步数与关卡难度",
+      "server": "官方离线，原型不需服务器",
+      "audio": "官方开发者称实机尚未加音，原型可验证音效收益"
+    },
+    "asset_notes": "二维彩色箭头方块棋盘与消块效果；Android实际包体大小未核实，未下载截图。",
+    "notes": "官方Google Play文字与主体为证据；渲染维度、成本和原型实现路线为推断，不等同实机观察。",
+    "cost_score": 2.12,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "检查箭头行列路径颜色后点击发射，路径上同色方块消除，异色块或其他箭拦住会损失一颗心；每关3心，全部块清除通关。转向件改变90度方向，分裂件多路发射，炸弹箭应在计数耗尽前发、钥匙解锁；卡住可用提示。",
+    "highlights": [
+      "一次命中多格产生连消反馈与通路开辟。",
+      "先后顺序会改变其他箭的可通行线路。",
+      "转向与分裂增加多段路径预判。"
+    ],
+    "innovations": [
+      "把箭头移除类改为同色消除，并用三心错误容错与路径机关丰富关卡。"
+    ],
+    "target_user": "喜欢箭头解谜、色块消除和顺序规划用户。",
+    "monetization": "Google Play标注含广告；提示/复活是否看广告不详；开发者明确广告中的音效尚未进入实机，避免把素材当实际体验。",
+    "lifecycle": "阶梯式引入转向、分裂、炸弹和钥匙等机关；玩家对限时/限步压力有分化反馈。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "点击释放与颜色匹配结合较具空间策略；关卡生成和机关组合复杂度高于基础箭头关。",
+    "suggestions": [
+      "先仅做四方向同色射线和三心，加入可解性检测。",
+      "再单独加入转角与分裂，测联动次序复杂度。",
+      "将计数炸弹作为独立难度分支，不直接强加实时倒数；实机音效和素材同步。"
+    ],
+    "risks": [
+      "随机机关组合可能形成无解盘。",
+      "开发者承认限时箭、素材音效差异造成用户反馈，应避免。"
+    ],
+    "effort": "20–34 人日（20关基础及两类机关，求解器验证）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "同色连消让点击不仅移除箭，还清出其他箭的路径，有组合成就。"
+        },
+        {
+          "lens": "用户",
+          "text": "三心容错让新玩家能试错，限时箭可能破坏轻松体验。"
+        },
+        {
+          "lens": "业务",
+          "text": "现有消除项目可复用离散射线与机关编辑器。"
+        },
+        {
+          "lens": "业务",
+          "text": "官方承认素材和实际声音不一致，营销与真实体验必须对齐。"
+        }
+      ],
+      "how": [
+        "先做20关，自动搜索至少一条解，测首三关错误次数和三心损失原因。",
+        "对照无倒计时/有限步数机关与不同音效反馈，测试下一关意愿和自愿提示。"
+      ],
+      "gain": [
+        "沉淀射线、颜色判定与机关关卡工具。",
+        "获得三心容错的最佳难度。",
+        "标出钥匙与分裂交互的死局风险。",
+        "确保投放素材与真实玩法一致。"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Easybrain官方页开发者明确；与其Arrow Puzzle不同包名。",
+        "未核实对外合作意向，先独立研究机制。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "颜色管线路径教学",
+          "how": "用同色目标和转向件连接管线，在三次试错内清理障碍。"
+        }
+      ]
+    },
+    "summary": "颜色射线加机关值得研究，先做无计时可解原型"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play包名 com.easybrain.arrow.match.puzzle，商店主体：Easybrain（官方开发者回复）；官方页确认同色射箭消块、异色块/其他箭阻挡并掉心、每关3心、转角与分裂、限步炸弹箭、钥匙锁及提示、离线；含广告。12月21日开发者回复实际音效还未加入，广告音效与实机不同。12月15日回复承认限时箭影响部分玩家。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未实机试玩、观看视频或观察截图；引擎未确认，维度和成本为原型推断，商店评价不等同独立实测。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?gl=us&id=com.easybrain.arrow.match.puzzle",
+    "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.easybrain.arrow.match.puzzle"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Arrow_Match_Color_Pop_Puzzle_de582e",
+  "actual_researcher": "Dot"
+}

@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "name": "火锅捞不停",
+  "updated_at": "2026-12-25",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "成都木木互娱科技有限公司",
+    "category_l1": "",
+    "category_l2": "",
+    "boards": [
+      "douyin/新游榜"
+    ],
+    "ranks": {
+      "douyin/新游榜": 12
+    },
+    "platform_app_ids": {},
+    "first_seen": "2026-12-21",
+    "appearances": 4,
+    "best_rank": 9,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（可用 Unity 或 Cocos Creator 实现，非实际引擎）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "火锅与食材图标，2D为推断",
+    "dims": {
+      "engine": 2,
+      "art": 3,
+      "anim": 2,
+      "physics": 1,
+      "logic": 3,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "成熟2D框架即可原型",
+      "art": "食材、锅和订单资源",
+      "anim": "归位与完成反馈",
+      "physics": "规则匹配无需物理",
+      "logic": "订单排序和关卡可解性",
+      "data": "成长线未知",
+      "server": "本地玩法可验证",
+      "audio": "清脆匹配反馈"
+    },
+    "asset_notes": "先复用食材图标与订单UI，原作盘位与时限未知",
+    "notes": "引力引擎日榜同名条目与成都木木互娱主体对应，明确火锅订单安排；MomoRank 89656分类消除。相邻同厂火锅解压馆是不同作品，仅作题材参照。",
+    "cost_score": 2.0,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "本作榜单介绍明确合理安排火锅订单并解压，榜单分类为消除。由此可推断玩家依订单安排食材匹配、完成各单；点选、拖动、盘位、限时等精确机制尚无本作实机证据，不能沿用同厂其他火锅游戏的详细玩法。",
+    "highlights": [
+      "订单提供明确的当前目标",
+      "目标食材归位有逐单完成反馈（推断）",
+      "火锅食材题材辨识度高"
+    ],
+    "innovations": [
+      "订单编排与消除组合，独特限制条件未确认"
+    ],
+    "target_user": "熟悉火锅和轻度匹配消除的泛休闲玩家",
+    "monetization": "IAA 是候选商业模型，原作未确认",
+    "lifecycle": "12月21日进新游榜，仍处新游阶段"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "有明确订单消除线索，但原作详细限制未知，先借鉴订单呈现而非假定同厂关卡。用简单原型验证后再做差异化。",
+    "suggestions": [
+      "用多锅订单选择优先级测试策略深度",
+      "对比无等待与有限等待盘两种原型"
+    ],
+    "risks": [
+      "同类火锅消除密集",
+      "具体原作操作方式尚未核实"
+    ],
+    "effort": "10–20 人日（前端、美术、关卡）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "订单消除目标直观"
+        },
+        {
+          "lens": "用户",
+          "text": "熟悉食材有助于减少图标学习成本"
+        },
+        {
+          "lens": "业务",
+          "text": "订单组件可以复用在不同主题活动"
+        },
+        {
+          "lens": "业务",
+          "text": "先测订单玩法而非投入完整关卡可节约成本"
+        }
+      ],
+      "how": [
+        "做少量双订单关卡验证目标理解",
+        "对比有无等待槽记录失败率和重开率"
+      ],
+      "gain": [
+        "沉淀订单组件",
+        "获得目标冲突数据",
+        "复用食材资源",
+        "避免误用同厂别作规则"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "当前仅有公开介绍及榜单资料，尚无明确联运或授权意向。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "餐饮备餐挑战",
+          "how": "换成门店订单和对应食材，验证多单分配"
+        }
+      ]
+    },
+    "summary": "补查同名榜单介绍后保留订单消除核心，其他玩法仅明确推断"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "引力引擎日榜同名条目与成都木木互娱主体对应，明确火锅订单安排；MomoRank 89656分类消除。相邻同厂火锅解压馆是不同作品，仅作题材参照。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "实际操作细节与成本、变现和商业建议均为资料综合推断，未实机。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://rank.gravity-engine.com/douyin/day/",
+    "https://www.momorank.com/douyin/games/89656",
+    "http://www.mmhygame.com/"
+  ],
+  "notes": "独立补查修正原稿；补查同名榜单介绍后保留订单消除核心，其他玩法仅明确推断",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "火锅捞不停_ebe7c7",
+  "actual_researcher": "Dot",
+  "initial_researcher": "WorkBuddy"
+}

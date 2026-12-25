@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "name": "Hexa Word!",
+  "updated_at": "2026-12-25",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Agave Plus",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "ios/美区免费榜"
+    ],
+    "ranks": {
+      "ios/美区免费榜": 57
+    },
+    "platform_app_ids": {
+      "ios": "6820968108"
+    },
+    "first_seen": "2026-12-07",
+    "appearances": 18,
+    "best_rank": 23,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未确认（无官方引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "六角字母网格、目标词与简洁背景",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 1,
+      "logic": 3,
+      "data": 3,
+      "server": 1,
+      "audio": 1
+    },
+    "dim_notes": {
+      "engine": "网格及拖选可复用",
+      "art": "六边格和背景组件成本较低",
+      "anim": "路径连接与命中高亮",
+      "physics": "邻接图处理无刚体",
+      "logic": "路径去重及合法词验证",
+      "data": "词库、难度、语言及本地化是关键",
+      "server": "官方称无需账户；原型离线",
+      "audio": "短确认音即可，原声未核"
+    },
+    "asset_notes": "iTunes文件大小331.1MB（安装包不等于源素材）；六角字母网格、目标词与简洁背景；未下载截图。",
+    "notes": "官方商店文字与版本关系为实证；呈现维度、开发成本及实现路线为推断。",
+    "cost_score": 1.88,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "每关在六角格上从相邻字母沿六方向拖出可转弯的单词，命中本关目标词即计入进度；找齐目标词完成。提示显示线索，烟花道具一次揭示多个字母，内置字典可查词义。",
+    "highlights": [
+      "弯折路径比传统直线搜词有更强视觉发现。",
+      "剩余词数帮助形成下一步目标。",
+      "找到一个词可能使其他词更容易识别。"
+    ],
+    "innovations": [
+      "六邻接路径替代传统横竖斜直线规则，词长和形状共同构成难度。"
+    ],
+    "target_user": "英语熟练用户、文字益智及学习词汇玩家；国内需改题。",
+    "monetization": "商店免费、有内购；美国评论与官方回复确认广告中断，提示/烟花是否对应广告未确认。",
+    "lifecycle": "官方版本记录持续新增关卡和背景，词库扩产是主要成本。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "拖路径规则可用现成网格，但英语词汇门槛限制中文小游戏迁移；可保六邻接搜寻改成图标或短语。",
+    "suggestions": [
+      "测试以颜色或图标目标替代词汇的低语言版本。",
+      "制作固定目标路径的关卡生成器和误滑撤销。",
+      "素材展示首关实际连词，避免广告难度与实机不一致。"
+    ],
+    "risks": [
+      "中文词库、歧义及词组规则不能直译。",
+      "美国评论指出早期局较易且广告频率高。"
+    ],
+    "effort": "18–30 人日（10关及词库导入与校验）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "六角格的弯折路径提供可理解的新空间关系。"
+        },
+        {
+          "lens": "用户",
+          "text": "明确剩余词数便于断点续玩，查词给熟练用户额外价值。"
+        },
+        {
+          "lens": "业务",
+          "text": "六邻接与路径模块可移植到图标匹配。"
+        },
+        {
+          "lens": "业务",
+          "text": "开发者回复承认素材挑战与前期关卡存在落差，宜先测广告一致性。"
+        }
+      ],
+      "how": [
+        "做英文与图标两套10关，同一六邻接规则，测首局完成率及无效滑动率。",
+        "试提示/揭示服务，不强制中途插播；根据词长及转折次数调难度。"
+      ],
+      "gain": [
+        "可复用六邻接拖选组件。",
+        "得到路径生成及目标校验数据。",
+        "排除语言门槛对国内发行的误判。",
+        "降低误导广告素材造成的流失。"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Agave Plus 为官方 artist，法定 seller 为 Agave Plus Bilisim Yazilim ve Pazarlama Anonim Sirketi。",
+        "未查证授权意向，先独立验证六角路径。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "节日品牌词寻宝",
+          "how": "将字母目标更换成品牌短语，完成全部目标词解锁纪念图。"
+        }
+      ]
+    },
+    "summary": "六邻接搜词值得拆解，先检验中文适配"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "官方iTunes：Hexa Word!，ID 6820968108，bundle com.agavegames.hexaword，seller Agave Plus Bilisim Yazilim ve Pazarlama Anonim Sirketi，2026-11-24上线，版本1.3.1，安装包331066368字节；实际读取描述。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "美国 App Store 确认内购，开发者回复说明广告与前期关卡节奏反馈。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未作实机、视频或截图观察；引擎未知，除官方明确3D外的维度和开发成本为原型推断，业务建议并非原版功能。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=6820968108&country=us",
+    "https://apps.apple.com/us/app/hexa-word/id6820968108?uo=4",
+    "https://apps.apple.com/us/app/hexa-word/id6820968108"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Hexa_Word_4b0171",
+  "actual_researcher": "Dot"
+}

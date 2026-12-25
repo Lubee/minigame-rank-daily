@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "name": "ひらめき事件簿",
+  "updated_at": "2026-12-25",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "ONIGIRI GAMES",
+    "category_l1": "ゲーム",
+    "category_l2": "",
+    "boards": [
+      "ios/日区免费榜"
+    ],
+    "ranks": {
+      "ios/日区免费榜": 61
+    },
+    "platform_app_ids": {
+      "ios": "6808048592"
+    },
+    "first_seen": "2026-12-24",
+    "appearances": 1,
+    "best_rank": 61,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未确认（无官方引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "日常对话场景与三选项，具体画风未从画面核实",
+    "dims": {
+      "engine": 2,
+      "art": 3,
+      "anim": 2,
+      "physics": 1,
+      "logic": 3,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "选项对话可用UI状态机",
+      "art": "每则事件不同角色和场景",
+      "anim": "角色反应或结果分支演出",
+      "physics": "点击选择不需物理",
+      "logic": "多类型案件与证据分支",
+      "data": "情节及选项标注，少经济数值",
+      "server": "无需实时联网的原型",
+      "audio": "对话及情绪反馈可用通用音效"
+    },
+    "asset_notes": "iTunes文件大小440.3MB（安装包不等于源素材）；日常对话场景与三选项，具体画风未从画面核实；未下载截图。",
+    "notes": "官方商店文字与版本关系为实证；呈现维度、开发成本及实现路线为推断。",
+    "cost_score": 2.0,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "一则事件给出情境和证据，玩家按选项反驳无理指控、揭穿假朋友或观察来人后选择隐藏/求助，正确选择解决事件，错误选择会进入不同剧情。每话几分钟，官方称以三种谜题组织。",
+    "highlights": [
+      "识别对话矛盾后反击，带来情绪反转。",
+      "同样三选项框架可切换不同场所和社交困境。",
+      "躲藏模式加入服装、物品、举止等视觉判断。"
+    ],
+    "innovations": [
+      "在同一短篇谜题集合内混合逻辑反驳、社交识别与安全求助选择，而非单一找茬。"
+    ],
+    "target_user": "喜欢短篇反转故事、观察推理及情绪解压用户。",
+    "monetization": "iTunes日区显示免费；商店网页另一路访问未成功，广告、内购及复活位未知。",
+    "lifecycle": "持续新增短剧本与插画，题材本地化和分支质量决定生命周期。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "短情境选项可低成本验证，但内容依赖文化语境与可辨识线索，应原创剧本而非照抄矛盾题。",
+    "suggestions": [
+      "优先做便利店、职场、社区3类各5题原创编剧。",
+      "选择前保留可追溯证据，不用纯猜梗。",
+      "失败展示逻辑原因，测试可选提示后再设计广告。"
+    ],
+    "risks": [
+      "本地语境不同，日式吐槽直译可能失去共鸣。",
+      "社会偏见及安全情境需避免刻板诱导。"
+    ],
+    "effort": "20–32 人日（15题、分支脚本、可点击原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "无理指控被反驳，单次正确选择有即时情绪满足。"
+        },
+        {
+          "lens": "用户",
+          "text": "观察来人再决定求助提供短篇推理反转。"
+        },
+        {
+          "lens": "业务",
+          "text": "三选项状态机可在不同事件中复用，主要成本是原创题材。"
+        },
+        {
+          "lens": "业务",
+          "text": "缺少真实商业化证据，不宜先按高广告收益估算。"
+        }
+      ],
+      "how": [
+        "制作15题及正确/错误分支，记录选择理由及错误率。",
+        "用不同反应演出对比下一题意愿；测自愿提示，不宣称原作有激励广告。"
+      ],
+      "gain": [
+        "积累分支叙事及题库编辑模块。",
+        "得到国内情境及笑点真实反馈。",
+        "明确文字与画面线索的阅读负担。",
+        "避免建立过量题库后才发现本地化失败。"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "ONIGIRI GAMES LLC 为日区seller；暂无合作意向。",
+        "如洽谈应区分玩法规则与剧本文字、角色美术授权。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "职场安全培训",
+          "how": "把短篇反转换成识别可疑求助和违规流程的合规情境。"
+        }
+      ]
+    },
+    "summary": "短情境谜题可复用，须原创本地剧本"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "官方iTunes：ひらめき事件簿，ID 6808048592，bundle pics.onigiri.trimin4，seller ONIGIRI GAMES LLC，2026-11-26上线，版本1.0.4，安装包440270848字节；实际读取描述。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "仅 iTunes 官方描述准确支持身份与玩法；商店独立网页未成功访问，真实变现未知。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未作实机、视频或截图观察；引擎未知，除官方明确3D外的维度和开发成本为原型推断，业务建议并非原版功能。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=6808048592&country=jp",
+    "https://apps.apple.com/jp/app/%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D%E4%BA%8B%E4%BB%B6%E7%B0%BF/id6808048592?uo=4"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "ひらめき事件簿_9398b1",
+  "actual_researcher": "Dot"
+}
