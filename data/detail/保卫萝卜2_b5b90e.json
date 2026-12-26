@@ -1,0 +1,163 @@
+{
+ "schema_version": 1,
+ "name": "保卫萝卜2",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Beijing Kai Luo Tian Xia Technology Co., Ltd.",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 95
+  },
+  "platform_app_ids": {
+   "ios": "689888397"
+  },
+  "first_seen": "2026-12-25",
+  "appearances": 1,
+  "best_rank": 95,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未确认（无引擎官方依据）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "萌系塔防、可清除场景道具与炮塔",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 3,
+   "physics": 2,
+   "logic": 4,
+   "data": 3,
+   "server": 2,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "成熟塔防架构",
+   "art": "多个主题及角色",
+   "anim": "塔攻击与清障动画",
+   "physics": "固定路径与碰撞",
+   "logic": "波次、隐藏炮塔及额外任务",
+   "data": "宝石英雄和任务成就",
+   "server": "iCloud/GameCenter披露",
+   "audio": "塔与怪物反馈音"
+  },
+  "asset_notes": "萌系塔防、可清除场景道具与炮塔；官方安装包219.5MB，仅体量参考；未下载图片。",
+  "notes": "未实机、未读截图或视频，除官方明确3D外呈现维度及成本为原型推断。",
+  "cost_score": 2.75,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "在路线旁建造并升级炮塔，兼顾消灭波次怪物及清除场景障碍，挖出隐藏塔或空间，保住萝卜直至波次结束；额外任务限制炮塔数、击杀方式或清障时限，可获金萝卜、道具全清及奖杯。失败后可用宝石重试，官方更新说明取消生命星消耗。",
+  "highlights": [
+   "清障逐步开放布局空间",
+   "减速与输出塔形成配合",
+   "额外任务给同一关重复策略目标"
+  ],
+  "innovations": [
+   "塔防兼顾动态清障及额外目标；成熟老品，并非新游创新。"
+  ],
+  "target_user": "萌系塔防及关卡挑战人群",
+  "monetization": "官方称关卡免费、宝石重试与英雄兑换；是否现金购买宝石或当前广告位未确认。",
+  "lifecycle": "成熟长线关卡与挑战模式；2013产品，不以今榜当新上线。"
+ },
+ "clone": {
+  "verdict": "微创新",
+  "rationale": "可借鉴清除可攻击障碍的双任务，而不需复刻完整主题及塔库。",
+  "suggestions": [
+   "先做10波与3塔类型，加入可清障的建筑空间",
+   "设置可选全清及两类额外任务",
+   "避免任务限制挫败，支持分次达成"
+  ],
+  "risks": [
+   "IP及造型权利",
+   "关卡波次和数值平衡成本"
+  ],
+  "effort": "25–40人日（单主题与10关原型）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "玩家自己选择前期建塔还是清障，策略明显"
+    },
+    {
+     "lens": "用户",
+     "text": "任务成就让已通关玩家有重玩动力"
+    },
+    {
+     "lens": "业务",
+     "text": "固定路径、塔升级及波次工具可复用"
+    },
+    {
+     "lens": "业务",
+     "text": "不将官方宣传累计人数当当期买量数据"
+    }
+   ],
+   "how": [
+    "建立三塔十关，测清障优先与先攻路线成功率",
+    "对比正常通关和额外目标次局意愿，主动重试需独立测试"
+   ],
+   "gain": [
+    "获得可复用清障机制",
+    "沉淀塔防波次工具",
+    "掌握任务冲突成本",
+    "降低盲目量产主题风险"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "官方卖家Beijing Kai Luo Tian Xia Technology Co., Ltd.",
+    "IP成熟，未有授权接触证据"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "校园课程塔防",
+     "how": "将障碍清除改为资源收集目标"
+    }
+   ]
+  },
+  "summary": "学习清障与额外任务双目标，不碰原IP"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "iTunes 保卫萝卜2，ID 689888397，seller Beijing Kai Luo Tian Xia Technology Co., Ltd.，bundle com.luobocn.carrotfantasy2，上线2013-11-20，包体219498496字节。iTunes国区ID与免费、宝石和挑战模式确认；17173第78、79关攻略补证建塔升级、清障及任务。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩法依据来源文字；未实机验证；具体实现、成本、运营假设及业务建议属推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=689888397&country=cn",
+  "https://apps.apple.com/cn/app/%E4%BF%9D%E5%8D%AB%E8%90%9D%E5%8D%9C2/id689888397?uo=4",
+  "https://news.17173.com/content/01082015/172553128.shtml"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "保卫萝卜2_b5b90e",
+ "actual_researcher": "Dot"
+}

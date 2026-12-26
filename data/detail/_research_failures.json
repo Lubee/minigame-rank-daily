@@ -1218,5 +1218,131 @@
     "acceptance_stopped": true,
     "acceptance_stop_reason": "独立读取 https://rank.gravity-engine.com/douyin/week/ 和 https://www.momorank.com/douyin/games/87770?date=2026-12-19&type=new_game ，确认石家庄主体及脑洞谜题简介，具体动作、判定及关卡机制仍不明，不能把点击/拖拽/组合猜测写作本作玩法。",
     "acceptance_task_id": "workbuddy-2026-12-25-20"
+  },
+  "撸铁铁": {
+    "name": "撸铁铁",
+    "rounds": {
+      "acceptance:2026-12-26:review1": {
+        "type": "acceptance_rejection",
+        "reason": "同名铁片攻略与抖音12-25真实榜单赛车简介、越野车图标冲突，原核心玩法串错。",
+        "recorded_at": "2026-12-26"
+      },
+      "acceptance:2026-12-26:review2": {
+        "type": "acceptance_rejection",
+        "reason": "已读取52PK、56xz铁片攻略；与同日正式榜单赛车简介和越野车图标相反。MomoRank仅分类，赛车的胜负目标、操作形式仍不清楚，不使用同名旧攻略。",
+        "recorded_at": "2026-12-26"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "已读取52PK、56xz铁片攻略；与同日正式榜单赛车简介和越野车图标相反。MomoRank仅分类，赛车的胜负目标、操作形式仍不清楚，不使用同名旧攻略。",
+    "acceptance_task_id": "workbuddy-2026-12-26-20"
+  },
+  "挪车爱消除": {
+    "name": "挪车爱消除",
+    "rounds": {
+      "acceptance:2026-12-26:review1": {
+        "type": "acceptance_rejection",
+        "reason": "应用宝另名停车爱消除与目标抖音图标完全不同，现有来源不能确认属同一机制。",
+        "recorded_at": "2026-12-26"
+      },
+      "acceptance:2026-12-26:review2": {
+        "type": "acceptance_rejection",
+        "reason": "独立读取应用宝、17yoo停车条目并查看双方图标：微信为黄色停车小车，抖音为小人乘越野车。无直接同作证据，抖音目标玩法待实机。",
+        "recorded_at": "2026-12-26"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "独立读取应用宝、17yoo停车条目并查看双方图标：微信为黄色停车小车，抖音为小人乘越野车。无直接同作证据，抖音目标玩法待实机。",
+    "acceptance_task_id": "workbuddy-2026-12-26-20"
+  },
+  "路数不一般": {
+    "name": "路数不一般",
+    "rounds": {
+      "acceptance:2026-12-26:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅品类、榜位，无可核实操作目标。",
+        "recorded_at": "2026-12-26"
+      },
+      "acceptance:2026-12-26:review2": {
+        "type": "acceptance_rejection",
+        "reason": "复核同日榜单：仅称休闲益智；图标为像素小人与持枪敌方的对抗画面。搜索MomoRank、引力引擎、精确名/主体均未提供规则，不能从图标杜撰射击或塔防流程。",
+        "recorded_at": "2026-12-26"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "复核同日榜单：仅称休闲益智；图标为像素小人与持枪敌方的对抗画面。搜索MomoRank、引力引擎、精确名/主体均未提供规则，不能从图标杜撰射击或塔防流程。",
+    "acceptance_task_id": "workbuddy-2026-12-26-20"
+  },
+  "再找一关": {
+    "name": "再找一关",
+    "rounds": {
+      "acceptance:2026-12-26:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅标题与一句官方宣传，找物或找茬尚未核实。",
+        "recorded_at": "2026-12-26"
+      },
+      "acceptance:2026-12-26:review2": {
+        "type": "acceptance_rejection",
+        "reason": "独立核对榜单及同名热点追踪，图标红发人物与狼，未找到找物、找茬的实际任务与判定。",
+        "recorded_at": "2026-12-26"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "独立核对榜单及同名热点追踪，图标红发人物与狼，未找到找物、找茬的实际任务与判定。",
+    "acceptance_task_id": "workbuddy-2026-12-26-20"
+  },
+  "快乐通关王": {
+    "name": "快乐通关王",
+    "rounds": {
+      "acceptance:2026-12-26:review1": {
+        "type": "acceptance_rejection",
+        "reason": "同名微信与抖音身份不明，原稿推断规则。",
+        "recorded_at": "2026-12-26"
+      },
+      "acceptance:2026-12-26:review2": {
+        "type": "acceptance_rejection",
+        "reason": "独立读取17yoo同名微信页及抖音榜单，抖音文案仅冒险消除、图标彩色毛线球，无法核实收线/三消/排序的具体规则。",
+        "recorded_at": "2026-12-26"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "独立读取17yoo同名微信页及抖音榜单，抖音文案仅冒险消除、图标彩色毛线球，无法核实收线/三消/排序的具体规则。",
+    "acceptance_task_id": "workbuddy-2026-12-26-20"
+  },
+  "离谱的脑洞": {
+    "name": "离谱的脑洞",
+    "rounds": {
+      "acceptance:2026-12-26:review1": {
+        "type": "acceptance_rejection",
+        "reason": "原稿据合成分类推测合并同类，实际榜单简介为益智答题玩梗。",
+        "recorded_at": "2026-12-26"
+      },
+      "acceptance:2026-12-26:review2": {
+        "type": "acceptance_rejection",
+        "reason": "复核同日榜单文案为益智答题玩梗，否定原稿合成物品；图标脑部不能核实题目具体操作与通过条件，仍需实机或本作玩法材料。",
+        "recorded_at": "2026-12-26"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "复核同日榜单文案为益智答题玩梗，否定原稿合成物品；图标脑部不能核实题目具体操作与通过条件，仍需实机或本作玩法材料。",
+    "acceptance_task_id": "workbuddy-2026-12-26-20"
+  },
+  "快点去买菜": {
+    "name": "快点去买菜",
+    "rounds": {
+      "acceptance:2026-12-26:review1": {
+        "type": "acceptance_rejection",
+        "reason": "正文引公众号截图但没有对应文章链接，2345链接封面为城市，与微信榜厨师图标不同。",
+        "recorded_at": "2026-12-26"
+      },
+      "acceptance:2026-12-26:review2": {
+        "type": "acceptance_rejection",
+        "reason": "复核正式榜单厨师图标、2345实际页面和360入口封面（城市建筑），公众号实拍内容无可追溯文章链接，经独立搜索未取得可确认的原文或视频。先不入库。",
+        "recorded_at": "2026-12-26"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "复核正式榜单厨师图标、2345实际页面和360入口封面（城市建筑），公众号实拍内容无可追溯文章链接，经独立搜索未取得可确认的原文或视频。先不入库。",
+    "acceptance_task_id": "workbuddy-2026-12-26-20"
   }
 }

@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "name": "一点也不难",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "成都木木互娱科技有限公司",
+  "category_l1": "",
+  "category_l2": "",
+  "boards": [
+   "douyin/新游榜"
+  ],
+  "ranks": {
+   "douyin/新游榜": 48
+  },
+  "platform_app_ids": {},
+  "first_seen": "2026-12-25",
+  "appearances": 1,
+  "best_rank": 48,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（原作未公开；以下为小游戏原型成本估算）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "图标为彩色宝石节点与相连彩线",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 1,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "点选线的益智原型可用成熟引擎",
+   "art": "彩线与珠节点易复用",
+   "anim": "收线、解除遮挡反馈需调",
+   "physics": "原型按规则化线段，实际物理未知",
+   "logic": "需设计收线顺序和障碍判定",
+   "data": "原作无数值线证据",
+   "server": "单机原型成本估算",
+   "audio": "线条收起的轻音效"
+  },
+  "asset_notes": "图标有宝石与彩线；关卡真实截图未取得。",
+  "notes": "按12-25采集榜单：成都木木互娱科技有限公司，排名48，简介：看着简单，一点就上瘾的收线解压。。Dot已读取正式快照和查看该榜单图标；以下未实机验证。 展示维度仅依据图标估计，实机维度未知；不是实际渲染检测。",
+  "cost_score": 1.75,
+  "cost_level": "极低"
+ },
+ "play": {
+  "core_loop": "玩家点击收线，反复整理并收走画面中的线；榜单简介直接确认点击收线，图标呈彩线与宝石节点，是否同色匹配、先后遮挡、限步或槽位尚未公开。",
+  "highlights": [
+   "点击收线带来画面由繁到简的反馈",
+   "多色线路提供顺序判断的视觉钩子；具体规则待实机"
+  ],
+  "innovations": [
+   "可研究彩线收起表现，不能确认与既有收线游戏的规则差异"
+  ],
+  "target_user": "收线、分拣和短局益智玩家",
+  "monetization": "原作广告、内购和实际广告点未核实；以下商业建议是拟验证的原型方案，不是原作事实。",
+  "lifecycle": "短期新游榜样本；留存、流水及长期趋势待观察。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "收线动作可用轻量原型验证；不根据同厂游戏猜三消。",
+  "suggestions": [
+   "制作独立顺序收线原型，测试遮挡与自由点击两版",
+   "用3色宝石和线条区分操作目标"
+  ],
+  "risks": [
+   "槽位和实际判定未知，不自行认定原作机制",
+   "同类密集，素材需验证"
+  ],
+  "effort": "8–15人日（原型估计）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "点击收线是低学习成本的明确动作"
+    },
+    {
+     "lens": "用户",
+     "text": "清空线条的视觉反馈比品类标签更适合素材测试"
+    },
+    {
+     "lens": "业务",
+     "text": "既有点击/排序基建可验证线段状态而非重做引擎"
+    },
+    {
+     "lens": "业务",
+     "text": "先测关卡首局成功率，控制同类题材投入"
+    }
+   ],
+   "how": [
+    "做五关不同线段排列，测错误操作与退出率",
+    "比较收线动画前后素材点击、首关完成数据"
+   ],
+   "gain": [
+    "形成可重用线段动作组件",
+    "验证点击收线的首局转化",
+    "量化关卡制作成本",
+    "避免把同厂其他消除规则误植"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "成都木木互娱为本作榜单主体，暂观望具体产品合作。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "短时解压活动",
+     "how": "将收起彩线换成整理活动丝带的小任务"
+    }
+   ]
+  },
+  "summary": "点击收线机制值得小样验证"
+ },
+ "shots": [
+  {
+   "url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/e04728c7ffa31d73f3b00c558ec52a4d",
+   "kind": "icon",
+   "source": "引力引擎12-25榜单",
+   "caption": "榜单图标，仅为题材与身份佐证，非实机截图"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "正式抖音榜12-25记录一点也不难，成都木木互娱科技有限公司；简介：看着简单，一点就上瘾的收线解压。。已查看图标。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "具体游戏细节、成本、商业应用属于推断或方案；未实际试玩。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://ai.xianjianwendao.com/kb/rank?platform=dy_minigame&date=2026-12-25",
+  "https://rank.gravity-engine.com/douyin/day/",
+  "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/e04728c7ffa31d73f3b00c558ec52a4d"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "一点也不难_71eec0",
+ "actual_researcher": "Dot",
+ "initial_researcher": "WorkBuddy"
+}

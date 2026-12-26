@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "name": "放开那只羊:小羊出逃",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "凯 殷",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 98
+  },
+  "platform_app_ids": {
+   "ios": "6822220817"
+  },
+  "first_seen": "2026-12-05",
+  "appearances": 1,
+  "best_rank": 98,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未确认（无引擎官方依据）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "小羊、平台、障碍与出口；维度推断",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 3,
+   "logic": 3,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "平台动作框架",
+   "art": "角色与少量场景机关",
+   "anim": "跳跃和踩怪反馈",
+   "physics": "落点、方向及体力控制",
+   "logic": "时机路径、敌人及出口",
+   "data": "金币和特质成长",
+   "server": "未确认联网要求",
+   "audio": "简单点击跳跃音"
+  },
+  "asset_notes": "台区官方页面列57.2MB，未下载图片；呈现维度为推断。",
+  "notes": "未实机、未读截图或视频，除官方明确3D外呈现维度及成本为原型推断。",
+  "cost_score": 2.12,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "小羊持续自动行走，到边界自动掉头；点击仅触发向前跳跃并消耗气力，气力耗尽需等待恢复。跳过空隙，从怪物头顶踩踏可击退，侧碰损失爱心；安全抵达关尾出口获胜，金币可强化小羊特质。台区官页明确爱心归零即失败；更近期新西兰页面描述新增点击攻击发射羊角，版本差异尚未实机确认。",
+  "highlights": [
+   "左右移动由边界决定，玩家只控制跳跃时机",
+   "体力限制连续跳跃，形成节奏决策",
+   "踩踏怪物与侧撞伤害区分使选择有意义"
+  ],
+  "innovations": [
+   "自动折返点+有限跳跃体力构成单键平台解谜，区别自由左右移动。"
+  ],
+  "target_user": "轻动作闯关与单键玩法用户",
+  "monetization": "同ID台区官方页面标注免费；国区lookup无结果，广告/IAP及当前国区可用性未确认。",
+  "lifecycle": "关卡与特质强化给可扩展目标；完整成长结构待实机。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "单键折返规则可最小化验证，适合原创动物题材。",
+  "suggestions": [
+   "做6个关卡，自动掉头与体力共享规则",
+   "调整碰撞与踩踏的判定容忍度",
+   "每关可选择补气提示，先验证后考虑广告"
+  ],
+  "risks": [
+   "自动方向可能让新玩家误解",
+   "国区可用性无法确认，注意不是已测试国内产品"
+  ],
+  "effort": "12–22人日（6关单键原型）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "只控制跳跃，输入与目标快速理解"
+    },
+    {
+     "lens": "用户",
+     "text": "体力迫使玩家观察等待，不是无脑重复点击"
+    },
+    {
+     "lens": "业务",
+     "text": "已有动物资产可以复用并保持原创"
+    },
+    {
+     "lens": "业务",
+     "text": "地区数据不一致，应限制发行判断结论"
+    }
+   ],
+   "how": [
+    "对比两种体力恢复速度，测错误起跳及失败位置",
+    "做6关测完成时长与等待退出率"
+   ],
+   "gain": [
+    "获得单键跳跃模板",
+    "沉淀踩踏判定",
+    "验证体力节奏",
+    "避免用历史榜单误判当前可用性"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "台区官方页面列开发者凯 殷，TapTap开发者页亦列同名游戏。",
+    "同ID地区页面存在新旧规则差异；未见授权意愿。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "儿童时机闯关",
+     "how": "用自动巡逻角色跨越安全台阶"
+    }
+   ]
+  },
+  "summary": "单键折返和体力限制值得验证"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "App Store ID6822220817；台区官方页开发者凯 殷、免费、57.2MB，确认自动折返、跳跃体力、踩踏、爱心耗尽失败及出口；新西兰官方页较近期文案增加攻击发射羊角，疑似版本变化。国区、台区lookup API返回0；页面缓存与现行可用性分开。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩法依据来源文字；未实机验证；具体实现、成本、运营假设及业务建议属推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/au/app/%E6%94%BE%E5%BC%80%E9%82%A3%E5%8F%AA%E7%BE%8A-%E5%B0%8F%E7%BE%8A%E5%87%BA%E9%80%83/id6822220817",
+  "https://apps.apple.com/tw/app/%E6%94%BE%E5%BC%80%E9%82%A3%E5%8F%AA%E7%BE%8A-%E5%B0%8F%E7%BE%8A%E5%87%BA%E9%80%83/id6822220817",
+  "https://apps.apple.com/nz/app/%E6%94%BE%E5%BC%80%E9%82%A3%E5%8F%AA%E7%BE%8A-%E5%B0%8F%E7%BE%8A%E5%87%BA%E9%80%83/id6822220817",
+  "https://www.taptap.cn/developer/495866"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "放开那只羊_小羊出逃_fa7bae",
+ "actual_researcher": "Dot"
+}

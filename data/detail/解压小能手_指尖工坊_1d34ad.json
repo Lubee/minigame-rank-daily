@@ -1,0 +1,162 @@
+{
+ "schema_version": 1,
+ "name": "解压小能手-指尖工坊",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "续良 白",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 30
+  },
+  "platform_app_ids": {
+   "ios": "6835376481"
+  },
+  "first_seen": "2026-12-25",
+  "appearances": 1,
+  "best_rank": 30,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未确认（无引擎官方依据）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "旋钮齿轮、绳索、压力板、缝合路径",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 3,
+   "logic": 4,
+   "data": 1,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "普通交互框架",
+   "art": "多个机关主题",
+   "anim": "齿轮、切断与缝合反馈",
+   "physics": "联动、切绳落物与多指输入",
+   "logic": "四套路规则及校验",
+   "data": "关卡制即可",
+   "server": "无实时联机证据",
+   "audio": "原型短反馈音"
+  },
+  "asset_notes": "旋钮齿轮、绳索、压力板、缝合路径；官方安装包230.2MB，仅体量参考；未下载图片。",
+  "notes": "未实机、未读截图或视频，除官方明确3D外呈现维度及成本为原型推断。",
+  "cost_score": 2.25,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "官方描述四种短关：拖旋钮联动齿轮令缺口对准并解锁；划线切绳让物品落入篮且避开危险绳；按住压力板同时拖钥匙；沿裂缝滑动缝合并避障。逐关提高难度，失败细则未披露。",
+  "highlights": [
+   "旋钮联动形成逐步对齐反馈",
+   "多指约束让目标明确又考验协调",
+   "缝合路径有连续进度反馈"
+  ],
+  "innovations": [
+   "同一合集以精细操作而非统一消除为主，混合物理切割、几何联动和多点触控。"
+  ],
+  "target_user": "短时解压与手眼协调玩家",
+  "monetization": "免费；广告及内购未确认，实际广告不能由名称推断。",
+  "lifecycle": "多类型短关迭代；操作反馈和易学性决定留存。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "多点触控及绳索手感值得拆成独立原型，不宜首版齐上四种。",
+  "suggestions": [
+   "先做联动旋钮和切绳各5关",
+   "压力板玩法另测单手可达性与误触",
+   "缝合采用轨迹容差，不强制像素级精度"
+  ],
+  "risks": [
+   "多指模式不适配部分设备",
+   "关卡题型众多导致产量不稳"
+  ],
+  "effort": "20–35人日（两套机关及关卡工具）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "旋钮对齐提供可视目标"
+    },
+    {
+     "lens": "用户",
+     "text": "短关操作门槛低但多指可能疲劳"
+    },
+    {
+     "lens": "业务",
+     "text": "已有触控模块可复用，物理玩法单选评估"
+    },
+    {
+     "lens": "业务",
+     "text": "低分评分信号需实测定位，不能推断原因"
+    }
+   ],
+   "how": [
+    "做10关并测误触、卡关时长及重试率",
+    "对比旋钮/切绳素材首局完成率和自愿提示率"
+   ],
+   "gain": [
+    "沉淀齿轮联动图",
+    "得到拖划容错规则",
+    "验证题型成本差",
+    "避免四套并行投入"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "续良 白为iTunes卖家",
+    "暂无合作授权证据"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "机械互动教学",
+     "how": "用齿轮对齐与锁扣演示联动"
+    }
+   ]
+  },
+  "summary": "优先拆解旋钮联动与短关手感"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "iTunes 解压小能手-指尖工坊，ID 6835376481，seller 续良 白，bundle com.lorvix.perpet，上线2026-11-18，包体230155264字节。官方iTunes国区描述四种操作；评分2.18/1601仅商店时点，不代表收益。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩法依据来源文字；未实机验证；具体实现、成本、运营假设及业务建议属推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6835376481&country=cn",
+  "https://apps.apple.com/cn/app/%E8%A7%A3%E5%8E%8B%E5%B0%8F%E8%83%BD%E6%89%8B-%E6%8C%87%E5%B0%96%E5%B7%A5%E5%9D%8A/id6835376481?uo=4"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "解压小能手_指尖工坊_1d34ad",
+ "actual_researcher": "Dot"
+}

@@ -1,0 +1,161 @@
+{
+ "schema_version": 1,
+ "name": "Toy Plane Launch",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Pocket Spark Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 75
+  },
+  "platform_app_ids": {
+   "android": "com.pocketspark.toyplanelaunch"
+  },
+  "first_seen": "2026-12-25",
+  "appearances": 1,
+  "best_rank": 75,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未确认（无引擎官方依据）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "房间、玩具飞机与弹弓",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 2,
+   "physics": 4,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "3D飞行模板",
+   "art": "卧室厨房障碍场景",
+   "anim": "飞行和碰撞反馈",
+   "physics": "弹射、气动近似与操控",
+   "logic": "房间航线和距离判定",
+   "data": "升级属性及币倍率",
+   "server": "未声明联网需要",
+   "audio": "原型通用飞声音"
+  },
+  "asset_notes": "房间、玩具飞机与弹弓；包体未知；未下载图片。",
+  "notes": "未实机、未读截图或视频，除官方明确3D外呈现维度及成本为原型推断。",
+  "cost_score": 2.62,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "拖动铅笔弹弓瞄准后松手发射飞机，单指控制房间内飞行并收集金币；每次跑完用金币提升起飞力量、空气动力和金币倍率，争取飞更远并穿越更多房间。具体终止/坠机条件未知。",
+  "highlights": [
+   "弹射蓄力与释放形成即时反馈",
+   "穿越房间及金币拾取串起距离目标",
+   "升级后同场景更远，成长可观察"
+  ],
+  "innovations": [
+   "玩具飞机发射与室内3D飞行结合增量升级；非新颖的单独发射机制。"
+  ],
+  "target_user": "趣味发射、飞行和轻养成用户",
+  "monetization": "Google Play该页面未显示广告/IAP标志，实际变现未知。",
+  "lifecycle": "升级距离与解锁房间；未披露长线目标。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "弹射/飞行手感是核心，先一张屋内场景验证。",
+  "suggestions": [
+   "只做卧室与厨房串联路径",
+   "用可控空气阻力简化复杂气动",
+   "测试一次主动补推力是否需要广告"
+  ],
+  "risks": [
+   "摄像机晕动与碰撞",
+   "升级可能过快耗尽内容"
+  ],
+  "effort": "18–28人日（双房间原型）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "拉伸释放是强因果交互"
+    },
+    {
+     "lens": "用户",
+     "text": "有明确距离纪录和升级反馈"
+    },
+    {
+     "lens": "业务",
+     "text": "可复用3D路径与对象池"
+    },
+    {
+     "lens": "业务",
+     "text": "变现未证实，不先承诺广告收益"
+    }
+   ],
+   "how": [
+    "测试弹射力量与操控响应曲线",
+    "测每局金币、升级前后距离和续玩意愿"
+   ],
+   "gain": [
+    "获得发射及飞行控制",
+    "验证路径与障碍设计",
+    "沉淀距离升级经济",
+    "测算房间资产复用成本"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "Pocket Spark Games展示名、KWALEE LTD为法定开发者",
+    "暂无合作意向证据"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "玩具展互动",
+     "how": "让玩家发射原创纸飞机穿过展台"
+    }
+   ]
+  },
+  "summary": "先做弹射及飞行手感原型"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "同名官方页及指定平台应用ID匹配：{'android': 'com.pocketspark.toyplanelaunch'}Google Play官方描述明确弹弓、单指飞控、房间及升级；未见变现披露。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩法依据来源文字；未实机验证；具体实现、成本、运营假设及业务建议属推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.pocketspark.toyplanelaunch"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Toy_Plane_Launch_d806ac",
+ "actual_researcher": "Dot"
+}

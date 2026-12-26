@@ -1,0 +1,163 @@
+{
+ "schema_version": 1,
+ "name": "LINE マジマジ:爽快魔法マージパズル",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "LINE Corporation",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 88
+  },
+  "platform_app_ids": {
+   "ios": "6578433768"
+  },
+  "first_seen": "2026-12-09",
+  "appearances": 8,
+  "best_rank": 25,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未确认（无引擎官方依据）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "LINE FRIENDS角色、魔法卡牌与修复场景",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 3,
+   "physics": 1,
+   "logic": 4,
+   "data": 4,
+   "server": 3,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "合成框架可复用",
+   "art": "IP角色、章节地图和卡牌",
+   "anim": "魔法卡表现与修复反馈",
+   "physics": "格子合成无需刚体",
+   "logic": "合成规则及魔法选项组合",
+   "data": "卡片、能源和任务成长",
+   "server": "账号与在线运营成本待确认",
+   "audio": "通用技能与剧情音，原声未核"
+  },
+  "asset_notes": "LINE FRIENDS角色、魔法卡牌与修复场景；官方安装包204.3MB，仅体量参考；未下载图片。",
+  "notes": "未实机、未读截图或视频，除官方明确3D外呈现维度及成本为原型推断。",
+  "cost_score": 2.88,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "合成方块获得魔法药水，再依局面选择魔法卡触发能力，推进魔法世界修复及故事；冒险解锁新卡并组合使用，官方未说明棋盘细则和失败条件。",
+  "highlights": [
+   "合成资源引向主动技能选择",
+   "修复废墟提供章节进度",
+   "卡牌表现带来强反馈"
+  ],
+  "innovations": [
+   "把普通合成拼图加入魔法卡选择，结合重建剧情与卡组收集。"
+  ],
+  "target_user": "合成、轻策略、装扮剧情用户",
+  "monetization": "免费且商店披露内购（能源挑战等）；广告位未确认。",
+  "lifecycle": "运营版本持续新增魔法道具、订单活动及卡牌。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "只借鉴合成生成可选技能的桥梁，LINE角色和叙事版权不可复制。",
+  "suggestions": [
+   "原创农场合成积攒道具点，选择三种效果之一",
+   "首版只做两个技能及5关",
+   "重建表现从小场景验证，不建长线卡池"
+  ],
+  "risks": [
+   "IP授权",
+   "技能组合可能使关卡平衡复杂"
+  ],
+  "effort": "22–35人日（玩法与一章节原型）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "合成不只升级，还提供技能决策"
+    },
+    {
+     "lens": "用户",
+     "text": "修复场景使局内成果变成可见进展"
+    },
+    {
+     "lens": "业务",
+     "text": "可在既有合成框架中增设技能资源池"
+    },
+    {
+     "lens": "业务",
+     "text": "在线运营与内购内容暂不适合直接迁移IAA"
+    }
+   ],
+   "how": [
+    "两技能原型测选择分布和单局时长",
+    "对比无技能与技能版的次关率，提示和额外技能是否适合主动激励"
+   ],
+   "gain": [
+    "积累技能牌配置",
+    "复用棋盘合成",
+    "验证修复反馈价值",
+    "控制IP和重运营风险"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "LY Corporation为seller，LINE Corporation为artist",
+    "LINE FRIENDS为明确IP，应避开角色复刻"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "园艺重建互动",
+     "how": "合成园艺工具并选技能修复花园"
+    }
+   ]
+  },
+  "summary": "研究合成积能后选择技能"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "iTunes LINE マジマジ：爽快魔法マージパズル，ID 6578433768，seller LY Corporation，bundle com.linecorp.LGMGMG，上线2026-07-15，包体204271616字节。iTunes日区官方描述，加App Store内购披露；未证实具体棋盘和失效条件。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩法依据来源文字；未实机验证；具体实现、成本、运营假设及业务建议属推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6578433768&country=jp",
+  "https://apps.apple.com/jp/app/line-%E3%83%9E%E3%82%B8%E3%83%9E%E3%82%B8-%E7%88%BD%E5%BF%AB%E9%AD%94%E6%B3%95%E3%83%9E%E3%83%BC%E3%82%B8%E3%83%91%E3%82%BA%E3%83%AB/id6578433768?uo=4",
+  "https://apps.apple.com/jp/app/line-%E3%83%9E%E3%82%B8%E3%83%9E%E3%82%B8-%E7%88%BD%E5%BF%AB%E9%AD%94%E6%B3%95%E3%83%9E%E3%83%BC%E3%82%B8%E3%83%91%E3%82%BA%E3%83%AB/id6578433768"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "LINE_マジマジ_爽快魔法マージパズル_7829ff",
+ "actual_researcher": "Dot"
+}

@@ -1,0 +1,176 @@
+{
+ "schema_version": 1,
+ "name": "Gratia Pour: Water Color",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Willow Wardrobe LLC",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 99
+  },
+  "platform_app_ids": {
+   "android": "com.ripplegame.gratiapour"
+  },
+  "first_seen": "2026-12-25",
+  "appearances": 1,
+  "best_rank": 99,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（推断 Unity 或 Cocos Creator）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "柔和渐变色的玻璃瓶与彩色水位，画廊解锁的插画收藏",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 3,
+   "physics": 1,
+   "logic": 2,
+   "data": 2,
+   "server": 1,
+   "audio": 3
+  },
+  "dim_notes": {
+   "engine": "2D 休闲解谜，成熟引擎即可，官方未披露",
+   "art": "玻璃瓶、彩水与画廊插画，量级偏轻到中等（包体 89MB 含部分资源）",
+   "anim": "倒水液面下落、色块沉淀与过关结算动画是主要表现",
+   "physics": "无真实流体，属规则化倒水判定",
+   "logic": "水排序规则简单（同色或空瓶可倒、只倒顶层），难度靠关卡布局",
+   "data": "关卡进度加画廊解锁，无成长数值",
+   "server": "无联网需求，纯单机",
+   "audio": "倒水与沉淀音效是放松体验的一部分，未见配乐证据"
+  },
+  "asset_notes": "包体 89.1MB，以瓶身/液体动画与画廊插画为主，量级偏轻到中等",
+  "notes": "Android 美区免费新游榜 #99（12-25 首见），包名 com.ripplegame.gratiapour，开发者 Willow Wardrobe LLC（2026 年新主体），2026-12 上架（AppBrain 称约 20 天前，Play 更新 12-18/19），版本 1.0.1，包体 89.1MB，39,000 次安装（近 30 天全部为新增），尚无评分，含广告；美区 Casual Top New Free #18、墨西哥 #6（AppBrain）。官方 Play 描述：倒水排序，每瓶 2–3 层颜色，同色或空瓶可倒、只倒顶层、不可满瓶、倒出不可逆；整理成每瓶单色过关；过关解锁画廊画作；无计时无失败，卡住可加一个空瓶。",
+  "cost_score": 2.12,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "每瓶装 2–3 层颜色；点一个瓶再点另一个瓶倒水，只有颜色相同或目标为空瓶且有空间时才可倒，且只能倒最上层；把每个非空瓶整理成单色即过关，过关解锁画廊画作；无计时无失败，卡住可加一个空瓶。",
+  "highlights": [
+   "彩水滑落与沉淀的柔和视听反馈",
+   "过关解锁画廊插画，收集目标清晰",
+   "无计时、无失败，适合放松"
+  ],
+  "innovations": [
+   "无实质创新：水排序成熟模板加画廊收集外壳"
+  ],
+  "target_user": "美区及拉美泛休闲解压用户，偏女性向",
+  "monetization": "免费含广告；公开数据未显示内购，推断以 IAA 为主（加空瓶、撤回、跳过等激励视频）",
+  "lifecycle": "2026-12 新上架即入美区免费新游榜，30 天 3.9 万安装，属买量测试期新品"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "水排序模板成熟、判定简单、开发量小，瓶颈在题材表现与画廊收集的留存设计；本作以低包体和画廊插画做差异化，外部团队换题材同样可做。",
+  "suggestions": [
+   "把水与瓶换成茶汤、颜料、糖浆等有质感区分的题材，并配对应倒出音效",
+   "把画廊换成可做社交分享的每日插画卡，分享得额外空瓶",
+   "前 10 关不设失败，20 关后逐步加瓶数，控制卡关点在 15 关之后"
+  ],
+  "risks": [
+   "水排序品类极度饱和，买量 CPI 高",
+   "仅靠广告变现、无评分积累，回收依赖投放效率",
+   "画廊插画若无差异化，用户对换皮无感"
+  ],
+  "effort": "10–15 人日（1 前端 + 0.5 美术）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "水排序规则一句话能讲清、无计时无失败，上手即放松；本作上线约 20 天即拿到 3.9 万安装"
+    },
+    {
+     "lens": "用户",
+     "text": "用户对倒水玩法已有成熟认知，缺的是新的题材与收集目标，画廊是留人的关键"
+    },
+    {
+     "lens": "业务",
+     "text": "倒水判定与关卡生成是独立模块，可整块接进自有活动的解谜位或做品牌换皮"
+    },
+    {
+     "lens": "业务",
+     "text": "美区新主体用低包体水排序试买量，验证了低成本试水的可行性，我们也可用同法测试海外或国内流量"
+    }
+   ],
+   "how": [
+    "用现成水排序模板做一版品牌换皮活动（瓶与液体换品牌色），在活动位灰度一周看完成率与分享",
+    "把「加空瓶」做成唯一激励视频位，测卡关点的广告转化与次留变化"
+   ],
+   "gain": [
+    "拿到可复用的倒水判定与关卡生成组件",
+    "用最低开发量验证品牌换皮解谜的活动效果",
+    "拿到激励视频在卡关点的转化参考",
+    "不占主线研发排期"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "Willow Wardrobe LLC 为 2026 年新主体，无公开背景与商务入口",
+    "3.9 万安装、暂无评分，属买量测试型产品，暂无合作价值"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "饮料品牌倒水 H5",
+     "how": "把瓶换成品牌饮品色，倒对顺序解锁口味介绍与优惠券"
+    },
+    {
+     "scene": "美妆分色主题互动",
+     "how": "把液体换成粉底/指甲油色号，整理完生成妆容卡"
+    }
+   ]
+  },
+  "summary": "水排序加画廊收集，模板轻可换皮复用"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "Google Play 官方描述：倒水排序，每瓶 2–3 层颜色，同色或空瓶可倒、只倒顶层、不可满瓶、倒出不可逆；整理成每瓶单色过关；过关解锁画廊画作；无计时无失败；卡住可加空瓶",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Google Play/AppBrain：包名 com.ripplegame.gratiapour，开发者 Willow Wardrobe LLC，v1.0.1（2026-12-18/19 更新），89.1MB，约 3.9 万安装，暂无评分，含广告；美区 Casual Top New Free #18、墨西哥 #6",
+   "level": "confirmed"
+  },
+  {
+   "claim": "2026-12-25 首见 Android 美区免费新游榜 #99",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎、内购情况与动画实现为推断",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.ripplegame.gratiapour",
+  "https://www.appbrain.com/app/gratia-pour-water-color/com.ripplegame.gratiapour",
+  "https://play.google.com/store/apps/details?gl=us&id=com.ripplegame.gratiapour"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Gratia_Pour_Water_Color_537bc6",
+ "actual_researcher": "WorkBuddy"
+}

@@ -1,0 +1,172 @@
+{
+ "schema_version": 1,
+ "name": "合合守卫",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "成都游徕科技有限公司",
+  "category_l1": "",
+  "category_l2": "",
+  "boards": [
+   "douyin/新游榜"
+  ],
+  "ranks": {
+   "douyin/新游榜": 54
+  },
+  "platform_app_ids": {},
+  "first_seen": "2026-12-25",
+  "appearances": 1,
+  "best_rank": 54,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（原作未公开；以下为小游戏原型成本估算）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "蓝色卡通持弓精灵图标",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 3,
+   "physics": 1,
+   "logic": 4,
+   "data": 3,
+   "server": 2,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "成熟合成战斗原型",
+   "art": "不同守卫单位与地图",
+   "anim": "合成与攻击反馈",
+   "physics": "原型用简单命中判定",
+   "logic": "单位合成与关卡战斗结合",
+   "data": "单位成长可做轻量版，实际局外系统未知",
+   "server": "不确认原作联网，先单机验证",
+   "audio": "战斗和合成音效"
+  },
+  "asset_notes": "原作图标卡通弓箭单位，真实资产与包体未知。",
+  "notes": "按12-25采集榜单：成都游徕科技有限公司，排名54，简介：步步御强敌，合成破险关。Dot已读取正式快照和查看该榜单图标；以下未实机验证。 展示维度仅依据图标估计，实机维度未知；不是实际渲染检测。",
+  "cost_score": 2.5,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "合成角色或战力资源抵御敌人，逐关突破危险；依据抖音本作合成御敌文案和塔防分类，图标呈持弓守卫。具体合成单位、战斗方式、格子、肉鸽或局外成长均待核，同名安卓版本不能直接确认。",
+  "highlights": [
+   "把合成操作变成防御前进的反馈",
+   "守卫主题明确，单位变强可形成阶段目标"
+  ],
+  "innovations": [
+   "合成与御敌的结合已由文案支持；元素反应等机制未确认"
+  ],
+  "target_user": "合成与轻量防守玩家",
+  "monetization": "原作广告、内购和实际广告点未核实；以下商业建议是拟验证的原型方案，不是原作事实。",
+  "lifecycle": "短期新游榜样本；留存、流水及长期趋势待观察。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "平台目标文案明确合成御敌，可先做小体量战斗验证，不能照搬另一主体同名安卓的长线系统。",
+  "suggestions": [
+   "制作独立2合单位守卫原型",
+   "对比手动布阵与自动攻击的原型节奏"
+  ],
+  "risks": [
+   "同名安卓存在主体差异",
+   "原作战斗与付费细节不明"
+  ],
+  "effort": "18–30人日（原型估计）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "合成带来的战力增长使御敌目标清楚"
+    },
+    {
+     "lens": "用户",
+     "text": "守卫图标适合通过短视频展示单位成长"
+    },
+    {
+     "lens": "业务",
+     "text": "成熟合成和回合战斗基建可先验证核心"
+    },
+    {
+     "lens": "业务",
+     "text": "先不搭装备、宝石、赛季，降低未验证投入"
+    }
+   ],
+   "how": [
+    "做三波敌人与一次合成升级，测试胜负与合成率",
+    "对照不同合成反馈，测试次局进入率"
+   ],
+   "gain": [
+    "验证合成防守是否有独立吸引力",
+    "沉淀战斗单位与合成数据结构",
+    "减少复杂系统预研成本",
+    "避免混淆其他运营主体的同名产品"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "抖音主体成都游徕，安卓同名版运营不同，合作关系待确认。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "团队守护活动",
+     "how": "将合成守卫换成积分伙伴，共同抵御关卡挑战"
+    }
+   ]
+  },
+  "summary": "先验证合成御敌轻量原型"
+ },
+ "shots": [
+  {
+   "url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/6b0f31d5a115e664683ca5c27f89fb3a",
+   "kind": "icon",
+   "source": "引力引擎12-25榜单",
+   "caption": "榜单图标，仅为题材与身份佐证，非实机截图"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "正式抖音榜12-25记录合合守卫，成都游徕科技有限公司；简介：步步御强敌，合成破险关。已查看图标。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "具体游戏细节、成本、商业应用属于推断或方案；未实际试玩。",
+   "level": "inferred"
+  },
+  {
+   "claim": "同名安卓资料为上海竹兰映晖运营，不得把其技能、数值和肉鸽玩法当作本抖音版本证据。",
+   "level": "confirmed"
+  }
+ ],
+ "sources": [
+  "https://ai.xianjianwendao.com/kb/rank?platform=dy_minigame&date=2026-12-25",
+  "https://rank.gravity-engine.com/douyin/day/",
+  "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/6b0f31d5a115e664683ca5c27f89fb3a",
+  "https://wtpress.cc/Yx/heheshouwei.html",
+  "https://www.bjgsl.org.cn/zt/fztfyx/"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "合合守卫_691bf7",
+ "actual_researcher": "Dot",
+ "initial_researcher": "WorkBuddy"
+}

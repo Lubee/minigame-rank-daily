@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "name": "Charm Sort: Nut Stack",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "AURAPURE LLC",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 82
+  },
+  "platform_app_ids": {
+   "android": "com.aurapuregame.nutstack"
+  },
+  "first_seen": "2026-12-24",
+  "appearances": 2,
+  "best_rank": 75,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（推断 Unity，3D 拟物特写）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "3D 金属螺栓与六角螺母近景特写，拟物质感，画廊收藏插画",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 3,
+   "physics": 2,
+   "logic": 2,
+   "data": 2,
+   "server": 1,
+   "audio": 3
+  },
+  "dim_notes": {
+   "engine": "3D 拟物特写加点击交互，常规 3D 引擎可做",
+   "art": "3D 螺栓螺母模型与画廊插画，量级偏轻到中等（包体 91MB）",
+   "anim": "螺母抬起、落到螺栓上的拟物动画与音效",
+   "physics": "非真实物理，是格子叠放判定，但需要拟物手感",
+   "logic": "颜色排序规则简单（顶层、同色或空螺栓可放）",
+   "data": "关卡进度加画廊解锁，无成长数值",
+   "server": "推断纯单机",
+   "audio": "金属碰撞与放置音效是拟物体验核心，未见配乐证据"
+  },
+  "asset_notes": "包体 90.97MB，3D 螺栓螺母模型加画廊插画，量级偏轻到中等",
+  "notes": "Android 美区免费新游榜 #82（12-24 首见，2 天在榜，最高 #75；12-25 为 #82），包名 com.aurapuregame.nutstack，开发者 AURAPURE LLC（2026 年新主体），2026-11 上架，版本 1.0.2（2026-12-17 更新），包体 90.97MB，22,000 次安装，暂无评分。公开描述与同批《Gratia Pour: Water Color》共享「过关解锁画廊艺术」外壳与相近英文句式，疑为同一套发行模板或买量矩阵的换皮（未见主体关联的直接证据）。",
+  "cost_score": 2.25,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "3D 螺母螺栓归色：每根螺栓叠着多颗不同颜色螺母，点顶端螺母再点另一根螺栓放置，只能放到空螺栓或同色顶端；每根螺栓只剩单色即过关，过关解锁画廊藏品。",
+  "highlights": [
+   "3D 螺母近景的金属质感与拟物放置手感",
+   "颜色归位、一根根清空螺栓的整理满足",
+   "无计时无压力，配合画廊收集目标"
+  ],
+  "innovations": [
+   "无实质创新：把颜色排序骨架换成 3D 螺母螺栓，加画廊收集外壳"
+  ],
+  "target_user": "美区泛休闲解压用户，喜欢 3D 拟物与整理类玩法的人群",
+  "monetization": "免费；公开数据未标注含广告或内购（AppBrain 未标广告），推断以 IAA 为主，待核实",
+  "lifecycle": "2026-11 上架，12-24 起连续 2 天在美区免费新游榜（最高 #75），2.2 万安装，新品测试期"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "颜色排序骨架成熟，3D 拟物与金属音效是差异点，开发量不高；但同类「3D 螺丝/螺母归色」产品已多，靠的是材质与 ASMR 音效，适合换题材快做。",
+  "suggestions": [
+   "换成「口红归位」「瓶盖归色」等更适合女性用户的 3D 拟物题材，音效做足",
+   "把螺栓做成可自定义的材质与皮肤，收集线从画廊扩展到工具外观",
+   "加回转与撤回的激励视频位，卡关时给一次自动提示"
+  ],
+  "risks": [
+   "3D 拟物螺丝类产品在 ASMR 赛道拥挤，素材同质",
+   "无评分积累，转化依赖买量与素材",
+   "拟物手感调优不到位会被玩家直接差评"
+  ],
+  "effort": "10–15 人日（1 前端 + 0.5 美术）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "3D 金属拟物与 ASMR 放置音效直接满足解压需求，规则一句话就能讲清（官方描述）"
+    },
+    {
+     "lens": "用户",
+     "text": "颜色排序认知成熟，用户不会看不懂；但同类产品多，材质与音效决定留存"
+    },
+    {
+     "lens": "业务",
+     "text": "参数化的颜色排序逻辑加上 3D 皮肤，可复用到自有解压小游戏或品牌拟物营销"
+    },
+    {
+     "lens": "业务",
+     "text": "低包体、低开发量的拟物小游戏适合做海外或国内流量测试，不占主线"
+    }
+   ],
+   "how": [
+    "用颜色排序逻辑做一个 3D 拟物小样（口红或瓶盖题材），在自有渠道小量投放一周看 CPI 与次日留存",
+    "做两组音效版本（金属碰撞 vs 柔和塑料声），比较留存与分享率"
+   ],
+   "gain": [
+    "验证 3D 拟物与 ASMR 音效对留存的贡献",
+    "沉淀可换肤的 3D 拟物小游戏框架",
+    "拿到海外同类买量测试的素材参考",
+    "不占用主线研发"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "AURAPURE LLC 为 2026 年新主体，与同批 Willow Wardrobe 共用画廊收集模板，疑为同一矩阵，无公开商务入口",
+    "2.2 万安装、暂无评分，体量小，暂无合作价值"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "五金/工具品牌拟物营销",
+     "how": "螺栓螺母换成品牌工具部件，归色通关解锁产品页"
+    },
+    {
+     "scene": "美妆色号整理互动",
+     "how": "把螺母换成口红/瓶盖色号，整理完生成色卡海报"
+    }
+   ]
+  },
+  "summary": "3D螺母拟物归色，颜色排序模板可换皮复用"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "Google Play 官方描述：3D 螺栓螺母颜色排序，点顶端螺母放到空螺栓或同色顶端，每根螺栓单色过关，解锁画廊藏品，无计时",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Google Play/AppBrain：包名 com.aurapuregame.nutstack，开发者 AURAPURE LLC，v1.0.2（2026-12-17 更新），90.97MB，2.2 万安装，暂无评分，2026-11 上架",
+   "level": "confirmed"
+  },
+  {
+   "claim": "12-24 首见 Android 美区免费新游榜（2 天在榜，最高 #75，12-25 #82）",
+   "level": "confirmed"
+  },
+  {
+   "claim": "与 Gratia Pour 共享画廊收集外壳，疑同发行模板/矩阵，未确认主体关联",
+   "level": "inferred"
+  },
+  {
+   "claim": "引擎、内购与广告情况为推断，待核实",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.aurapuregame.nutstack",
+  "https://www.appbrain.com/app/charm-sort-nut-stack/com.aurapuregame.nutstack"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Charm_Sort_Nut_Stack_9b0e12",
+ "actual_researcher": "WorkBuddy"
+}

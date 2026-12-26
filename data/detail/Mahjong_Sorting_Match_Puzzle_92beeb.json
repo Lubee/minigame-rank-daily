@@ -1,0 +1,161 @@
+{
+ "schema_version": 1,
+ "name": "Mahjong Sorting: Match Puzzle",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Sonat Global",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 100
+  },
+  "platform_app_ids": {
+   "android": "com.mahjong.sort.match.jam"
+  },
+  "first_seen": "2026-12-25",
+  "appearances": 1,
+  "best_rank": 100,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未确认（无引擎官方依据）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "传统麻将牌面、堆叠与暂存栏",
+  "dims": {
+   "engine": 2,
+   "art": 2,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "成熟三消框架",
+   "art": "牌面图标可复用",
+   "anim": "移入槽和三连消动画",
+   "physics": "层叠点击无刚体",
+   "logic": "遮挡关系及槽满校验",
+   "data": "关卡和道具",
+   "server": "无实时功能披露",
+   "audio": "短音可复用"
+  },
+  "asset_notes": "传统麻将牌面、堆叠与暂存栏；包体未知；未下载图片。",
+  "notes": "未实机、未读截图或视频，除官方明确3D外呈现维度及成本为原型推断。",
+  "cost_score": 1.88,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "点选可触达麻将牌进入下方有限暂存槽，三张同牌消除；规划遮挡牌与空位，避免暂存占满；清空棋盘后进入下一关，官方有助推道具但具体效果未知。",
+  "highlights": [
+   "三消清槽及露出下层形成推进",
+   "麻将花色提高观察辨识度",
+   "槽位限制带来次序规划"
+  ],
+  "innovations": [
+   "传统三牌消除的麻将主题变体，未见新核心规则。"
+  ],
+  "target_user": "麻将主题与三消整理类玩家",
+  "monetization": "官方包含广告及内购，具体道具价格与广告位未核。",
+  "lifecycle": "持续新增牌局和主题，难度依赖遮挡/容量。"
+ },
+ "clone": {
+  "verdict": "微创新",
+  "rationale": "成熟框架的简单换题材，优先验证牌面辨识与可解关。",
+  "suggestions": [
+   "原创动物图标主题并保留三连槽",
+   "采用可解生成器避免随机死局",
+   "做色盲和小屏辨识测试"
+  ],
+  "risks": [
+   "同品饱和",
+   "牌面相似导致误触"
+  ],
+  "effort": "10–18人日（壳及20关）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "三连消除释放槽是短周期反馈"
+    },
+    {
+     "lens": "用户",
+     "text": "玩家可预料三选一的顺序风险"
+    },
+    {
+     "lens": "业务",
+     "text": "现有消除暂存模块可以重用"
+    },
+    {
+     "lens": "业务",
+     "text": "同名不同包不能混加团队功能或内购数据"
+    }
+   ],
+   "how": [
+    "20关测槽满和点击错误率",
+    "对比牌型密度和提示使用，记录次局率"
+   ],
+   "gain": [
+    "复用槽排序和遮挡模块",
+    "建立可解性检查",
+    "明确主题辨识边界",
+    "控制成熟玩法开发投入"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "Sonat Global展示、Sonat Technology Limited开发主体",
+    "Magic one games同名异包，不合并作为本作"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "节庆图标收集",
+     "how": "三张同节日物件消除解锁插画"
+    }
+   ]
+  },
+  "summary": "成熟三牌槽消，重点测试辨识"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "同名官方页及指定平台应用ID匹配：{'android': 'com.mahjong.sort.match.jam'}Google Play com.mahjong.sort.match.jam 官方规则与广告/IAP；同名 com.mahjong.sort.match.puzzle 另主体未纳入。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩法依据来源文字；未实机验证；具体实现、成本、运营假设及业务建议属推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?gl=us&id=com.mahjong.sort.match.jam"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Mahjong_Sorting_Match_Puzzle_92beeb",
+ "actual_researcher": "Dot"
+}

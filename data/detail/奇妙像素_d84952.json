@@ -1,0 +1,171 @@
+{
+ "schema_version": 1,
+ "name": "奇妙像素",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "厦门焕游科技有限公司",
+  "category_l1": "",
+  "category_l2": "",
+  "boards": [
+   "douyin/新游榜"
+  ],
+  "ranks": {
+   "douyin/新游榜": 19
+  },
+  "platform_app_ids": {},
+  "first_seen": "2026-12-25",
+  "appearances": 1,
+  "best_rank": 19,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（原作未公开；以下为小游戏原型成本估算）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "图标为施工人员、吊机、跨海桥面，非实机",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 3,
+   "physics": 2,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "建设原型可用成熟引擎",
+   "art": "桥墩、桥面、施工机械模块",
+   "anim": "施工进度与机械运动",
+   "physics": "是否真实物理未核，不预设刚体",
+   "logic": "桥段任务和阶段推进为设计估计",
+   "data": "进度数值可轻量化，原作经济未知",
+   "server": "未证实联网，原型先单机",
+   "audio": "施工音效与反馈"
+  },
+  "asset_notes": "图标佐证桥梁施工主题；模型数、包体未知。",
+  "notes": "按12-25采集榜单：厦门焕游科技有限公司，排名19，简介：在奇妙像素世界中化身桥梁工程师，，打造绵延55公里的跨海大桥。。Dot已读取正式快照和查看该榜单图标；以下未实机验证。 展示维度仅依据图标估计，实机维度未知；不是实际渲染检测。",
+  "cost_score": 2.38,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "扮演桥梁工程师，逐段推进跨海大桥建设，目标完成55公里桥梁；具体施工输入、资源消耗及升级方式未公开。",
+  "highlights": [
+   "明确的超长建设目标使阶段推进可视化",
+   "吊装桥面、逐段完成工程的建设反馈是题材潜力，未实机核实"
+  ],
+  "innovations": [
+   "用跨海桥梁大型工程替代普通地产经营；机制层创新尚待实机"
+  ],
+  "target_user": "轻度工程建造、经营题材用户",
+  "monetization": "原作广告、内购和实际广告点未核实；以下商业建议是拟验证的原型方案，不是原作事实。",
+  "lifecycle": "短期新游榜样本；留存、流水及长期趋势待观察。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "原版具体工序未知，但桥梁分段施工的明确目标适合先做可视化经营原型。不要采用同名采棉版本。",
+  "suggestions": [
+   "独立设计桥墩与桥面两类施工任务",
+   "在不同施工节点测试逐段填充和跨海进度条反馈"
+  ],
+  "risks": [
+   "原作真实施工机制未知，不能按采棉模板复刻",
+   "工程机械版权及素材成本需控制"
+  ],
+  "effort": "15–25人日（原型估计）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "55公里目标比无限增长清晰，工程题材便于展示累计进度"
+    },
+    {
+     "lens": "用户",
+     "text": "施工画面能形成直观起终点，真实操作手感须测试"
+    },
+    {
+     "lens": "业务",
+     "text": "模块化桥段可复用于轻经营原型，先不搭重经济系统"
+    },
+    {
+     "lens": "业务",
+     "text": "低成本测试工程题材CTR再决策能避免大模型资产投入"
+    }
+   ],
+   "how": [
+    "制作3种桥段点击施工灰盒，测首分钟完成率",
+    "制作两版施工前后素材对照，测CTR和首局转化"
+   ],
+   "gain": [
+    "验证工程题材获量潜力",
+    "沉淀桥段可组合表现组件",
+    "估算单桥段内容生产成本",
+    "避免采购未验证大规模场景资产"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "厦门焕游当前目标为抖音榜录，具体合作及产品版本待核。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "工程科普活动",
+     "how": "把分段完工变成桥梁结构知识任务"
+    }
+   ]
+  },
+  "summary": "可试跨海工程进度原型"
+ },
+ "shots": [
+  {
+   "url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/9a281b35afb46b6dd8953ab1300f6920",
+   "kind": "icon",
+   "source": "引力引擎12-25榜单",
+   "caption": "榜单图标，仅为题材与身份佐证，非实机截图"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "正式抖音榜12-25记录奇妙像素，厦门焕游科技有限公司；简介：在奇妙像素世界中化身桥梁工程师，，打造绵延55公里的跨海大桥。。已查看图标。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "具体游戏细节、成本、商业应用属于推断或方案；未实际试玩。",
+   "level": "inferred"
+  },
+  {
+   "claim": "17yoo同名条目实为采摘棉花，与抖音跨海桥梁及图标相反，排除。",
+   "level": "confirmed"
+  }
+ ],
+ "sources": [
+  "https://ai.xianjianwendao.com/kb/rank?platform=dy_minigame&date=2026-12-25",
+  "https://rank.gravity-engine.com/douyin/day/",
+  "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/9a281b35afb46b6dd8953ab1300f6920",
+  "https://www.17yoo.cn/2345/detail/286214"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "奇妙像素_d84952",
+ "actual_researcher": "Dot",
+ "initial_researcher": "WorkBuddy"
+}

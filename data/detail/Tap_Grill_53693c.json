@@ -1,0 +1,161 @@
+{
+ "schema_version": 1,
+ "name": "Tap Grill!",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Brave Labs",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 26
+  },
+  "platform_app_ids": {
+   "android": "puzzle.grill.party"
+  },
+  "first_seen": "2026-12-24",
+  "appearances": 2,
+  "best_rank": 26,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未确认（无引擎官方依据）",
+  "engine_evidence": "inferred",
+  "dimension": "2.5D",
+  "art_style": "堆叠餐盘、烤串、分类烤炉",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 4,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "点选整理框架",
+   "art": "多类食材和烤盘",
+   "anim": "烤串转移与连单反馈",
+   "physics": "层叠无真实物理需求",
+   "logic": "订单、临时槽、盘子刷新和可解性",
+   "data": "关卡配置和订单",
+   "server": "无联网需求证据",
+   "audio": "烤制反馈音原型可做"
+  },
+  "asset_notes": "堆叠餐盘、烤串、分类烤炉；包体未知；未下载图片。",
+  "notes": "未实机、未读截图或视频，除官方明确3D外呈现维度及成本为原型推断。",
+  "cost_score": 2.12,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "观察各烤炉要求，点击堆叠餐盘上的合适烤串送入匹配炉；临时槽位有限，要规划顺序防溢出，清空当前盘后新盘掉入改变布局。完成全部烤炉订单并清桌通关，连续完成触发组合反馈。",
+  "highlights": [
+   "堆盘清空后新盘补入构成持续变化",
+   "烤炉订单与暂存限制带来短期目标",
+   "连续订单的视觉反馈强化爽感"
+  ],
+  "innovations": [
+   "将暂存分类和动态订单/堆盘更新串联，区别普通三消槽。"
+  ],
+  "target_user": "食物整理、订单匹配与轻逻辑玩家",
+  "monetization": "官方含广告及内购；具体道具和变现频率未确认。",
+  "lifecycle": "增加烤串、烤炉及更复杂布局，持续关卡扩展。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "与已有候场分类项目存在槽位和订单逻辑共性，值得验证动态盘序。",
+  "suggestions": [
+   "选择三类原创食物和两炉订单做10关",
+   "每次补盘校验至少一种可解顺序",
+   "比较有/无临时槽对死局的影响"
+  ],
+  "risks": [
+   "过多订单与临时槽会诱发不可解",
+   "食物类型不清晰导致误操作"
+  ],
+  "effort": "15–25人日（10关和可解性检查）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "订单填满产生持续的小胜利"
+    },
+    {
+     "lens": "用户",
+     "text": "新盘下落改变规划而非机械点选"
+    },
+    {
+     "lens": "业务",
+     "text": "可借用分类队列和临时容量组件"
+    },
+    {
+     "lens": "业务",
+     "text": "仅官方含广告，先做自愿求助验证"
+    }
+   ],
+   "how": [
+    "两种槽容量测溢出和关卡时长",
+    "同关比较静态与动态盘序，测续关和提示率"
+   ],
+   "gain": [
+    "复用订单状态和分类槽",
+    "掌握动态刷新死局约束",
+    "验证食物素材优势",
+    "控制关卡多样化成本"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "Brave Labs展示名、Brave HK Limited开发者",
+    "未证实授权关系"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "夜市烤串教学",
+     "how": "按顾客订单分类食材，连续完成给予表扬"
+    }
+   ]
+  },
+  "summary": "动态盘序和订单槽值得拆解"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "同名官方页及指定平台应用ID匹配：{'android': 'puzzle.grill.party'}官方Google Play明确有限槽、烤炉需求、清盘补盘与广告/IAP。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩法依据来源文字；未实机验证；具体实现、成本、运营假设及业务建议属推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=puzzle.grill.party"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Tap_Grill_53693c",
+ "actual_researcher": "Dot"
+}

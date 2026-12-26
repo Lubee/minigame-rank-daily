@@ -1,0 +1,162 @@
+{
+ "schema_version": 1,
+ "name": "夫シリーズ:浮気した夫はどこまで逃げられるか",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "YOSHITAKE HIROTA",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 74
+  },
+  "platform_app_ids": {
+   "ios": "6842259143"
+  },
+  "first_seen": "2026-12-24",
+  "appearances": 1,
+  "best_rank": 74,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未确认（无引擎官方依据）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "都市夜景、跑酷角色和自行车；维度推断",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 3,
+   "physics": 3,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 3
+  },
+  "dim_notes": {
+   "engine": "跑酷框架",
+   "art": "五类城市场景与26种装饰",
+   "anim": "跳滑、追逐与骑行动作",
+   "physics": "跑酷避障碰撞",
+   "logic": "双角色模式及追距",
+   "data": "装饰、称号和结局",
+   "server": "未披露联网要求",
+   "audio": "官方三语全对白"
+  },
+  "asset_notes": "都市夜景、跑酷角色和自行车；维度推断；官方安装包96.1MB，仅体量参考；未下载图片。",
+  "notes": "未实机、未读截图或视频，除官方明确3D外呈现维度及成本为原型推断。",
+  "cost_score": 2.75,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "角色自动向前，左右切换车道、上跳下滑避障；丈夫模式撞击会缩短与妻子距离，5000米逃离有结局。妻子模式骑车追击，收集3份证据可触发怒气效果，击破7层借口至5000米有捕获节点；看丢目标结束，并记录追逐时长。捡胶囊换外观，不改变成绩。",
+  "highlights": [
+   "不同追逐视角重复使用跑道",
+   "撞击改变距离而非立刻结束",
+   "装饰及双结局形成探索目标"
+  ],
+  "innovations": [
+   "把同一跑酷场景换成逃跑/追赶双角色，转换失败条件；剧情化道路事件。"
+  ],
+  "target_user": "喜剧跑酷和轻叙事收集玩家",
+  "monetization": "官方明确每局结束与占卜结果前全屏广告，胶囊抽装饰不用真钱；未实测频次。",
+  "lifecycle": "5个城市区域、两结局与装饰收集持续挑战。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "追距双模式可做无争议题材原创，原题材不一定适合国内。",
+  "suggestions": [
+   "改成主人追逃跑宠物，两种视角共享地图",
+   "一张地图先验证追距而非瞬死",
+   "单独测局末广告，不在跑酷中插播"
+  ],
+  "risks": [
+   "情感题材文化风险",
+   "追距及速度曲线失衡会使一方过强"
+  ],
+  "effort": "22–38人日（单地图双模式）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "失误后仍有追赶机会，容错具趣味"
+    },
+    {
+     "lens": "用户",
+     "text": "视角交换扩展同一操作的目标差异"
+    },
+    {
+     "lens": "业务",
+     "text": "地图与障碍可共用，双模式量产成本低于做两个游戏"
+    },
+    {
+     "lens": "业务",
+     "text": "官方有清晰局末广告位，但不能推算收益"
+    }
+   ],
+   "how": [
+    "测试两模式平均局时及追距变化",
+    "对比局末广告前后续玩意愿，观察复玩"
+   ],
+   "gain": [
+    "沉淀距离压力状态机",
+    "复用跑酷关卡资源",
+    "明确模式差异和留存",
+    "验证局末广告节奏"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "YOSHITAKE HIROTA为官方卖家",
+    "暂无合作意向"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "校园趣味追逐",
+     "how": "换作失散宠物回家，玩家分别帮宠物和主人"
+    }
+   ]
+  },
+  "summary": "双视角追逐跑酷值得验证"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "iTunes 夫シリーズ：浮気した夫はどこまで逃げられるか，ID 6842259143，seller YOSHITAKE HIROTA，bundle com.yoshitakehirota.uwakinige，上线2026-12-11，包体96093184字节。iTunes日区描述双模式、三语语音及局末全屏广告。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩法依据来源文字；未实机验证；具体实现、成本、运营假设及业务建议属推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://itunes.apple.com/lookup?id=6842259143&country=jp",
+  "https://apps.apple.com/jp/app/%E5%A4%AB%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E6%B5%AE%E6%B0%97%E3%81%97%E3%81%9F%E5%A4%AB%E3%81%AF%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E9%80%83%E3%81%92%E3%82%89%E3%82%8C%E3%82%8B%E3%81%8B/id6842259143?uo=4"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "夫シリーズ_浮気した夫はどこまで逃げられるか_e572ad",
+ "actual_researcher": "Dot"
+}

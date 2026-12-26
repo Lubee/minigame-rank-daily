@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "name": "Sand Art: ASMR Coloring Game",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "JIKU GAMES",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 98
+  },
+  "platform_app_ids": {
+   "android": "com.sand.art"
+  },
+  "first_seen": "2026-12-24",
+  "appearances": 2,
+  "best_rank": 98,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（推断 Unity 或 Cocos Creator）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "手工砂画质感，贴纸分区线稿加彩砂颗粒，31 个主题（花鸟、海洋、甜点、名画等）",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 3,
+   "physics": 1,
+   "logic": 1,
+   "data": 2,
+   "server": 2,
+   "audio": 4
+  },
+  "dim_notes": {
+   "engine": "2D 涂色沙画，成熟引擎即可，官方未披露",
+   "art": "包体 237.1MB，1000+ 张砂画线稿分小区加 31 主题贴纸分区，美术资产是量级主因",
+   "anim": "贴纸掀开、撒砂颗粒附着、刷除与上光的逐段动效",
+   "physics": "无物理，撒砂与刷除为规则化区域填充",
+   "logic": "规则极简（撕、撒、刷、喷），难度靠图量与分区数量",
+   "data": "金币买画笔/砂罐/喷罐/桌垫外观，属轻收集",
+   "server": "推断含每日挑战与商店的轻联网，未见强社交证据",
+   "audio": "撒砂、刷净与喷雾的 ASMR 音效加柔和音乐，是核心卖点之一"
+  },
+  "asset_notes": "包体 237.1MB、1000+ 关与 31 个主题，说明线稿与贴纸分区资产量大，属美术与音频驱动型产品",
+  "notes": "Android 美区免费新游榜 #98（12-24 首见，2 天在榜），包名 com.sand.art，JIKU GAMES，2026-12-03 上架，v1.0.4（2026-12-16 更新），237.1MB，约 2,700 安装，评分 4.38（15 份；playstoreradar 记 4.7/16），含广告，内购 $1.99–$99.99（playstoreradar），美区 Casual Top New Free #20（AppBrain）。官方描述：撕贴纸、撒彩砂、刷去浮砂、喷定画液四段操作；1000+ 关、31 主题；每日挑战与画廊；金币购买工具外观；可离线。另有 Ha-Key《Sand Art: ASMR Coloring Book》（be.hakey.sandiko）为不同产品，已排除。",
+  "cost_score": 2.38,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "每张图分成若干小区，逐区撕开贴纸露出黏层、撒上彩砂、刷去浮砂，全部填完后喷定画液上光完成整幅砂画；金币可解锁画笔、砂罐、喷罐与桌垫外观；每日挑战与画廊收藏承接复访。",
+  "highlights": [
+   "撕贴、撒砂、刷净、上光四段 ASMR 声音与动作反馈",
+   "分区填充逐块显现的完成感",
+   "31 主题、1000+ 关与每日挑战提供充足内容量"
+  ],
+  "innovations": [
+   "把彩砂画手工流程拆成四段可交互操作链，并配 1.99–99.99 美元级内购档位做深度变现"
+  ],
+  "target_user": "美区女性解压与手作爱好者，喜欢 coloring 与 ASMR 的用户",
+  "monetization": "免费含广告，内购 $1.99–$99.99（playstoreradar 记录）",
+  "lifecycle": "2026-12-03 上架，两周内 5 次版本更新，12-24 进入美区免费新游榜，属快迭代的新品 ASMR 解压产品"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "沙画 ASMR 核心是四段操作与音效，机制极简、无物理无联网；瓶颈在 1000+ 线稿图库与音效质量，换题材（奶油挤花、糖霜绘、指甲彩绘）即可复用。",
+  "suggestions": [
+   "把彩砂换成糖霜或奶油挤花，保留四段操作链并重录音效",
+   "把图库缩到 100 张精品、加每日限定图与图鉴，减少美术压力",
+   "把上光完成做成可分享的成品卡，导流社媒"
+  ],
+  "risks": [
+   "1000+ 图库的美术成本高，小团队难以复制内容量",
+   "ASMR 涂色赛道同质化，买量素材竞争激烈",
+   "$99.99 级内购档依赖高价值用户，收入结构不稳定"
+  ],
+  "effort": "15–25 人日（2D 前端 + 美术外包图库 + 音效）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "四段操作的 ASMR 反馈与无计时无错误设计提供低门槛解压；4.38 分说明用户认可手感"
+    },
+    {
+     "lens": "用户",
+     "text": "用户为图库和新图而来，美术消耗快，换题材后必须有持续新图才能留住"
+    },
+    {
+     "lens": "业务",
+     "text": "撕/撒/刷/喷四段交互是独立模块，可复用为品牌手作类活动或解压小游戏"
+    },
+    {
+     "lens": "业务",
+     "text": "内购 $1.99–$99.99 的定价档说明 ASMR 解压可承接高价礼包，可参考其付费设计"
+    }
+   ],
+   "how": [
+    "做 10 张图的品牌定制沙画活动（品牌色与产品轮廓），一周看完成率与分享率",
+    "参考其内购档位做一次 3 档定价测试，看解压类用户的付费上限"
+   ],
+   "gain": [
+    "沉淀一套可换题材的 ASMR 涂画交互链与音效清单",
+    "为品牌手作类活动提供现成玩法壳与报价参考",
+    "拿到解压品类的内购定价档参考",
+    "不占主研发路线"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "JIKU GAMES 为小体量发行主体，除官网无更多公开信息",
+    "2,700 安装、15 份评分，体量小，暂无代理或联运价值"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "美妆/甜品品牌手作 H5",
+     "how": "把彩砂换成糖霜或眼影色，四段操作后生成可分享成品卡"
+    },
+    {
+     "scene": "亲子手工活动",
+     "how": "简化撒砂与刷净步骤，做低龄版砂画体验，导入线下活动"
+    }
+   ]
+  },
+  "summary": "砂画四段ASMR，交互链可复用到解压活动"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "Google Play 官方描述：撕贴纸、撒彩砂、刷去浮砂、喷定画液四段操作；1000+ 关、31 主题；每日挑战与画廊；金币购买画笔/砂罐/喷罐/桌垫外观；可离线",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Google Play/AppBrain：包名 com.sand.art，开发者 JIKU GAMES，2026-12-03 上架，v1.0.4（2026-12-16 更新），237.1MB，约 2,700 安装，评分 4.38（15 份），含广告，美区 Casual Top New Free #20",
+   "level": "confirmed"
+  },
+  {
+   "claim": "内购区间 $1.99–$99.99 与 4.7/16 评分来自 playstoreradar，与其他源略有差异",
+   "level": "confirmed"
+  },
+  {
+   "claim": "12-24 首见 Android 美区免费新游榜 #98，2 天在榜",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎与联网实现为推断；Ha-Key《Sand Art: ASMR Coloring Book》为不同产品，已排除",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.sand.art",
+  "https://www.appbrain.com/app/sand-art-asmr-coloring-game/com.sand.art",
+  "https://playstoreradar.com/game/com.sand.art"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Sand_Art_ASMR_Coloring_Game_637746",
+ "actual_researcher": "WorkBuddy"
+}

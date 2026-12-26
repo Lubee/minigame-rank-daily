@@ -1,0 +1,173 @@
+{
+ "schema_version": 1,
+ "name": "哈基米挖矿冒险",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "个人开发者",
+  "category_l1": "",
+  "category_l2": "",
+  "boards": [
+   "douyin/新游榜"
+  ],
+  "ranks": {
+   "douyin/新游榜": 52
+  },
+  "platform_app_ids": {},
+  "first_seen": "2026-12-25",
+  "appearances": 1,
+  "best_rank": 52,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（原作未公开；以下为小游戏原型成本估算）",
+  "engine_evidence": "inferred",
+  "dimension": "",
+  "art_style": "两平台图标均为栅栏后猫持彩色像素镐、蓝色光圈；实机风格待核",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 2,
+   "logic": 3,
+   "data": 3,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "常规采矿成长原型",
+   "art": "猫、矿块、工具和敌人原型",
+   "anim": "挖掘和成长反馈",
+   "physics": "原作物理未知，原型规则化判定",
+   "logic": "挖矿升级挑战包含成长循环",
+   "data": "装备与经验为同名微信介绍",
+   "server": "原作联网未证实",
+   "audio": "挖掘、拾取与挑战音效原型"
+  },
+  "asset_notes": "图标与同名微信宣传主角高度一致；包体未确认。",
+  "notes": "按12-25采集榜单：个人开发者，排名52，简介：来我的哈基米世界挖矿！！。Dot已读取正式快照和查看该榜单图标；以下未实机验证。 展示维度仅依据图标估计，实机维度未知；不是实际渲染检测。",
+  "cost_score": 2.25,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "抖音简介确认在哈基米世界挖矿；同名微信条目描述挖矿收资源、升级再挑战首领。两平台名称、猫持彩镐主体和主题一致，跨平台同作高度可疑但尚无共同ID，具体移动、割草和Boss触发规则待核。",
+  "highlights": [
+   "挖矿积累与升级形成可见进度",
+   "像素镐与萌猫结合利于直观表达收集目标",
+   "挑战首领是微信同名材料提供的远期目标"
+  ],
+  "innovations": [
+   "萌猫挖矿与成长组合；原作是否有独特操作未证实"
+  ],
+  "target_user": "轻冒险、成长收集及猫题材玩家",
+  "monetization": "原作广告、内购和实际广告点未核实；以下商业建议是拟验证的原型方案，不是原作事实。",
+  "lifecycle": "短期新游榜样本；留存、流水及长期趋势待观察。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "挖矿升级目标有交叉佐证，适合研究资源循环，不把同名微信详细控制方式当成抖音实测。",
+  "suggestions": [
+   "设计独立矿块挖掘与工具进阶原型",
+   "让挑战目标由矿石收集决定，测试挖矿反馈与成长速度"
+  ],
+  "risks": [
+   "跨平台身份未最终确认",
+   "避免直接使用第三方角色与像素游戏素材"
+  ],
+  "effort": "12–20人日（原型估计）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "猫持彩镐的视觉钩子能说明挖矿行为"
+    },
+    {
+     "lens": "用户",
+     "text": "升级到挑战目标比无限挖矿更有完成感，需实测"
+    },
+    {
+     "lens": "业务",
+     "text": "可复用资源计数和工具升级基础组件"
+    },
+    {
+     "lens": "业务",
+     "text": "先做采矿反馈验证，不把未知的割草玩法强行加入"
+    }
+   ],
+   "how": [
+    "做短局挖矿与一次升级，测首局时长和完成率",
+    "对照纯挖矿与有阶段挑战两版素材，观察点击和留存"
+   ],
+   "gain": [
+    "得到资源循环的数值范围",
+    "沉淀工具成长模块",
+    "验证猫题材获量",
+    "避免盲入重战斗系统"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "个人开发者榜单主体，微信条目共同运营关系未证实。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "采集主题活动",
+     "how": "把槽内挖矿换成收集活动素材，逐级启用工具"
+    }
+   ]
+  },
+  "summary": "萌猫挖矿成长可低成本验证"
+ },
+ "shots": [
+  {
+   "url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/02b71c6f260fa10fb80639cf55431e50",
+   "kind": "icon",
+   "source": "引力引擎12-25榜单",
+   "caption": "榜单图标，仅为题材与身份佐证，非实机截图"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "正式抖音榜12-25记录哈基米挖矿冒险，个人开发者；简介：来我的哈基米世界挖矿！！。已查看图标。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "具体游戏细节、成本、商业应用属于推断或方案；未实际试玩。",
+   "level": "inferred"
+  },
+  {
+   "claim": "17yoo同名微信介绍挖矿、升级、挑战boss；与抖音榜图标猫、彩镐、光圈和栅栏高度一致；主体跨端未最终确认。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://ai.xianjianwendao.com/kb/rank?platform=dy_minigame&date=2026-12-25",
+  "https://rank.gravity-engine.com/douyin/day/",
+  "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/02b71c6f260fa10fb80639cf55431e50",
+  "https://www.17yoo.cn/detail/42594",
+  "https://static.17yoo.cn/h5_game/ai_design_v2/wxbd9bcf0222d099e1/614ff09eabcc45cf669c9c1a1e03fb9e.jpg"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "哈基米挖矿冒险_daad3d",
+ "actual_researcher": "Dot",
+ "initial_researcher": "WorkBuddy"
+}

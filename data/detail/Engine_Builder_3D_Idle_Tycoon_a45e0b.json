@@ -1,0 +1,161 @@
+{
+ "schema_version": 1,
+ "name": "Engine Builder 3D: Idle Tycoon",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "studioadept.com",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 85
+  },
+  "platform_app_ids": {
+   "android": "com.studioadept.engine3d"
+  },
+  "first_seen": "2026-12-25",
+  "appearances": 1,
+  "best_rank": 85,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未确认（无引擎官方依据）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "机械发动机剖面、工作台与零件",
+  "dims": {
+   "engine": 4,
+   "art": 4,
+   "anim": 4,
+   "physics": 3,
+   "logic": 4,
+   "data": 4,
+   "server": 2,
+   "audio": 4
+  },
+  "dim_notes": {
+   "engine": "机械运动与3D状态架构",
+   "art": "24发动机和零件差异",
+   "anim": "活塞、阀门、烟雾及发火",
+   "physics": "机械参数近似及调校反馈",
+   "logic": "认证与调参/升级联动",
+   "data": "卡、研究、经济、每日目标",
+   "server": "官方无需账号，离线数据需校验",
+   "audio": "官方实时发火音色生成"
+  },
+  "asset_notes": "机械发动机剖面、工作台与零件；包体未知；未下载图片。",
+  "notes": "未实机、未读截图或视频，除官方明确3D外呈现维度及成本为原型推断。",
+  "cost_score": 3.62,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "起步50cc发动机，按住升转速，在动力台以功率及效率目标认证；升级进气/排气/点火/燃油/冷却等零件，手调空燃比、点火提前和凸轮参数；完成两指标再造更大的发动机，参与竞速联赛并收集零件卡、研发和离线收益。",
+  "highlights": [
+   "模型剖面随运行可见活塞反馈",
+   "升级直接改变模型部件及瓶颈",
+   "双目标认证让增长不只是数值堆叠"
+  ],
+  "innovations": [
+   "把放置增长与可观察机械部件和实时声效连接。"
+  ],
+  "target_user": "机械爱好、轻模拟与增量经营玩家",
+  "monetization": "官方确认广告和可选内购，含随机物品提示；12月18日单条评论抱怨广告过密，非实测频率。",
+  "lifecycle": "24发动机、56零件卡和研发重建形成长期成长。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "机械视觉值得借鉴，完整仿真与素材成本高，勿照搬发动机规模。",
+  "suggestions": [
+   "单一虚构发电机模型，三升级部件",
+   "用数据驱动剖面动画和负载，不声称真实工程模拟",
+   "先验证10分钟双目标认证，避免卡池"
+  ],
+  "risks": [
+   "大量差异模型及动画成本",
+   "频繁广告破坏调参连续体验"
+  ],
+  "effort": "35–55人日（单机展示与轻调参）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "机械部件可见领先于纯数值升级"
+    },
+    {
+     "lens": "用户",
+     "text": "功率效率双指标提供明确下一步"
+    },
+    {
+     "lens": "业务",
+     "text": "用户可复用现有3D、数值反馈与离线增长框架"
+    },
+    {
+     "lens": "业务",
+     "text": "需控制3D资源和广告密度"
+    }
+   ],
+   "how": [
+    "制作单机模型及3升级项，测是否能识别升级收益",
+    "A/B 双指标认证与纯收益成长，测回访及主动加速率"
+   ],
+   "gain": [
+    "获得可见升级的部件模块",
+    "沉淀双指标经济曲线",
+    "验证轻机械交互内容成本",
+    "避免先产24模型"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "studioadept.com为官方展示名，ADEPT GAMES CEZARY TABOTA为开发者",
+    "未见授权合作"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "机械科普互动",
+     "how": "用虚构安全模型展示部件联动和可视效率"
+    }
+   ]
+  },
+  "summary": "只验证可视部件升级与双目标认证"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "同名官方页及指定平台应用ID匹配：{'android': 'com.studioadept.engine3d'}Google Play官方披露3D发动机、认证、调校、卡组、广告及内购。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩法依据来源文字；未实机验证；具体实现、成本、运营假设及业务建议属推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.studioadept.engine3d"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Engine_Builder_3D_Idle_Tycoon_a45e0b",
+ "actual_researcher": "Dot"
+}

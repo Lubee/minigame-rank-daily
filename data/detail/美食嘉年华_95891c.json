@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "name": "美食嘉年华",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "徐州多乐网络科技有限公司",
+  "category_l1": "",
+  "category_l2": "",
+  "boards": [
+   "douyin/热门榜"
+  ],
+  "ranks": {
+   "douyin/热门榜": 70
+  },
+  "platform_app_ids": {},
+  "first_seen": "2026-12-25",
+  "appearances": 1,
+  "best_rank": 70,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未知（原作未公开；以下为小游戏原型成本估算）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "真人拟物酒吧场景与桌上大酒杯图标",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 2,
+   "logic": 2,
+   "data": 1,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "滑动推杯交互原型可用成熟引擎",
+   "art": "桌面、不同酒杯和角色场景",
+   "anim": "酒杯移动与结束反馈",
+   "physics": "原作是否物理模拟未公开，原型先做滑动",
+   "logic": "围绕推送时机和路径的原型设计",
+   "data": "无原作成长证据",
+   "server": "单机试验",
+   "audio": "滑动与碰杯音效"
+  },
+  "asset_notes": "榜单图标显示酒杯和酒吧人物；无实机截图、包体未知。",
+  "notes": "按12-25采集榜单：徐州多乐网络科技有限公司，排名70，简介：滑动推送酒杯。Dot已读取正式快照和查看该榜单图标；以下未实机验证。 展示维度仅依据图标估计，实机维度未知；不是实际渲染检测。",
+  "cost_score": 1.88,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "玩家滑动屏幕推送酒杯，重复完成推杯挑战。直接动作和对象由同日榜单简述支持，图标显示桌面酒杯；目标杯位、得分、判定、是否碰撞和关卡结构未公开。",
+  "highlights": [
+   "手指推动实物有直接操控反馈，拟物手感需验证",
+   "酒杯与桌面能做成一眼看懂的素材钩子"
+  ],
+  "innovations": [
+   "酒杯推送是明确题材与动作组合；具体胜负机制差异未知"
+  ],
+  "target_user": "喜爱拟物操作和轻解压的用户",
+  "monetization": "原作广告、内购和实际广告点未核实；以下商业建议是拟验证的原型方案，不是原作事实。",
+  "lifecycle": "短期新游榜样本；留存、流水及长期趋势待观察。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "本作明确滑动推杯，不是同名餐厅经营手游。只有操作与题材确认，先验证短时推杯的可玩反馈。",
+  "suggestions": [
+   "原创设计推杯到标记位置的灰盒关卡，验证滑动时机",
+   "制作非酒精饮品或咖啡杯版本作为家庭友好题材试验"
+  ],
+  "risks": [
+   "原版计分、杯位和障碍均未知",
+   "含酒类图像时需要注意平台和目标受众适配"
+  ],
+  "effort": "6–12人日（灰盒原型估计）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "直接推送动作降低教学成本"
+    },
+    {
+     "lens": "用户",
+     "text": "饮品对象替换后拟物节奏仍可测试"
+    },
+    {
+     "lens": "业务",
+     "text": "利用现有滑动与碰撞组件快速验动作"
+    },
+    {
+     "lens": "业务",
+     "text": "先不投入酒吧角色和复杂环境资产"
+    }
+   ],
+   "how": [
+    "做5个独立推送目标关卡，记录误操作与重试次数",
+    "对照咖啡杯、果汁杯两种素材测试CTR"
+   ],
+   "gain": [
+    "得出适当滑动反馈与容错范围",
+    "沉淀杯类拟物动作组件",
+    "快速判断题材投放成本",
+    "规避未证实的经营系统投入"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "徐州多乐为该抖音榜主体，未见具体联运意向。"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "饮品品牌活动",
+     "how": "推送无酒精饮品到活动指定区域，完成挑战奖励"
+    }
+   ]
+  },
+  "summary": "推杯交互可做轻量手感试验"
+ },
+ "shots": [
+  {
+   "url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/e526408991e3df08d9c6db9ec8054c01",
+   "kind": "icon",
+   "source": "引力引擎12-25榜单",
+   "caption": "榜单图标，仅为题材与身份佐证，非实机截图"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "正式抖音榜12-25记录美食嘉年华，徐州多乐网络科技有限公司；简介：滑动推送酒杯。已查看图标。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "具体游戏细节、成本、商业应用属于推断或方案；未实际试玩。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://ai.xianjianwendao.com/kb/rank?platform=dy_minigame&date=2026-12-25",
+  "https://rank.gravity-engine.com/douyin/day/",
+  "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/e526408991e3df08d9c6db9ec8054c01"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "美食嘉年华_95891c",
+ "actual_researcher": "Dot",
+ "initial_researcher": "WorkBuddy"
+}

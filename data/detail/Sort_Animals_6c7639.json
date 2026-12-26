@@ -1,0 +1,161 @@
+{
+ "schema_version": 1,
+ "name": "Sort Animals",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Pocket Spark Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "android/美区免费新游榜"
+  ],
+  "ranks": {
+   "android/美区免费新游榜": 62
+  },
+  "platform_app_ids": {
+   "android": "com.pocketspark.sortanimals"
+  },
+  "first_seen": "2026-12-24",
+  "appearances": 2,
+  "best_rank": 62,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "未确认（无引擎官方依据）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "森林旅馆、动物角色和座位网格",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 4,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "格子拖动可复用",
+   "art": "角色与线索图标",
+   "anim": "吸附和正确反馈",
+   "physics": "无刚体",
+   "logic": "食物链偏好与网格约束可解性",
+   "data": "关卡及线索文案",
+   "server": "无实时联机证据",
+   "audio": "轻反馈音"
+  },
+  "asset_notes": "森林旅馆、动物角色和座位网格；包体未知；未下载图片。",
+  "notes": "未实机、未读截图或视频，除官方明确3D外呈现维度及成本为原型推断。",
+  "cost_score": 2.12,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "观察森林旅店每名动物客人的规则，例如食物链关系或社交偏好，拖动物到格子中的正确座位，同时满足全部条件方可通关；随关卡增加约束难度，错误代价与提示机制未见明确披露。",
+  "highlights": [
+   "可读线索引导位置推理而无需快速点按",
+   "座位调整立即改变邻接关系",
+   "可爱角色降低逻辑题抽象门槛"
+  ],
+  "innovations": [
+   "将座位逻辑网格约束具象为动物食物链及社交关系；不是跑道动物归栏。"
+  ],
+  "target_user": "轻逻辑、座位谜题与动物题材人群",
+  "monetization": "官方Google Play显示广告和内购；具体广告位、付费内容未测试。",
+  "lifecycle": "官方宣称数百网格关卡，难度由逻辑条件组合扩展。"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "可利用动物美术但核心是约束求解，原型非常适合快速验证。",
+  "suggestions": [
+   "做六个座位与四类约束",
+   "确保唯一解并给出不满足线索的提示",
+   "以动物园餐桌而非原场景重做题材"
+  ],
+  "risks": [
+   "线索语言容易误解",
+   "多约束题库生成需要验证唯一解"
+  ],
+  "effort": "14–25人日（20道题与求解器）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "动物关系提供可理解的空间线索"
+    },
+    {
+     "lens": "用户",
+     "text": "拖放试错与逻辑排除结合，完成目标明确"
+    },
+    {
+     "lens": "业务",
+     "text": "现有动物资产可复用，避免额外3D跑道实现"
+    },
+    {
+     "lens": "业务",
+     "text": "同名产品多，不将跑道和分类机制误归此作"
+    }
+   ],
+   "how": [
+    "自动验证20题唯一解，记录首次理解错误",
+    "对比文字线索与图标线索，测完成率和自愿提示率"
+   ],
+   "gain": [
+    "复用动物美术",
+    "沉淀可解约束编辑器",
+    "获得语言及图标可读性样本",
+    "判断纯逻辑型动物主题是否适配IAA"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "Pocket Spark Games展示、KWALEE LTD开发者",
+    "未发现合作意向"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "动物园座位安排",
+     "how": "按饮食与相邻偏好安排原创动物"
+    }
+   ]
+  },
+  "summary": "动物座位逻辑值得小成本验证"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "同名官方页及指定平台应用ID匹配：{'android': 'com.pocketspark.sortanimals'}官方Google Play明确拖放、线索及食物链/社交偏好；不同于其他同名动物排序。",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩法依据来源文字；未实机验证；具体实现、成本、运营假设及业务建议属推断。",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://play.google.com/store/apps/details?id=com.pocketspark.sortanimals"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": false
+ },
+ "slug": "Sort_Animals_6c7639",
+ "actual_researcher": "Dot"
+}
