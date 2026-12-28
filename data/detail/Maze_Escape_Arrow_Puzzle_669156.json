@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "name": "Maze Escape-Arrow Puzzle",
+  "updated_at": "2026-12-28",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Never Old PTE. LTD.",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 83
+    },
+    "platform_app_ids": {
+      "android": "com.neverold.arrowpuzzle"
+    },
+    "first_seen": "2026-12-27",
+    "appearances": 1,
+    "best_rank": 83,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未获得原作引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "箭头迷宫网格与锁、钥匙、管道等图标",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 1,
+      "logic": 4,
+      "data": 3,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "格位与点击",
+      "art": "路径箭头和特殊物图标",
+      "anim": "飞出、清盘及提示表现",
+      "physics": "网格路径判定可代替物理",
+      "logic": "箭头通路及特殊元素依赖",
+      "data": "题库顺序与难度生成",
+      "server": "未确认联机",
+      "audio": "飞出与完成反馈"
+    },
+    "asset_notes": "箭头迷宫网格与锁、钥匙、管道等图标；包体未核实。无截图下载。",
+    "notes": "成本以最小可玩原型估算，未实机，未确认正式引擎、设备性能及商业化数据。",
+    "cost_score": 2.12,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "观察迷宫内箭头指向，选择前方出口路径畅通的箭头点按使其飞出，空出来的路径又允许其他箭头离场，逐个解除直到清盘；锁、钥匙、管道和绑带箭头增加约束，长按指导线可帮追踪路径，灯泡提示可标出可离场箭头。官方未给出错误次数上限。",
+    "highlights": [
+      "每次点出都会改变后续可用空间",
+      "飞离盘面和逐步清盘有直观反馈",
+      "特殊箭头提供非单一阻挡的依赖"
+    ],
+    "innovations": [
+      "在箭头离场排序中叠加钥匙锁与绑带约束，并用长按路径指导降低阅读难度。"
+    ],
+    "target_user": "箭头解谜、迷宫和短时逻辑挑战用户",
+    "monetization": "Google Play标Contains ads，页面未显示内购标签；不能由此推定无内购，广告点位未知。",
+    "lifecycle": "多档盘面难度、星星收集与首次过关目标。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "核心格子射出易复用，差异由特殊元素和题库可解性决定。",
+    "suggestions": [
+      "先做路径阻挡与单钥匙锁20题",
+      "用拓扑依赖快速校验题目可解",
+      "长按路线提示与无提示对照，避免频繁强提示"
+    ],
+    "risks": [
+      "路径判断与绑带箭头规则不清会引起投诉",
+      "复杂题生成需避免循环死锁"
+    ],
+    "effort": "15–25人日（基础规则、锁钥匙及题库）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "点击清除后解锁其他路径，进度变化明确"
+        },
+        {
+          "lens": "用户",
+          "text": "指导线帮助新手看清方向，而非替代思考"
+        },
+        {
+          "lens": "业务",
+          "text": "基于格子依赖求解可复用于当前排序玩法"
+        },
+        {
+          "lens": "业务",
+          "text": "先做一类特殊元素验证再扩展，避免关卡编辑器膨胀"
+        }
+      ],
+      "how": [
+        "建立可解迷宫题库，比较特殊锁首次理解率和误点",
+        "以灯泡提示为自愿救局候选，测试点击提示率和清盘率"
+      ],
+      "gain": [
+        "复用方向与阻挡判定",
+        "沉淀拓扑式题库工具",
+        "获得简单前后清盘的素材结构",
+        "验证提示与IAA的适配性"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Never Old PTE. LTD.为官方展示主体，尚无对外合作证据",
+        "可观察特殊元素设计"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "管线疏通主题",
+          "how": "以原创图标和方向线替代箭头"
+        }
+      ]
+    },
+    "summary": "可复用路径依赖与可解释的提示"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "2026-12-28实读官方商店：Maze Escape-Arrow Puzzle，平台ID {'android': 'com.neverold.arrowpuzzle'}，官方描述为本档核心循环直接依据。开发/发行主体：Never Old PTE. LTD.。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未实际安装、试玩或观看视频；引擎、维度（官方明确3D除外）、成本及业务验证建议系推断而非测量。未下载截图。",
+      "level": "inferred"
+    },
+    {
+      "claim": "Google Play页面显示 Contains ads；未见 In-app purchases 标签，不能断言无内购。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.neverold.arrowpuzzle&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Maze_Escape_Arrow_Puzzle_669156",
+  "actual_researcher": "Dot"
+}

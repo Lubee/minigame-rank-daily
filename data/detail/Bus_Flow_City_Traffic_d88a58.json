@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "name": "Bus Flow: City Traffic",
+  "updated_at": "2026-12-28",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Off-On Tech",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 96
+    },
+    "platform_app_ids": {
+      "android": "cc.staemcommunity.BusFlowCityTraffic"
+    },
+    "first_seen": "2026-12-26",
+    "appearances": 1,
+    "best_rank": 96,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未公开；推断 Unity，依据 140MB 级包体、AppLovin MAX 与 Play Games SDK 组合）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "3D 低多边形彩色卡通，彩色巴士与乘客、城市街景与停车场，色块区分明显",
+    "dims": {
+      "engine": 3,
+      "art": 3,
+      "anim": 2,
+      "physics": 2,
+      "logic": 4,
+      "data": 3,
+      "server": 2,
+      "audio": 2
+    },
+    "dim_notes": {
+      "logic": "巴士按箭头路线移动、颜色匹配乘客上车、车位约束与过关判定，关卡组合与难度曲线是主要设计量",
+      "engine": "3D 场景加寻路与关卡逻辑，需要关卡编辑器支撑批量出题",
+      "server": "含 Play Games 与 Firebase Remote Config，用于成就与线上调参，逻辑仍以单机为主"
+    },
+    "asset_notes": "素材为彩色巴士、多色乘客小人、街道与停车场场景模块，模块化拼装，量中等；音效轻",
+    "notes": "安卓美区免费新游榜 2026-12-26 首见 #96。Google Play：包名 cc.staemcommunity.BusFlowCityTraffic，发行 Off-On Tech，2026-11-28 上线，版本 1.0.3.20.261211（2026-12-15 更新），APK 约 137–139MB，Puzzle 分类，免费含广告，Everyone 分级，安装 10 万+；第三方记录评分 4.36（932 条），开发者信息为个人 TEKLAY SMRET H，早期在巴西免费拼图榜进前五（约 5 万安装、1k+/天）。SDK：AppLovin MAX 广告中介（7 个 adapter）、Play Games Services 21.0.0、Firebase Remote Config。玩法：疏通巴士堵塞，按箭头路径点击移动巴士，按颜色送巴士到登车区载客，乘客排队、车位有限，分关卡推进。 本轮独立查阅实际来源，未实机；第三方估算、引擎及未披露的具体广告点位不作事实。 本轮Google Play实际页面为4.8分、944评、100K+安装（动态地区数据），SDK、包体第三方明细未独立确认。",
+    "cost_score": 2.62,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "点击路径畅通的巴士沿箭头出站，进入有限登车位，匹配队首同色乘客；规划顺序避免位置占满，完成接送。具体失败结算及广告重来未经实机确认。",
+    "highlights": [
+      "彩色巴士与同色乘客一一对应，不用读字也能看懂目标，跨语言门槛低",
+      "疏通堵车有秩序恢复的连环快感，清空那一刻解压",
+      "关卡小而多、上手即懂、越往后越难，卡点明确，广告复活转化高",
+      "广告变现已跑通（AppLovin MAX 多 adapter 加 Remote Config 调参）"
+    ],
+    "innovations": [
+      "未见机制级创新，属堵车/停车解谜品类的成熟变体，优势在执行完成度与广告变现效率"
+    ],
+    "target_user": "泛休闲拼图与停车解谜用户，美国、巴西等海外市场为主",
+    "monetization": "免费含广告，AppLovin MAX 中介加 Firebase Remote Config；推断以激励视频（重来、加车位）与插屏为主，可能含去广告内购",
+    "lifecycle": "上线约一个月已破 10 万安装与 4.36 分，属中短周期休闲，靠关卡包与买量维持"
+  },
+  "clone": {
+    "verdict": "换肤",
+    "rationale": "网格寻路加颜色匹配上车，逻辑体量适中，属成熟堵车/挪车解谜变体。把题目换成地铁、机场、物流等题材同样成立，技术难点在寻路与关卡编辑器而非机制。",
+    "suggestions": [
+      "先做关卡原型与编辑器，把「箭头路线＋车位约束」做成可自动生成难度曲线的系统",
+      "换题材（机场摆渡车、地铁换乘、码头货轮）复用同一内核，多版本投放",
+      "把连锁疏通的高潮剪进前 3 秒素材，配音效强化爽点以提升点击"
+    ],
+    "risks": [
+      "堵车解谜在海外供给充足，买量竞争激烈，需靠广告频次撑单用户价值",
+      "发行方与开发者信息不一致（Off-On Tech 与个人开发者），主体归属需核实",
+      "包体近 140MB，移植小游戏或低端机需大幅减面减资源"
+    ],
+    "effort": "20–35 人日（1–2 前端 + 1 美术 + 0.5 关卡）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "彩色巴士与乘客一对应，不用读规则也知道点哪辆车"
+        },
+        {
+          "lens": "用户",
+          "text": "连通堵塞的过程解压，清空关卡有明确成就感"
+        },
+        {
+          "lens": "业务",
+          "text": "寻路、颜色匹配与过关逻辑可复用，但关卡编辑器与 3D 资源需新建"
+        },
+        {
+          "lens": "业务",
+          "text": "海外广告变现组合成熟，国内小游戏需重接广告层并压缩资源"
+        }
+      ],
+      "how": [
+        "在自有产品做 5 天「疏堵小游戏」活动，先用 2D 简化版验证玩法乐趣与完成率",
+        "若数据成立，再做 3D 版或换题材版本，并通过关卡编辑器批量出 30 关做灰度"
+      ],
+      "gain": [
+        "沉淀一套带难度曲线的关卡编辑器与寻路组件",
+        "验证低门槛拼图玩法在自己用户中的时长与广告表现",
+        "内核可换题材多版本投放，摊薄开发成本",
+        "为海外休闲买量提供可测试的素材模板"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "已破 10 万安装、4.36 分并接入成熟广告中介，是值得研究的海外休闲样本",
+        "发行与开发者主体信息不一致，无明确 IP 壁垒，接触优先级一般"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "交通/物流品牌公益营销",
+          "how": "把堵车改造成交通疏导或分拣科普小游戏，通关了解规则与品牌服务"
+        },
+        {
+          "scene": "门店排队互动",
+          "how": "用乘客排队上车的形式做品牌门店导流，接对队伍得优惠"
+        }
+      ]
+    },
+    "summary": "堵车疏通点击解谜，广告变现场模板"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "安卓美区免费新游榜 2026-12-26 首见 #96；Google Play cc.staemcommunity.BusFlowCityTraffic，Off-On Tech，2026-11-28 上线，v1.0.3.20.261211，APK 约 137–139MB，Puzzle，免费含广告，安装 10 万+",
+      "level": "confirmed"
+    },
+    {
+      "claim": "玩法为疏通巴士堵塞：按箭头路线点击移动巴士、按颜色送乘客上车、车位有限分关卡；SDK 含 AppLovin MAX、Play Games Services、Firebase Remote Config",
+      "level": "confirmed"
+    },
+    {
+      "claim": "评分 4.36（932 评）、早期巴西免费拼图前五、开发者 TEKLAY SMRET H 来自第三方估算",
+      "level": "inferred"
+    },
+    {
+      "claim": "引擎推断 Unity，变现结构主要靠推断",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=cc.staemcommunity.BusFlowCityTraffic"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Bus_Flow_City_Traffic_d88a58",
+  "actual_researcher": "WorkBuddy"
+}

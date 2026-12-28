@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "name": "Detonate It - Destroy Puzzle",
+  "updated_at": "2026-12-28",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "SayGames Ltd",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 97
+    },
+    "platform_app_ids": {
+      "android": "com.playstrom.detonateit"
+    },
+    "first_seen": "2026-12-27",
+    "appearances": 1,
+    "best_rank": 97,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未获得原作引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "虚构建筑拼块、卡通物理破坏效果；3D推断",
+    "dims": {
+      "engine": 3,
+      "art": 3,
+      "anim": 3,
+      "physics": 4,
+      "logic": 3,
+      "data": 3,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "虚构积木场景与表现",
+      "art": "模块化模型和材质",
+      "anim": "倒塌、碎片效果",
+      "physics": "游戏物件简化刚体和表现",
+      "logic": "每关有限虚拟道具及清除判定",
+      "data": "抽象积木谜题配置",
+      "server": "未确认在线玩法",
+      "audio": "虚构碎裂反馈"
+    },
+    "asset_notes": "虚构建筑拼块、卡通物理破坏效果；3D推断；包体未核实。无截图下载。",
+    "notes": "成本以最小可玩原型估算，未实机，未确认正式引擎、设备性能及商业化数据。",
+    "cost_score": 2.75,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "在虚构的建筑积木关卡里选择游戏内破坏道具的放置位置，触发后观察夸张物理倒塌效果；通过关卡目标并追求较少道具消耗，再进入新的拼块布局。此处仅为游戏规则分析，不推导真实建筑破坏原理；结算条件细节未实测。",
+    "highlights": [
+      "触发后一连串积木倒塌有强反差",
+      "有限道具使玩家对比选择与反馈",
+      "前后画面变化适合短视频展示"
+    ],
+    "innovations": [
+      "将积木的连锁清理结果与有限道具谜题结合，用视觉反馈替代传统数值战斗。"
+    ],
+    "target_user": "喜欢卡通物理、积木破坏和简易策略益智的玩家",
+    "monetization": "Google Play标广告及内购，具体触发位置未测试。",
+    "lifecycle": "商店描述多种虚构布局的关卡变化；日常运营未核实。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "只借抽象积木连锁玩法和反馈，避免现实模拟，原型用简化多米诺/积木消除。",
+    "suggestions": [
+      "使用原创浮空积木、颜色联动规则而非真实建筑",
+      "将清除目标和有限游戏道具数明确呈现",
+      "先测试连锁反馈和碰撞预算，不扩大真实物理模型"
+    ],
+    "risks": [
+      "大量碎片会拖累设备性能",
+      "游戏主题和素材应保持夸张虚构，避免真实破坏场景"
+    ],
+    "effort": "20–35人日（抽象积木连锁、有限道具与15关）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "短时连续清除反馈给玩家明确结果"
+        },
+        {
+          "lens": "用户",
+          "text": "有限游戏道具让玩家愿意比较尝试"
+        },
+        {
+          "lens": "业务",
+          "text": "抽象积木规则可复用现有消除和表现模块"
+        },
+        {
+          "lens": "业务",
+          "text": "先验证虚构可视反馈并限制粒子数量，降低性能和题材风险"
+        }
+      ],
+      "how": [
+        "建立15道原创多米诺/积木颜色连锁关，测首次理解与过关率",
+        "限制虚拟碎片显示数，对照流畅率与玩家清除完成感"
+      ],
+      "gain": [
+        "沉淀虚构物件连锁表现",
+        "找到低端机特效上限",
+        "获得抽象积木前后对比素材",
+        "判断是否适合道具型IAA而非直接复刻"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "SayGames Ltd为官方展示开发者，未披露外部合作需求",
+        "只观察虚构益智玩法，不接触现实题材"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "原创多米诺积木活动",
+          "how": "用彩色连锁消除和有限点击次数替换破坏题材"
+        }
+      ]
+    },
+    "summary": "虚构积木连锁反馈可低成本试验"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "2026-12-28实读官方商店：Detonate It - Destroy Puzzle，平台ID {'android': 'com.playstrom.detonateit'}，官方描述为本档核心循环直接依据。开发/发行主体：SayGames Ltd。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未实际安装、试玩或观看视频；引擎、维度（官方明确3D除外）、成本及业务验证建议系推断而非测量。未下载截图。",
+      "level": "inferred"
+    },
+    {
+      "claim": "Google Play页面显示 Contains ads；亦显示 In-app purchases。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.playstrom.detonateit&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Detonate_It_Destroy_Puzzle_c00c22",
+  "actual_researcher": "Dot"
+}

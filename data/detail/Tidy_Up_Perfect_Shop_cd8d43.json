@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "name": "Tidy Up: Perfect Shop",
+  "updated_at": "2026-12-28",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "PAZZME GAMES LLC",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 52
+    },
+    "platform_app_ids": {
+      "android": "com.tidyup.shop"
+    },
+    "first_seen": "2026-12-27",
+    "appearances": 1,
+    "best_rank": 52,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未获得原作引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "彩色3D商店、货架和散落商品，商店明确3D",
+    "dims": {
+      "engine": 3,
+      "art": 4,
+      "anim": 3,
+      "physics": 2,
+      "logic": 3,
+      "data": 3,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "3D拾取与移动优化",
+      "art": "可辨商品和货架",
+      "anim": "搬运、吸附及完成反馈",
+      "physics": "可用非刚体吸附/距离检测",
+      "logic": "目标匹配及搬运容量和升级",
+      "data": "场景物品及货架组配置",
+      "server": "无实时联机证据",
+      "audio": "轻量收纳反馈"
+    },
+    "asset_notes": "彩色3D商店、货架和散落商品，商店明确3D；包体未核实。无截图下载。",
+    "notes": "成本以最小可玩原型估算，未实机，未确认正式引擎、设备性能及商业化数据。",
+    "cost_score": 2.62,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "走访杂乱商店，找出同类商品拾取并携带到正确货架，逐件填满对应陈列区、清理地面；完成任务获奖励，增加携带量、拾取距离并解锁帮助能力，再整理规模更大的店。官方宣称100、500、2000+物品，具体关卡计分与失败条件未实测。",
+    "highlights": [
+      "地面到货架的整洁变化可追踪",
+      "携带容量及拾取范围升级改变效率",
+      "寻找最后缺失商品有明确阶段悬念"
+    ],
+    "innovations": [
+      "将3D大场景找物与搬运容量成长、货架归类结合，有别于单纯格位排序。"
+    ],
+    "target_user": "喜欢3D整理、模拟经营与收集反馈的休闲玩家",
+    "monetization": "Google Play显示广告和内购，广告点位及道具交易未实测。",
+    "lifecycle": "官方称多规模商店、任务奖励和能力升级，未确认运营日程。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "可用少量商品重复实例化实现原型，先验证视觉反馈与移动手感。",
+    "suggestions": [
+      "只做100件商品与五类货架",
+      "拾取与归位采用清晰标记及对象池",
+      "对照容量升级前后完成时间和操作次数"
+    ],
+    "risks": [
+      "2000件同时可见带来渲染和触控性能压力",
+      "货架分类难辨会降低收纳体验"
+    ],
+    "effort": "30–45人日（单个3D商店与100件原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "收纳进度可视化，让玩家看到劳动成果"
+        },
+        {
+          "lens": "用户",
+          "text": "容量成长减少跑动成本，升级有实感"
+        },
+        {
+          "lens": "业务",
+          "text": "可复用对象池及3D交互，避免每件商品独立复杂物理"
+        },
+        {
+          "lens": "业务",
+          "text": "先用百件验证，再确定低端机物品上限"
+        }
+      ],
+      "how": [
+        "制作100件同视口原型，记录平均拾取失败与渲染性能",
+        "测试初始容量与升级容量两组的清店时长及主动升级率"
+      ],
+      "gain": [
+        "沉淀货架匹配和对象池",
+        "明确低端机合理物品数量",
+        "得到整理前后对比素材",
+        "判断搬运成长是否适合IAA加速"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "PAZZME GAMES LLC为官方展示主体，未发现合作需求",
+        "可关注多物件整理表现"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "便利店虚拟陈列挑战",
+          "how": "以原创商品分类并填满货架"
+        }
+      ]
+    },
+    "summary": "从百件小店验证搬运归类和性能"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "2026-12-28实读官方商店：Tidy Up: Perfect Shop，平台ID {'android': 'com.tidyup.shop'}，官方描述为本档核心循环直接依据。开发/发行主体：PAZZME GAMES LLC。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未实际安装、试玩或观看视频；引擎、维度（官方明确3D除外）、成本及业务验证建议系推断而非测量。未下载截图。",
+      "level": "inferred"
+    },
+    {
+      "claim": "Google Play页面显示 Contains ads；亦显示 In-app purchases。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.tidyup.shop&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Tidy_Up_Perfect_Shop_cd8d43",
+  "actual_researcher": "Dot"
+}

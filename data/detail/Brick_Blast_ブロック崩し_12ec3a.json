@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "name": "Brick Blast - ブロック崩し",
+  "updated_at": "2026-12-28",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Easybrain Ltd",
+    "category_l1": "ゲーム",
+    "category_l2": "",
+    "boards": [
+      "ios/日区免费榜"
+    ],
+    "ranks": {
+      "ios/日区免费榜": 98
+    },
+    "platform_app_ids": {
+      "ios": "6756913359"
+    },
+    "first_seen": "2026-12-09",
+    "appearances": 15,
+    "best_rank": 68,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未获得原作引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "彩色方块、发射弹球及特殊砖块，按官方描述",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 3,
+      "physics": 3,
+      "logic": 3,
+      "data": 3,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "二维发射及瞄准",
+      "art": "不同砖块图标",
+      "anim": "反弹与连锁击碎反馈",
+      "physics": "二维直线碰撞判定与多球",
+      "logic": "砖块伤害及特殊砖组合",
+      "data": "关卡与难度生成",
+      "server": "未确认联机",
+      "audio": "碰撞击碎音"
+    },
+    "asset_notes": "彩色方块、发射弹球及特殊砖块，按官方描述；iTunes包体 252.2 MiB。无截图下载。",
+    "notes": "成本以最小可玩原型估算，未实机，未确认正式引擎、设备性能及商业化数据。",
+    "cost_score": 2.38,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "滑动瞄准并松手发射球，利用墙面反弹连续击碎砖块；目标在砖块落到底部前清空盘面。激光清行列、倍增砖将球数变为三倍、转向砖改方向和追加球等机制改变解法。官方宣称无时间限制，联机及精确回合下降规则未实测。",
+    "highlights": [
+      "一发多次碰撞形成可见连锁",
+      "特殊砖引导选择反弹角度",
+      "清盘目标明确，角度预览有策略"
+    ],
+    "innovations": [
+      "经典弹球消砖叠加方向砖、倍增和清线特殊砖，形成单回合连锁策略。"
+    ],
+    "target_user": "喜欢弹球消砖、角度规划和轻益智玩家",
+    "monetization": "iOS标为免费；是否激励、插屏及内购未核实。",
+    "lifecycle": "官方描述动态关卡和持续挑战，具体每日/赛季未知。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "经典核心成熟，特殊砖组合适合按关卡配置扩展。",
+    "suggestions": [
+      "先做20关及两类特殊砖",
+      "用预测轨迹检验碰撞计算",
+      "重点比较连锁密度和过关时间"
+    ],
+    "risks": [
+      "高速多球边界数值错误会漏撞",
+      "倍增引发低端机性能压力"
+    ],
+    "effort": "18–28人日（二维球碰撞、关卡工具和两种特殊砖）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "角度选择和多球连锁产生直观回报"
+        },
+        {
+          "lens": "用户",
+          "text": "无计时压力适合随时暂停的益智人群"
+        },
+        {
+          "lens": "业务",
+          "text": "特殊砖可作为配置化模块复用"
+        },
+        {
+          "lens": "业务",
+          "text": "先限制最大球数验证低端机，避免特效压垮帧率"
+        }
+      ],
+      "how": [
+        "做20关及激光/倍增两种砖，测首关理解和单局时长",
+        "在失败前提供自愿提示原型，对照提示转化与退出率，不推断原版广告"
+      ],
+      "gain": [
+        "复用二维碰撞和砖块配置",
+        "建立特殊砖组合的难度标尺",
+        "获得反弹连锁短视频素材",
+        "识别多球性能上限"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Easybrain为官方主体；未披露外部联运渠道",
+        "先作为益智玩法参考"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "节日闯关活动",
+          "how": "把特殊砖替换成原创节日图案和任务目标"
+        }
+      ]
+    },
+    "summary": "特殊砖组合配合弹球反馈值得复用"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "2026-12-28实读官方商店：Brick Blast - ブロック崩し，平台ID {'ios': '6756913359'}，官方描述为本档核心循环直接依据。开发/发行主体：Easybrain Ltd。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未实际安装、试玩或观看视频；引擎、维度（官方明确3D除外）、成本及业务验证建议系推断而非测量。未下载截图。",
+      "level": "inferred"
+    },
+    {
+      "claim": "iTunes接口报告包体约252.2 MiB；不等于实际下载流量或运行内存。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=6756913359&country=jp",
+    "https://apps.apple.com/jp/app/brick-blast-%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E5%B4%A9%E3%81%97/id6756913359?uo=4"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Brick_Blast_ブロック崩し_12ec3a",
+  "actual_researcher": "Dot"
+}

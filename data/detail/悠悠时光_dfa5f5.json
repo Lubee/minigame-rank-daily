@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "name": "悠悠时光",
+  "updated_at": "2026-12-28",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "梓凯 赵",
+    "category_l1": "游戏",
+    "category_l2": "",
+    "boards": [
+      "ios/国区免费榜"
+    ],
+    "ranks": {
+      "ios/国区免费榜": 17
+    },
+    "platform_app_ids": {
+      "ios": "6835799815"
+    },
+    "first_seen": "2026-12-27",
+    "appearances": 1,
+    "best_rank": 17,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未获得原作引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "小镇道路与纸飞机俯视场景，表现方式待实机确认",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 2,
+      "logic": 3,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "点击和划线交互",
+      "art": "道路、车辆及屋顶图标",
+      "anim": "车辆与纸飞机路径动画",
+      "physics": "二维路径相交与风扰动可用简化几何",
+      "logic": "交通相位及飞行路径安全判定",
+      "data": "两类关卡参数",
+      "server": "离线逻辑原型，无联机证据",
+      "audio": "轻量碰撞与送达反馈"
+    },
+    "asset_notes": "小镇道路与纸飞机俯视场景，表现方式待实机确认；iTunes包体 252.4 MiB。无截图下载。",
+    "notes": "成本以最小可玩原型估算，未实机，未确认正式引擎、设备性能及商业化数据。",
+    "cost_score": 2.0,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "交通关点击切换通行方向，预判车流和救急车辆，使车安全通过路口并保住有限容错；纸飞机关按住并画路线，让信件抵达指定蓝顶小屋，同时避开其他飞机和风的干扰。两类任务分别强调时序与路径规划；关卡结算细节未实测。",
+    "highlights": [
+      "交通灯切换即时改变车流风险",
+      "描线后飞行成败直观",
+      "两个短任务互补，规则易理解"
+    ],
+    "innovations": [
+      "将节奏控制与路径绘制放在同一轻量小游戏集合；两者分别可做低成本原型。"
+    ],
+    "target_user": "偏好短时解压、观察和手眼配合的泛休闲玩家",
+    "monetization": "iOS商店标免费；具体广告形式、内购与频次未核实。",
+    "lifecycle": "交通流量/特殊车辆及飞机障碍逐步增加，具体关卡及留存系统未知。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "两个交互机制都可独立验证，先选一项避免多玩法美术成本。",
+    "suggestions": [
+      "交通先做两相位十字路口及一种应急车",
+      "纸飞机用10关可回放划线路线验证风干扰",
+      "第5关后才引入两类复杂障碍"
+    ],
+    "risks": [
+      "容错与提示不清会让玩家认为碰撞随机",
+      "划线坐标及风反馈需跨设备验证"
+    ],
+    "effort": "15–25人日（任选一套2D原型加20关）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "交通风险通过近碰撞可读，成功通过有即时完成感"
+        },
+        {
+          "lens": "用户",
+          "text": "划线交互能自主选择路径，失败原因需要明确"
+        },
+        {
+          "lens": "业务",
+          "text": "两类任务可共用触摸输入及结算框架"
+        },
+        {
+          "lens": "业务",
+          "text": "单独测试每种机制可避免先做合集再发现留存不足"
+        }
+      ],
+      "how": [
+        "实现10关路口灯控制，记录首三关碰撞原因及切换间隔",
+        "另做5个纸飞机划线关，比较无风/可见风向下首次成功率"
+      ],
+      "gain": [
+        "确认节奏与路径玩法哪个更易懂",
+        "沉淀局部车流调度组件",
+        "得到动线引导的素材样本",
+        "据实机反馈决定是否加入自愿提示广告"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "梓凯赵为商店主体，未确认其他发行关系",
+        "无合作意向披露，先观察产品机制"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "商场停车动线教学",
+          "how": "把虚拟车辆调度替换为安全通行提示"
+        }
+      ]
+    },
+    "summary": "两种短任务分别验证，低成本选型"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "2026-12-28实读官方商店：悠悠时光，平台ID {'ios': '6835799815'}，官方描述为本档核心循环直接依据。开发/发行主体：梓凯 赵。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未实际安装、试玩或观看视频；引擎、维度（官方明确3D除外）、成本及业务验证建议系推断而非测量。未下载截图。",
+      "level": "inferred"
+    },
+    {
+      "claim": "iTunes接口报告包体约252.4 MiB；不等于实际下载流量或运行内存。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=6835799815&country=cn",
+    "https://apps.apple.com/cn/app/%E6%82%A0%E6%82%A0%E6%97%B6%E5%85%89/id6835799815?uo=4"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "悠悠时光_dfa5f5",
+  "actual_researcher": "Dot"
+}

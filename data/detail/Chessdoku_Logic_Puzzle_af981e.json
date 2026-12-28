@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "name": "Chessdoku: Logic Puzzle",
+  "updated_at": "2026-12-28",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Octofun Games",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 72
+    },
+    "platform_app_ids": {
+      "android": "com.octofun.chessudoku"
+    },
+    "first_seen": "2026-12-27",
+    "appearances": 1,
+    "best_rank": 72,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未获得原作引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "棋牌棋子、逻辑网格和城市地图；2D原型推断",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 1,
+      "logic": 4,
+      "data": 3,
+      "server": 2,
+      "audio": 1
+    },
+    "dim_notes": {
+      "engine": "标准棋盘与拖放组件",
+      "art": "原创棋子和地图",
+      "anim": "放置及冲突反馈",
+      "physics": "不依赖物理",
+      "logic": "棋子攻击关系、障碍及可解性",
+      "data": "题库和每日挑战",
+      "server": "排行为官方描述，服务端架构未知",
+      "audio": "简洁提示音"
+    },
+    "asset_notes": "棋牌棋子、逻辑网格和城市地图；2D原型推断；包体未核实。无截图下载。",
+    "notes": "成本以最小可玩原型估算，未实机，未确认正式引擎、设备性能及商业化数据。",
+    "cost_score": 2.12,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "观察给定棋子及棋盘障碍，将后、车、象、马、王放入格子，使任意棋子均不攻击其余棋子；逐个放置并调整冲突关系，全部满足后通过。另有每日一步将杀、地图地标和提示，具体失败及排行榜规则未测。",
+    "highlights": [
+      "棋子移动规则熟悉，位置不冲突目标明确",
+      "障碍改变约束，解法具推理深度",
+      "冲突可视化和即时调整适合短关"
+    ],
+    "innovations": [
+      "把八皇后式互不攻击问题扩展为不同棋子与障碍混合的逻辑网格，附独立一步将杀日题。"
+    ],
+    "target_user": "棋类、数独、益智逻辑玩家；新手也可学习单棋规则",
+    "monetization": "Google Play显示含广告和内购；提示广告触发或收费内容未确认。",
+    "lifecycle": "官方描述每日将杀与城市地图及排行。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "棋子攻击与路径障碍可用低素材成本的可解题库实现。",
+    "suggestions": [
+      "先实现皇后、车、马三类及攻击校验",
+      "为20道题自动检查至少一解，必要时唯一解",
+      "提示先显示发生冲突的格位而非直接答案"
+    ],
+    "risks": [
+      "不同棋子和障碍的解释必须准确",
+      "随机题若无解会直接损害信任"
+    ],
+    "effort": "16–27人日（棋盘、求解校验及20题）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "棋类规则转化为明确冲突，认知负担可控"
+        },
+        {
+          "lens": "用户",
+          "text": "每次挪动可从冲突反馈获得线索"
+        },
+        {
+          "lens": "业务",
+          "text": "可沿用已有逻辑网格编辑器，仅增加攻击约束"
+        },
+        {
+          "lens": "业务",
+          "text": "先检验新手理解，再考虑扩充每日挑战与排行"
+        }
+      ],
+      "how": [
+        "做5×5三棋种练习关，记录新手冲突规则误解位置",
+        "自动检验题库唯一解或允许多解，测试图标提示与直接答案的完成率"
+      ],
+      "gain": [
+        "沉淀通用非攻击约束模块",
+        "积累可解棋盘样本",
+        "验证棋类是否适合大众IAA",
+        "避免启动高成本联机对弈系统"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Octofun Games为官方主体，无合作渠道证据",
+        "先作为逻辑题材参考"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "逻辑教学小挑战",
+          "how": "用不同移动规则的原创角色代替传统棋子"
+        }
+      ]
+    },
+    "summary": "低美术成本约束题库值得验证"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "2026-12-28实读官方商店：Chessdoku: Logic Puzzle，平台ID {'android': 'com.octofun.chessudoku'}，官方描述为本档核心循环直接依据。开发/发行主体：Octofun Games。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未实际安装、试玩或观看视频；引擎、维度（官方明确3D除外）、成本及业务验证建议系推断而非测量。未下载截图。",
+      "level": "inferred"
+    },
+    {
+      "claim": "Google Play页面显示 Contains ads；亦显示 In-app purchases。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.octofun.chessudoku&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Chessdoku_Logic_Puzzle_af981e",
+  "actual_researcher": "Dot"
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "name": "Money Sort: Merge Puzzle",
+  "updated_at": "2026-12-28",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Loop Games Oyun Teknolojileri Anonim Sirketi",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "ios/美区免费榜"
+    ],
+    "ranks": {
+      "ios/美区免费榜": 87
+    },
+    "platform_app_ids": {
+      "ios": "6758149135"
+    },
+    "first_seen": "2026-12-27",
+    "appearances": 1,
+    "best_rank": 87,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未获得原作引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "钱币/现金堆叠的整洁盘面，具体表现未实测",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 1,
+      "logic": 4,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "触摸选择、合并组件",
+      "art": "可区分面值的现金贴图",
+      "anim": "堆叠与合并动画",
+      "physics": "不需要真实物理的原型",
+      "logic": "资源组合与有限空间可解性",
+      "data": "面值进阶及盘面配置",
+      "server": "无联机证据",
+      "audio": "合并音反馈"
+    },
+    "asset_notes": "钱币/现金堆叠的整洁盘面，具体表现未实测；iTunes包体 375.3 MiB。无截图下载。",
+    "notes": "成本以最小可玩原型估算，未实机，未确认正式引擎、设备性能及商业化数据。",
+    "cost_score": 2.0,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "在有限空间盘面上整理散乱现金堆、合并匹配堆形成更高面值并腾出空间，谨慎安排每次触控以避免盘面堵塞；随关卡提高面值与堆种类。官方没有公布准确堆叠门槛、移动有效范围与失败条件，不能凭其他合成游戏代入。",
+    "highlights": [
+      "更高面值易感知进阶",
+      "有限空间要求预先安排",
+      "无计时压力便于反复推演"
+    ],
+    "innovations": [
+      "用现金面值进阶包装分类和合并，同一操作兼顾整理与成长。"
+    ],
+    "target_user": "喜欢排序、堆叠、低压力思考的玩家",
+    "monetization": "iOS免费，广告形式、内购及触发时机未核实。",
+    "lifecycle": "官方称按关卡扩展更高级面值、紧凑布局和堆多样性。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "核心机制描述有限；先试玩确认移动与合并规则，再用原创物品题材验证。",
+    "suggestions": [
+      "原型只用3种可合成标记与有限格位",
+      "合并前显示合法目标关系",
+      "先录屏核实真实堆叠门槛再决定移植"
+    ],
+    "risks": [
+      "未确认实际交互不能做1:1复刻",
+      "相近面值可能造成误选，应加强辨识"
+    ],
+    "effort": "12–23人日（通用合并逻辑、20个可解原型关）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "面值增加让整理成果有数字化反馈"
+        },
+        {
+          "lens": "用户",
+          "text": "无时间限制适合短时中断再回来"
+        },
+        {
+          "lens": "业务",
+          "text": "通用格位与合并层可以先做独立原型"
+        },
+        {
+          "lens": "业务",
+          "text": "未确认真实失败门槛前不重做整个排序体系"
+        }
+      ],
+      "how": [
+        "针对三种格位容量建立可解题池、记录卡死原因",
+        "试玩确认合并门槛后，对照主题图标可读性及提示使用"
+      ],
+      "gain": [
+        "获得合并反馈验证样本",
+        "沉淀有限空间状态检查",
+        "控制题库生成风险",
+        "验证是否值得接入自愿加格道具"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Loop Games为官方主体，未发现授权或代理需求",
+        "可观望，先核实具体玩法规则"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "物品回收主题",
+          "how": "以可逐级回收的纸盒堆代替现金面值"
+        }
+      ]
+    },
+    "summary": "先核实堆叠门槛再做限格原型"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "2026-12-28实读官方商店：Money Sort: Merge Puzzle，平台ID {'ios': '6758149135'}，官方描述为本档核心循环直接依据。开发/发行主体：Loop Games Oyun Teknolojileri Anonim Sirketi。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未实际安装、试玩或观看视频；引擎、维度（官方明确3D除外）、成本及业务验证建议系推断而非测量。未下载截图。",
+      "level": "inferred"
+    },
+    {
+      "claim": "iTunes接口报告包体约375.3 MiB；不等于实际下载流量或运行内存。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=6758149135&country=us",
+    "https://apps.apple.com/us/app/money-sort-merge-puzzle/id6758149135?uo=4"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Money_Sort_Merge_Puzzle_2c0a50",
+  "actual_researcher": "Dot"
+}

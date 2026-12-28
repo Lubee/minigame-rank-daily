@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "name": "足球也疯狂",
+  "updated_at": "2026-12-28",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "",
+    "category_l1": "休闲",
+    "category_l2": "益智",
+    "boards": [
+      "wx/人气榜"
+    ],
+    "ranks": {
+      "wx/人气榜": 59
+    },
+    "platform_app_ids": {
+      "wx": "wxafec5854ed10a861"
+    },
+    "first_seen": "2026-12-06",
+    "appearances": 2,
+    "best_rank": 59,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（原作引擎未经披露，技术维度为原型估算）",
+    "engine_evidence": "inferred",
+    "dimension": "未知",
+    "art_style": "足球题材，2D/3D待实机确认",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 3,
+      "logic": 3,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "logic": "按已证实的基本目标估算原型判定；真实规则待实机",
+      "art": "按题材的原型资源量估算",
+      "physics": "轻交互与反馈的参考估算，不是原作实现"
+    },
+    "asset_notes": "球员、球、球门和场地；实际视角、球员表现未核。",
+    "notes": "应用宝 wxafec5854ed10a861 明确为单手足球；17yoo 30329 元数据 game_code 完全相同，简介为带球过人、射门命中。。未实际试玩。",
+    "cost_score": 2.12,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "单手操控足球进行带球过人和射门，目标是将球送入球门；同AppID的17yoo条目明确带球与射门，详细比赛模式、输入手势、计分和关卡判定未实机确认。",
+    "highlights": [
+      "单手足球操作定位明确",
+      "带球过人连接射门反馈",
+      "短句可直接传达题材与目标"
+    ],
+    "innovations": [
+      "轻量化单手足球操作值得研究，尚无证据证明额外物理反弹或多球机制。"
+    ],
+    "target_user": "球类及轻操作玩家",
+    "monetization": "原作广告/付费未确认；若做IAA原型，可测试可选提示或重试，不代表原作已有。",
+    "lifecycle": "逐关内容可扩展；实际关数、更新节奏与留存未公开。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "轻量化单手足球操作值得研究，尚无证据证明额外物理反弹或多球机制。 必须先试玩验证规则，再估完整开发成本。",
+    "suggestions": [
+      "先做单人带球避障与射门原型，比较操作手感",
+      "实机核实本作规则后再决定加入对战或关卡"
+    ],
+    "risks": [
+      "17yoo长文的键盘和多人模式描述与单手定位不完全一致，未实机不采信具体模式",
+      "真实变现与关卡产量未核，不据此承诺商业结果"
+    ],
+    "effort": "12–20人日（单人球类原型，不含多人联网）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "单手操作降低上手门槛"
+        },
+        {
+          "lens": "用户",
+          "text": "射门命中提供直观反馈"
+        },
+        {
+          "lens": "业务",
+          "text": "参考球体移动和进球判定原型，避免提前做联网系统"
+        },
+        {
+          "lens": "业务",
+          "text": "可沿赛事节点测试不同关卡与题材"
+        }
+      ],
+      "how": [
+        "先做单人带球避障与射门原型，比较操作手感",
+        "实机核实本作规则后再决定加入对战或关卡"
+      ],
+      "gain": [
+        "验证单手球类手感",
+        "形成球体移动与命中判定组件",
+        "验证体育题材素材点击率",
+        "控制试验范围避免误做大系统"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "有同名榜单及具体简介，可做试玩线索",
+        "未实机验证，不建议先承诺联运或买量预算"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "赛事主题活动",
+          "how": "设计原创带球和射门短挑战"
+        },
+        {
+          "scene": "电视互动屏",
+          "how": "用遥控器模拟单手球类挑战，先验证交互"
+        }
+      ]
+    },
+    "summary": "轻量化单手足球操作值得研究，尚无证据证明额外物理反弹或多球机制。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "应用宝 wxafec5854ed10a861 明确为单手足球；17yoo 30329 元数据 game_code 完全相同，简介为带球过人、射门命中。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "原型成本、商业用途、具体表现为评估推断；原作引擎与广告未核。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://sj.qq.com/appdetail/wxafec5854ed10a861",
+    "https://www.17yoo.cn/detail/30329"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "足球也疯狂_d22c81",
+  "actual_researcher": "Dot",
+  "initial_researcher": "WorkBuddy"
+}

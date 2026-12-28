@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "name": "Roadside Empire: Idle Tycoon",
+  "updated_at": "2026-12-28",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Highcore Labs LLC",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费榜"
+    ],
+    "ranks": {
+      "android/美区免费榜": 45
+    },
+    "platform_app_ids": {
+      "android": "com.hybridparking.game"
+    },
+    "first_seen": "2026-12-27",
+    "appearances": 1,
+    "best_rank": 45,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未获得原作引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "偏卡通加油站、商铺及地图经营，呈现维度为推断",
+    "dims": {
+      "engine": 3,
+      "art": 4,
+      "anim": 3,
+      "physics": 2,
+      "logic": 4,
+      "data": 4,
+      "server": 2,
+      "audio": 3
+    },
+    "dim_notes": {
+      "engine": "经营场景和代理交互",
+      "art": "加油站、洗车、商店等资产扩展",
+      "anim": "车辆与员工服务动画",
+      "physics": "简化车辆路径和服务队列",
+      "logic": "收入、员工效率、解锁链",
+      "data": "多地图、活动及成长配置",
+      "server": "离线收益需持久化，后端未核实",
+      "audio": "车辆、服务及成长反馈"
+    },
+    "asset_notes": "偏卡通加油站、商铺及地图经营，呈现维度为推断；包体未核实。无截图下载。",
+    "notes": "成本以最小可玩原型估算，未实机，未确认正式引擎、设备性能及商业化数据。",
+    "cost_score": 3.12,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "从偏远小加油站开始，逐步升级设施、雇佣管理者和员工提升效率，积攒收益继续扩建，解锁新州地图和更多服务。官方描述离线增长、故事章节、远征、卡片及每日奖励；具体单笔服务操作和失败机制未实测。",
+    "highlights": [
+      "从单站到综合道路服务点的视觉成长",
+      "人员配置与设施升级共同提高效率",
+      "新地图、远征和卡片提供长线目标"
+    ],
+    "innovations": [
+      "将加油站核心闲置循环扩成多业态道路服务图谱，用地图解锁和临时事件延伸成长。"
+    ],
+    "target_user": "休闲经营、闲置进度和设施建设爱好者",
+    "monetization": "Google Play显示包含广告和内购，页面未说明具体频次、付费内容。",
+    "lifecycle": "故事地图、活动模式、卡片及每日登录奖励均由官方说明。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "只取最小服务站循环，完整地图和多活动体量大，不应直接复刻。",
+    "suggestions": [
+      "单站两种服务、2名员工和6项升级",
+      "把服务等待与收入拆成可观测事件",
+      "先验证第一轮新设施解锁，不开发活动大全"
+    ],
+    "risks": [
+      "全设施及角色动画显著放大资源投入",
+      "离线收益、升级价格难调时会令循环停滞"
+    ],
+    "effort": "35–60人日（仅一个经营地图的可玩原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "设施变化让成长有可视结果"
+        },
+        {
+          "lens": "用户",
+          "text": "离线回报适合碎片化复访"
+        },
+        {
+          "lens": "业务",
+          "text": "已有经营框架时优先复用服务队列和升级，不新增多套系统"
+        },
+        {
+          "lens": "业务",
+          "text": "多活动不是首日必需，先检验单站业务价值"
+        }
+      ],
+      "how": [
+        "实现一条服务队列和两设施，测首会话完成首次扩建耗时",
+        "对照自愿离线收益加成提示与无提示，测回访和自愿视频率"
+      ],
+      "gain": [
+        "沉淀经营队列与升级参数",
+        "获得离线回收和扩建的测试数据",
+        "降低多场景美术投入前置风险",
+        "为混合变现而非纯IAA提供判断"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Highcore Labs为商店开发者，未披露开放合作",
+        "观察经营题材是否可做低成本本地化"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "品牌服务站经营",
+          "how": "缩为虚构服务大厅的两种服务体验"
+        }
+      ]
+    },
+    "summary": "单站循环值得验证，不搬完整多地图"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "2026-12-28实读官方商店：Roadside Empire: Idle Tycoon，平台ID {'android': 'com.hybridparking.game'}，官方描述为本档核心循环直接依据。开发/发行主体：Highcore Labs LLC。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未实际安装、试玩或观看视频；引擎、维度（官方明确3D除外）、成本及业务验证建议系推断而非测量。未下载截图。",
+      "level": "inferred"
+    },
+    {
+      "claim": "Google Play页面显示 Contains ads；亦显示 In-app purchases。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.hybridparking.game&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Roadside_Empire_Idle_Tycoon_1cf42a",
+  "actual_researcher": "Dot"
+}

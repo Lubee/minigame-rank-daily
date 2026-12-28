@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "name": "Weekend Games",
+  "updated_at": "2026-12-28",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Volley Inc.",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "ios/美区免费榜"
+    ],
+    "ranks": {
+      "ios/美区免费榜": 92
+    },
+    "platform_app_ids": {
+      "ios": "1345558380"
+    },
+    "first_seen": "2026-12-26",
+    "appearances": 1,
+    "best_rank": 92,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未公开；手机遥控电视＋实时语音识别，推断为原生客户端加自研跨端同步，非典型小游戏引擎）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "扁平现代 UI，游戏内为综艺式问答画面与各授权 IP 原有视觉",
+    "dims": {
+      "engine": 4,
+      "art": 3,
+      "anim": 2,
+      "physics": 1,
+      "logic": 3,
+      "data": 4,
+      "server": 4,
+      "audio": 4
+    },
+    "dim_notes": {
+      "engine": "手机当遥控器与麦克风、电视出题，需要低延迟跨屏同步与语音链路，工程门槛高于常规小游戏",
+      "audio": "语音识别（说话、唱歌、喊答案）是核心交互，音频采集与识别质量直接决定体验",
+      "server": "房间匹配、实时判分与题库下发需要稳定服务端"
+    },
+    "asset_notes": "素材为各授权 IP 的题目、视频与语音内容，以及平台 UI；版权素材成本高，难以自行生产",
+    "notes": "iOS 美区免费榜 2026-12-26 首见 #92。iTunes 元数据：id 1345558380，开发者/发行 Volley Inc.，首次发布 2018-02-22，版本 4.9.24（2026-12-18），评分 4.50065（8421 个评分），55.38MB，免费。官方描述：手机当遥控器连电视的聚会游戏平台，用说话、唱歌、喊答案等语音方式操作，无需手柄；内置 Song Quiz（自述音乐问答第一）、Jeopardy!、Wheel of Fortune、Guess the Emoji、CoComelon: Sing & Play with JJ；支持 Fire TV、Roku、Samsung/LG 智能电视与手机。注意本作是 TV 聚会游戏平台而非单一小游戏，需要智能电视或电视盒子，且内含多款授权 IP。 本轮独立查阅实际来源，未实机；第三方估算、引擎及未披露的具体广告点位不作事实。",
+    "cost_score": 3.12,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "多人围坐客厅，手机连上电视后作为麦克风与抢答器，电视屏幕出题，玩家用说话、唱歌或喊出答案作答，系统语音识别判分并累计积分，多轮后结算排名。",
+    "highlights": [
+      "手机即手柄即麦克风，不用额外买设备，聚会开箱即玩",
+      "语音作答替代按键，唱歌跑调与喊错答案的瞬间天然适合短视频传播",
+      "内置多款授权问答 IP（Jeopardy!、Wheel of Fortune、Song Quiz 等），玩家不需要学习规则",
+      "客厅多人 + 节假日聚会场景明确，具备长线运营与节假日峰值"
+    ],
+    "innovations": [
+      "把语音识别、手机遥控与电视大屏整合为聚会游戏平台，属形态创新而非玩法创新",
+      "以多款授权 IP 组合供货形成内容壁垒"
+    ],
+    "target_user": "美国为主的家庭与朋友聚会人群，节假日与派对场景",
+    "monetization": "官方App Store明确免费下载、含内购；订阅与广告具体方式未核。",
+    "lifecycle": "2018 年上线至今持续更新，靠聚会与节日场景长线运营，属长青型平台产品"
+  },
+  "clone": {
+    "verdict": "不建议",
+    "rationale": "需要智能电视/盒子、实时语音识别与多款授权 IP，核心价值在平台与版权资源而非玩法代码；直接照搬既有商标与音频版权风险大，也缺少电视端分发能力。可借鉴的只是「语音作答」这一交互方式。",
+    "suggestions": [
+      "只借鉴语音作答交互，做单端手机上的语音问答/唱歌小游戏，规避电视端依赖",
+      "用自有或免授权题库替代 Jeopardy! 等 IP，做熟人房间语音抢答",
+      "把语音判分翻车瞬间做成可回放搞笑集锦，方便分享传播"
+    ],
+    "risks": [
+      "Jeopardy!、Wheel of Fortune、CoComelon 等均为授权 IP，不可擅自使用名称、画面与音频",
+      "嘈杂客厅与不同口音下语音识别准确率是体验生死线，需长期调优",
+      "国内电视端与手机跨屏能力受平台限制，移植路径长"
+    ],
+    "effort": "参考：单端语音问答小游戏 20–35 人日；完整 TV 聚会平台需 6 个月以上且含授权成本"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "说话和唱歌就能玩，比按键多一层参与感，聚会气氛起得快"
+        },
+        {
+          "lens": "用户",
+          "text": "手机就是设备，不用买手柄或主机，进门就能开局"
+        },
+        {
+          "lens": "业务",
+          "text": "语音识别接口国内已成熟可直接调用，单端小游戏能复用现有活动框架"
+        },
+        {
+          "lens": "业务",
+          "text": "电视端适配与 IP 授权成本高，只能抽取语音互动做轻量版本"
+        }
+      ],
+      "how": [
+        "在自有产品做一个 7 天语音抢答活动，单端手机即可，题目用自有内容，先看参与率与分享率",
+        "先做 20 题灰度，对比语音作答与按键作答的完成率、平均时长与传播效果"
+      ],
+      "gain": [
+        "验证语音交互在自有用户中的参与度与分享效果",
+        "沉淀一套语音判分与题库配置能力，可复用到品牌活动",
+        "为后续语音类小游戏提供技术与成本基线",
+        "题材轻、可快速试错，不占主玩法研发"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Volley Inc. 为语音互动游戏老牌厂商，其语音识别与客厅玩法经验值得跟踪学习",
+        "美区为主、IP 授权与跨端分发壁垒高，短期没有实际商务合作切入点"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "品牌节日派对营销",
+          "how": "用品牌产品名与冷知识做语音抢答题，扫码即玩，结算生成分享图"
+        },
+        {
+          "scene": "车机/家庭智能屏",
+          "how": "把语音问答搬进车机或智能音箱，乘客说话抢答赢积分"
+        }
+      ]
+    },
+    "summary": "TV 聚会语音问答平台，借鉴交互不照搬"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "iOS 美区免费榜 2026-12-26 首见 #92；iTunes：id 1345558380，Volley Inc.，首次发布 2018-02-22，v4.9.24（2026-12-18），4.50065 分（8421 评），55.38MB，免费",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方描述为手机当遥控器连电视的语音聚会游戏平台，内置 Song Quiz、Jeopardy!、Wheel of Fortune、Guess the Emoji、CoComelon 等",
+      "level": "confirmed"
+    },
+    {
+      "claim": "以订阅或内购解锁游戏包变现，属推断；引擎与跨端实现未公开",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://apps.apple.com/us/app/weekend-games/id1345558380",
+    "https://itunes.apple.com/lookup?id=1345558380"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Weekend_Games_ce1ba0",
+  "actual_researcher": "WorkBuddy"
+}

@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "name": "我投篮超准",
+  "updated_at": "2026-12-28",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "上海阳笙信息技术服务有限公司",
+    "category_l1": "",
+    "category_l2": "",
+    "boards": [
+      "douyin/热门榜"
+    ],
+    "ranks": {
+      "douyin/热门榜": 6
+    },
+    "platform_app_ids": {},
+    "first_seen": "2026-12-27",
+    "appearances": 1,
+    "best_rank": 6,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（原作引擎未经披露，技术维度为原型估算）",
+    "engine_evidence": "inferred",
+    "dimension": "未知",
+    "art_style": "投篮题材超休闲，实际维度未核",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 3,
+      "logic": 2,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "logic": "按已证实的基本目标估算原型判定；真实规则待实机",
+      "art": "按题材的原型资源量估算",
+      "physics": "轻交互与反馈的参考估算，不是原作实现"
+    },
+    "asset_notes": "球、篮筐、场景道具和命中反馈，实际美术待确认。",
+    "notes": "引力引擎周榜列出同主体上海阳笙信息技术服务有限公司，明确描述从投篮开始、每关小挑战、点击可玩；游戏研究所热门榜同主体。。未实际试玩。",
+    "cost_score": 2.0,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "点击触发投篮，在不同小挑战中以投中目标为主要任务，完成后进入下一个挑战；同名同主体抖音榜单简介明确以投篮为起点、逐关点击挑战。实际瞄准方式、通过阈值和是否有其它运动玩法待实机。",
+    "highlights": [
+      "投篮目标一眼可懂",
+      "点击即可进行小挑战",
+      "逐关变化适合短视频展示"
+    ],
+    "innovations": [
+      "将投篮手感包装为逐关小挑战；具体障碍和后续题型未公开。"
+    ],
+    "target_user": "喜欢短关卡与体育小挑战的轻度玩家",
+    "monetization": "原作广告/付费未确认；若做IAA原型，可测试可选提示或重试，不代表原作已有。",
+    "lifecycle": "逐关内容可扩展；实际关数、更新节奏与留存未公开。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "将投篮手感包装为逐关小挑战；具体障碍和后续题型未公开。 必须先试玩验证规则，再估完整开发成本。",
+    "suggestions": [
+      "做点击时机投篮小原型，检测命中率",
+      "实机确认不同关卡后再决定新关卡方案"
+    ],
+    "risks": [
+      "官方摘要不说明拖拽蓄力、时间限制、连击与皮肤，必须实机核对",
+      "真实变现与关卡产量未核，不据此承诺商业结果"
+    ],
+    "effort": "6–12人日（最小投篮原型，不含未核玩法）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "点击门槛低"
+        },
+        {
+          "lens": "用户",
+          "text": "命中反馈明确"
+        },
+        {
+          "lens": "业务",
+          "text": "投篮原型能用现有轻交互与物理模块"
+        },
+        {
+          "lens": "业务",
+          "text": "逐关设计便于小规模素材迭代"
+        }
+      ],
+      "how": [
+        "做点击时机投篮小原型，检测命中率",
+        "实机确认不同关卡后再决定新关卡方案"
+      ],
+      "gain": [
+        "验证触控时机与命中反馈",
+        "沉淀关卡挑战模板",
+        "验证球类题材素材",
+        "避免提前投入不明确的养成线"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "有同名榜单及具体简介，可做试玩线索",
+        "未实机验证，不建议先承诺联运或买量预算"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "品牌互动",
+          "how": "原创点击投篮挑战"
+        },
+        {
+          "scene": "体育活动",
+          "how": "设计短关卡竞分并验证触控体验"
+        }
+      ]
+    },
+    "summary": "将投篮手感包装为逐关小挑战；具体障碍和后续题型未公开。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "引力引擎周榜列出同主体上海阳笙信息技术服务有限公司，明确描述从投篮开始、每关小挑战、点击可玩；游戏研究所热门榜同主体。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "原型成本、商业用途、具体表现为评估推断；原作引擎与广告未核。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://rank.gravity-engine.com/douyin/week/",
+    "https://ai.xianjianwendao.com/kb/rank?new_kind=first&period=day&platform=dy_minigame&rank_type=most_played"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "我投篮超准_19b744",
+  "actual_researcher": "Dot",
+  "initial_researcher": "WorkBuddy"
+}

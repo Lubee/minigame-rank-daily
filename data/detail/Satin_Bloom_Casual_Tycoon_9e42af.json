@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "name": "Satin Bloom: Casual Tycoon",
+  "updated_at": "2026-12-28",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "CNTECH GAMES",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 61
+    },
+    "platform_app_ids": {
+      "android": "com.petals.trade.harbor"
+    },
+    "first_seen": "2026-12-26",
+    "appearances": 2,
+    "best_rank": 22,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未公开；1.87GB 包体与素材量推断 Unity）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "推断为欧美休闲写实偏卡通的角色（Eli、June）与车库、房屋场景，资源堆量导致包体极大",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 1,
+      "logic": 2,
+      "data": 3,
+      "server": 2,
+      "audio": 2
+    },
+    "dim_notes": {
+      "data": "金币产出、车辆与房屋价格、符文与小游戏参数是主要配置",
+      "logic": "点击赚钱、小游戏加成与购买解锁，逻辑简单，几乎无系统深度",
+      "art": "包体约 1.87GB，说明素材堆量大且未经压缩优化，资源管理问题明显"
+    },
+    "asset_notes": "素材包含角色、车库、房屋、车辆与大量装饰资源；包体过大且评分缺失，素材质量与利用率存疑",
+    "notes": "安卓美区免费新游榜 2026-12-26 首见 #61（最佳 #22，累计在榜 2 天）。Google Play：包名 com.petals.trade.harbor，发行 CNTECH GAMES，2026-11-25 上线（v1.0.1），APK 约 1.87GB，Casual 分类，免费含广告；无有效评分（0 条），安装量第三方记录近乎为零；早期曾进澳洲免费新休闲榜第 3（约 2.6K 安装）。商店信息自相矛盾：应用名与搜索描述写「Tap to train Eli, build a crew and fill your garage with dream cars」，正文却是点击赚金币、玩小游戏赚更多、攒钱买车买房、角色 Eli/June、符文与迷你游戏；第三方对是否含内购标注不一致（Google Play 页未见内购说明，商店雷达标注含广告与内购）。CNTECH GAMES 名下共 4 款（Peach Spark: Can Smash、Math Flow Calc 等），累计约 36.9 万装机，首款 2026-02-28 上线。 本轮独立查阅实际来源，未实机；第三方估算、引擎及未披露的具体广告点位不作事实。",
+    "cost_score": 2.0,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "点击获取金币，玩小游戏获取额外金币，积攒后购买汽车与房屋，继续下一轮消费目标；官方正文未确认符文是否影响赚钱效率。",
+    "highlights": [
+      "「点击赚钱→买车买房」目标直白，是最普适的休闲动机",
+      "车库与房屋等具象资产比纯数字更有吸引力",
+      "点击加广告变现模型简单，理论上适合批量生产",
+      "上架约一个月便出现标题、描述与素材不一致，疑似快速测品"
+    ],
+    "innovations": [
+      "未见实质创新；标题、简介与画面之间存在拼接痕迹，更像模板化换皮产品"
+    ],
+    "target_user": "泛休闲、模拟经营与汽车收集类用户，海外市场（曾试投澳洲）",
+    "monetization": "免费＋广告；第三方对是否含内购说法不一，推断以激励视频与插屏为主",
+    "lifecycle": "早期测品阶段，评分与装机几乎为零；高度疑似批量换皮矩阵中的一款，长线预期低"
+  },
+  "clone": {
+    "verdict": "不建议",
+    "rationale": "包体近 1.9GB 而评分与安装近乎为零，商店标题、描述与所引素材之间存在明显不一致，成品度低。玩法本身是点击赚钱加买车买房的常见模板，没有值得照搬的设计，复制只会复刻低质换皮的成本结构。",
+    "suggestions": [
+      "只借鉴「点击赚钱→买车买房」的具象目标包装，不要学素材堆量",
+      "若要做经营，围绕单一核心资产（如车库）做可视化升级，避免多入口拼盘",
+      "严格控制包体与资源规范，避免同类大体量低评分问题"
+    ],
+    "risks": [
+      "只有商店与第三方估算，且商店文案自相矛盾，产品真实内容判别风险高",
+      "包体 1.87GB、评分 0，买量回收模型难以成立，照搬会浪费资源",
+      "发行方名下多款小产品并存，团队稳定性与更新意愿未知"
+    ],
+    "effort": "不建议投入；若只借鉴点击赚钱模板，5–8 人日可自研"
+  },
+  "biz": {
+    "internal": {
+      "fit": "不建议搬",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "点击赚钱买车买房的目标虽然直白，但体验缺乏新鲜感与记忆点"
+        },
+        {
+          "lens": "用户",
+          "text": "具象资产目标能带来短期动机，但内容深度不支撑留存"
+        },
+        {
+          "lens": "业务",
+          "text": "1.87GB 包体对应近零装机与零评分，说明这套做法效率极低，不值得占用研发资源"
+        },
+        {
+          "lens": "业务",
+          "text": "无独特机制可沉淀，复用价值低于通用挂机模板"
+        }
+      ],
+      "how": [
+        "不立项复刻；把「点击赚钱→具象资产」目标感做成文档归档，供后续经营类活动参考",
+        "若要做类似活动，直接复用自有挂机模板并加一层可视化资产升级，成本 5–8 人日"
+      ],
+      "gain": [
+        "避免在低质换皮方向上浪费美术与研发预算",
+        "留下点击赚钱与具象目标包装的对比案例",
+        "明确包体与资源规范红线，防止重演 1.9GB 问题",
+        "决策依据可复看，减少重复讨论"
+      ]
+    },
+    "opportunity": {
+      "fit": "不建议接触",
+      "points": [
+        "评分与装机近乎为零，商店文案与素材不一致，疑似低质换皮产品",
+        "发行方为小体量矩阵团队，无 IP 与产品沉淀，合作价值低"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "汽车/房产品牌营销",
+          "how": "用点击赚钱→攒钱买车的模拟做品牌互动，车款来自合作方并导流试驾"
+        },
+        {
+          "scene": "理财/储蓄科普",
+          "how": "把点击收入与攒钱目标改成储蓄可视化小游戏，传递理性消费"
+        }
+      ]
+    },
+    "summary": "低质换皮点击经营，不建议照搬"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "安卓美区免费新游榜 2026-12-26 首见 #61（最佳 #22，累计 2 天）；Google Play com.petals.trade.harbor，CNTECH GAMES，2026-11-25 上线 v1.0.1，APK 约 1.87GB，Casual，免费含广告",
+      "level": "confirmed"
+    },
+    {
+      "claim": "商店标题与描述不一致：应用名写「Tap to train Eli, build a crew and fill your garage with dream cars」，正文为点击赚金币、玩小游戏、攒钱买车买房、角色 Eli/June、符文与迷你游戏",
+      "level": "confirmed"
+    },
+    {
+      "claim": "评分 0、安装量近乎为零、早期澳洲免费新休闲榜第 3；CNTECH GAMES 名下 4 款、累计约 36.9 万装机",
+      "level": "inferred"
+    },
+    {
+      "claim": "是否含内购第三方标注不一致；引擎推断 Unity",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.petals.trade.harbor"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Satin_Bloom_Casual_Tycoon_9e42af",
+  "actual_researcher": "WorkBuddy"
+}

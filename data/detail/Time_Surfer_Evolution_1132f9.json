@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "name": "Time Surfer Evolution",
+  "updated_at": "2026-12-28",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Crazy Labs",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费榜",
+      "ios/美区免费榜"
+    ],
+    "ranks": {
+      "ios/美区免费榜": 68,
+      "android/美区免费榜": 100
+    },
+    "platform_app_ids": {
+      "ios": "6757154702",
+      "android": "com.tummygames.dinosurf"
+    },
+    "first_seen": "2026-12-26",
+    "appearances": 2,
+    "best_rank": 68,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未获得原作引擎证据）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "史前丘陵、恐龙和滑板角色；3D呈现推断",
+    "dims": {
+      "engine": 3,
+      "art": 3,
+      "anim": 3,
+      "physics": 4,
+      "logic": 3,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "3D地形与运动可复用",
+      "art": "史前场景及角色",
+      "anim": "布娃娃和滑板姿态",
+      "physics": "弹射、减速、接触及平衡反馈",
+      "logic": "距离收益与升级平衡",
+      "data": "关卡丘陵和升级配置",
+      "server": "离线成长原型，无实时联机证据",
+      "audio": "弹射滑行及失衡反馈"
+    },
+    "asset_notes": "史前丘陵、恐龙和滑板角色；3D呈现推断；iTunes包体 346.6 MiB。无截图下载。",
+    "notes": "成本以最小可玩原型估算，未实机，未确认正式引擎、设备性能及商业化数据。",
+    "cost_score": 2.62,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "拉动弹弓发射滑板角色，在恐龙时代的丘陵滑行并转向保持平衡；每次停下得到金币，升级弹弓力度提升起速、升级板子降低阻力，再挑战更远距离，形成发射—滑行—收益—升级循环，商店也描述离线收益。",
+    "highlights": [
+      "弹射瞬间与持续滑行的物理响应",
+      "金币立即反哺下一次滑行距离",
+      "力度与阻力是可感知的两种成长维度"
+    ],
+    "innovations": [
+      "将弹弓首段操作、下坡平衡及闲置升级组合为单次距离挑战。"
+    ],
+    "target_user": "喜欢物理弹射、距离挑战和闲置成长的休闲人群",
+    "monetization": "iOS免费；实际广告、内购、离线收益细则未核实。",
+    "lifecycle": "官方描述无限成长与史前探索；具体地图数量未知。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "可保留距离成长，改用原创运动题材；物理反馈是成本重点。",
+    "suggestions": [
+      "先做一条可见距离标尺的简化坡路",
+      "弹射速度与阻力两条升级曲线相互隔离",
+      "限定初次行程20秒内，测第二次发射意愿"
+    ],
+    "risks": [
+      "阻力数值未做帧率一致性校验会失衡",
+      "无明显超越旧纪录的奖励会削弱成长"
+    ],
+    "effort": "25–40人日（单路线、简化运动、升级原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "起跑力度变化能直接看见，不依赖解释"
+        },
+        {
+          "lens": "用户",
+          "text": "最后停下而非传统失败，短循环更容易再次尝试"
+        },
+        {
+          "lens": "业务",
+          "text": "可复用已有距离与金币成长模块"
+        },
+        {
+          "lens": "业务",
+          "text": "坡路表现先用灰模验证，避免先买大量史前素材"
+        }
+      ],
+      "how": [
+        "搭建短坡灰模与两项升级，记录连续3次距离变化",
+        "对比结束自愿翻倍提示与无提示版本，测第二次开始率及广告拒绝率"
+      ],
+      "gain": [
+        "确认物理反馈驱动复玩能力",
+        "沉淀可调运动控制器",
+        "获得距离进度广告素材结构",
+        "避免过早投入恐龙场景与复杂动画"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "官方主体Crazy Labs/Tabtale，榜单同ID；未披露开放授权",
+        "先关注同类物理闲置产品表现"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "运动品牌挑战赛",
+          "how": "替换为原创滑行装备的距离解锁体验"
+        }
+      ]
+    },
+    "summary": "先验证滑行反馈与升级距离的关联"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "2026-12-28实读官方商店：Time Surfer Evolution，平台ID {'ios': '6757154702', 'android': 'com.tummygames.dinosurf'}，官方描述为本档核心循环直接依据。开发/发行主体：CRAZY LABS BY TABTALE , G.P.。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "未实际安装、试玩或观看视频；引擎、维度（官方明确3D除外）、成本及业务验证建议系推断而非测量。未下载截图。",
+      "level": "inferred"
+    },
+    {
+      "claim": "iTunes接口报告包体约346.6 MiB；不等于实际下载流量或运行内存。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=6757154702&country=us",
+    "https://apps.apple.com/us/app/time-surfer-evolution/id6757154702?uo=4"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Time_Surfer_Evolution_1132f9",
+  "actual_researcher": "Dot"
+}

@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "name": "这操作可真行",
+  "updated_at": "2026-12-28",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "厦门弦游科技有限公司",
+    "category_l1": "",
+    "category_l2": "",
+    "boards": [
+      "douyin/热门榜"
+    ],
+    "ranks": {
+      "douyin/热门榜": 21
+    },
+    "platform_app_ids": {},
+    "first_seen": "2026-12-27",
+    "appearances": 1,
+    "best_rank": 21,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（原作引擎未经披露，技术维度为原型估算）",
+    "engine_evidence": "inferred",
+    "dimension": "未知",
+    "art_style": "审案题材解谜，实际画风未确认",
+    "dims": {
+      "engine": 2,
+      "art": 3,
+      "anim": 3,
+      "physics": 2,
+      "logic": 3,
+      "data": 3,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "logic": "按已证实的基本目标估算原型判定；真实规则待实机",
+      "art": "按题材的原型资源量估算",
+      "physics": "轻交互与反馈的参考估算，不是原作实现"
+    },
+    "asset_notes": "案件角色和场景、槌子与反馈演出；仅是原型资产估算。",
+    "notes": "引力引擎日榜列出同主体厦门弦游科技有限公司，简介明确审奇葩案与挥槌闯关；游戏研究所抖音热门榜同主体且标解谜。。未实际试玩。",
+    "cost_score": 2.38,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "以趣味审案与挥槌闯关为题材，玩家解决案件情境并参与挥槌挑战，逐关推进。引力引擎同主体简介明确这两类内容；具体审案选项、挥槌控制和胜负规则未实机确认。",
+    "highlights": [
+      "审案题材以奇葩情境制造好奇",
+      "挥槌闯关提供直观动作反馈",
+      "审案与动作挑战形成题材差异"
+    ],
+    "innovations": [
+      "审案情境叠加挥槌动作挑战，具体结合节奏待试玩。"
+    ],
+    "target_user": "喜欢趣味解谜与短挑战的玩家",
+    "monetization": "原作广告/付费未确认；若做IAA原型，可测试可选提示或重试，不代表原作已有。",
+    "lifecycle": "逐关内容可扩展；实际关数、更新节奏与留存未公开。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "审案情境叠加挥槌动作挑战，具体结合节奏待试玩。 必须先试玩验证规则，再估完整开发成本。",
+    "suggestions": [
+      "先用三个原创案件验证判断和动作反馈",
+      "实机核实两种玩法关联后确定配置结构"
+    ],
+    "risks": [
+      "未确认安卓同名包身份；不能使用原稿地铁、扶梯等具体关卡",
+      "真实变现与关卡产量未核，不据此承诺商业结果"
+    ],
+    "effort": "12–25人日（原创审案与轻动作原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "奇葩案件提供剧情悬念"
+        },
+        {
+          "lens": "用户",
+          "text": "挥槌提供操作爽感"
+        },
+        {
+          "lens": "业务",
+          "text": "可参考已有选择题与轻动作原型"
+        },
+        {
+          "lens": "业务",
+          "text": "关卡内容是主要持续投入"
+        }
+      ],
+      "how": [
+        "先用三个原创案件验证判断和动作反馈",
+        "实机核实两种玩法关联后确定配置结构"
+      ],
+      "gain": [
+        "验证审案题材点击吸引力",
+        "沉淀原创案件短关卡模板",
+        "验证动作反馈与提示需求",
+        "控制题库与美术原型成本"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "有同名榜单及具体简介，可做试玩线索",
+        "未实机验证，不建议先承诺联运或买量预算"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "科普趣味判断",
+          "how": "用原创案件题面设计规则识别"
+        },
+        {
+          "scene": "社区活动",
+          "how": "设计趣味投票及动作小游戏结合"
+        }
+      ]
+    },
+    "summary": "审案情境叠加挥槌动作挑战，具体结合节奏待试玩。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "引力引擎日榜列出同主体厦门弦游科技有限公司，简介明确审奇葩案与挥槌闯关；游戏研究所抖音热门榜同主体且标解谜。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "原型成本、商业用途、具体表现为评估推断；原作引擎与广告未核。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://rank.gravity-engine.com/douyin/day/",
+    "https://ai.xianjianwendao.com/kb/rank?new_kind=first&period=day&platform=dy_minigame&rank_type=popularity"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "这操作可真行_da436c",
+  "actual_researcher": "Dot",
+  "initial_researcher": "WorkBuddy"
+}

@@ -1344,5 +1344,167 @@
     "acceptance_stopped": true,
     "acceptance_stop_reason": "复核正式榜单厨师图标、2345实际页面和360入口封面（城市建筑），公众号实拍内容无可追溯文章链接，经独立搜索未取得可确认的原文或视频。先不入库。",
     "acceptance_task_id": "workbuddy-2026-12-26-20"
+  },
+  "武器升级进化": {
+    "name": "武器升级进化",
+    "rounds": {
+      "acceptance:2026-12-28:review1": {
+        "type": "acceptance_rejection",
+        "reason": "同名近形很多，原条目与实际榜单目标身份未确认。",
+        "recorded_at": "2026-12-28"
+      },
+      "acceptance:2026-12-28:review2": {
+        "type": "acceptance_rejection",
+        "reason": "独立读取17yoo 66544，真实AppID wx81d8852a7e985682，页面有三张图；榜单图标与该条目140×140原图归一后RGB均差66.03，不能证明同一产品，且榜单无AppID交叉证据。",
+        "recorded_at": "2026-12-28"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "独立读取17yoo 66544，真实AppID wx81d8852a7e985682，页面有三张图；榜单图标与该条目140×140原图归一后RGB均差66.03，不能证明同一产品，且榜单无AppID交叉证据。",
+    "acceptance_task_id": "workbuddy-2026-12-28-20"
+  },
+  "怀旧找找找": {
+    "name": "怀旧找找找",
+    "rounds": {
+      "acceptance:2026-12-28:review1": {
+        "type": "acceptance_rejection",
+        "reason": "官方仅休闲益智，原稿借用了不同AppID怀旧找茬规则。",
+        "recorded_at": "2026-12-28"
+      },
+      "acceptance:2026-12-28:review2": {
+        "type": "acceptance_rejection",
+        "reason": "独立读取应用宝 wx23b731ea3ec28c39，简介仍仅休闲益智；游戏研究所同名追踪只有榜位，无题目与胜负判定。",
+        "recorded_at": "2026-12-28"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "独立读取应用宝 wx23b731ea3ec28c39，简介仍仅休闲益智；游戏研究所同名追踪只有榜位，无题目与胜负判定。",
+    "acceptance_task_id": "workbuddy-2026-12-28-20"
+  },
+  "脑洞别消停": {
+    "name": "脑洞别消停",
+    "rounds": {
+      "acceptance:2026-12-28:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅梳妆宣传，脑洞选择题或换装的操作及过关条件未确认。",
+        "recorded_at": "2026-12-28"
+      },
+      "acceptance:2026-12-28:review2": {
+        "type": "acceptance_rejection",
+        "reason": "应用宝 wx48ed5507527483a6 仅公主梳妆装扮宣传，游戏研究所轨迹不含关卡操作；不写未经确认的选择题与广告复活。",
+        "recorded_at": "2026-12-28"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "应用宝 wx48ed5507527483a6 仅公主梳妆装扮宣传，游戏研究所轨迹不含关卡操作；不写未经确认的选择题与广告复活。",
+    "acceptance_task_id": "workbuddy-2026-12-28-20"
+  },
+  "相当厉害了": {
+    "name": "相当厉害了",
+    "rounds": {
+      "acceptance:2026-12-28:review1": {
+        "type": "acceptance_rejection",
+        "reason": "原稿仅按放置挂机分类推测离线资源，不能核实玩法。",
+        "recorded_at": "2026-12-28"
+      },
+      "acceptance:2026-12-28:review2": {
+        "type": "acceptance_rejection",
+        "reason": "引力引擎同主体简介明确是炫彩陀螺，否定原稿的通用离线收益升级，但陀螺使用方式、挑战目标未披露；MomoRank只有放置挂机类别。",
+        "recorded_at": "2026-12-28"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "引力引擎同主体简介明确是炫彩陀螺，否定原稿的通用离线收益升级，但陀螺使用方式、挑战目标未披露；MomoRank只有放置挂机类别。",
+    "acceptance_task_id": "workbuddy-2026-12-28-20"
+  },
+  "人生模拟挑战": {
+    "name": "人生模拟挑战",
+    "rounds": {
+      "acceptance:2026-12-28:review1": {
+        "type": "acceptance_rejection",
+        "reason": "同名安卓关联未确认，初稿按国王二选一玩法推测。",
+        "recorded_at": "2026-12-28"
+      },
+      "acceptance:2026-12-28:review2": {
+        "type": "acceptance_rejection",
+        "reason": "引力引擎同主体简介为交响乐团暗中捣乱，否定原本像素国王判断；如何操作、成功判定与关卡仍待实机。",
+        "recorded_at": "2026-12-28"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "引力引擎同主体简介为交响乐团暗中捣乱，否定原本像素国王判断；如何操作、成功判定与关卡仍待实机。",
+    "acceptance_task_id": "workbuddy-2026-12-28-20"
+  },
+  "场主的一天": {
+    "name": "场主的一天",
+    "rounds": {
+      "acceptance:2026-12-28:review1": {
+        "type": "acceptance_rejection",
+        "reason": "不同平台和主体的同名QQ游戏不能作为本作机制证明。",
+        "recorded_at": "2026-12-28"
+      },
+      "acceptance:2026-12-28:review2": {
+        "type": "acceptance_rejection",
+        "reason": "精确名与成都趣丸查询未检得同主体实际养殖规则，只能查到榜单与同名异平台，不能冒用。",
+        "recorded_at": "2026-12-28"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "精确名与成都趣丸查询未检得同主体实际养殖规则，只能查到榜单与同名异平台，不能冒用。",
+    "acceptance_task_id": "workbuddy-2026-12-28-20"
+  },
+  "一眼揪出小猫腻": {
+    "name": "一眼揪出小猫腻",
+    "rounds": {
+      "acceptance:2026-12-28:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅榜位、主体、名称，具体操作从同厂游戏推断。",
+        "recorded_at": "2026-12-28"
+      },
+      "acceptance:2026-12-28:review2": {
+        "type": "acceptance_rejection",
+        "reason": "游戏研究所与GameHot同主体榜单只给品类和榜位，没有找茬目标与操作的证据。",
+        "recorded_at": "2026-12-28"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "游戏研究所与GameHot同主体榜单只给品类和榜位，没有找茬目标与操作的证据。",
+    "acceptance_task_id": "workbuddy-2026-12-28-20"
+  },
+  "解压吃水果": {
+    "name": "解压吃水果",
+    "rounds": {
+      "acceptance:2026-12-28:review1": {
+        "type": "acceptance_rejection",
+        "reason": "仅类别消除，具体挑选/切割/合并来源不足。",
+        "recorded_at": "2026-12-28"
+      },
+      "acceptance:2026-12-28:review2": {
+        "type": "acceptance_rejection",
+        "reason": "精确名与成都木木搜索没有同产品说明；同厂火锅订单游戏不等于本作水果消除机制。",
+        "recorded_at": "2026-12-28"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "精确名与成都木木搜索没有同产品说明；同厂火锅订单游戏不等于本作水果消除机制。",
+    "acceptance_task_id": "workbuddy-2026-12-28-20"
+  },
+  "火锅吞吞吞": {
+    "name": "火锅吞吞吞",
+    "rounds": {
+      "acceptance:2026-12-28:review1": {
+        "type": "acceptance_rejection",
+        "reason": "微信同名粉碎机与抖音主体归属未核，因此不能直接推断为操控火锅/食材。",
+        "recorded_at": "2026-12-28"
+      },
+      "acceptance:2026-12-28:review2": {
+        "type": "acceptance_rejection",
+        "reason": "独立读取soyobus同名微信小游戏明确为移动粉碎机吞噬物件，抖音榜单仅名称主体；无双平台ID、主体或图标交叉证明，暂不归入。",
+        "recorded_at": "2026-12-28"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "独立读取soyobus同名微信小游戏明确为移动粉碎机吞噬物件，抖音榜单仅名称主体；无双平台ID、主体或图标交叉证明，暂不归入。",
+    "acceptance_task_id": "workbuddy-2026-12-28-20"
   }
 }
