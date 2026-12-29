@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "name": "Cash Empire",
+  "updated_at": "2026-12-29",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "POP GAMES",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 79
+    },
+    "platform_app_ids": {
+      "android": "com.i89trillion.simulation.cash"
+    },
+    "first_seen": "2026-12-28",
+    "appearances": 1,
+    "best_rank": 79,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity（推断）",
+    "engine_evidence": "inferred",
+    "dimension": "2D 或 2.5D",
+    "art_style": "写实向卡通奢华风格，资产图标与地图据点",
+    "dims": {
+      "engine": 3,
+      "art": 3,
+      "anim": 2,
+      "physics": 1,
+      "logic": 4,
+      "data": 5,
+      "server": 2,
+      "audio": 2
+    },
+    "dim_notes": {
+      "data": "三阶段资产树、六大区域、经理离线收益、股市、声望重置倍率，是放置类的核心复杂度所在",
+      "logic": "资产购买与解锁、区域推进、声望重置构成完整经济循环，需要大量数值配置",
+      "art": "大量资产图标、地图据点与黑卡/奢侈品立面，属中等美术量",
+      "engine": "2D 或 2.5D 放置，通用引擎即可"
+    },
+    "asset_notes": "2D 资产图标与地图 UI 为主，可用图标库加快产出",
+    "notes": "Google Play 官方中文描述（POP GAMES，com.i89trillion.simulation.cash，更新 2026-12-25）：从后巷车库起家打造成万亿美元财团；街头打拼、地下财团、暗影帝国三阶段；六大区域在互动地图解锁资产；雇经理离线收入；实时股市快讯；黑卡升级；声望重置 复核Google Play：POP GAMES、含广告和内购；页面显示12月26日更新。",
+    "cost_score": 2.75,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "点屏赚第一桶金，投资街边生意（修车铺、改装厂、夜总会、货运），用收益解锁新区域与资产、雇经理实现离线自动收入，进股市看行情交易，遇到瓶颈就声望重置换永久倍率，向万亿财团推进。",
+    "highlights": [
+      "每拥有一项资产就在地图上点亮一处据点，版图扩张反馈直观",
+      "离线收益加经理自动入账，回访即有一大笔现金的放置爽感",
+      "声望重置把重来变成正向循环，每轮扩张更快",
+      "股市快讯与行情变化带来一点策略感，区别于纯点点点"
+    ],
+    "innovations": [
+      "把地下财团与暗影帝国的灰产叙事套进放置帝国模板，用黑卡升级为暗影之钥做身份升级线"
+    ],
+    "target_user": "25–45 岁男性放置与模拟经营用户，偏好财富题材（推断）",
+    "monetization": "IAA 加 IAP 混合：离线收益翻倍、加速看激励视频，去广告与礼包内购；商店描述含广告（推断）",
+    "lifecycle": "2026-12 上线美区免费新游榜 #79，属新品起量期，放置类可长线靠版本更新维持"
+  },
+  "clone": {
+    "verdict": "换肤",
+    "rationale": "放置帝国是海外最成熟的模板，数值与 UI 都有现成套件；差异化只在题材与叙事，换题材即可快速复刻，但该赛道买量与留存门槛都很高。",
+    "suggestions": [
+      "题材换成夜市摊到餐饮集团或小作坊到芯片厂，用本土商业叙事",
+      "把声望重置改成上市与分拆，用金融事件替代抽象倍率",
+      "股市系统做成简化的行业指数，降低理解门槛"
+    ],
+    "risks": [
+      "放置类买量成本与留存门槛高，头部产品占据用户心智",
+      "地下财团叙事在部分区域有合规与年龄分级风险",
+      "同题材放置产品极多"
+    ],
+    "effort": "25–40 人日（1 前端 + 1 美术 + 1 数值策划）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "点点点买资产再离线躺着赚的即时满足与掌控感对男性放置用户成立，但本作 12 月 25 日才更新、单日新游榜 #79，留存未验证"
+        },
+        {
+          "lens": "用户",
+          "text": "规则零教学（点屏赚钱、投资升级），放置模板认知成熟；去掉富豪叙事，变现金额带来的爽感会打折"
+        },
+        {
+          "lens": "业务",
+          "text": "离线收益加经理加声望重置是可直接复用的数值框架，接进自有产品的养成或赛季系统改动量小"
+        },
+        {
+          "lens": "业务",
+          "text": "若自有产品线含模拟经营，这套三阶段资产扩张模板能快速撑起长线目标；不做则缺一个可长期挂机复访的体系"
+        }
+      ],
+      "how": [
+        "把经理离线收益与声望重置两段数值做成现有产品的挂机模块，一周看回访与留存",
+        "用资产点亮地图的版式做进度可视化 A/B，对比纯数字进度条的次留"
+      ],
+      "gain": [
+        "拿到一套成熟的放置数值骨架（倍率、离线、重置）",
+        "验证离线收益对次日回访的拉升幅度",
+        "沉淀资产地图点亮的进度表现组件",
+        "省掉一轮付费点（翻倍、加速）的定价试错"
+      ]
+    },
+    "opportunity": {
+      "fit": "不建议接触",
+      "points": [
+        "POP GAMES 为发行方、i89trillion 为研发方，自研自发为主，无公开联运需求",
+        "放置品类竞争激烈，值得关注其数值与买量素材而非合作"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "银行理财用户教育",
+          "how": "把三阶段资产换成储蓄、投资、配置，用声望重置讲复利概念"
+        }
+      ]
+    },
+    "summary": "放置数值骨架可复用，题材叙事可换"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play 官方商店页（com.i89trillion.simulation.cash，POP GAMES）描述：从后巷车库起家，街头打拼、地下财团、暗影帝国三阶段，六大区域互动地图，经理离线收入，实时股市，声望重置",
+      "level": "confirmed"
+    },
+    {
+      "claim": "WorkBuddy原采样为12月25日，当前官店页面为12月26日；采样时间不同。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "2026-12-28 美区 Google Play 免费新游榜第 79 名",
+      "level": "confirmed"
+    },
+    {
+      "claim": "引擎为 Unity、变现结构含激励视频翻倍与内购为推断",
+      "level": "inferred"
+    },
+    {
+      "claim": "复核Google Play：POP GAMES、含广告和内购；页面显示12月26日更新。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.i89trillion.simulation.cash"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Cash_Empire_47bf83",
+  "actual_researcher": "WorkBuddy"
+}

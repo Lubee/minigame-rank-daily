@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "name": "Stitch Yarn: Cozy Dress Up",
+  "updated_at": "2026-12-29",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "LoveColoring Game",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 84
+    },
+    "platform_app_ids": {
+      "android": "com.stitch.yarn.cozy.dress.up.free.games"
+    },
+    "first_seen": "2026-12-28",
+    "appearances": 1,
+    "best_rank": 84,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity（推断）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "毛线针脚像素填色，柔和手作质感，换装角色立绘",
+    "dims": {
+      "engine": 2,
+      "art": 4,
+      "anim": 2,
+      "physics": 1,
+      "logic": 2,
+      "data": 3,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "art": "每套服饰都是独立的像素针脚图与角色立绘，并有发型发色肤色眼瞳选项，美术量大",
+      "data": "衣橱按关卡解锁，服饰与配饰构成收集与换装两套数据",
+      "logic": "填色规则极简，复杂度全在关卡图案数据而非程序"
+    },
+    "asset_notes": "服饰图案是核心资产，可用工具批量生成像素图再人工修",
+    "notes": "Google Play 官方中文描述（LoveColoring Game，开发者 CHEN CHENGDONG，com.stitch.yarn.cozy.dress.up.free.games，更新 2026-12-24）：选毛线颜色点对应数字方格，毛线球飞入成针脚纹理，双指缩放，提示找缺失针脚，每色完成有缝纫音效；每过一关解锁一件服饰（礼服、鞋、珠宝、包、翅膀），可试穿搭配、换发型发色肤色瞳色、保存造型为图片、自动存档 独立复核Google Play US及AppAgg；官店缓存显示12月20日更新，AppAgg较新版本1.0.2.4为12月28日；日期取样不同，广告点位未实测。",
+    "cost_score": 2.12,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "按数字选对应颜色的毛线，点击格子填满针脚，直到整件礼服织完；每过一关把织好的服饰收进衣橱，再给角色试穿搭配并保存造型。",
+    "highlights": [
+      "毛线球飞入、针脚填充的触感与缝纫音效，完成每种颜色都有听觉奖励",
+      "织出来的衣服真的能穿上，把填色成果接到换装出口",
+      "衣橱按关卡解锁，收集与搭配形成长线动力",
+      "双指缩放看细节，像素加毛线纹理的手作感"
+    ],
+    "innovations": [
+      "把数字填色的完成物变成角色可穿服饰，让涂色游戏有了换装展示的出口"
+    ],
+    "target_user": "女性向，成人填色与换装爱好者，25–45 岁（推断）",
+    "monetization": "推断 IAA（提示、加时看激励视频）加服饰或去广告内购",
+    "lifecycle": "2026-12 更新版本，美区免费新游榜 #84，属新品；填色与换装属长青女性向品类（推断）"
+  },
+  "clone": {
+    "verdict": "换肤",
+    "rationale": "数字填色与换装的框架完全成熟，核心资产是大量服饰图案，美术量决定关卡数；玩法本身无壁垒，换题材与画风即可，但美术投入是本作最大成本。",
+    "suggestions": [
+      "把毛线针脚换成十字绣、马赛克拼贴或珐琅点蓝，做工艺差异化",
+      "题材换成汉服或民族服饰图鉴，用文化收集替代通用礼服",
+      "加入设计投稿功能让玩家自画图案，以 UGC 换内容量"
+    ],
+    "risks": [
+      "服饰图案美术量大，产出与更新成本高",
+      "填色品类极度饱和，买量成本高",
+      "部分服饰造型可能涉他人 IP，需规避"
+    ],
+    "effort": "20–35 人日（1 前端 + 2 美术）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "填色的安静节奏加织完能穿的成果展示，兼有解压与收集，适合女性向长线留存，但本作单日新游榜 #84，留存未验证"
+        },
+        {
+          "lens": "用户",
+          "text": "按数字填色零学习成本；去掉毛线与换装展示的成果出口，用户完成动力会明显下降"
+        },
+        {
+          "lens": "业务",
+          "text": "数字填色解锁服饰再换装展示的三段式可直接搬进自有产品的装扮或收集线，前端实现简单"
+        },
+        {
+          "lens": "业务",
+          "text": "若自有产品线含女性向装扮，这套成果出口能把填色从一次性内容变成收集系统；不做则内容消耗快、留存难"
+        }
+      ],
+      "how": [
+        "把填色解锁服饰再试穿搬进自有产品装扮线，做一期主题服饰活动，看解锁完成率",
+        "把针脚替换为本地工艺（十字绣、点蓝）做两套图样，小样本测审美偏好"
+      ],
+      "gain": [
+        "获得填色解锁加换装展示的现成收集框架",
+        "验证工艺题材图样的点击偏好，降低美术试错",
+        "复用自动存档与缩放交互等体验细节",
+        "避免直接采购大量通用礼服素材"
+      ]
+    },
+    "opportunity": {
+      "fit": "不建议接触",
+      "points": [
+        "LoveColoring 为个人或小团队自研自发，无联运需求",
+        "美术资源自产自用，无授权空间"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "汉服或文创品牌联名",
+          "how": "把关卡换成品牌服饰图样，织完可领同款优惠券"
+        }
+      ]
+    },
+    "summary": "填色解锁换装的三段式可搬进装扮线"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play 官方描述：选毛线颜色点击对应数字方格、毛线球飞入形成针脚纹理、双指缩放、提示找缺失针脚、每色完成有缝纫音效；每过一关解锁一件服饰，可试穿搭配、改发型发色肤色瞳色、保存造型",
+      "level": "confirmed"
+    },
+    {
+      "claim": "开发者信息为 CHEN CHENGDONG（LoveColoring Game），商店更新日期 2026 年 12 月 24 日",
+      "level": "confirmed"
+    },
+    {
+      "claim": "2026-12-28 美区 Google Play 免费新游榜第 84 名",
+      "level": "confirmed"
+    },
+    {
+      "claim": "引擎为 Unity、变现以 IAA 为主为推断",
+      "level": "inferred"
+    },
+    {
+      "claim": "独立复核Google Play US及AppAgg；官店缓存显示12月20日更新，AppAgg较新版本1.0.2.4为12月28日；日期取样不同，广告点位未实测。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.stitch.yarn.cozy.dress.up.free.games",
+    "https://appagg.com/android-games/casual/stitch-yarn-cozy-dress-up-46146634.html?hl=en"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Stitch_Yarn_Cozy_Dress_Up_d8462e",
+  "actual_researcher": "WorkBuddy"
+}

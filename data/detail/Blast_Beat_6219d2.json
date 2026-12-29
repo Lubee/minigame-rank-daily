@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "name": "Blast Beat",
+  "updated_at": "2026-12-29",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "FourM Inc.",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 69
+    },
+    "platform_app_ids": {
+      "android": "jp.fourm.blastbeat"
+    },
+    "first_seen": "2026-12-28",
+    "appearances": 1,
+    "best_rank": 69,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎可靠证据）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "原创卡通积木建筑（描述或原型推断，未核实际截图）",
+    "dims": {
+      "engine": 3,
+      "art": 3,
+      "anim": 3,
+      "physics": 4,
+      "logic": 3,
+      "data": 3,
+      "server": 1,
+      "audio": 3
+    },
+    "dim_notes": {
+      "engine": "虚拟关卡、相机和交互",
+      "art": "原创卡通积木建筑",
+      "anim": "碎块和过关表现",
+      "physics": "仅虚拟积木坍塌模拟",
+      "logic": "关卡判定与反馈",
+      "data": "少量可重玩的结构关卡",
+      "server": "单机原型",
+      "audio": "虚拟积木碰撞和结算音"
+    },
+    "asset_notes": "原创卡通积木建筑；按原创最小原型估计，不下载图。",
+    "notes": "原型成本估算不是原作工程实测；原作引擎、性能和实际平台实现未经验证。",
+    "cost_score": 2.88,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "官方描述在3D游戏画面点击虚拟建筑投放道具，拖动观察环境，按下虚拟触发按钮观看场景变化，完成关卡后进入下一关。实际关卡通过阈值、限制数量和评分未公开。",
+    "highlights": [
+      "观察、投放、触发形成短回合",
+      "虚拟结构变化提供即时反馈",
+      "结果可由关卡目标清晰表达"
+    ],
+    "innovations": [
+      "将观察视角和短回合虚拟结构反馈结合。"
+    ],
+    "target_user": "喜欢轻松物理模拟、积木消除和游戏特效的玩家",
+    "monetization": "Google Play标注含广告；具体触发方式未核。",
+    "lifecycle": "商店介绍逐关推进，更新于2026-12-08；第三方发现日期有差异，不作精确首发结论。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "可研究无现实对象的虚拟积木拆解与反馈，避免真正破坏技术。",
+    "suggestions": [
+      "用抽象软积木和虚拟消除按钮表达物理乐趣",
+      "限定物体数与反馈时长，避免低端机掉帧",
+      "以消除数量等抽象游戏条件测试通关清晰度"
+    ],
+    "risks": [
+      "虚拟刚体数量过多会卡顿",
+      "物理结果难预测会影响公平性"
+    ],
+    "effort": "18–28人日（抽象卡通积木消除原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "操作少，短回合反馈直观"
+        },
+        {
+          "lens": "用户",
+          "text": "观察结果有可重复趣味"
+        },
+        {
+          "lens": "业务",
+          "text": "抽象积木可复用现有虚拟物理模块"
+        },
+        {
+          "lens": "业务",
+          "text": "性能压力需通过固定少量对象验证"
+        }
+      ],
+      "how": [
+        "做无现实对象的5个抽象积木关卡，记录完成时长",
+        "对比一次反馈和分步消除，测低端机帧率及重玩"
+      ],
+      "gain": [
+        "明确虚拟物理反馈价值",
+        "沉淀低对象量方案",
+        "获得短关样本",
+        "控制素材与性能成本"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "FourM Inc.为官方页面披露主体，未取得合作意愿或授权证据。",
+        "仅供玩法/产品研究，是否有合作机会需要另行核实。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "抽象软积木消除",
+          "how": "使用非现实积木形状和虚拟消除规则"
+        }
+      ]
+    },
+    "summary": "可研究无现实对象的虚拟积木拆解与反馈，避免真正破坏技术。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "2026-12-29 实读官方商品描述与身份： 官方Google Play、AppBrain同包名；含广告；未安装或研究现实爆破。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "核心循环来自所列商店说明；未安装、试玩、观看实机视频、下载图或核广告实际触发。维度、玩法亮点、成本与商业建议为推断。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?gl=us&id=jp.fourm.blastbeat",
+    "https://www.appbrain.com/app/blast-beat/jp.fourm.blastbeat"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Blast_Beat_6219d2",
+  "actual_researcher": "Dot"
+}

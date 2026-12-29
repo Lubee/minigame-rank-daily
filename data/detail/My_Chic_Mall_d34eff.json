@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "name": "My Chic Mall",
+  "updated_at": "2026-12-29",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Luminora Interactive Group Limited",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 48
+    },
+    "platform_app_ids": {
+      "android": "com.tomato.and.mychicmall"
+    },
+    "first_seen": "2026-12-28",
+    "appearances": 1,
+    "best_rank": 48,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎可靠证据）",
+    "engine_evidence": "inferred",
+    "dimension": "2D+3D混合",
+    "art_style": "多店面、服装、家具和装扮大量资产（描述或原型推断，未核实际截图）",
+    "dims": {
+      "engine": 3,
+      "art": 5,
+      "anim": 3,
+      "physics": 1,
+      "logic": 4,
+      "data": 4,
+      "server": 2,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "商店、角色和经营UI",
+      "art": "多店面、服装、家具和装扮大量资产",
+      "anim": "顾客员工与装扮反馈",
+      "physics": "非核心物理",
+      "logic": "不同店铺经济与人员成长",
+      "data": "商品、经营等级和存档",
+      "server": "本地原型，原作存档服务未知",
+      "audio": "商场和结算提示"
+    },
+    "asset_notes": "多店面、服装、家具和装扮大量资产；按原创最小原型估计，不下载图。",
+    "notes": "原型成本估算不是原作工程实测；原作引擎、性能和实际平台实现未经验证。",
+    "cost_score": 3.0,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "从小型快餐店起步，逐步经营商场的其他商铺，发展精品店、玩具店等，招募及培养员工，配置服装、住宅和商店装饰；闲置经营推动扩张。顾客结算、单店胜负和经济平衡具体规则待核。",
+    "highlights": [
+      "从小店到大型商场的可视化扩张",
+      "经营与穿搭、住宅装修形成不同目标",
+      "员工培养为放置经营提供长期成长"
+    ],
+    "innovations": [
+      "把商业经营与个人时尚及住宅布置结合。"
+    ],
+    "target_user": "喜欢装扮、经营、放置的玩家",
+    "monetization": "Google Play标明含广告与内购，含随机内购项提示；具体广告位及收费平衡未实测。",
+    "lifecycle": "多店扩张、团队和收藏。商店评论出现保存与联网重置投诉，为个别反馈不是普遍结论。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "值得抽取开店到升级的经营闭环，不复制大型内容量。",
+    "suggestions": [
+      "只做单种快餐和两级商铺原型",
+      "把装扮放为纯虚拟解锁，避免随机付费",
+      "先验证存档，测试断线恢复及经营收益一致性"
+    ],
+    "risks": [
+      "完整商场加装扮美术量高",
+      "公开评论反馈存档故障和收费压力，需避免同类体验问题"
+    ],
+    "effort": "30–45人日（单店到双店小原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "可视化扩张容易看到长期进度"
+        },
+        {
+          "lens": "用户",
+          "text": "经营间隙装扮有附加动机"
+        },
+        {
+          "lens": "业务",
+          "text": "单店经营可复用低复杂度经济组件"
+        },
+        {
+          "lens": "业务",
+          "text": "全面经营+装扮制作负担较高，先验证核心"
+        }
+      ],
+      "how": [
+        "用食物单店原型测顾客完成到升级的时间",
+        "离线/恢复做20次存档回归，测试自愿倍增收益是否破坏节奏"
+      ],
+      "gain": [
+        "复用商店经营模块",
+        "识别装扮附加价值",
+        "减少大体量素材成本",
+        "在测试阶段提前发现存档问题"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Luminora Interactive Group Limited为官方页面披露主体，未取得合作意愿或授权证据。",
+        "仅供玩法/产品研究，是否有合作机会需要另行核实。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "原创街区小店",
+          "how": "以一种小店经营、逐步添置装饰替代全商场"
+        }
+      ]
+    },
+    "summary": "值得抽取开店到升级的经营闭环，不复制大型内容量。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "2026-12-29 实读官方商品描述与身份： Google Play 公开页标记Contains ads/In-app purchases；2026-12-10更新；评论仅作为风险线索。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "核心循环来自所列商店说明；未安装、试玩、观看实机视频、下载图或核广告实际触发。维度、玩法亮点、成本与商业建议为推断。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.tomato.and.mychicmall&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "My_Chic_Mall_d34eff",
+  "actual_researcher": "Dot"
+}

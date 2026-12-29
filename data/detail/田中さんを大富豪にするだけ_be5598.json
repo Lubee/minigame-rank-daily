@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "name": "田中さんを大富豪にするだけ",
+  "updated_at": "2026-12-29",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "BAROWS Inc",
+    "category_l1": "ゲーム",
+    "category_l2": "",
+    "boards": [
+      "ios/日区免费榜"
+    ],
+    "ranks": {
+      "ios/日区免费榜": 87
+    },
+    "platform_app_ids": {
+      "ios": "6755099891"
+    },
+    "first_seen": "2026-12-09",
+    "appearances": 1,
+    "best_rank": 87,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎可靠证据）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "原创人物、道具和场景（描述或原型推断，未核实际截图）",
+    "dims": {
+      "engine": 2,
+      "art": 3,
+      "anim": 2,
+      "physics": 1,
+      "logic": 3,
+      "data": 3,
+      "server": 4,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "点击与离线事件",
+      "art": "原创人物、道具和场景",
+      "anim": "扭转事件及离线收益反馈",
+      "physics": "普通点击，无复杂物理",
+      "logic": "资源、等级和离线惩罚",
+      "data": "经济成长表与道具",
+      "server": "原版真实礼品/账号服务成本；原型不接外部奖励",
+      "audio": "点击和资源反馈"
+    },
+    "asset_notes": "原创人物、道具和场景；按原创最小原型估计，不下载图。",
+    "notes": "原型成本估算不是原作工程实测；原作引擎、性能和实际平台实现未经验证。",
+    "cost_score": 2.5,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "通过工作和游戏内随机事件赚取G，点按排除骚扰者保护田中；离线时出现票券，等级越高越容易积累，鼠害会消损失部分票券，道具改善积累。官方宣称票券可兑换数字礼品或参与抽奖，但资格、概率、兑现及广告方式未验证。",
+    "highlights": [
+      "离线收益与损失使玩家有回访理由",
+      "保护角色与经营等级组合",
+      "原版外部礼品作为额外目标，但不适合直接移植"
+    ],
+    "innovations": [
+      "通过离线积累与保护事件把点击经营结合在一个人物成长主题中。"
+    ],
+    "target_user": "放置经营和奖励收集兴趣玩家",
+    "monetization": "免费；官方介绍真实礼品兑换与抽奖，具体商业来源、广告和真实性未核。",
+    "lifecycle": "等级与道具形成长期积累；2026-02-23上架，10-06更新。"
+  },
+  "clone": {
+    "verdict": "不建议",
+    "rationale": "仅借鉴离线角色照料，避免真实礼品、随机奖励兑现及其合规成本。",
+    "suggestions": [
+      "将收益限定为纯虚拟进度，不接现金礼品与抽奖",
+      "测试离线进度和保护事件的回访率",
+      "减少离线损失的惩罚性，保持轻松体验"
+    ],
+    "risks": [
+      "真实兑换涉及支付、履约及合规，当前不做",
+      "离线累积损失若不透明会产生强负反馈"
+    ],
+    "effort": "15–24人日（纯虚拟成长原型，不含外部兑换）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "离线有结果，回到游戏有任务"
+        },
+        {
+          "lens": "用户",
+          "text": "角色照料可做短时轻互动"
+        },
+        {
+          "lens": "业务",
+          "text": "仅虚拟进度时可复用现有放置存档"
+        },
+        {
+          "lens": "业务",
+          "text": "原版外部奖励体系有额外风险，明确剔除"
+        }
+      ],
+      "how": [
+        "测试纯虚拟金币、成长等级与轻量照料能否形成主动回访",
+        "对比无惩罚与轻提醒版本的次日回访，禁止真实奖励"
+      ],
+      "gain": [
+        "验证短会话放置循环",
+        "沉淀离线存档测算",
+        "控制奖励合规风险",
+        "保留角色反馈不依赖现金"
+      ]
+    },
+    "opportunity": {
+      "fit": "不建议接触",
+      "points": [
+        "BAROWS Inc为官方页面披露主体，未取得合作意愿或授权证据。",
+        "仅供玩法/产品研究，是否有合作机会需要另行核实。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "原创虚拟宠物照料",
+          "how": "把保护事件与虚拟道具、角色成长结合"
+        }
+      ]
+    },
+    "summary": "仅借鉴离线角色照料，避免真实礼品、随机奖励兑现及其合规成本。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "2026-12-29 实读官方商品描述与身份： iTunes id6755099891；BAROWS Inc；现实礼品宣称来自官方但未实测；不建议复制。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "核心循环来自所列商店说明；未安装、试玩、观看实机视频、下载图或核广告实际触发。维度、玩法亮点、成本与商业建议为推断。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://apps.apple.com/jp/app/%E7%94%B0%E4%B8%AD%E3%81%95%E3%82%93%E3%82%92%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AB%E3%81%99%E3%82%8B%E3%81%A0%E3%81%91/id6755099891?uo=4",
+    "https://itunes.apple.com/lookup?id=6755099891&country=jp"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "田中さんを大富豪にするだけ_be5598",
+  "actual_researcher": "Dot"
+}

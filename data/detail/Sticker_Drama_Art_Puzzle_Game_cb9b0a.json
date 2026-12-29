@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "name": "Sticker Drama:Art Puzzle Game",
+  "updated_at": "2026-12-29",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Art Coloring Group",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 94
+    },
+    "platform_app_ids": {
+      "android": "com.jigsaw.sticker.drama"
+    },
+    "first_seen": "2026-12-28",
+    "appearances": 1,
+    "best_rank": 94,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity（推断）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "手绘漫画插画，贴纸与多层画面，短剧式分镜",
+    "dims": {
+      "engine": 2,
+      "art": 4,
+      "anim": 3,
+      "physics": 1,
+      "logic": 2,
+      "data": 2,
+      "server": 1,
+      "audio": 3
+    },
+    "dim_notes": {
+      "art": "每关多张手绘插画与贴纸、多层揭晓，且要配短片结局，美术与动画量最大",
+      "anim": "轮廓消失、贴纸弹出与片尾短动画需要动效",
+      "audio": "配乐随剧情情绪变化，属定制音频投入",
+      "logic": "拖放匹配规则极简，复杂度在剧情编排而非程序"
+    },
+    "asset_notes": "手绘插画加贴纸与短片动画，内容型资产，单价高、消耗快",
+    "notes": "Google Play 官方中文描述（Art Coloring Group，com.jigsaw.sticker.drama，更新 2026-12-24）：滑动贴纸、找白色轮廓、拖放到位，轮廓消失贴纸弹出；拼完一层出现新一层揭示剧情转折；拼完自动播放短片揭晓结局；多难度、手绘漫画风；同题材竞品有 Jigsaw Art Master: Drama Story 独立复核AppBrain同包同主体商店资料，拖放贴纸还原剧情并播放结局短片、1.0.2、12月24日更新；实际官店本次访问受限。",
+    "cost_score": 2.25,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "阅读短剧式插画（母亲与女儿寒夜取暖、发现背叛等），把散落贴纸拖到画面里匹配的白色轮廓上，拼完一层揭示新一层情节，最终自动播放短片揭晓结局。",
+    "highlights": [
+      "每贴对一张贴纸轮廓就消失并弹出，逐块补齐的满足感",
+      "多层揭晓的反转钩子：以为拼完了却又出现新画面",
+      "拼完触发短片结局，把拼图结果兑成剧情奖励",
+      "情绪化剧情与配乐变化，配合特写式漫画美术"
+    ],
+    "innovations": [
+      "把贴纸书匹配与短剧反转叙事结合，用拼图进度做剧情解锁节奏"
+    ],
+    "target_user": "女性向，爱短剧与手账贴纸的 20–40 岁用户（推断）",
+    "monetization": "推断 IAA（提示、自动完成、体力）加章节内购或去广告",
+    "lifecycle": "2026-12 更新版本，美区免费新游榜 #94，属新品；剧情类内容消耗快，需持续出故事（推断）"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "贴纸匹配本身只是低门槛拼图，真正的结构点是拼图解锁短剧反转；照抄故事与画风会撞其内容品牌，值得改造的是拼图节奏等于剧情节奏这套编排方法。",
+    "suggestions": [
+      "把题材换成本土短剧母题（婆媳、职场逆袭、年代爱情），用熟悉的情绪梗",
+      "加入结局选择分支，让玩家贴完决定故事走向",
+      "用真人照片转手绘风替代纯手绘，提高内容产出速度"
+    ],
+    "risks": [
+      "剧情类内容消耗快，持续产出成本高",
+      "狗血或出轨题材在部分渠道有内容尺度顾虑",
+      "贴纸拼图同题材竞品已出现"
+    ],
+    "effort": "30–50 人日（1 前端 + 2 美术 + 1 文案）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "短剧式反转情绪加贴纸拼图的双重钩子对女性向用户成立，但本作仅单日新游榜 #94，留存与付费都未验证"
+        },
+        {
+          "lens": "用户",
+          "text": "拖放贴纸的操作全用户零学习成本；若剥离故事情绪，拼图本身就没有任何壁垒"
+        },
+        {
+          "lens": "业务",
+          "text": "拼图节奏等于剧情解锁节奏的编排方法可移植到自有产品的剧情或活动叙事，但需重做内容"
+        },
+        {
+          "lens": "业务",
+          "text": "若自有产品线有女性向或剧情向内容，这套低门槛讲故事的方法能拉高完播与分享；不做则仍靠长文本讲故事"
+        }
+      ],
+      "how": [
+        "用拼图解锁短剧的形式给现有剧情内容做一期活动，观察完播率与分享",
+        "做一个本土母题的三层反转样片，小样本测话题度"
+      ],
+      "gain": [
+        "获得多层揭晓加短片结局的剧情编排模板",
+        "低成本验证短剧母题在自有女性向用户中的完播与分享",
+        "沉淀贴纸匹配的拖放交互组件",
+        "规避纯手绘内容的高产出成本"
+      ]
+    },
+    "opportunity": {
+      "fit": "不建议接触",
+      "points": [
+        "Art Coloring Group 自研自发，尚未形成现象级产品，无联运需求",
+        "故事与画风自持，无授权换皮空间"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "品牌剧情广告",
+          "how": "把贴纸拼图做成品牌微短剧互动，拼完揭晓产品彩蛋"
+        }
+      ]
+    },
+    "summary": "拼图节奏等于剧情解锁的编排可移植"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play 官方描述：滑动贴纸找白色轮廓拖放到正确位置，轮廓消失贴纸弹出；拼完一层出现新一层揭示剧情转折；拼完自动播放短片揭晓结局；多难度、手绘漫画风",
+      "level": "confirmed"
+    },
+    {
+      "claim": "商店更新日期 2026 年 12 月 24 日，开发者联系邮箱为 alexanderfeng850214@gmail.com",
+      "level": "confirmed"
+    },
+    {
+      "claim": "2026-12-28 美区 Google Play 免费新游榜第 94 名",
+      "level": "confirmed"
+    },
+    {
+      "claim": "引擎为 Unity、变现以 IAA 为主为推断",
+      "level": "inferred"
+    },
+    {
+      "claim": "独立复核AppBrain同包同主体商店资料，拖放贴纸还原剧情并播放结局短片、1.0.2、12月24日更新；实际官店本次访问受限。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.jigsaw.sticker.drama",
+    "https://www.appbrain.com/app/sticker-drama%EF%BC%9Aart-puzzle-game/com.jigsaw.sticker.drama"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Sticker_Drama_Art_Puzzle_Game_cb9b0a",
+  "actual_researcher": "WorkBuddy"
+}

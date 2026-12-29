@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "name": "推球上山",
+  "updated_at": "2026-12-29",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "北京银光互娱科技有限公司",
+    "category_l1": "",
+    "category_l2": "",
+    "boards": [
+      "douyin/新游榜"
+    ],
+    "ranks": {
+      "douyin/新游榜": 43
+    },
+    "platform_app_ids": {},
+    "first_seen": "2026-12-28",
+    "appearances": 1,
+    "best_rank": 43,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未披露）",
+    "engine_evidence": "inferred",
+    "dimension": "未知",
+    "art_style": "榜单图标之外未实测",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 2,
+      "logic": 2,
+      "data": 3,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "logic": "点击训练、推球取得奖杯并购买石球的成长闭环，具体公式待核",
+      "data": "奖杯与石球收益循环需调整",
+      "physics": "实际推球方式未披露，不假定刚体模拟"
+    },
+    "asset_notes": "角色、石球与训练上山场景为题材推断，素材量未知",
+    "notes": "引力引擎同名同主体北京银光互娱科技有限公司，12月29日新游榜第8；官方榜单简述确认点击训练、推球获奖杯并购买石球提高训练效率。未实机，以上成本为原型估算。",
+    "cost_score": 2.0,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "点击屏幕进行肌肉训练，推球上山取得奖杯，花奖杯购买石球以提高训练效率，再循环强化。具体推球操作与失败条件待实机。",
+    "highlights": [
+      "点击训练让实力累积，可用下一次推球表现呈现成长",
+      "推球取得奖杯后兑换石球，奖励直接加快后续训练"
+    ],
+    "innovations": [
+      "把训练点击、推球目标和奖杯回购效率连成短成长循环；同类点击成长常见，非独创。"
+    ],
+    "target_user": "轻度点击成长和模拟养成玩家（推断）",
+    "monetization": "未确认；可评估激励视频临时加速，但非已验证广告位。",
+    "lifecycle": "新游榜增长信号，长期留存尚未验证。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "可研究训练—挑战—奖杯—效率升级循环，而非直接复制上山题材或假定物理规则。",
+    "suggestions": [
+      "先以训练数值和挑战阈值做轻量原型",
+      "把奖杯兑换升级节奏可视化，测试短局反馈差异"
+    ],
+    "risks": [
+      "未实机，挑战方式与难度未确认",
+      "数值成长可能过快或重复"
+    ],
+    "effort": "原型估算5–10人日，待实机再评估"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "训练点击容易理解，短时形成成长感。"
+        },
+        {
+          "lens": "用户",
+          "text": "奖杯买升级形成清晰下一目标，但手感仍需验证。"
+        },
+        {
+          "lens": "业务",
+          "text": "可复用简单成长数值与点击反馈，无需先承诺复杂物理。"
+        },
+        {
+          "lens": "业务",
+          "text": "缺留存和广告证据，不宜直接定量预估收益。"
+        }
+      ],
+      "how": [
+        "先验证训练与挑战循环的原型",
+        "配置化奖杯成本和训练倍率，再测试激励加速是否合适"
+      ],
+      "gain": [
+        "减少原型开发投入",
+        "验证短循环目标感",
+        "积累成长曲线模板",
+        "避免把未验证物理机制直接写入需求"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "榜单上升值得持续观察",
+        "主体已确认，合作与真实商业数据未披露"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "轻量运动主题模拟",
+          "how": "把训练与逐步挑战更重目标结合"
+        }
+      ]
+    },
+    "summary": "有直接玩法简述支持的点击成长循环，先验证操作与数值，不声称实机或广告已确认。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "引力引擎同名同主体榜单简介支持点击训练、推球获奖杯、购买石球加快训练。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "具体引擎、操作和广告位置未披露；设计与成本为推断。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://rank.gravity-engine.com/douyin/day/",
+    "https://www.momorank.com/zh-Hant/douyin/games/98882"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "推球上山_114ffe",
+  "actual_researcher": "Dot",
+  "initial_researcher": "WorkBuddy"
+}

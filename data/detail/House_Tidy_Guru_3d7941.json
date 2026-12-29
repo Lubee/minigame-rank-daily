@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "name": "House Tidy Guru",
+  "updated_at": "2026-12-29",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "ELEVATE APPLISTR",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 78
+    },
+    "platform_app_ids": {
+      "android": "g.t.d.house.tidy.guru.ok"
+    },
+    "first_seen": "2026-12-28",
+    "appearances": 1,
+    "best_rank": 78,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎可靠证据）",
+    "engine_evidence": "inferred",
+    "dimension": "2.5D",
+    "art_style": "房间层级物品、篮子、前后画面（描述或原型推断，未核实际截图）",
+    "dims": {
+      "engine": 3,
+      "art": 4,
+      "anim": 2,
+      "physics": 1,
+      "logic": 4,
+      "data": 4,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "房间视角、缩放和平移",
+      "art": "房间层级物品、篮子、前后画面",
+      "anim": "物件自动归篮和清理反馈",
+      "physics": "遮挡选择用层级而非高复杂物理",
+      "logic": "待分类篮与有限托盘、露出约束、重玩计时",
+      "data": "房间资产与关卡可解性",
+      "server": "本地存档，部分房间联网下载",
+      "audio": "归篮与整洁前后提示"
+    },
+    "asset_notes": "房间层级物品、篮子、前后画面；按原创最小原型估计，不下载图。",
+    "notes": "原型成本估算不是原作工程实测；原作引擎、性能和实际平台实现未经验证。",
+    "cost_score": 2.62,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "点击房间中未遮挡物件装入匹配篮子；没有对应篮子时先放有限托盘，填满篮子切换下一篮，托盘的匹配物件自动转移。大场景可缩放巡览，清完某房间可比较整理前后并重玩提高时间和星级。托盘满后的具体判定未实测。",
+    "highlights": [
+      "整理前后对比使成果直观",
+      "隐藏物品揭示与分类篮规则结合",
+      "可选奖励视频扩空间或继续，官方直接披露"
+    ],
+    "innovations": [
+      "把房间寻物和有限容量分类整合成清理前后变换。"
+    ],
+    "target_user": "喜欢收纳、寻物、房间整理和轻益智的玩家",
+    "monetization": "Google Play标记含广告，官方明确可选激励视频用于额外排序空间或继续本局；广告次数和其他广告位未验证。",
+    "lifecycle": "不同房间、重玩时间与星级；本地存档，部分版本需联网加载后续房间。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "房间美术成本较高，先验证遮挡寻物与有限槽位是否互补。",
+    "suggestions": [
+      "做2个原创房间、5种篮子和20个物件",
+      "用简单遮挡层与物品点击边界，避免需要复杂3D",
+      "明确托盘容量并测试扩空间/继续的可选激励视频"
+    ],
+    "risks": [
+      "遮挡点难点击会增加误触",
+      "房间素材量及下载后续关卡需控制首包"
+    ],
+    "effort": "20–35人日（两类房间原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "前后对比赋予清理成就感"
+        },
+        {
+          "lens": "用户",
+          "text": "物品遮挡和托盘让选择更有意义"
+        },
+        {
+          "lens": "业务",
+          "text": "有限槽位与现有益智项目有复用机会"
+        },
+        {
+          "lens": "业务",
+          "text": "官方已披露激励视频对应空间/继续场景，有明确可验证的IAA假设"
+        }
+      ],
+      "how": [
+        "做两房间的有无整理前后对比测试",
+        "记录托盘满、扩槽与继续按钮的点击及完成率，失败恢复不重复发奖"
+      ],
+      "gain": [
+        "可复用分类槽位",
+        "确认房间密度与误触风险",
+        "获得自愿激励位实验依据",
+        "控制房间画面及下载成本"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "ELEVATE APPLISTR为官方页面披露主体，未取得合作意愿或授权证据。",
+        "仅供玩法/产品研究，是否有合作机会需要另行核实。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "原创仓库清理",
+          "how": "把房间物件换为虚构仓库货物，保留归篮及前后反馈"
+        }
+      ]
+    },
+    "summary": "房间美术成本较高，先验证遮挡寻物与有限槽位是否互补。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "2026-12-29 实读官方商品描述与身份： Google Play官方介绍可选奖励视频扩槽或继续；含广告；2026-12-28更新。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "核心循环来自所列商店说明；未安装、试玩、观看实机视频、下载图或核广告实际触发。维度、玩法亮点、成本与商业建议为推断。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=g.t.d.house.tidy.guru.ok&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "House_Tidy_Guru_3d7941",
+  "actual_researcher": "Dot"
+}

@@ -1506,5 +1506,77 @@
     "acceptance_stopped": true,
     "acceptance_stop_reason": "独立读取soyobus同名微信小游戏明确为移动粉碎机吞噬物件，抖音榜单仅名称主体；无双平台ID、主体或图标交叉证明，暂不归入。",
     "acceptance_task_id": "workbuddy-2026-12-28-20"
+  },
+  "糖糖创意工坊": {
+    "name": "糖糖创意工坊",
+    "rounds": {
+      "acceptance:2026-12-29:review1": {
+        "type": "acceptance_rejection",
+        "reason": "原稿明确无实际产品玩法说明，核心循环仅由名称推断。工作说明标为薄款待核。",
+        "recorded_at": "2026-12-29"
+      },
+      "acceptance:2026-12-29:review2": {
+        "type": "acceptance_rejection",
+        "reason": "精确名称及厦门喵帕鲁搜索，仅MomoRank抖音新游榜第24名；未发现同产品具体制作/操作和目标说明。",
+        "recorded_at": "2026-12-29"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "精确名称及厦门喵帕鲁搜索，仅MomoRank抖音新游榜第24名；未发现同产品具体制作/操作和目标说明。",
+    "acceptance_task_id": "workbuddy-2026-12-29-20"
+  },
+  "高中女生闯关": {
+    "name": "高中女生闯关",
+    "rounds": {
+      "acceptance:2026-12-29:review1": {
+        "type": "acceptance_rejection",
+        "reason": "原稿用其他高中女生游戏推断跑酷和换装，缺同产品操作证据。",
+        "recorded_at": "2026-12-29"
+      },
+      "acceptance:2026-12-29:review2": {
+        "type": "acceptance_rejection",
+        "reason": "精确名称仅MomoRank榜单第51名，检得樱花校园女生记等不同名称产品，不能替代本作。",
+        "recorded_at": "2026-12-29"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "精确名称仅MomoRank榜单第51名，检得樱花校园女生记等不同名称产品，不能替代本作。",
+    "acceptance_task_id": "workbuddy-2026-12-29-20"
+  },
+  "吞噬黑洞吞噬": {
+    "name": "吞噬黑洞吞噬",
+    "rounds": {
+      "acceptance:2026-12-29:review1": {
+        "type": "acceptance_rejection",
+        "reason": "原稿用其他黑洞游戏推断多人IO，缺同主体直接玩法证据。",
+        "recorded_at": "2026-12-29"
+      },
+      "acceptance:2026-12-29:review2": {
+        "type": "acceptance_rejection",
+        "reason": "检得黑洞小吞噬（厦门晨曦光年）、黑洞吞噬（深圳风雷）、黑洞吞噬一切等不同名称/主体，未确认厦门星核创域本作规则。",
+        "recorded_at": "2026-12-29"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "检得黑洞小吞噬（厦门晨曦光年）、黑洞吞噬（深圳风雷）、黑洞吞噬一切等不同名称/主体，未确认厦门星核创域本作规则。",
+    "acceptance_task_id": "workbuddy-2026-12-29-20"
+  },
+  "上车排队": {
+    "name": "上车排队",
+    "rounds": {
+      "acceptance:2026-12-29:review1": {
+        "type": "acceptance_rejection",
+        "reason": "原稿用其他Bus Jam和微信产品推断本作颜色排队规则，未证明与目标同一产品。",
+        "recorded_at": "2026-12-29"
+      },
+      "acceptance:2026-12-29:review2": {
+        "type": "acceptance_rejection",
+        "reason": "精确名和万盛旭元主体搜索未找到同产品实际说明，不能把其他Bus Jam或微信条目规则作此抖音游戏玩法。",
+        "recorded_at": "2026-12-29"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "精确名和万盛旭元主体搜索未找到同产品实际说明，不能把其他Bus Jam或微信条目规则作此抖音游戏玩法。",
+    "acceptance_task_id": "workbuddy-2026-12-29-20"
   }
 }

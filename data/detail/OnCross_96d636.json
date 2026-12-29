@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "name": "OnCross",
+  "updated_at": "2026-12-29",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Andres Arciniegas",
+    "category_l1": "游戏",
+    "category_l2": "",
+    "boards": [
+      "ios/国区免费榜"
+    ],
+    "ranks": {
+      "ios/国区免费榜": 98
+    },
+    "platform_app_ids": {
+      "ios": "1240473086"
+    },
+    "first_seen": "2026-12-27",
+    "appearances": 2,
+    "best_rank": 74,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎可靠证据）",
+    "engine_evidence": "inferred",
+    "dimension": "2D+3D混合",
+    "art_style": "识别标记与原创虚拟UI（描述或原型推断，未核实际截图）",
+    "dims": {
+      "engine": 4,
+      "art": 2,
+      "anim": 2,
+      "physics": 2,
+      "logic": 4,
+      "data": 2,
+      "server": 4,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "摄像头、颜色识别与画面叠层",
+      "art": "识别标记与原创虚拟UI",
+      "anim": "目标提示和反馈",
+      "physics": "以识别事件替代实际物理模拟",
+      "logic": "光照适应、识别稳定及虚拟计分",
+      "data": "房间参数和模式数据",
+      "server": "实时多人房间与状态同步",
+      "audio": "虚拟命中提示和提示音"
+    },
+    "asset_notes": "识别标记与原创虚拟UI；按原创最小原型估计，不下载图。",
+    "notes": "原型成本估算不是原作工程实测；原作引擎、性能和实际平台实现未经验证。",
+    "cost_score": 2.75,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "官方介绍为增强现实虚拟射击：使用红黄绿蓝圆形颜色标记用于摄像头识别，玩家创建或加入朋友的虚拟比赛，也可单人练习。识别命中、模式胜负、同步协议和失败条件未披露。",
+    "highlights": [
+      "现实图像与虚拟反馈叠加",
+      "颜色标记让目标识别不依赖复杂角色模型",
+      "单人练习和朋友房间分流"
+    ],
+    "innovations": [
+      "用实体颜色标记作为手机摄像头中的虚拟游戏目标。"
+    ],
+    "target_user": "对AR互动、朋友聚会和技术新奇体验感兴趣的玩家",
+    "monetization": "免费标价；广告/内购无直接证据。",
+    "lifecycle": "2017-05-31发布、2023-01-23版本1.2.0；旧游首次入本次候选，不视为新品。"
+  },
+  "clone": {
+    "verdict": "不建议",
+    "rationale": "多人AR依赖环境、摄像权限和同步；纯IAA小游戏首版不宜引入。",
+    "suggestions": [
+      "只保留虚拟色块识别作为独立技术可行性研究",
+      "测试不同光照和镜头下颜色识别，而非开发实际攻击功能",
+      "若需要原型，使用无现实人身目标的桌面色卡益智题"
+    ],
+    "risks": [
+      "弱光和摄像头差异影响可用性",
+      "多人房间、权限及隐私成本超出常见纯IAA原型"
+    ],
+    "effort": "35–60人日（独立虚拟识别与联机原型估算）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "不建议搬",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "真实空间交互有新奇感"
+        },
+        {
+          "lens": "用户",
+          "text": "需要额外准备和权限，首次体验门槛高"
+        },
+        {
+          "lens": "业务",
+          "text": "颜色识别可作技术观察，与主线游戏不强耦合"
+        },
+        {
+          "lens": "业务",
+          "text": "多人AR开发与设备兼容成本不适合近期纯IAA立项"
+        }
+      ],
+      "how": [
+        "只验证无人物目标的桌面色卡识别成功率",
+        "比较摄像头授权流失与纯屏幕色块方案，不立项多人玩法"
+      ],
+      "gain": [
+        "明确AR技术边界",
+        "避免过度联机开发",
+        "保留颜色识别的可复用认知",
+        "形成隐私和设备兼容清单"
+      ]
+    },
+    "opportunity": {
+      "fit": "不建议接触",
+      "points": [
+        "Andres Arciniegas为官方页面披露主体，未取得合作意愿或授权证据。",
+        "仅供玩法/产品研究，是否有合作机会需要另行核实。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "色卡识别教学",
+          "how": "用摄像头识别桌面卡片，触发虚拟配对反馈"
+        }
+      ]
+    },
+    "summary": "多人AR依赖环境、摄像权限和同步；纯IAA小游戏首版不宜引入。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "2026-12-29 实读官方商品描述与身份： iTunes id1240473086；2017-05-31发布；官方描述为虚拟AR娱乐，不涉及实地技术测试。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "核心循环来自所列商店说明；未安装、试玩、观看实机视频、下载图或核广告实际触发。维度、玩法亮点、成本与商业建议为推断。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://apps.apple.com/cn/app/oncross/id1240473086?uo=4",
+    "https://itunes.apple.com/lookup?id=1240473086&country=cn"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "OnCross_96d636",
+  "actual_researcher": "Dot"
+}

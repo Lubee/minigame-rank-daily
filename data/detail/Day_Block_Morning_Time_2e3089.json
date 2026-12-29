@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "name": "Day Block: Morning Time",
+  "updated_at": "2026-12-29",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "BC COMPUTERS, LLC",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 71
+    },
+    "platform_app_ids": {
+      "android": "com.daypuzzle.blocktime"
+    },
+    "first_seen": "2026-12-28",
+    "appearances": 1,
+    "best_rank": 71,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity（推断）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "极简扁平方块与闹钟界面",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 1,
+      "logic": 3,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "logic": "方块消除棋盘加闹钟触发与关卡目标，规则中等",
+      "art": "方块与简洁 UI，美术极轻",
+      "engine": "纯 2D 拼图加系统闹钟能力，实现简单"
+    },
+    "asset_notes": "几何方块与极简 UI，可程序化生成",
+    "notes": "playstoreradar 记录：BC COMPUTERS, LLC，com.daypuzzle.blocktime，风格 Block/Blast，2026-12-11 上线，无内购、含广告，累计安装极少；商店描述：把日常闹钟与方块拼图结合，不是一点就停，需要先完成解谜目标才能关闭铃声 独立复核AppInsider同包同主体商店转载，拖放方块消除行列或方区得分，达到目标关闭闹钟，也有直接关闭及跳过挑战；实际官店本次访问受限。",
+    "cost_score": 1.88,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "设置闹钟，可直接关闭或选择方块挑战；将方块拖到格网，填满行、列或方区得分，达到目标后关闭闹钟，也可跳过挑战。",
+    "highlights": [
+      "闹钟必须解题才能关的强制性，把工具变成每日一局",
+      "方块落位与清行的反馈简单直接",
+      "用起床这个刚性生活场景做复访理由"
+    ],
+    "innovations": [
+      "把 block puzzle 嵌进系统闹钟流程，用关不掉铃做行为绑定，属于工具与游戏的场景创新"
+    ],
+    "target_user": "需要提神、爱玩方块解谜的 25–45 岁用户（推断）",
+    "monetization": "商店信号为无内购、含广告，推断靠插屏与激励视频",
+    "lifecycle": "2026-12-11 上线，美区免费新游榜 #71，累计安装极少，处极早期验证（推断）"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "方块消除本身是红海，但把它作为闹钟关闭条件是一种场景改造，撬动的是每日必然触发的使用频次；在小程序端照搬系统闹钟不可行，需改造为自有提醒场景。",
+    "suggestions": [
+      "把闹钟换成自有产品里的签到、打卡或推送提醒，同样以解一局为关闭条件",
+      "方块规则简化到三十秒内可解，避免起床时烦躁",
+      "加早睡早起连续记录与轻成就，把工具用成习惯"
+    ],
+    "risks": [
+      "商店记录显示累计安装为 0 级别，需求真实性未经市场验证",
+      "闹钟权限在小游戏或小程序端受限，需改场景",
+      "方块解谜同质化严重"
+    ],
+    "effort": "10–15 人日（1 前端 + 1 美术）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "不起床铃停不了的刚性触发让工具自带每日使用理由，但本作安装量近乎为零，用户是否接受被游戏拦住起床未被验证"
+        },
+        {
+          "lens": "用户",
+          "text": "方块消除规则人人会，零学习成本；如果换成要动脑的复杂谜题，起床场景会立刻变成负担"
+        },
+        {
+          "lens": "业务",
+          "text": "必须先完成一局才能关掉提醒可搬进自有产品的每日签到与推送提醒，把提醒变成每日一局入口"
+        },
+        {
+          "lens": "业务",
+          "text": "若自有产品线做留存，这是一条不靠奖励也能拉回访的设计；不做则提醒仍是被划掉的通知"
+        }
+      ],
+      "how": [
+        "把产品内推送或提醒改为解一局即关闭，灰度一周对比点击与次日回访",
+        "做三十秒可解的极简方块原型，先测二十人起床场景接受度"
+      ],
+      "gain": [
+        "获得需完成游戏才能关闭提醒的留存机制模板",
+        "验证工具场景乘小游戏的每日触发效果",
+        "沉淀可复用的三十秒快解方块关卡",
+        "避免投入闹钟系统权限等不可行路径"
+      ]
+    },
+    "opportunity": {
+      "fit": "不建议接触",
+      "points": [
+        "BC COMPUTERS 为新入场小厂，产品极早期无联运价值",
+        "无 IP 与资产沉淀，仅值得观察闹钟加游戏的场景设计"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "早课或上班打卡",
+          "how": "把提醒关闭条件改成解一局，打卡成功才算到岗"
+        }
+      ]
+    },
+    "summary": "闹钟加方块的触发设计可搬进提醒场景"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "商店描述：Day Block: Morning Time 把日常闹钟与方块拼图结合，不是一点就停，需先完成拼图解谜目标才能关闭铃声",
+      "level": "confirmed"
+    },
+    {
+      "claim": "playstoreradar：BC COMPUTERS, LLC，com.daypuzzle.blocktime，Block/Blast 风格，2026-12-11 上线，无内购、含广告，累计安装 0 级别",
+      "level": "confirmed"
+    },
+    {
+      "claim": "2026-12-28 美区 Google Play 免费新游榜第 71 名",
+      "level": "confirmed"
+    },
+    {
+      "claim": "引擎与具体棋盘规则为推断",
+      "level": "inferred"
+    },
+    {
+      "claim": "独立复核AppInsider同包同主体商店转载，拖放方块消除行列或方区得分，达到目标关闭闹钟，也有直接关闭及跳过挑战；实际官店本次访问受限。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://playstoreradar.com/game/com.daypuzzle.blocktime",
+    "https://play.google.com/store/apps/details?id=com.daypuzzle.blocktime",
+    "https://appinsider.io/android/app/com.daypuzzle.blocktime"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Day_Block_Morning_Time_2e3089",
+  "actual_researcher": "WorkBuddy"
+}

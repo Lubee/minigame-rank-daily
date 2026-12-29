@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "name": "Lumber Day",
+  "updated_at": "2026-12-29",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Feavy Games",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 70
+    },
+    "platform_app_ids": {
+      "android": "com.lumberday.game"
+    },
+    "first_seen": "2026-12-28",
+    "appearances": 1,
+    "best_rank": 70,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎可靠证据）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "树林、设备、工人、车辆（描述或原型推断，未核实际截图）",
+    "dims": {
+      "engine": 3,
+      "art": 4,
+      "anim": 3,
+      "physics": 2,
+      "logic": 4,
+      "data": 4,
+      "server": 1,
+      "audio": 3
+    },
+    "dim_notes": {
+      "engine": "角色移动、互动范围、流程节点",
+      "art": "树林、设备、工人、车辆",
+      "anim": "砍树、搬运、设备加工",
+      "physics": "资源堆放表现",
+      "logic": "生产线、升级、员工自动化",
+      "data": "树种和价格、产线效率",
+      "server": "单机原型",
+      "audio": "砍树、加工和收款的反馈"
+    },
+    "asset_notes": "树林、设备、工人、车辆；按原创最小原型估计，不下载图。",
+    "notes": "原型成本估算不是原作工程实测；原作引擎、性能和实际平台实现未经验证。",
+    "cost_score": 3.0,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "单指移动人物接近树木采集原木，搬运到加工厂转成木板并装车出售获得资金；升级工具、容量、移动和加工速度，购买工作设备、扩展树种并招募工人自动生产。失败条件不明确，属于逐步扩张型。",
+    "highlights": [
+      "采集→搬运→加工→销售闭环明确",
+      "背负容量造成可见运输取舍",
+      "人员与机器升级逐渐减少手动工作"
+    ],
+    "innovations": [
+      "通过多工序实体运送把增量经济具象化。"
+    ],
+    "target_user": "喜欢放置经营与模拟生产的休闲玩家",
+    "monetization": "Google Play标明含广告和内购，官方回复确认存在强制广告及去广告选项；评论称频繁打断，频率是个别评论并非已验证。",
+    "lifecycle": "16类树、升级工具、产线及员工；2026-12-23更新。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "用三段物资处理和原创主题降低资源量、研究自动化成长。",
+    "suggestions": [
+      "先做采集、搬运与出售，不引入完整树种",
+      "测试搬运容量、工作距离和机器升级节奏",
+      "自愿广告置于明确收益选择，避免刚进入流程就打断"
+    ],
+    "risks": [
+      "持续移动与生产节点较多，需注意设备性能",
+      "过高升级价格和插屏频度可能伤害体验"
+    ],
+    "effort": "25–40人日（小型3D生产循环）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "生产三段操作的结果可见"
+        },
+        {
+          "lens": "用户",
+          "text": "从手动到自动化能产生长期动力"
+        },
+        {
+          "lens": "业务",
+          "text": "移动与经济事件可复用产线架构"
+        },
+        {
+          "lens": "业务",
+          "text": "官方回应与玩家投诉提示插屏策略风险"
+        }
+      ],
+      "how": [
+        "做三种资源、两台设备的15分钟测试，记录等待和搬运时长",
+        "比较仅结算奖励视频与强制广告的感受，先不制造高频打断"
+      ],
+      "gain": [
+        "获得产线节奏指标",
+        "复用容量及设备升级表",
+        "判断单指移动和自动化收益",
+        "形成广告体验风险约束"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Feavy Games为官方页面披露主体，未取得合作意愿或授权证据。",
+        "仅供玩法/产品研究，是否有合作机会需要另行核实。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "原创农场加工",
+          "how": "把采集与搬运改为虚拟蔬菜分装和配送"
+        }
+      ]
+    },
+    "summary": "用三段物资处理和原创主题降低资源量、研究自动化成长。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "2026-12-29 实读官方商品描述与身份： Google Play含广告/内购；开发者Feavy Games回复确认可移除强制广告，实际频率未核。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "核心循环来自所列商店说明；未安装、试玩、观看实机视频、下载图或核广告实际触发。维度、玩法亮点、成本与商业建议为推断。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.lumberday.game&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Lumber_Day_4f0351",
+  "actual_researcher": "Dot"
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "name": "Crossword Tiles: Word Game",
+  "updated_at": "2026-12-29",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "PlaySimple Games",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 98
+    },
+    "platform_app_ids": {
+      "android": "in.playsimple.crosswordtiles"
+    },
+    "first_seen": "2026-12-28",
+    "appearances": 1,
+    "best_rank": 98,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity 或原生（推断，PlaySimple 为主流文字游戏厂商）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "清爽扁平 UI，章节场景插画，字母块为主",
+    "dims": {
+      "engine": 2,
+      "art": 3,
+      "anim": 2,
+      "physics": 1,
+      "logic": 4,
+      "data": 3,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "logic": "填字格与字母块次数约束的组合需要关卡求解验证与词库匹配，关卡设计复杂度高",
+      "data": "数百关分章节推进，加奖励词与金币经济，属中等内容量",
+      "art": "每章场景插画与字母块 UI，美术轻但需统一风格"
+    },
+    "asset_notes": "2D UI 与章节插画，核心资产是词库与关卡数据而非美术",
+    "notes": "Google Play 英文官方描述（PlaySimple Games，in.playsimple.crosswordtiles）；iOS 版 softlaunch.games 记录 2026-12-18 首见于澳大利亚、比利时、加拿大等 14 区；玩法为滑动连接相邻字母拼词填格，字母块有使用次数、用完碎裂，数百关分章节，奖励词、提示与火箭、可旋转棋盘、无计时、可离线 复核Google Play：PlaySimple Games；连接相邻字母填词、字母次数用完碎裂、含广告内购；12月19日更新。",
+    "cost_score": 2.25,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "从一堆字母块里滑过相邻字母拼出单词，填进上方填字格；每个字母块有使用次数，用完即碎，把格子和字母块都清空即过关，难点在拼出哪些词以及次数如何分配。",
+    "highlights": [
+      "字母块次数有限、用完碎裂，把拼词变成资源分配谜题，比普通填字更有解谜感",
+      "填满格子时字母碎裂的满足反馈",
+      "主线每几关换一幅风景，进度有画面奖励",
+      "奖励词藏着额外单词，找词有回甘还能换金币"
+    ],
+    "innovations": [
+      "把填字、找词与字母块次数限制消除三合一，是近年文字游戏少见的规则组合"
+    ],
+    "target_user": "35 岁以上欧美文字解谜核心用户与通勤碎片时间玩家（推断）",
+    "monetization": "免费游玩，IAA 加提示类内购（火箭、提示消耗金币），可能含去广告",
+    "lifecycle": "PlaySimple 为老牌文字游戏厂商，新作 iOS 先行软启动；文字品类生命周期长（推断）"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "填字与找词本身成熟，真正的结构创新是字母块次数限制加碎裂，把纯拼词改成了资源解谜；照搬词库与画面会撞 PlaySimple 的品牌，值得学的是这层规则改造。",
+    "suggestions": [
+      "把字母换成汉字偏旁部首，做偏旁拼字加次数限制的中文本土版",
+      "词库按主题分章（成语、地名、菜名），做文化与知识向奖励",
+      "加入每日一词棋局加好友同一盘，用每日挑战做复访"
+    ],
+    "risks": [
+      "英文词库质量与版权是门槛，中文市场需自建词库",
+      "文字游戏买量成本高，用户群偏窄",
+      "PlaySimple 品牌与词库壁垒明显"
+    ],
+    "effort": "30–45 人日（1 前端 + 1 美术 + 1 词库与关卡）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "字母不够用的资源约束让拼词有了策略深度，比纯找词耐玩；但 iOS 版 12 月才在四国软启动，属验证数据而非已验证成功"
+        },
+        {
+          "lens": "用户",
+          "text": "填字规则跨代际认知，用户不用学；换掉英文词库与字母形式后，核心乐趣需在中文上重建"
+        },
+        {
+          "lens": "业务",
+          "text": "方块次数限制加拼词的规则骨架可移植到汉字与成语学习类产品，天然带知识属性"
+        },
+        {
+          "lens": "业务",
+          "text": "若自有产品线含教育或文字类内容，这是能同时做留存与内容壁垒的机制；不做则少了高知用户的长线内容"
+        }
+      ],
+      "how": [
+        "做一个三十关的汉字偏旁版原型，内部测次数限制是否比自由拼词带来更高次日回访",
+        "把每日一题挂进现有产品，观察连续打卡七天的用户占比"
+      ],
+      "gain": [
+        "获得可复用于汉字与成语的次数限制拼词规则模板",
+        "为教育向产品线储备一个高知用户友好的玩法",
+        "验证每日一题打卡对留存的拉动",
+        "规避直接照搬英文词库的版权与本地化风险"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "PlaySimple 为自研自发大厂，无代理需求，可作词库与机制标杆观察",
+        "其英文词库与品牌自持，无授权换皮空间"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "语文与国学启蒙",
+          "how": "把字母块换成偏旁部首，拼出成语即过关，失败时给释义提示"
+        }
+      ]
+    },
+    "summary": "次数限制拼词可做成中文偏旁变体"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play 官方描述：滑动连接相邻字母拼词填写填字格，字母块标有使用次数、用完碎裂，数百关分章节，奖励词、提示与火箭、可旋转棋盘、无计时、可离线",
+      "level": "confirmed"
+    },
+    {
+      "claim": "iOS 版由 PlaySimple Games Pte Ltd 发行，softlaunch 记录 2026-12-18 首见于澳大利亚、比利时、加拿大等 14 区",
+      "level": "confirmed"
+    },
+    {
+      "claim": "2026-12-28 美区 Google Play 免费新游榜第 98 名",
+      "level": "confirmed"
+    },
+    {
+      "claim": "引擎为 Unity 或原生、变现结构为推断",
+      "level": "inferred"
+    },
+    {
+      "claim": "复核Google Play：PlaySimple Games；连接相邻字母填词、字母次数用完碎裂、含广告内购；12月19日更新。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=in.playsimple.crosswordtiles",
+    "https://softlaunch.games/6845015863.html",
+    "https://www.puzzlegamemaster.com/crossword-tiles-word-game-answers-for-levels-1-100-playsimple"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Crossword_Tiles_Word_Game_a363ba",
+  "actual_researcher": "WorkBuddy"
+}

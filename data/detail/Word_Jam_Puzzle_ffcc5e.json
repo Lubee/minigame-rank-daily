@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "name": "Word Jam Puzzle",
+  "updated_at": "2026-12-29",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Sonat Global",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 72
+    },
+    "platform_app_ids": {
+      "android": "com.word.jam.puzzle"
+    },
+    "first_seen": "2026-12-28",
+    "appearances": 1,
+    "best_rank": 72,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎可靠证据）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "木板海洋主题与字母（描述或原型推断，未核实际截图）",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 1,
+      "logic": 4,
+      "data": 4,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "字母分层和托盘组件",
+      "art": "木板海洋主题与字母",
+      "anim": "飞入空格与清词反馈",
+      "physics": "不依赖真实物理",
+      "logic": "目标词自动分配、托盘满失败、遮挡约束",
+      "data": "词库题库、可解性及本地化",
+      "server": "单机",
+      "audio": "字母入槽、完成及失败提示"
+    },
+    "asset_notes": "木板海洋主题与字母；按原创最小原型估计，不下载图。",
+    "notes": "原型成本估算不是原作工程实测；原作引擎、性能和实际平台实现未经验证。",
+    "cost_score": 2.25,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "观察上方4组部分缺字母的主题词，从两层木板点击可见字母；适用字母进入目标词，不匹配时进入5格托盘，新的词需要字母后自动转移。词完成出现新词，清掉全部词获胜；满5个无可用字母则失败。可用扩槽、清扫、重排和磁铁等道具。",
+    "highlights": [
+      "明确5格容量压力",
+      "双层字母遮挡强化选择顺序",
+      "主题词与消除规则结合，兼具认知任务"
+    ],
+    "innovations": [
+      "把字母拼填、托盘容量和遮挡选择合为短关。"
+    ],
+    "target_user": "喜欢拼词、整理与逻辑益智的玩家",
+    "monetization": "Google Play标明含广告和内购，具体道具广告触发未证实。",
+    "lifecycle": "主题词库、逐关增加布局难度，更新于12-21。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "可将已有消除槽位与分层选择结构改为符号或中文轻题库；先测试规则可解性。",
+    "suggestions": [
+      "搭四目标、双层字母、5格托盘的20题原型",
+      "题库生成器自动校验可解并过滤歧义",
+      "用点击反馈说明自动转移和满托盘失败"
+    ],
+    "risks": [
+      "词库本地化和多解关系增加策划数据成本",
+      "大量隐藏导致玩家认为失败不可预测"
+    ],
+    "effort": "20–32人日（可解题库20题原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "拼字与托盘容量的冲突清晰"
+        },
+        {
+          "lens": "用户",
+          "text": "不断出现新词带来进度层次"
+        },
+        {
+          "lens": "业务",
+          "text": "可复用叠层选择与槽位组件"
+        },
+        {
+          "lens": "业务",
+          "text": "中英文题库必须分别验证，不能简单翻译"
+        }
+      ],
+      "how": [
+        "设计10个可解主题题并记录首失败点",
+        "测试自动送入提示和扩槽自愿视频的理解及价值"
+      ],
+      "gain": [
+        "沉淀可解性检验",
+        "积累词库生成约束",
+        "验证槽位类变种",
+        "避免大词库首版投入"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Sonat Global为官方页面披露主体，未取得合作意愿或授权证据。",
+        "仅供玩法/产品研究，是否有合作机会需要另行核实。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "中文主题字词配对",
+          "how": "将原创词库与颜色/图形槽位组合"
+        }
+      ]
+    },
+    "summary": "可将已有消除槽位与分层选择结构改为符号或中文轻题库；先测试规则可解性。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "2026-12-29 实读官方商品描述与身份： Google Play Sonat Global、含广告和内购；4目标/5托盘/两层规则来自官方文字说明。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "核心循环来自所列商店说明；未安装、试玩、观看实机视频、下载图或核广告实际触发。维度、玩法亮点、成本与商业建议为推断。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.word.jam.puzzle&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Word_Jam_Puzzle_ffcc5e",
+  "actual_researcher": "Dot"
+}

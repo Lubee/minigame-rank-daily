@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "name": "轻松解个压",
+  "updated_at": "2026-12-29",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "朝阳 张",
+    "category_l1": "游戏",
+    "category_l2": "",
+    "boards": [
+      "ios/国区免费榜"
+    ],
+    "ranks": {
+      "ios/国区免费榜": 25
+    },
+    "platform_app_ids": {
+      "ios": "6850155497"
+    },
+    "first_seen": "2026-12-28",
+    "appearances": 1,
+    "best_rank": 25,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎可靠证据）",
+    "engine_evidence": "inferred",
+    "dimension": "2.5D",
+    "art_style": "海岛与包裹、彩球及机关（描述或原型推断，未核实际截图）",
+    "dims": {
+      "engine": 2,
+      "art": 3,
+      "anim": 3,
+      "physics": 3,
+      "logic": 3,
+      "data": 3,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "滑道旋转、球运动和包裹状态",
+      "art": "海岛与包裹、彩球及机关",
+      "anim": "滚动、胶带收卷和入车反馈",
+      "physics": "球与弹簧的稳定碰撞",
+      "logic": "颜色匹配、路径约束和任务目标",
+      "data": "分机关关卡及两种模式",
+      "server": "单机原型",
+      "audio": "滚动与撕胶带的触感音"
+    },
+    "asset_notes": "海岛与包裹、彩球及机关；按原创最小原型估计，不下载图。",
+    "notes": "原型成本估算不是原作工程实测；原作引擎、性能和实际平台实现未经验证。",
+    "cost_score": 2.5,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "点击释放彩球并旋转倾斜滑道，将球引入同色快递车；利用方向杆与弹簧等机关规划路径，完成目标快递。另一模式依目标点击收卷包裹胶带，再滑动小球完成任务。具体失败条件、步数和关内顺序待验证。",
+    "highlights": [
+      "球滚落与胶带收卷是不同的即时解压反馈",
+      "颜色收集与旋转物理结合，目标清楚",
+      "快递主题将球运输解释为具体任务"
+    ],
+    "innovations": [
+      "同一邮递主题把滑道导球与拆包胶带两种操作组合。"
+    ],
+    "target_user": "休闲益智、ASMR和轻解谜玩家",
+    "monetization": "免费商店标价；广告、内购和触发点未从iTunes数据确认。",
+    "lifecycle": "已有双玩法与关卡目标；2026-12-22上架，12-28版本1.1.0。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "滑道与目标车可以先做一种机制，包装画面和其他模式后置。",
+    "suggestions": [
+      "做三色车、三种滑道、一个弹簧的10关原型",
+      "用球落点可预测性验证倾斜与角度手感",
+      "保留箱子拆胶带为可选短挑战，先比较留存"
+    ],
+    "risks": [
+      "球物理不可预测易引发失败归因",
+      "两套机制并行会扩大首版素材及关卡制作"
+    ],
+    "effort": "18–30人日（小型单模式原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "彩色车目标明确，首次可快速上手"
+        },
+        {
+          "lens": "用户",
+          "text": "两种解压反馈可降低纯解谜的枯燥"
+        },
+        {
+          "lens": "业务",
+          "text": "旋转滑道提供可复用的球路径谜题框架"
+        },
+        {
+          "lens": "业务",
+          "text": "两种模式增加研发范围，需先用短关验证"
+        }
+      ],
+      "how": [
+        "先测10关每次旋转后颜色入车成功率",
+        "对比可选提示与失败后重置流程，若采用IAA再测试广告位置"
+      ],
+      "gain": [
+        "沉淀旋转与球路组件",
+        "获得颜色目标布局样本",
+        "识别胶带独立玩法价值",
+        "控制首版只做一个模式的成本"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "朝阳 张为官方页面披露主体，未取得合作意愿或授权证据。",
+        "仅供玩法/产品研究，是否有合作机会需要另行核实。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "海岛快递分拣",
+          "how": "把原创配送主题与可预测导球机制结合"
+        }
+      ]
+    },
+    "summary": "滑道与目标车可以先做一种机制，包装画面和其他模式后置。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "2026-12-29 实读官方商品描述与身份： iTunes id6850155497；2026-12-22 发布；免费；269535232字节为商店文件大小，非实机内存。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "核心循环来自所列商店说明；未安装、试玩、观看实机视频、下载图或核广告实际触发。维度、玩法亮点、成本与商业建议为推断。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://apps.apple.com/cn/app/%E8%BD%BB%E6%9D%BE%E8%A7%A3%E4%B8%AA%E5%8E%8B/id6850155497?uo=4",
+    "https://itunes.apple.com/lookup?id=6850155497&country=cn"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "轻松解个压_3e1990",
+  "actual_researcher": "Dot"
+}

@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "name": "超级社死模拟器",
+  "updated_at": "2026-12-29",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "厦门幻乐时空科技有限公司",
+    "category_l1": "",
+    "category_l2": "",
+    "boards": [
+      "douyin/热门榜"
+    ],
+    "ranks": {
+      "douyin/热门榜": 49
+    },
+    "platform_app_ids": {},
+    "first_seen": "2026-12-28",
+    "appearances": 1,
+    "best_rank": 49,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity（推断，安卓版约 184MB，3D/2.5D 场景探索）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "卡通漫画风，横屏剧情场景",
+    "dims": {
+      "engine": 3,
+      "art": 3,
+      "anim": 2,
+      "physics": 2,
+      "logic": 4,
+      "data": 2,
+      "server": 1,
+      "audio": 3
+    },
+    "dim_notes": {
+      "logic": "每个场景需要布置占用厕所的 NPC、可交互道具与支开路线，关卡设计是核心工作量",
+      "art": "卡通场景与 NPC 造型、失败演出，属中等美术量",
+      "audio": "氛围音与失败音效承担社死演出的喜剧效果"
+    },
+    "asset_notes": "2D/3D 混合卡通场景，可用现成素材包改造；成本主要在关卡编排",
+    "notes": "抖音热门榜 #49，publisher 厦门幻乐时空科技；同名安卓版（小米应用商店、应用宝，厦门奇趣星河科技，包名 com.igame.qqxh.cjssmnq.mi，约 184MB）简介明确：角色急需如厕、各处卫生间被占，多场景探索、与 NPC 互动、转移他人注意力、不被发现；另有《社死模拟器》（Code Brown 类）作为品类参照；两主体按渠道并列",
+    "cost_score": 2.5,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "一局里主角憋着内急，在各场景中找隐蔽位置或想办法支开占用厕所的 NPC，避开他人视线完成目标，被看见即社死失败。",
+    "highlights": [
+      "快憋不住了的倒计时压力与偷摸潜行的紧张感叠加",
+      "支开 NPC 的脑洞解谜，如拿花递人、制造声响，解开时很有梗",
+      "失败演出是放屁或被围观的社死场面，天然名场面适合短视频"
+    ],
+    "innovations": [
+      "把社会性死亡这种情绪梗做成潜行解谜目标，用尴尬瞬间替代传统闯关失败"
+    ],
+    "target_user": "16–30 岁爱梗图与恶搞的年轻用户（推断）",
+    "monetization": "推断 IAA（提示、续时、重开广告）加去广告内购",
+    "lifecycle": "梗题材短平快，靠短视频传播；抖音热门榜 #49 首日"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "潜行解谜加找厕所的框架本身不复杂，真正差异化的是社死梗的选题与失败演出；同题材已有 Code Brown 与多款社死模拟器，原创性有限，只值得做题材与体验升级。",
+    "suggestions": [
+      "换成考试作弊、相亲现场等本土社死场景，素材更接地气",
+      "把失败演出做成可分享的表情包卡片",
+      "用 2D 俯视角替代 3D，降成本便于快节奏迭代关卡"
+    ],
+    "risks": [
+      "如厕与社死题材在部分渠道有内容尺度风险",
+      "同名产品多家主体，易串档",
+      "梗题材生命周期短"
+    ],
+    "effort": "20–30 人日（1 前端 + 1 美术 + 0.5 策划）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "大庭广众社死的情绪共鸣极强，失败演出自带传播性，但本作只有单日热门榜记录，留存未验证"
+        },
+        {
+          "lens": "用户",
+          "text": "规则一句话讲得清（别被发现），但用户买单的是梗场景与演出，换掉题材就不成立"
+        },
+        {
+          "lens": "业务",
+          "text": "限时潜行加支开 NPC 的互动结构可做成自有产品里的剧情事件或广告可玩素材"
+        },
+        {
+          "lens": "业务",
+          "text": "若自有产品线做投放素材，这类社死场景天生适合十五秒可玩广告；不做则缺高点击的互动素材模板"
+        }
+      ],
+      "how": [
+        "把倒计时加支开 NPC 抽成十五秒可玩广告模板，接进现有投放测试",
+        "在自有产品里做一个社死剧情关卡活动，观察通关与分享率"
+      ],
+      "gain": [
+        "拿到一套高点击的自嘲题材可玩广告模板",
+        "低成本验证情绪梗题材在自有用户的分享意愿",
+        "沉淀限时潜行避视线的判定组件",
+        "提前摸清社死与如厕题材的审核边界"
+      ]
+    },
+    "opportunity": {
+      "fit": "不建议接触",
+      "points": [
+        "抖音端主体为厦门幻乐时空、安卓版为厦门奇趣星河，主体分散无统一对外口",
+        "题材为梗产品自持，无授权空间"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "品牌自嘲营销",
+          "how": "把主角换成品牌吉祥物，关卡改成在发布会现场别出洋相"
+        }
+      ]
+    },
+    "summary": "社死梗潜行解谜，可做可玩广告模板"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "抖音热门榜 2026-12-28 第 49 名，publisher 为厦门幻乐时空科技有限公司",
+      "level": "confirmed"
+    },
+    {
+      "claim": "同名安卓版《超级社死模拟器》（厦门奇趣星河科技，com.igame.qqxh.cjssmnq.mi，约 184MB）简介：角色急需如厕、各处卫生间被占，玩家在多场景探索、与 NPC 互动、转移注意力、不被发现",
+      "level": "confirmed"
+    },
+    {
+      "claim": "抖音小游戏版与同名安卓版为同一玩法产品、主体差异按渠道并列，属推断",
+      "level": "inferred"
+    },
+    {
+      "claim": "抖音小游戏端与同名安卓版是否为同一款产品、抖音端具体关卡与界面，均无公开截图可核实",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://game.xiaomi.com/game/62436330",
+    "http://www.poyouxi.com/yx/696713.html",
+    "https://www.ninwan.com/zh-tw/download/7672.html"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "超级社死模拟器_b405ba",
+  "actual_researcher": "WorkBuddy"
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "name": "奇幻像素世界",
+  "updated_at": "2026-12-29",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "厦门市晨曦光年科技有限公司",
+    "category_l1": "",
+    "category_l2": "",
+    "boards": [
+      "douyin/新游榜"
+    ],
+    "ranks": {
+      "douyin/新游榜": 49
+    },
+    "platform_app_ids": {},
+    "first_seen": "2026-12-28",
+    "appearances": 1,
+    "best_rank": 49,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity（推断，3D 体素沙盒，安卓版约 112MB）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "像素方块（体素）风格，第一人称",
+    "dims": {
+      "engine": 4,
+      "art": 4,
+      "anim": 2,
+      "physics": 4,
+      "logic": 3,
+      "data": 3,
+      "server": 2,
+      "audio": 3
+    },
+    "dim_notes": {
+      "engine": "体素世界渲染、区块加载与方块编辑需要较强的引擎改造",
+      "physics": "方块碰撞、爆炸摧毁结构与角色跳跃是第一人称沙盒的基础",
+      "art": "需要成套方块材质与建筑预制件，100MB 以上包体印证",
+      "server": "安卓版标注单机应用，联网需求弱"
+    },
+    "asset_notes": "体素材质与模型预制件，可批量生成但内容广度决定留存",
+    "notes": "抖音新游榜 #49，publisher 厦门市晨曦光年科技；同包名安卓版（小米 appID 1738406，com.igame.xmcxgn.qhxssj.mi，111.95M，v1.0.0，2026-03）简介为像素方块高自由度沙盒，三维方块世界创造探索；下载站版本分闯关挑战（摇杆移动、放炸药引爆建筑、拿星）与自由沙盒双模式，第一人称、含 TNT；另有同名包 com.igame.xmbt.qhxssj.huawei 属厦门冰天信息科技，需防混档",
+    "cost_score": 3.12,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "第一人称在方块像素世界里自由探索与破坏，或进闯关挑战用炸药炸开建筑结构抵达目标拿星；创造模式下用无限方块随意搭建。",
+    "highlights": [
+      "用 TNT 炸塌一整栋楼的物理破坏演出，解压感强",
+      "自由沙盒无强制目标，想去哪逛就去哪",
+      "方块破坏与堆叠的即时反馈，天然适配短视频传播"
+    ],
+    "innovations": [
+      "无机制创新，是方块沙盒在移动端的轻量化复刻"
+    ],
+    "target_user": "10–20 岁像素沙盒与我的世界向用户（推断）",
+    "monetization": "推断 IAA 加方块或皮肤内购；安卓版标注单机应用、含广告",
+    "lifecycle": "沙盒靠 UGC 长尾，但小厂内容量有限；抖音新游榜 #49 首日"
+  },
+  "clone": {
+    "verdict": "不建议",
+    "rationale": "方块沙盒头上压着我的世界与迷你世界，内容量与 IP 认知都不对等；要追平需要长期内容投入，纯 IAA 营收撑不起。",
+    "suggestions": [
+      "不做开放沙盒，只做炸弹拆除或建筑破坏的单点解压关卡，降低内容量要求",
+      "用关卡编辑器让玩家自建爆破关，以 UGC 换内容量",
+      "换成低多边形而非像素，避开与我的世界的直观相似"
+    ],
+    "risks": [
+      "与我的世界、迷你世界的美术与规则高度相似，有侵权与审核风险",
+      "沙盒内容量需求大，小团队难持续供给",
+      "包体百 MB 级，小游戏端加载门槛高"
+    ],
+    "effort": "80–120 人日（2 前端 + 2 美术 + 1 策划）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "不建议搬",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "炸掉一栋楼的破坏解压确实抓人，但用户真正留下来靠的是长期建造与联机 UGC，小厂版本给不了"
+        },
+        {
+          "lens": "用户",
+          "text": "方块沙盒需要长期内容供给，自有轻量用户不缺替代品，迁移必要性低"
+        },
+        {
+          "lens": "业务",
+          "text": "体素沙盒与物理破坏引擎属重基建，与常规小游戏产品线不匹配，投入产出不成立"
+        },
+        {
+          "lens": "业务",
+          "text": "百 MB 包体与内容持续更新会拉高运营成本，挤压其他排期"
+        }
+      ],
+      "how": [
+        "只取爆炸破坏建筑的单关解压机制，做成轻量关卡活动挂到现有产品",
+        "用 TNT 破坏的演出做素材小测，不建完整沙盒"
+      ],
+      "gain": [
+        "规避掉沙盒内容量的长期投入与侵权风险",
+        "拿到单关物理破坏的解压玩法原型",
+        "省下体素引擎自研成本",
+        "明确不碰开放世界 UGC，聚焦可快速回收的轻关卡"
+      ]
+    },
+    "opportunity": {
+      "fit": "不建议接触",
+      "points": [
+        "厦门晨曦光年为自研自发的单机向厂商，无联运需求",
+        "体素沙盒同质化严重，无 IP 或技术授权价值"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "儿童积木搭建课",
+          "how": "把方块搭建改成教学积木任务，完成指定结构即过关"
+        }
+      ]
+    },
+    "summary": "体素沙盒重且撞MC，只取单关爆破可试"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "抖音新游榜 2026-12-28 第 49 名，publisher 为厦门市晨曦光年科技有限公司",
+      "level": "confirmed"
+    },
+    {
+      "claim": "小米应用商店同包名条目 com.igame.xmcxgn.qhxssj.mi、111.95M、版本 1.0.0，简介为像素方块高自由度沙盒、三维方块世界创造探索",
+      "level": "confirmed"
+    },
+    {
+      "claim": "下载站版本分闯关挑战（放炸药爆破建筑拿星）与自由沙盒，第一人称、含 TNT",
+      "level": "confirmed"
+    },
+    {
+      "claim": "另有厦门冰天信息科技的同名包 com.igame.xmbt.qhxssj.huawei，属另一主体",
+      "level": "confirmed"
+    },
+    {
+      "claim": "引擎为 Unity、具体关卡数为推断",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://app.mi.com/details?id=com.igame.xmcxgn.qhxssj.mi",
+    "https://www.39kf.com/game/155475.html",
+    "http://www.poyouxi.com/yx/511738.html"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "奇幻像素世界_828e13",
+  "actual_researcher": "WorkBuddy"
+}

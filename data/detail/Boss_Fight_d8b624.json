@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "name": "Boss Fight.",
+  "updated_at": "2026-12-29",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "BoomBit, Inc.",
+    "category_l1": "ゲーム",
+    "category_l2": "",
+    "boards": [
+      "ios/日区免费榜"
+    ],
+    "ranks": {
+      "ios/日区免费榜": 88
+    },
+    "platform_app_ids": {
+      "ios": "6466986289"
+    },
+    "first_seen": "2026-12-28",
+    "appearances": 1,
+    "best_rank": 88,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎可靠证据）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "不同体型角色和竞技背景（描述或原型推断，未核实际截图）",
+    "dims": {
+      "engine": 3,
+      "art": 4,
+      "anim": 4,
+      "physics": 2,
+      "logic": 3,
+      "data": 2,
+      "server": 1,
+      "audio": 3
+    },
+    "dim_notes": {
+      "engine": "角色成长与回合状态",
+      "art": "不同体型角色和竞技背景",
+      "anim": "拳击、踢击、胜负与体型变化",
+      "physics": "游戏表现用命中反馈，实际实现未知",
+      "logic": "攻击/防御成长与胜负平衡",
+      "data": "对手梯度和升级价表",
+      "server": "单人原型",
+      "audio": "打击、成长和结果音"
+    },
+    "asset_notes": "不同体型角色和竞技背景；按原创最小原型估计，不下载图。",
+    "notes": "原型成本估算不是原作工程实测；原作引擎、性能和实际平台实现未经验证。",
+    "cost_score": 2.75,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "挑战不同格斗对手，胜负后均会成长力量和防御，体型变化表现进度；在下一轮前权衡两类升级，以更强角色再次挑战。官方未披露具体出招控制及失败结算算法。",
+    "highlights": [
+      "失败也能变强，减少挫败后退出",
+      "体型可视化使数值成长容易感知",
+      "力量和防御形成可理解的升级取舍"
+    ],
+    "innovations": [
+      "将败后成长和夸张体型作为双重可视化进度。"
+    ],
+    "target_user": "轻度动作、数值养成及短时格斗玩家",
+    "monetization": "免费标价；本次iTunes信息无法确认广告和内购。",
+    "lifecycle": "2024-02-15上架，2026-09-07版本0.5.1；不同格斗角色和对手梯度。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "值得研究失败成长循环而非直接复制复杂格斗。",
+    "suggestions": [
+      "原创卡通角色，先做三名逐级对手",
+      "测试战败后成长对重新挑战意愿的影响",
+      "只设力量/防御双属性，记录升级选择"
+    ],
+    "risks": [
+      "碰撞动作成本高于纯UI数值",
+      "失败后仍成长容易形成故意失败刷资源"
+    ],
+    "effort": "25–40人日（低复杂度原创动作原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "成长靠体型而非只看数值，直观"
+        },
+        {
+          "lens": "用户",
+          "text": "失败后仍有下一步目标"
+        },
+        {
+          "lens": "业务",
+          "text": "双数值选择适合低门槛养成"
+        },
+        {
+          "lens": "业务",
+          "text": "动作资源和成长模型需控制预算"
+        }
+      ],
+      "how": [
+        "对比失败无成长与失败少量成长后的重试率",
+        "先用动画命中和两属性做5场对手挑战，不做复杂格斗"
+      ],
+      "gain": [
+        "获取失败成长留存证据",
+        "积累平衡参数",
+        "沉淀可复用成长表现",
+        "避免高成本角色全集"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "BoomBit, Inc.为官方页面披露主体，未取得合作意愿或授权证据。",
+        "仅供玩法/产品研究，是否有合作机会需要另行核实。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "卡通健身挑战",
+          "how": "改为虚构健身闯关的力量和耐力成长"
+        }
+      ]
+    },
+    "summary": "值得研究失败成长循环而非直接复制复杂格斗。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "2026-12-29 实读官方商品描述与身份： iTunes id6466986289；2024-02-15发布，不是新游；免费。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "核心循环来自所列商店说明；未安装、试玩、观看实机视频、下载图或核广告实际触发。维度、玩法亮点、成本与商业建议为推断。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://apps.apple.com/jp/app/boss-fight/id6466986289?uo=4",
+    "https://itunes.apple.com/lookup?id=6466986289&country=jp"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Boss_Fight_d8b624",
+  "actual_researcher": "Dot"
+}
