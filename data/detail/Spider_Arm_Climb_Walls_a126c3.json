@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "name": "Spider Arm: Climb Walls",
+  "updated_at": "2026-12-30",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Audrey89",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 84
+    },
+    "platform_app_ids": {
+      "android": "com.spider.climb.arm2026"
+    },
+    "first_seen": "2026-12-29",
+    "appearances": 1,
+    "best_rank": 84,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "官方描述蜘蛛机械臂载具、墙面和障碍跑道；3D原型推断。",
+    "dims": {
+      "engine": 3,
+      "art": 3,
+      "anim": 4,
+      "physics": 4,
+      "logic": 3,
+      "data": 3,
+      "server": 1,
+      "audio": 3
+    },
+    "dim_notes": {
+      "engine": "立体地图和相机",
+      "art": "机械臂、墙面及障碍",
+      "anim": "腿部移动与攀墙动画",
+      "physics": "附着、摆动及碰撞",
+      "logic": "训练成长、关卡和升级",
+      "data": "墙面路线与装备表",
+      "server": "单机原型",
+      "audio": "移动、成功和宝箱反馈"
+    },
+    "asset_notes": "官方描述蜘蛛机械臂载具、墙面和障碍跑道；3D原型推断。；仅做原创测试素材，不下载图。",
+    "notes": "维度、人日为原创最小原型估算，不等于原作引擎或实机性能证据。",
+    "cost_score": 3.0,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "左侧摇杆控制蜘蛛机械臂载具，按住跳跃键攀墙、移动并荡过障碍，完成阶段获得胜场、宝箱与钥匙；用成长和新载具训练提升力量，进一步挑战更远的障碍。官方未说明失败扣除、附着算法与实际动画实现。",
+    "highlights": [
+      "摇杆配合长按跳跃控制机械腿攀墙",
+      "攀墙与障碍路线相结合",
+      "胜场、钥匙和载具升级驱动推进"
+    ],
+    "innovations": [
+      "把成长型跑酷和可攀墙机械腿运动组合，解锁载具改善路径表现"
+    ],
+    "target_user": "轻度动作、障碍跑酷和升级成长用户",
+    "monetization": "Google Play标注 Contains ads，未在页面发现内购标识；广告类型未确认。",
+    "lifecycle": "榜单首次发现 2026-12-29（不是正式上线日期）；官方说明已读，版本及更新日期未确认。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "强表现力的攀墙动作适合素材，但需精确控制成本。",
+    "suggestions": [
+      "原创六足攀爬机器人，三块墙面和简单障碍",
+      "用状态机切换地面、墙面和离墙，限制复杂刚体",
+      "先验证手感再设计力量数值和装备"
+    ],
+    "risks": [
+      "失去附着状态可能造成控制混乱",
+      "多足动画与碰撞一致性成本大",
+      "按压反馈不能被升级数值掩盖"
+    ],
+    "effort": "25–40人日（简化动作原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "机械多足移动易在短视频体现差异"
+        },
+        {
+          "lens": "用户",
+          "text": "升级载具提供阶段目标"
+        },
+        {
+          "lens": "业务",
+          "text": "3D路线可以模块化复用"
+        },
+        {
+          "lens": "业务",
+          "text": "角色动画和相机成本高于纯2D益智"
+        }
+      ],
+      "how": [
+        "先做平地→墙面→回地面三个段落测操作成功率",
+        "对比不同长按长度、升级前后路线完成时间"
+      ],
+      "gain": [
+        "验证攀墙是否好操控",
+        "提炼可复用墙面状态逻辑",
+        "获得动作素材测试方向",
+        "避免过度复杂物理模拟"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Audrey89 为本次官方页面披露的主体，未取得合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "机器人爬楼挑战",
+          "how": "原创机械载具跨墙攀爬，沿模块化路线升级"
+        }
+      ]
+    },
+    "summary": "强表现力的攀墙动作适合素材，但需精确控制成本。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play商店包名 com.spider.climb.arm2026，主体 Audrey89，商店名 Spider Arm: Climb Walls。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方描述玩法转述：左侧摇杆控制蜘蛛机械臂载具，按住跳跃键攀墙、移动并荡过障碍，完成阶段获得胜场、宝箱与钥匙；用成长和新载具训练提升力量，进一步挑战更远的障碍。官方未说明失败扣除、附着算法与实际动画实现。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "商业化证据：Google Play标注 Contains ads，未在页面发现内购标识；广告类型未确认。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、人日、业务效果是原创原型建议，未试玩、未观看视频、未校验广告展示。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.spider.climb.arm2026&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Spider_Arm_Climb_Walls_a126c3"
+}

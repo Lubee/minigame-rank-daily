@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "name": "解了个环",
+  "updated_at": "2026-12-30",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "文龙 张",
+    "category_l1": "游戏",
+    "category_l2": "",
+    "boards": [
+      "ios/国区免费榜"
+    ],
+    "ranks": {
+      "ios/国区免费榜": 20
+    },
+    "platform_app_ids": {
+      "ios": "6840890521"
+    },
+    "first_seen": "2026-12-29",
+    "appearances": 1,
+    "best_rank": 20,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "官方称复古漫画、粗线条、彩色环与拟声字。",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 1,
+      "logic": 4,
+      "data": 4,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "图节点和状态",
+      "art": "环图形与漫画结算",
+      "anim": "90度旋转、解扣和弹出",
+      "physics": "离散几何而非实时刚体",
+      "logic": "图邻接、缺口与级联状态",
+      "data": "最优步数求解和关卡构造",
+      "server": "离线关卡",
+      "audio": "解扣拟声反馈"
+    },
+    "asset_notes": "官方称复古漫画、粗线条、彩色环与拟声字。；仅做原创测试素材，不下载图。",
+    "notes": "维度、人日为原创最小原型估算，不等于原作引擎或实机性能证据。",
+    "cost_score": 2.25,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "点击某个环顺时针转90度，相扣邻环通常反向转90度；扣点任一缺口对齐即解扣，孤立环弹入碟子。全团解完过关，步数上限比最优多两步，越省星级越高；后续加入锁环、同向环、双缺口环及提示撤销。",
+    "highlights": [
+      "点击一个环引起相邻环同步反向转动",
+      "可长按预览影响邻居，存在最优解和步数评分",
+      "120团、六话委托叙事及每日题"
+    ],
+    "innovations": [
+      "把相扣关系抽象为离散邻接图，转动即同时影响其他节点而非自由旋转解绳"
+    ],
+    "target_user": "逻辑益智、轻度解谜、低压收藏用户",
+    "monetization": "App Store免费；官方描述铜扣兑换提示及撤销，未披露广告或付费购买条件。",
+    "lifecycle": "2026-12-01上线，本次官方返回版本 1.1.0。未验证后续更新。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "图关系和连锁旋转具原创组合潜力，需重点研究关卡生成。",
+    "suggestions": [
+      "原创主题采用齿轮或链扣，保留相邻旋转联动",
+      "用广度优先或搜索校验20个小图的最优步数",
+      "提示只标下一步对象，撤销保留历史状态"
+    ],
+    "risks": [
+      "生成不可解或过于显然的关卡会破坏体验",
+      "连锁方向需要清楚的预览",
+      "环数量增长可能造成搜索状态爆炸"
+    ],
+    "effort": "20–35人日（含小规模求解和数据工具）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "一指旋转降低操作门槛"
+        },
+        {
+          "lens": "用户",
+          "text": "一串环同时解开有强结算反馈"
+        },
+        {
+          "lens": "业务",
+          "text": "规则可用离散状态，适合自动校验"
+        },
+        {
+          "lens": "业务",
+          "text": "提示撤销具明确使用场景，内容可按难度分层"
+        }
+      ],
+      "how": [
+        "先写独立求解器验证20个关卡，统计解步数及误操作",
+        "A/B长按预览和撤销免费次数，观察完成率"
+      ],
+      "gain": [
+        "建立可解关卡筛选流程",
+        "获得新型连锁解谜机制",
+        "降低人工验收成本",
+        "验证提示需求与留存关系"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "文龙 张 为本次官方页面披露的主体，未取得合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "齿轮连锁工坊",
+          "how": "以原创齿轮和缺口为题材，邻接图规则替代实体链扣"
+        }
+      ]
+    },
+    "summary": "图关系和连锁旋转具原创组合潜力，需重点研究关卡生成。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "App Store 官方返回 ID=6840890521, bundleId=com.unloop.opit, 主体 文龙 张, 商店名 解了个环。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方描述玩法转述：点击某个环顺时针转90度，相扣邻环通常反向转90度；扣点任一缺口对齐即解扣，孤立环弹入碟子。全团解完过关，步数上限比最优多两步，越省星级越高；后续加入锁环、同向环、双缺口环及提示撤销。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "商业化证据：App Store免费；官方描述铜扣兑换提示及撤销，未披露广告或付费购买条件。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、人日、业务效果是原创原型建议，未试玩、未观看视频、未校验广告展示。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=6840890521&country=cn",
+    "https://apps.apple.com/cn/app/%E8%A7%A3%E4%BA%86%E4%B8%AA%E7%8E%AF/id6840890521?uo=4"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "解了个环_535f6b"
+}

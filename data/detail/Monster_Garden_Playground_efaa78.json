@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "name": "Monster Garden: Playground",
+  "updated_at": "2026-12-30",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "TapTap Lab",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 43
+    },
+    "platform_app_ids": {
+      "android": "com.monstergarden.sandbox"
+    },
+    "first_seen": "2026-12-28",
+    "appearances": 2,
+    "best_rank": 43,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity（推断，3D 沙盒角色互动）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "卡通 3D 沙盒游乐场：怪物与植物混搭，色彩鲜艳，角色夸张（据官方描述）",
+    "dims": {
+      "engine": 3,
+      "art": 3,
+      "anim": 2,
+      "physics": 2,
+      "logic": 3,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "art": "需要多套怪物与植物角色模型、游乐场场景与互动道具，量中等但类型杂",
+      "logic": "沙盒的核心是角色相遇时的反应规则与自由摆放，逻辑不在关卡而在规则组合，工作量中等偏上",
+      "anim": "角色待机与互动动画是表现力关键，但官方未提复杂战斗演出",
+      "data": "未见养成线，以探索与自由创造为主"
+    },
+    "asset_notes": "3D 卡通角色与场景资产，怪物数量决定成本；可用低模加表情动画压缩体量",
+    "notes": "Google Play（com.monstergarden.sandbox，TapTap Lab，分类 Simulation，更新 2026-12-23）；官方描述以「怪物+植物+想象力的创意沙盒游乐场」为核心，强调探索区域、与不同怪物互动、自由创建场景、把角色凑在一起触发战斗场景，并称面向怪物游戏与创意搭建爱好者；美区免费新游榜第 43 位且已连续 2 天在榜；官方页面未列评分、安装量与内购信息，本轮抓取未获得；注意开发者名 TapTap Lab 与国内 TapTap 平台无公开关联证据，不可据此认定同一公司",
+    "cost_score": 2.25,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "官方描述：在色彩鲜艳的沙盒游乐场里自由摆放怪物与植物，点选角色看它们互相反应，把不同角色凑到一起还能触发对战场景；没有固定关卡目标，玩家自己设定玩法，探索新区域、发现新组合。",
+    "highlights": [
+      "自由摆弄加即时反应，低龄用户不需要目标也能玩下去",
+      "「把某个怪物和某个植物放一起看会发生什么」的发现欲，是典型的沙盒探索快感",
+      "可自定义对战场景，给玩法留出玩家自编规则的余地"
+    ],
+    "innovations": [
+      "把怪物对战包进无压力沙盒，用自由实验替代关卡推进，降低对抗挫败（据官方描述）"
+    ],
+    "target_user": "低龄与亲子用户为主，兼收喜欢沙盒实验的休闲玩家",
+    "monetization": "Google Play 官方商店标注含广告，未标内购；广告具体位置未核实。原型的激励广告设想不等于原作实证。",
+    "lifecycle": "2026-12-23 更新，靠新增怪物与场景迭代，属内容驱动型沙盒（推断）"
+  },
+  "clone": {
+    "verdict": "换肤",
+    "rationale": "沙盒游乐场加角色互动的框架已被多款亲子游戏验证，规则简单，竞争点在角色设计与互动反应数量。换题材换角色即差异化，机制照搬成立。",
+    "suggestions": [
+      "把怪物换成「厨房食材」或「恐龙」，做「把两个放一起会出现什么」的实验图鉴",
+      "加「组合成功率记录」与图鉴，把沙盒自由探索接到收集目标上",
+      "为低龄手柄简化：单击即触发互动，取消拖拽与镜头操作"
+    ],
+    "risks": [
+      "沙盒无目标，成年用户留存低，商业化主要靠低龄与亲子流量",
+      "角色与互动数量若不足，探索很快见底",
+      "开发者主体不明，无法判断其后续内容供给能力"
+    ],
+    "effort": "25–35 人日（1 程序 + 1 美术）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "怪物与植物混放看反应，是零目标压力的好奇心驱动，首次进美区免费新游榜第 43 且连续 2 天在榜"
+        },
+        {
+          "lens": "用户",
+          "text": "沙盒不给目标，轻度用户容易不知道干什么；其官方描述也只能用「创造自己的冒险」这类开放承诺兜住"
+        },
+        {
+          "lens": "业务",
+          "text": "角色相遇触发反应这套规则可抽出来用，但需要 3D 物理与大量角色动作支撑，接进小游戏必须重做"
+        },
+        {
+          "lens": "业务",
+          "text": "若自有产品线有宠物或养成，怪物互动可作粘性副玩法；不做则缺少一个能承接低龄用户的自由玩法"
+        }
+      ],
+      "how": [
+        "用 3 只可互动角色的 2D 迷你沙盒挂活动位灰度 7 天，看互动点击次数与分享率",
+        "把它「角色相遇即触发反应」做成图鉴收集，测试低龄用户的收集完成率"
+      ],
+      "gain": [
+        "以极低成本验证「无目标沙盒」在自有用户群是否有停留价值",
+        "沉淀角色相遇的反应规则表，可复用到宠物或养成玩法",
+        "为低龄向活动提供可用的互动模板，不占主线排期",
+        "规避 3D 沙盒的大美术投入，先用 2D 版本试水"
+      ]
+    },
+    "opportunity": {
+      "fit": "不建议接触",
+      "points": [
+        "TapTap Lab 为海外独立开发者，自研自发，无代理与联运迹象",
+        "产品尚在早期冲榜期，无 IP 授权价值，合作切入点不明"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "商场亲子活动",
+          "how": "把「怪物相遇」改成「食材相遇」，现场扫码摆两个食材看反应，生成分享图"
+        }
+      ]
+    },
+    "summary": "怪物沙盒可做低龄互动副玩法，需2D降维"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play 官方描述：Monster Garden: Playground 为怪物、植物与想象力的创意沙盒游乐场，可探索区域、与怪物互动、自由创建场景并触发对战",
+      "level": "confirmed"
+    },
+    {
+      "claim": "包名 com.monstergarden.sandbox，开发 TapTap Lab，分类 Simulation，更新 2026-12-23",
+      "level": "confirmed"
+    },
+    {
+      "claim": "美区免费新游榜第 43 位，2026-12-28 首见，连续 2 天在榜",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方页面未列评分、安装量与内购信息，本轮未取得",
+      "level": "confirmed"
+    },
+    {
+      "claim": "引擎为 Unity（3D 沙盒角色互动推断）",
+      "level": "inferred"
+    },
+    {
+      "claim": "开发主体 TapTap Lab 与国内 TapTap 平台无公开关联证据",
+      "level": "confirmed"
+    },
+    {
+      "claim": "独立回读Google Play，商店标注含广告、未标内购；未证实具体广告位。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.monstergarden.sandbox&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Monster_Garden_Playground_efaa78"
+}

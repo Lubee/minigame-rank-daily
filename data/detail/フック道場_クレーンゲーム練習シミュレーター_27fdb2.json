@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "name": "フック道場 - クレーンゲーム練習シミュレーター",
+  "updated_at": "2026-12-30",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "shuya fukai",
+    "category_l1": "ゲーム",
+    "category_l2": "",
+    "boards": [
+      "ios/日区免费榜"
+    ],
+    "ranks": {
+      "ios/日区免费榜": 80
+    },
+    "platform_app_ids": {
+      "ios": "6835847825"
+    },
+    "first_seen": "2026-12-15",
+    "appearances": 1,
+    "best_rank": 80,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "官方明确3D抓奖机模拟、挂钩链条及实体奖品模型。",
+    "dims": {
+      "engine": 3,
+      "art": 4,
+      "anim": 3,
+      "physics": 5,
+      "logic": 4,
+      "data": 4,
+      "server": 2,
+      "audio": 3
+    },
+    "dim_notes": {
+      "engine": "3D相机及物理",
+      "art": "机台、链和多种奖品",
+      "anim": "链摆和奖品跌落",
+      "physics": "多关节链约束、抓取接触",
+      "logic": "瞄准预测、失败诊断和复位",
+      "data": "机台配置、掉落和难度",
+      "server": "Game Center排行可后置",
+      "audio": "碰撞及机台反馈"
+    },
+    "asset_notes": "官方明确3D抓奖机模拟、挂钩链条及实体奖品模型。；仅做原创测试素材，不下载图。",
+    "notes": "维度、人日为原创最小原型估算，不等于原作引擎或实机性能证据。",
+    "cost_score": 3.5,
+    "cost_level": "高"
+  },
+  "play": {
+    "core_loop": "调整链条根部和释放时机，让环在摆动中扣住钩子，带动板子提升并使奖品掉落。黄色环预告落点，失败给出下一次定位建议并可慢放；挑战赛有5颗心，成功后换机回满，耗尽可看一次广告补3心。还有街机、练习、奖品收集和排行榜。",
+    "highlights": [
+      "精确控制摆锤、落点和挂钩接触",
+      "失败后输出可操作的误差建议",
+      "免费练习与有限挑战、收集长期循环分离"
+    ],
+    "innovations": [
+      "把物理失败原因转化为下一次可行动的反馈，结合慢放和预测辅助"
+    ],
+    "target_user": "实体抓奖机爱好者、物理模拟和技巧挑战用户",
+    "monetization": "官方明确奖励广告与Banner、一次性去广告；钻研模式失败补心、金币不足可看广告。无真实奖品。",
+    "lifecycle": "2026-11-18上线，本次官方返回版本 1.2.10。未验证后续更新。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "物理练习反馈很有价值，但真实链条和大量机台成本高。",
+    "suggestions": [
+      "原创吊环运货主题只做单链、单钩、三种摆动幅度",
+      "先输出落点偏差方向，不追求全物理机台库",
+      "失败慢放配合一次可选继续"
+    ],
+    "risks": [
+      "物理抖动和设备帧率影响可预测性",
+      "真实奖品或金钱兑换不可加入",
+      "大量机台和模型制作吞噬预算"
+    ],
+    "effort": "35–55人日（单机物理原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "可见摆动引发技巧练习动机"
+        },
+        {
+          "lens": "用户",
+          "text": "错因反馈降低随机失败的挫败"
+        },
+        {
+          "lens": "业务",
+          "text": "可选补心与失败节点自然衔接"
+        },
+        {
+          "lens": "业务",
+          "text": "物理一致性比机台数量更值得投资"
+        }
+      ],
+      "how": [
+        "用10种相同输入重复验证落点稳定性",
+        "将原因提示开关进行对照，测下一次成功率"
+      ],
+      "gain": [
+        "提炼可复用的物理预测反馈",
+        "得到设备稳定性基线",
+        "验证补心时机",
+        "避免180机台和真实兑奖成本"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "shuya fukai 为本次官方页面披露的主体，未取得合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "吊环搬运挑战",
+          "how": "使用虚构运输目标和链钩，没有实物或资金奖励"
+        }
+      ]
+    },
+    "summary": "物理练习反馈很有价值，但真实链条和大量机台成本高。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "App Store 官方返回 ID=6835847825, bundleId=com.shuyafukai.hookdojo, 主体 shuya fukai, 商店名 フック道場 - クレーンゲーム練習シミュレーター。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方描述玩法转述：调整链条根部和释放时机，让环在摆动中扣住钩子，带动板子提升并使奖品掉落。黄色环预告落点，失败给出下一次定位建议并可慢放；挑战赛有5颗心，成功后换机回满，耗尽可看一次广告补3心。还有街机、练习、奖品收集和排行榜。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "商业化证据：官方明确奖励广告与Banner、一次性去广告；钻研模式失败补心、金币不足可看广告。无真实奖品。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、人日、业务效果是原创原型建议，未试玩、未观看视频、未校验广告展示。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=6835847825&country=jp",
+    "https://apps.apple.com/jp/app/%E3%83%95%E3%83%83%E3%82%AF%E9%81%93%E5%A0%B4-%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0%E7%B7%B4%E7%BF%92%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC/id6835847825?uo=4"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "フック道場_クレーンゲーム練習シミュレーター_27fdb2"
+}

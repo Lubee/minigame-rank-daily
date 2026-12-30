@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "name": "筑梦小蜗",
+  "updated_at": "2026-12-30",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "成都布尔凯索科技有限公司",
+    "category_l1": "",
+    "category_l2": "",
+    "boards": [
+      "douyin/热门榜"
+    ],
+    "ranks": {
+      "douyin/热门榜": 5
+    },
+    "platform_app_ids": {},
+    "first_seen": "2026-12-29",
+    "appearances": 1,
+    "best_rank": 5,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（无实证）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "原作画面未核实；原型采用明亮水果摊插画",
+    "dims": {
+      "engine": 2,
+      "art": 3,
+      "anim": 3,
+      "physics": 3,
+      "logic": 3,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "现有引擎可做水果切割和路径模拟原型；原作引擎未知",
+      "art": "需水果、斜坡、榨汁机和摊位资源",
+      "anim": "切开、滑落、榨汁反馈需要表现",
+      "physics": "水果滑坡可用简化碰撞模拟",
+      "logic": "原型需要切割、滑落入机和结果判定",
+      "data": "可按水果组合与关卡目标组织（原型）",
+      "server": "单机原型即可",
+      "audio": "清脆切割、滚动及果汁反馈"
+    },
+    "asset_notes": "原型可用2D/2.5D模拟；原作维度及素材量未知",
+    "notes": "引力引擎同名同主体（成都布尔凯索科技有限公司）简介指向海边水果摊、切水果、果块滑落到榨汁机。原稿仓库竞拍截图与此直接冲突，不采信。原型2D维度只是开发估算。",
+    "cost_score": 2.38,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "引力引擎同主体条目说明在海边经营水果摊，划开鲜果，使果块沿斜坡滑入榨汁机。实际关卡胜负、订单和经营数值尚未披露；可先验证切割、滑落、入机这条操作链。",
+    "highlights": [
+      "划开水果后果块滑入设备，操作与物理反馈连贯",
+      "水果色彩与切割后滑落适合短视频展示（设计推断）"
+    ],
+    "innovations": [
+      "将切割操作和斜坡送料连接，而不只是直接点选榨汁；尚未验证同类独创性"
+    ],
+    "target_user": "偏好解压操作与轻经营表现的休闲用户（推断）",
+    "monetization": "未核实；原型可测试可选奖励广告，不能认定原作广告位",
+    "lifecycle": "可能属于短局解压经营方向，实际留存未知"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "核心操作链已有同主体榜单描述，适合先低成本验证切块反馈与路径可控性；不要沿用原稿竞拍机制或照搬美术。",
+    "suggestions": [
+      "原型先做切割方向影响滑落位置",
+      "用不同果汁配比作为关卡目标（原创设计）"
+    ],
+    "risks": [
+      "原作关卡和物理参数未知",
+      "切割与滚落手感可能占主要调试成本"
+    ],
+    "effort": "10–18 人日（1 前端+少量美术，原型估算）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "切开水果即可获得动态反馈"
+        },
+        {
+          "lens": "用户",
+          "text": "滑落过程可形成 anticipation，玩家可预判路线（原型假设）"
+        },
+        {
+          "lens": "业务",
+          "text": "切割和导流可作为现有解压玩法副关卡"
+        },
+        {
+          "lens": "业务",
+          "text": "鲜果配色适合素材试验，但不能据榜位推定回本"
+        }
+      ],
+      "how": [
+        "先做三种水果和单个斜坡设备，测试操作完成率",
+        "对比无物理反馈与滑落反馈版本，测复玩率"
+      ],
+      "gain": [
+        "验证切割反馈和导流组合的吸引力",
+        "沉淀可复用物体滑落组件",
+        "减少开局规则说明成本",
+        "明确是否值得增加经营层，避免提前制作大量资源"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "未确认合作入口和实际广告收益"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "水果配比益智关卡",
+          "how": "为榨汁机设置配比与顺序目标，切水果后控制入料"
+        }
+      ]
+    },
+    "summary": "切割加滑坡送料，先验证手感"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "引力引擎同名条目、成都布尔凯索科技有限公司，明确海边水果摊、划开鲜果及果块滑入榨汁机。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "原稿引用的仓库竞拍与同主体介绍不一致，不作为本作玩法依据。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "原作引擎、维度、目标及变现未知，方案均为原型估计。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://rank.gravity-engine.com/douyin/day/",
+    "https://ai.xianjianwendao.com/kb/rank?date=2026-12-29&period=day&platform=dy_minigame&rank_type=popularity"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "筑梦小蜗_e965d5",
+  "actual_researcher": "Dot",
+  "initial_researcher": "WorkBuddy"
+}

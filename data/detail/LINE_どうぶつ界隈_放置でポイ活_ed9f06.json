@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "name": "LINE どうぶつ界隈:放置でポイ活",
+  "updated_at": "2026-12-30",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "LINE Corporation",
+    "category_l1": "ゲーム",
+    "category_l2": "",
+    "boards": [
+      "ios/日区免费榜"
+    ],
+    "ranks": {
+      "ios/日区免费榜": 99
+    },
+    "platform_app_ids": {
+      "ios": "6817607411"
+    },
+    "first_seen": "2026-12-11",
+    "appearances": 11,
+    "best_rank": 6,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "动物、旅行纪念品与虚拟社交界面，原型按2D卡片估算；未查看截图。",
+    "dims": {
+      "engine": 2,
+      "art": 4,
+      "anim": 2,
+      "physics": 1,
+      "logic": 3,
+      "data": 4,
+      "server": 3,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "离线计时和UI",
+      "art": "动物旅行插画、地区收藏",
+      "anim": "出发与归来反馈",
+      "physics": "无关键实时物理",
+      "logic": "行囊、任务、收藏及计时",
+      "data": "地区、掉落与收藏数据",
+      "server": "原作积分兑换需平台接口；原型本地",
+      "audio": "轻量氛围和反馈"
+    },
+    "asset_notes": "动物、旅行纪念品与虚拟社交界面，原型按2D卡片估算；未查看截图。；仅做原创测试素材，不下载图。",
+    "notes": "维度、人日为原创最小原型估算，不等于原作引擎或实机性能证据。",
+    "cost_score": 2.62,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "挑选行李、派动物旅行并等待返回，获得照片和地方纪念品；在游戏内ZOO发布照片，收到NPC点赞和评论，收集粉丝。办公室金币罐按时间积累，也可由旅行、任务和工作获得金币，换LINE积分。官方说明ZOO不是玩家之间的社交服务。",
+    "highlights": [
+      "旅行和回归构成低打扰离线循环",
+      "47府县、超过200处旅行地点，收藏驱动",
+      "虚拟社交互动没有真人发帖需求"
+    ],
+    "innovations": [
+      "把放置旅行收藏、模拟社交和LINE积分奖励结合；真实积分是平台特定功能"
+    ],
+    "target_user": "爱好萌宠、放置收藏和碎片时间用户",
+    "monetization": "官方明确游戏金币可兑换LINE积分；免费标价，未披露广告位或具体付费路径。真实积分不作为自研原型功能。",
+    "lifecycle": "2026-12-07上线，本次官方返回版本 1.0.1。未验证后续更新。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "可借鉴回归期待和NPC社交，无需搬运真实积分兑换。",
+    "suggestions": [
+      "原创动物探索六个地点，设置不同返回时长",
+      "假想社交由NPC逐次评论，不接真实UGC",
+      "取消真实货币积分，仅保留非兑换游戏纪念币"
+    ],
+    "risks": [
+      "真实积分经济涉及平台合同及合规",
+      "内容插画量决定长期留存",
+      "离线计时需防止系统时间异常"
+    ],
+    "effort": "25–40人日（本地原型，不含真实积分接入）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "回归时照片和纪念品形成期待"
+        },
+        {
+          "lens": "用户",
+          "text": "NPC社交能带来温和成就反馈"
+        },
+        {
+          "lens": "业务",
+          "text": "插画和掉落表可持续扩充"
+        },
+        {
+          "lens": "业务",
+          "text": "平台兑换依赖不能复制，需验证内生动机"
+        }
+      ],
+      "how": [
+        "比较短旅行/长旅行组合下的回访时间",
+        "测试是否在无真实积分时仍愿收集纪念品"
+      ],
+      "gain": [
+        "取得离线回访数据",
+        "沉淀旅行任务和收藏结构",
+        "判断NPC社交是否有效",
+        "规避积分平台耦合"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "LY Corporation 为本次官方页面披露的主体，未取得合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "萌宠探险明信片",
+          "how": "动物返回后自动解锁原创明信片和NPC留言"
+        }
+      ]
+    },
+    "summary": "可借鉴回归期待和NPC社交，无需搬运真实积分兑换。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "App Store 官方返回 ID=6817607411, bundleId=com.linecorp.LGSDK24, 主体 LY Corporation, 商店名 LINE どうぶつ界隈：放置でポイ活。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方描述玩法转述：挑选行李、派动物旅行并等待返回，获得照片和地方纪念品；在游戏内ZOO发布照片，收到NPC点赞和评论，收集粉丝。办公室金币罐按时间积累，也可由旅行、任务和工作获得金币，换LINE积分。官方说明ZOO不是玩家之间的社交服务。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "商业化证据：官方明确游戏金币可兑换LINE积分；免费标价，未披露广告位或具体付费路径。真实积分不作为自研原型功能。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、人日、业务效果是原创原型建议，未试玩、未观看视频、未校验广告展示。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=6817607411&country=jp",
+    "https://apps.apple.com/jp/app/line-%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E7%95%8C%E9%9A%88-%E6%94%BE%E7%BD%AE%E3%81%A7%E3%83%9D%E3%82%A4%E6%B4%BB/id6817607411?uo=4"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "LINE_どうぶつ界隈_放置でポイ活_ed9f06"
+}

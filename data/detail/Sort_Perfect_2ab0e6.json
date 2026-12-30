@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "name": "Sort Perfect!",
+  "updated_at": "2026-12-30",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Moon Active",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 81
+    },
+    "platform_app_ids": {
+      "android": "com.moonactive.sortperfect"
+    },
+    "first_seen": "2026-12-29",
+    "appearances": 1,
+    "best_rank": 81,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "2.5D",
+    "art_style": "官方描述不同主题场景与大量混杂物体；原型按2.5D图层估算，未核验截图。",
+    "dims": {
+      "engine": 2,
+      "art": 4,
+      "anim": 2,
+      "physics": 1,
+      "logic": 3,
+      "data": 3,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "场景图层UI",
+      "art": "跨主题物体及分类素材",
+      "anim": "物体清除反馈",
+      "physics": "不依赖实时物理的原型",
+      "logic": "类别判断和清除顺序",
+      "data": "关卡布局和主题表",
+      "server": "本地原型",
+      "audio": "点选与分类音"
+    },
+    "asset_notes": "官方描述不同主题场景与大量混杂物体；原型按2.5D图层估算，未核验截图。；仅做原创测试素材，不下载图。",
+    "notes": "维度、人日为原创最小原型估算，不等于原作引擎或实机性能证据。",
+    "cost_score": 2.25,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "进入混杂物体场景，观察哪些物品属于同类，把它们按类别整理并清掉；持续安排下一组直至场景为空过关。每隔数关切换海滩、食品市场、花园等主题，引入更多物体和分类。官方未披露具体拖拽/槽位、卡住后的判负规则。",
+    "highlights": [
+      "按类整理并清空整幅杂乱场景",
+      "清理顺序影响局面，观察判断优先",
+      "主题切换更新图形和类别"
+    ],
+    "innovations": [
+      "把分类消除结果直接体现为整个主题场景恢复秩序；具体操作差异待试玩"
+    ],
+    "target_user": "整理、分类消除及短局益智用户",
+    "monetization": "Google Play页面标注广告及内购，具体奖励点和插屏频次未知。",
+    "lifecycle": "榜单首次发现 2026-12-29（不是正式上线日期）；官方说明已读，版本及更新日期未确认。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "分类主题与清空反馈适合IAA研究，先核实清除存放规则，不凭简介假定槽位。",
+    "suggestions": [
+      "原创玩具店与厨房二主题，各12件物品",
+      "对照固定三分类与可变四分类，观察错误率",
+      "明确正确分类后物体消失并显露空场景"
+    ],
+    "risks": [
+      "图形相似导致分类歧义",
+      "未确认原作道具和失败条件",
+      "跨主题素材量可能过大"
+    ],
+    "effort": "18–30人日（原型两主题）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "杂乱变整洁有直观视觉价值"
+        },
+        {
+          "lens": "用户",
+          "text": "每几关换主题可保持新鲜度"
+        },
+        {
+          "lens": "业务",
+          "text": "分类规则可数据化并复用"
+        },
+        {
+          "lens": "业务",
+          "text": "物体素材量是主要维护成本"
+        }
+      ],
+      "how": [
+        "制作两主题12物品，测用户能否自然理解分类标准",
+        "先验证误分类与清空节奏，再投放小规模素材测试"
+      ],
+      "gain": [
+        "获取分类理解率",
+        "沉淀可复用清空反馈",
+        "建立主题扩展成本估算",
+        "识别提示和关后广告节点"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Moon Active 为本次官方页面披露的主体，未取得合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "玩具收纳挑战",
+          "how": "将原创不同玩具按功能匹配并清掉，完成主题房间"
+        }
+      ]
+    },
+    "summary": "分类主题与清空反馈适合IAA研究，先核实清除存放规则，不凭简介假定槽位。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play商店包名 com.moonactive.sortperfect，主体 Moon Active，商店名 Sort Perfect!。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方描述玩法转述：进入混杂物体场景，观察哪些物品属于同类，把它们按类别整理并清掉；持续安排下一组直至场景为空过关。每隔数关切换海滩、食品市场、花园等主题，引入更多物体和分类。官方未披露具体拖拽/槽位、卡住后的判负规则。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "商业化证据：Google Play页面标注广告及内购，具体奖励点和插屏频次未知。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、人日、业务效果是原创原型建议，未试玩、未观看视频、未校验广告展示。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.moonactive.sortperfect&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Sort_Perfect_2ab0e6"
+}

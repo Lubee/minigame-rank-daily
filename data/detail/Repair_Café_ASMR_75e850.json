@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "name": "Repair Café · ASMR",
+  "updated_at": "2026-12-30",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Lotum two GmbH",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 98
+    },
+    "platform_app_ids": {
+      "android": "com.lotum.repaircafe"
+    },
+    "first_seen": "2026-12-29",
+    "appearances": 1,
+    "best_rank": 98,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "官方明确可旋转3D零件，物品修复、咖啡店人物故事及ASMR。",
+    "dims": {
+      "engine": 3,
+      "art": 5,
+      "anim": 3,
+      "physics": 2,
+      "logic": 4,
+      "data": 4,
+      "server": 1,
+      "audio": 4
+    },
+    "dim_notes": {
+      "engine": "3D旋转、局部操作",
+      "art": "大量可拆卸纪念品",
+      "anim": "螺丝拆装、清洁、拼合",
+      "physics": "局部碰撞和拖拽",
+      "logic": "阶段步骤及工具逻辑",
+      "data": "每件物品专有流程与故事",
+      "server": "单机原型",
+      "audio": "ASMR清洁、螺丝和物件声"
+    },
+    "asset_notes": "官方明确可旋转3D零件，物品修复、咖啡店人物故事及ASMR。；仅做原创测试素材，不下载图。",
+    "notes": "维度、人日为原创最小原型估算，不等于原作引擎或实机性能证据。",
+    "cost_score": 3.25,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "顾客带来旧物，拿工具拧下螺丝、旋转3D零件查看、清除脏污、重新装配并见到物件恢复。不同物品需要除锈、补裂纹、清理画作或乐器排列。修好交还顾客后将照片与物品贴纸收录访客册，进入下一单。",
+    "highlights": [
+      "拆解—清洁—组装—复原功能的具象流程",
+      "不同物件需要不同手法，ASMR和叙事共同奖励",
+      "访客册把修复成果转化为可回顾收藏"
+    ],
+    "innovations": [
+      "把多步骤3D修复与私人记忆叙事结合，不只追求表面整洁"
+    ],
+    "target_user": "ASMR、舒缓模拟、整理修复和轻叙事用户",
+    "monetization": "Google Play标注广告和内购，实际点位/商业效果未知。",
+    "lifecycle": "榜单首次发现 2026-12-29（不是正式上线日期）；官方说明已读，版本及更新日期未确认。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "修理变化可作为高质量素材，但不同物品的独立制作成本须控制。",
+    "suggestions": [
+      "先选原创玩具车、闹钟各一件，每件三步骤",
+      "用可切换脏污材质与拆装部件构建可复用框架",
+      "修复前后对比自动生成结算卡片"
+    ],
+    "risks": [
+      "不同物件的建模拆分和特有脚本增加成本",
+      "ASMR声音品质影响主要卖点",
+      "过多叙事会拖慢短局"
+    ],
+    "effort": "30–50人日（两件物体精致原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "前后变化极易理解且有完成感"
+        },
+        {
+          "lens": "用户",
+          "text": "物件交还增加情绪回报"
+        },
+        {
+          "lens": "业务",
+          "text": "拆装框架及相同工具可复用"
+        },
+        {
+          "lens": "业务",
+          "text": "广告必须避开连续ASMR的核心操作"
+        }
+      ],
+      "how": [
+        "用两种物件比较纯清洁和完整修复的过程完成率",
+        "记录每步骤退出率，在成功交还后尝试广告"
+      ],
+      "gain": [
+        "验证多步骤修复与ASMR吸引力",
+        "沉淀工具及污渍遮罩脚本",
+        "估算每件资产制作成本",
+        "形成清晰的短视频素材方案"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Lotum two GmbH 为本次官方页面披露的主体，未取得合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "旧玩具修理铺",
+          "how": "制作原创可拆装玩具和前后复原反馈，配合简短故事"
+        }
+      ]
+    },
+    "summary": "修理变化可作为高质量素材，但不同物品的独立制作成本须控制。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play商店包名 com.lotum.repaircafe，主体 Lotum two GmbH，商店名 Repair Café · ASMR。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方描述玩法转述：顾客带来旧物，拿工具拧下螺丝、旋转3D零件查看、清除脏污、重新装配并见到物件恢复。不同物品需要除锈、补裂纹、清理画作或乐器排列。修好交还顾客后将照片与物品贴纸收录访客册，进入下一单。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "商业化证据：Google Play标注广告和内购，实际点位/商业效果未知。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、人日、业务效果是原创原型建议，未试玩、未观看视频、未校验广告展示。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.lotum.repaircafe&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Repair_Café_ASMR_75e850"
+}

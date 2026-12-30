@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "name": "别碰到红点",
+  "updated_at": "2026-12-30",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "光山县新超凡网络科技有限公司",
+    "category_l1": "",
+    "category_l2": "",
+    "boards": [
+      "douyin/热门榜"
+    ],
+    "ranks": {
+      "douyin/热门榜": 3
+    },
+    "platform_app_ids": {},
+    "first_seen": "2026-12-29",
+    "appearances": 1,
+    "best_rank": 3,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（无实证）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "原作画面未核实；原型可用简洁飞机与高对比危险点",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 2,
+      "logic": 2,
+      "data": 1,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "原型用现有2D框架足够；原作引擎未知",
+      "art": "原型仅需飞机、红点、背景和反馈",
+      "physics": "需要移动和碰撞判定，具体原作物理未知",
+      "logic": "避障与难度生成即可做最小原型",
+      "data": "原型仅记录分数",
+      "server": "原型纯单机",
+      "anim": "移动与命中简单反馈",
+      "audio": "基础操作与失败反馈即可"
+    },
+    "asset_notes": "原型为少量2D图元；原作资源量未核实",
+    "notes": "引力引擎在同名同主体条目明确飞机躲红点；不能沿用2018近形游戏的箭头、拾取道具、复活和排行榜。拟做2D原型，不代表原作已核实。",
+    "cost_score": 1.75,
+    "cost_level": "极低"
+  },
+  "play": {
+    "core_loop": "引力引擎同主体条目说明玩家操控飞机躲开红点，不能接触红点；红点生成、操控方式、计分、失败后流程未公开。原型可设计持续避障、逐步增加难度、碰撞结束再挑战。",
+    "highlights": [
+      "危险目标与避让规则直观，入门成本低",
+      "原型可通过逐渐压缩安全空间提供紧张感（设计假设）"
+    ],
+    "innovations": [
+      "未证实独特机制；是经典躲避玩法的简化方向"
+    ],
+    "target_user": "偏好短局反应挑战的休闲用户（推断）",
+    "monetization": "原作未核实；原型可测试自愿复活广告，避免干扰短局节奏",
+    "lifecycle": "偏短周期玩法验证（推断）"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "同主体公开条目确认核心为飞机躲红点，原型成本低但差异化空间有限。不能凭近名产品认定排行、道具与广告。",
+    "suggestions": [
+      "通过分段随机障碍提供可预判路线",
+      "原型对比拖动与左右移动手感"
+    ],
+    "risks": [
+      "控制与计分未证实",
+      "反应类同质化竞争"
+    ],
+    "effort": "5–8 人日（1 前端+少量美术，原型估算）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "简单避障目标易理解"
+        },
+        {
+          "lens": "用户",
+          "text": "可预判的危险轨迹便于玩家学习（原型假设）"
+        },
+        {
+          "lens": "业务",
+          "text": "现有2D框架可复用碰撞和输入"
+        },
+        {
+          "lens": "业务",
+          "text": "短局适合低成本试玩素材，留存仍需实测"
+        }
+      ],
+      "how": [
+        "先做单场景飞机避障原型，测首局结束率",
+        "比较固定与随机障碍，测重复游玩意愿"
+      ],
+      "gain": [
+        "缩短玩法验证周期",
+        "形成可复用避障组件",
+        "积累短局输入与障碍节奏数据",
+        "减少未经验证的重开发"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "尚未核实联运意向或商业成绩"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "轻量反应挑战",
+          "how": "用不同障碍节奏组成短挑战，反馈保持简洁"
+        }
+      ]
+    },
+    "summary": "低成本避障原型值得小规模验证"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "引力引擎同名条目、光山县新超凡网络科技有限公司，说明操控飞机避开红点。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "障碍生成、计分、道具、具体广告及引擎尚未核实。",
+      "level": "inferred"
+    },
+    {
+      "claim": "2D原型的维度和成本为开发估算。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://rank.gravity-engine.com/douyin/day/",
+    "https://www.momorank.com/douyin/games/98905"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "别碰到红点_c962d2",
+  "actual_researcher": "Dot",
+  "initial_researcher": "WorkBuddy"
+}

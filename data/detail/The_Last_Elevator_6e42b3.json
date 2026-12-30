@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "name": "The Last Elevator",
+  "updated_at": "2026-12-30",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Ginger Cat Works",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 85
+    },
+    "platform_app_ids": {
+      "android": "com.gingercatworks.letthemin"
+    },
+    "first_seen": "2026-12-29",
+    "appearances": 1,
+    "best_rank": 85,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "2.5D",
+    "art_style": "官方描述昏暗楼道、不同居民及怪物；原型按固定视角和角色图层估算。",
+    "dims": {
+      "engine": 2,
+      "art": 4,
+      "anim": 3,
+      "physics": 1,
+      "logic": 3,
+      "data": 4,
+      "server": 1,
+      "audio": 4
+    },
+    "dim_notes": {
+      "engine": "固定镜头、时间控制",
+      "art": "居民和异常角色素材",
+      "anim": "进门及关门动作",
+      "physics": "无需真实物理",
+      "logic": "真假识别、反应窗口、结算",
+      "data": "人物线索、随机序列和难度",
+      "server": "明确支持离线",
+      "audio": "辨识音、关门及惊吓节奏"
+    },
+    "asset_notes": "官方描述昏暗楼道、不同居民及怪物；原型按固定视角和角色图层估算。；仅做原创测试素材，不下载图。",
+    "notes": "维度、人日为原创最小原型估算，不等于原作引擎或实机性能证据。",
+    "cost_score": 2.75,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "电梯从50层下降，门开后观察迎面对象，唯一控制是关门：人类应允许进入，怪物则在逼近前关门。太早会漏救居民，怪物进入即失败；顺序每轮变化，救援数和难度逐夜递进，还有怪物图鉴。官方称一轮数分钟、最多15名居民。",
+    "highlights": [
+      "仅一个关门按钮却有等待和点击的两难",
+      "观察异常特征并限时判断",
+      "同轮顺序随机，图鉴帮助学习"
+    ],
+    "innovations": [
+      "将身份辨识与关门时机绑定：早关会损失救援，晚关可能结束游戏"
+    ],
+    "target_user": "反应挑战、轻度恐怖和观察辨识用户",
+    "monetization": "官方明确无广告、无内购、无需账号；不可将其当成真实IAA案例。",
+    "lifecycle": "榜单首次发现 2026-12-29（不是正式上线日期）；官方说明已读，版本及更新日期未确认。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "单按钮辨识张力适合低成本验证，但恐怖题材和广告模式要改造。",
+    "suggestions": [
+      "原创轻喜剧门店安检换题材，避免惊吓素材",
+      "先做8种可观察角色与5个楼层",
+      "设置正确判断分、误关一次警告和漏判后结算"
+    ],
+    "risks": [
+      "线索不明确会被认为是随机失败",
+      "短时窗和惊吓表现需照顾用户",
+      "原作零广告，无IAA验证"
+    ],
+    "effort": "15–26人日（原创轻度辨识原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "一个按钮便于理解但仍有决策"
+        },
+        {
+          "lens": "用户",
+          "text": "漏救与漏拦形成不同后果"
+        },
+        {
+          "lens": "业务",
+          "text": "固定视角降低地图成本"
+        },
+        {
+          "lens": "业务",
+          "text": "原作没有广告，需独立设计友好变现"
+        }
+      ],
+      "how": [
+        "用原创真假角色测试线索识别准确率及首次关门时间",
+        "测试结算提示和短局复活意愿，不在倒计时插屏"
+      ],
+      "gain": [
+        "验证单输入双重后果机制",
+        "构建线索可读性标准",
+        "估算角色内容成本",
+        "识别非恐怖题材的可行性"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Ginger Cat Works 为本次官方页面披露的主体，未取得合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "夜间旅店登记",
+          "how": "用原创角色、可见通行标识与关门节拍替代恐怖情节"
+        }
+      ]
+    },
+    "summary": "单按钮辨识张力适合低成本验证，但恐怖题材和广告模式要改造。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play商店包名 com.gingercatworks.letthemin，主体 Ginger Cat Works，商店名 The Last Elevator。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方描述玩法转述：电梯从50层下降，门开后观察迎面对象，唯一控制是关门：人类应允许进入，怪物则在逼近前关门。太早会漏救居民，怪物进入即失败；顺序每轮变化，救援数和难度逐夜递进，还有怪物图鉴。官方称一轮数分钟、最多15名居民。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "商业化证据：官方明确无广告、无内购、无需账号；不可将其当成真实IAA案例。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、人日、业务效果是原创原型建议，未试玩、未观看视频、未校验广告展示。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.gingercatworks.letthemin&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "The_Last_Elevator_6e42b3"
+}

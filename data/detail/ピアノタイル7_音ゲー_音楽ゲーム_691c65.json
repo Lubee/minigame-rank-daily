@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "name": "ピアノタイル7: 音ゲー, 音楽ゲーム",
+  "updated_at": "2026-12-30",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Nguyen Thien",
+    "category_l1": "ゲーム",
+    "category_l2": "",
+    "boards": [
+      "ios/日区免费榜"
+    ],
+    "ranks": {
+      "ios/日区免费榜": 98
+    },
+    "platform_app_ids": {
+      "ios": "6752662891"
+    },
+    "first_seen": "2026-12-27",
+    "appearances": 1,
+    "best_rank": 98,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "彩色可定制背景与下落音符；未核验实际运行画面。",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 1,
+      "logic": 3,
+      "data": 4,
+      "server": 2,
+      "audio": 5
+    },
+    "dim_notes": {
+      "engine": "时间轴与输入同步",
+      "art": "音符和主题UI",
+      "anim": "音符滚动与命中效果",
+      "physics": "纯时间窗判定",
+      "logic": "连击、评分和模式状态",
+      "data": "合法曲库与谱面生产",
+      "server": "榜单可后置",
+      "audio": "音频同步、延迟校准及授权"
+    },
+    "asset_notes": "彩色可定制背景与下落音符；未核验实际运行画面。；仅做原创测试素材，不下载图。",
+    "notes": "维度、人日为原创最小原型估算，不等于原作引擎或实机性能证据。",
+    "cost_score": 2.62,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "按音乐节奏点击普通音符，长音符滑动或按住直至结束，正确时机累积连击和分数，挑战更高成绩。官方列出无尽和挑战模式、全球排行、定期追加曲目与主题定制。未确认漏判后具体失败规则。",
+    "highlights": [
+      "短击和长按滑动两类时间输入",
+      "连击给出实时成绩反馈",
+      "曲目和外观扩展形成复玩"
+    ],
+    "innovations": [
+      "该类核心时间窗机制成熟；差异主要来自曲库、长按谱面和挑战模式，非已证实的新操作"
+    ],
+    "target_user": "音乐节奏及短局高分用户",
+    "monetization": "官方标注免费，iTunes数据不能确认广告和内购；不推断实际变现。",
+    "lifecycle": "2025-09-28上线，本次官方返回版本 2.6.0。未验证后续更新。"
+  },
+  "clone": {
+    "verdict": "换肤",
+    "rationale": "核心可借鉴，但大规模热门曲库的授权及谱面维护是显著成本。",
+    "suggestions": [
+      "先做自有或已授权原创音乐和三条谱面",
+      "加入毫秒级偏移校准和长按状态判定",
+      "合法音乐素材未落实前不做热门歌曲复刻"
+    ],
+    "risks": [
+      "音乐版权及授权不确定",
+      "不同设备的音频延迟会影响判定",
+      "音乐内容生产与维护成本较高"
+    ],
+    "effort": "18–30人日（不含外部曲库授权）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "节拍和连击给出即时熟练度反馈"
+        },
+        {
+          "lens": "用户",
+          "text": "歌曲会形成不同难度和重复挑战"
+        },
+        {
+          "lens": "业务",
+          "text": "核心谱面系统可复用但版权和生产不能忽略"
+        },
+        {
+          "lens": "业务",
+          "text": "IAA插播不应打断音乐表演"
+        }
+      ],
+      "how": [
+        "用自有节拍制作三首短谱，校准音频输入延迟",
+        "对比曲后结算广告和无打断方案的重试率"
+      ],
+      "gain": [
+        "获得节奏输入模块",
+        "识别设备延迟阈值",
+        "评估小曲库能否支撑复玩",
+        "提前排除授权风险"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Nguyen Thien 为本次官方页面披露的主体，未取得合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "原创节奏挑战",
+          "how": "仅采用自有原创节拍与原创音符美术，关后结算"
+        }
+      ]
+    },
+    "summary": "核心可借鉴，但大规模热门曲库的授权及谱面维护是显著成本。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "App Store 官方返回 ID=6752662891, bundleId=com.beatslinger.music.game, 主体 Nguyen Thien, 商店名 ピアノタイル7: 音ゲー, 音楽ゲーム。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方描述玩法转述：按音乐节奏点击普通音符，长音符滑动或按住直至结束，正确时机累积连击和分数，挑战更高成绩。官方列出无尽和挑战模式、全球排行、定期追加曲目与主题定制。未确认漏判后具体失败规则。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "商业化证据：官方标注免费，iTunes数据不能确认广告和内购；不推断实际变现。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、人日、业务效果是原创原型建议，未试玩、未观看视频、未校验广告展示。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=6752662891&country=jp",
+    "https://apps.apple.com/jp/app/%E3%83%94%E3%82%A2%E3%83%8E%E3%82%BF%E3%82%A4%E3%83%AB7-%E9%9F%B3%E3%82%B2%E3%83%BC-%E9%9F%B3%E6%A5%BD%E3%82%B2%E3%83%BC%E3%83%A0/id6752662891?uo=4"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "ピアノタイル7_音ゲー_音楽ゲーム_691c65"
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "name": "Dust Trail",
+  "updated_at": "2026-12-30",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Angry Pixel, Lda",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 90
+    },
+    "platform_app_ids": {
+      "android": "pt.angrypixel.DustTrail"
+    },
+    "first_seen": "2026-12-28",
+    "appearances": 2,
+    "best_rank": 83,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "2.5D",
+    "art_style": "官方描述泥地卡车、赛车赛道与车辆车库；画面维度未实测，原型按俯视2.5D处理。",
+    "dims": {
+      "engine": 3,
+      "art": 3,
+      "anim": 3,
+      "physics": 4,
+      "logic": 3,
+      "data": 3,
+      "server": 1,
+      "audio": 3
+    },
+    "dim_notes": {
+      "engine": "车辆运动和相机",
+      "art": "车辆、赛道及泥地效果",
+      "anim": "侧滑和碰撞反馈",
+      "physics": "车辆速度、抓地及转向",
+      "logic": "比赛排名、计时及升级",
+      "data": "赛道变体、车辆属性",
+      "server": "单机对手与本地成绩",
+      "audio": "发动机、漂移和结算音"
+    },
+    "asset_notes": "官方描述泥地卡车、赛车赛道与车辆车库；画面维度未实测，原型按俯视2.5D处理。；仅做原创测试素材，不下载图。",
+    "notes": "维度、人日为原创最小原型估算，不等于原作引擎或实机性能证据。",
+    "cost_score": 2.88,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "卡车自动加速，按屏幕左右两侧转向，按住越久转弯越紧；比赛中选路线、超越对手、获得排名积分。四级杯赛、六赛道含逆向和障碍变体；奖金投入发动机、加速、抓地和减震升级或解锁卡车，也可挑战计时赛奖牌及练习。",
+    "highlights": [
+      "自动加速让玩家只专注弯道转向",
+      "持续按压改变转向力度，操作结果与路线关联",
+      "赛道反向和障碍变体复用内容"
+    ],
+    "innovations": [
+      "把持续按压时长转为转向力度，自动加速与轻量升级形成休闲赛车循环"
+    ],
+    "target_user": "轻度赛车、技巧竞速及数值养成玩家",
+    "monetization": "官方明确无强制广告，仅玩家主动观看奖励广告（如比赛奖金翻倍），并有可选宝石包；商店标注广告与内购。",
+    "lifecycle": "榜单首次发现 2026-12-28（不是正式上线日期）；官方说明已读，版本及更新日期未确认。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "双指输入简洁且赛道变体容易扩展；无需原版车辆外观与赛道。",
+    "suggestions": [
+      "原创俯视车辆只做三条赛道、两种抓地参数",
+      "按压时长使用平滑曲线，避免突然转向过度",
+      "用反向和障碍配置产生后续赛道变体"
+    ],
+    "risks": [
+      "车辆抓地参数直接决定上手难度",
+      "对手AI不应引发明显作弊感",
+      "奖励广告收益取决于升级需求，不可直接推断"
+    ],
+    "effort": "25–38人日（单机赛车原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "自动加速降低新手操作负担"
+        },
+        {
+          "lens": "用户",
+          "text": "时间赛和奖杯提供多层目标"
+        },
+        {
+          "lens": "业务",
+          "text": "赛道变体能降低新增内容成本"
+        },
+        {
+          "lens": "业务",
+          "text": "主动奖金翻倍有明确合理触发点"
+        }
+      ],
+      "how": [
+        "比较固定转向与持续加力的弯道成功率",
+        "测试赛后奖金翻倍点击率及下一场开局率"
+      ],
+      "gain": [
+        "确认简化赛车操控可用性",
+        "沉淀赛道变体配置",
+        "验证奖励视频与升级循环",
+        "获得可测的驾驶手感参数"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Angry Pixel, Lda 为本次官方页面披露的主体，未取得合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "玩具车泥地巡回",
+          "how": "用原创轨道和卡通车辆循环挑战积分及赛后升级"
+        }
+      ]
+    },
+    "summary": "双指输入简洁且赛道变体容易扩展；无需原版车辆外观与赛道。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "Google Play商店包名 pt.angrypixel.DustTrail，主体 Angry Pixel, Lda，商店名 Dust Trail。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方描述玩法转述：卡车自动加速，按屏幕左右两侧转向，按住越久转弯越紧；比赛中选路线、超越对手、获得排名积分。四级杯赛、六赛道含逆向和障碍变体；奖金投入发动机、加速、抓地和减震升级或解锁卡车，也可挑战计时赛奖牌及练习。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "商业化证据：官方明确无强制广告，仅玩家主动观看奖励广告（如比赛奖金翻倍），并有可选宝石包；商店标注广告与内购。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、人日、业务效果是原创原型建议，未试玩、未观看视频、未校验广告展示。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=pt.angrypixel.DustTrail&hl=en&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Dust_Trail_f17f75"
+}

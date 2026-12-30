@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "name": "斬撃豆腐",
+  "updated_at": "2026-12-30",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Mitsuaki Goto",
+    "category_l1": "ゲーム",
+    "category_l2": "",
+    "boards": [
+      "ios/日区免费榜"
+    ],
+    "ranks": {
+      "ios/日区免费榜": 7
+    },
+    "platform_app_ids": {
+      "ios": "6852195348"
+    },
+    "first_seen": "2026-12-29",
+    "appearances": 1,
+    "best_rank": 7,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "菜板、豆腐和切口轮廓；原型采用几何色块，未核验商店截图。",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 3,
+      "logic": 3,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "简单横移",
+      "art": "受损轮廓和关卡背景",
+      "anim": "切割与抖动反馈",
+      "physics": "二维区域裁剪及面积计算",
+      "logic": "避障节拍、难度与评分",
+      "data": "攻击序列和本地纪录",
+      "server": "单机验证；原作对战需服务",
+      "audio": "预警、切割与结算音"
+    },
+    "asset_notes": "菜板、豆腐和切口轮廓；原型采用几何色块，未核验商店截图。；仅做原创测试素材，不下载图。",
+    "notes": "维度、人日为原创最小原型估算，不等于原作引擎或实机性能证据。",
+    "cost_score": 2.12,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "指尖左右滑动，豆腐用一分钟沿菜板前进，躲避切割；命中的区域按形状真实消失，以到达时剩余面积评分，低于10%即失败。四种厨师节奏不同，还有格挡、对战及局部练习。",
+    "highlights": [
+      "生命值是可见的剩余几何面积",
+      "每次切掉真实轮廓，结果可作分享图",
+      "60秒短局及四种逐级挑战"
+    ],
+    "innovations": [
+      "将生命条变成可切割的角色本体，形成伤害与分享的一致视觉反馈"
+    ],
+    "target_user": "反应挑战、短局休闲和高分玩家",
+    "monetization": "官方明确在结算和单人关间展示广告，并提供一次性去广告购买；具体广告位实际频次未测试。",
+    "lifecycle": "2026-12-27上线，本次官方返回版本 1.0.1。未验证后续更新。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "核心反馈鲜明，单人原型成本可控，不必复刻在线对战。",
+    "suggestions": [
+      "用原创纸片或橡皮泥角色模拟面积受损",
+      "对比真实轮廓和普通血条对失败重试的影响",
+      "先制作三段可避开的攻击序列"
+    ],
+    "risks": [
+      "轮廓数值与碰撞必须一致",
+      "不同帧率下判定需稳定",
+      "对战和排行非第一版必要内容"
+    ],
+    "effort": "12–22人日（原创单机原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "伤害直接改变主体形态，玩家不需读复杂数字"
+        },
+        {
+          "lens": "用户",
+          "text": "短局和可预测攻击鼓励提高分数"
+        },
+        {
+          "lens": "业务",
+          "text": "几何模型可用数个形状快速扩展"
+        },
+        {
+          "lens": "业务",
+          "text": "原作已明确结算广告，适合研究自然曝光"
+        }
+      ],
+      "how": [
+        "做三种固定预警节拍和面积分数，对比单局重试率",
+        "仅在结算测试可选加分或复活，不打断操作"
+      ],
+      "gain": [
+        "确认轮廓反馈对理解度的提升",
+        "沉淀可复用面积结算模块",
+        "得到不同难度的失败分布",
+        "避免首版多人和资源成本"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Mitsuaki Goto 为本次官方页面披露的主体，未取得合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "纸片躲避关",
+          "how": "改变题材与轮廓，在原创障碍节拍中保留剩余面积评分"
+        }
+      ]
+    },
+    "summary": "核心反馈鲜明，单人原型成本可控，不必复刻在线对战。"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "App Store 官方返回 ID=6852195348, bundleId=jp.kumaogoto.zangekitofu, 主体 Mitsuaki Goto, 商店名 斬撃豆腐。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方描述玩法转述：指尖左右滑动，豆腐用一分钟沿菜板前进，躲避切割；命中的区域按形状真实消失，以到达时剩余面积评分，低于10%即失败。四种厨师节奏不同，还有格挡、对战及局部练习。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "商业化证据：官方明确在结算和单人关间展示广告，并提供一次性去广告购买；具体广告位实际频次未测试。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、人日、业务效果是原创原型建议，未试玩、未观看视频、未校验广告展示。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=6852195348&country=jp",
+    "https://apps.apple.com/jp/app/%E6%96%AC%E6%92%83%E8%B1%86%E8%85%90/id6852195348?uo=4"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "斬撃豆腐_78b63d"
+}
