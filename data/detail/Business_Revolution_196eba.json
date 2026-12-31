@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "name": "Business Revolution",
+  "updated_at": "2026-12-31",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "NewPubCo",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 64
+    },
+    "platform_app_ids": {
+      "android": "com.chgames.businessrevolution"
+    },
+    "first_seen": "2026-12-28",
+    "appearances": 3,
+    "best_rank": 63,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity（推断）",
+    "engine_evidence": "inferred",
+    "dimension": "2D 界面 + 轻度图标动画（推断）",
+    "art_style": "扁平化商务图标、企业卡片、奢侈品与银行卡收集图鉴（推断）",
+    "dims": {
+      "engine": 2,
+      "art": 3,
+      "anim": 2,
+      "physics": 1,
+      "logic": 4,
+      "data": 5,
+      "server": 2,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "UI 驱动的放置经营，通用引擎即可；85.17MB 包体说明有不少图集与本地化资源",
+      "art": "16 种企业、14 种银行卡、奢侈品与富豪榜头像是成体系的图标资产，量大但单张成本低",
+      "anim": "金币飞入、合并并购等界面动效为主，无角色动画",
+      "logic": "点击产出、倍率升级、企业合并、股票 / 加密 / 房产多线结算，是全档案里逻辑最重的一款",
+      "data": "16 企业 × 升级 × 投资品 × 收藏 × 200 名排行榜 × 15 语言，数值表与本地化数据量最大",
+      "server": "推断有云存档与排行榜（200 富豪榜需服务端）；是否强制联网未知",
+      "audio": "通用点击与收银音效，未见音频创新证据"
+    },
+    "asset_notes": "AppBrain 显示包体 85.17MB、版本 1.02.01；Android 端支持 15 种语言与深浅主题，资源以图标、本地化文本与数值配置为主",
+    "notes": "任务榜单快照显示 2026-12-28 起进入美区免费新游榜，最高第 63 名、12-30 为第 64 名，已连续 3 天在榜；主体 NewPubCo，包名 com.chgames.businessrevolution。Google Play 页面显示 4.5 分 / 134 条评价、50K+ 下载、含广告与应用内购买、2026-12-23 更新；AppBrain 显示最高进入美区 Simulation Top New Free 第 41 名。主体 NewPubCo 与包名前缀 chgames 的关系未见公开说明",
+    "cost_score": 2.62,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "据 Google Play 官方描述：点击金币赚取第一桶金 → 升级点击器（最高 21 级）并解锁 16 种企业 → 把同行业企业合并成巨头提高产出 → 用利润投入股票、加密货币与房地产等投资线 → 收集奢侈品与 14 种银行卡、冲击 200 名富豪榜；离线也在赚钱，支持 15 种语言与深浅主题。",
+    "highlights": [
+      "「点击 → 开公司 → 并购成巨头」把资本主义成长幻想做成了可见的进度条（官方描述推断）",
+      "股票、加密、房产多线并行，同一笔钱有多个去处，给放置游戏加了决策层（官方描述）",
+      "银行卡与奢侈品收集是天然的展示位，也最接近付费点（推断）"
+    ],
+    "innovations": [
+      "把放置点击与大亨模拟、金融投资组合放进同一进度，属于「子系统叠加」式变种，单点机制都不新（推断）"
+    ],
+    "target_user": "模拟经营与放置大亨爱好者，男性 18–35 岁为主，英语区用户（推断）",
+    "monetization": "广告 + 应用内购买（Google Play 页面明确标注含广告与应用内购买）；推断为去广告、加速、买金币与礼包",
+    "lifecycle": "2026-12-28 前后首次进美区免费新游榜，最高第 63 名，连续 3 天在榜，12-23 有版本更新，属新游买量期"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "点击赚币 + 企业并购是放置大亨用了十年的老骨架，本作的差异在广度：16 种企业、21 级点击器之外再叠股票、加密、房地产、奢侈品与银行卡收集，更像「商业模拟轻量合集」。优点是内容厚度撑得住长线，缺点是系统多、前 5 分钟学习成本高，泛用户容易劝退。真正的门槛是数值平衡与本地化，不是技术。",
+    "suggestions": [
+      "做国内版本时砍到 3 条子系统：主业经营、并购、收藏图鉴；股票 / 加密涉投资暗示，直接去掉",
+      "把「合并成巨头」做成可视化并购动画（两家小店合成集团大楼），这是最顺手的短视频素材",
+      "15 种语言与深浅主题不是国内卖点，把包体压到 20MB 内适配小游戏，本地化只做中文",
+      "把离线收益做成回归弹窗的主要福利位，与激励视频加倍绑定，提升次日回访"
+    ],
+    "risks": [
+      "股票、加密货币、房地产题材在国内渠道审核中涉金融投资暗示，需删改才能上",
+      "多子系统数值平衡成本高，调不好会出现某一条线碾压其余线的「最优解」",
+      "主体 NewPubCo 与包名前缀 chgames 的关系未见说明，版权链条不清，且海外英文界面与大量文本本地化，国内复用成本高于纯玩法移植"
+    ],
+    "effort": "20–35 人日（精简版）/ 40 人日以上（全系统）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "「点金币→开公司→并购上市」的成长幻想比纯点击更有目标感，但多线系统在 5 分钟内讲不完，泛用户易流失"
+        },
+        {
+          "lens": "用户",
+          "text": "股票、加密与奢侈品收集对国内泛用户陌生，且带投资暗示，接受度和合规度都低"
+        },
+        {
+          "lens": "业务",
+          "text": "「产出 × 倍率 × 解锁」的经营骨架与自有点击放置线同构，资产和逻辑可共用，改造量在去掉金融线"
+        },
+        {
+          "lens": "业务",
+          "text": "美区 4.5 分、50K+ 下载说明数值节奏可信，可作为自有放置类产品升级曲线的参照样本"
+        }
+      ],
+      "how": [
+        "把本作的升级曲线拆成插值表，对照自有点击产品的付费 / 广告位产出效率，找数值缺口",
+        "用现有框架做「小店 → 连锁 → 集团」三层并购原型，只保留经营 + 收藏两线，测试 7 日留存与广告观看次数"
+      ],
+      "gain": [
+        "直接拿到一份经过 4.5 分验证的放置经营数值曲线，省去从零试错",
+        "「并购合并」可作为现有放置产品的新增里程碑层，提升中后期目标感",
+        "明确「金融题材不可搬」的合规边界，避免立项后返工",
+        "海外产品参照可降低对国内同质竞品的依赖，形成差异化题材"
+      ]
+    },
+    "opportunity": {
+      "fit": "不建议接触",
+      "points": [
+        "Google Play 主体为 NewPubCo，包名为 com.chgames.businessrevolution，二者关系未见公开信息，难以判断版权归属与授权可能",
+        "产品为海外英文广告 + 内购变现，与国内小游戏渠道不同，暂无商务接触抓手"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "银行 / 支付品牌经营养成",
+          "how": "把企业换成「小微商户」：玩家点击经营小店、合并成连锁，赚到的金币兑换成支付立减券或商户服务折扣"
+        },
+        {
+          "scene": "电商会员积分经营",
+          "how": "以点击产出会员积分，解锁虚拟企业并合成集团，集团等级对应会员权益与专属优惠"
+        }
+      ]
+    },
+    "summary": "点击经营加多线投资的放置大亨，可拆系统借鉴"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "任务榜单快照显示：2026-12-28 起进入 android/美区免费新游榜，最高第 63 名，12-30 第 64 名，连续 3 天在榜；主体 NewPubCo，包名 com.chgames.businessrevolution",
+      "level": "confirmed"
+    },
+    {
+      "claim": "Google Play 页面：4.5 分 / 134 条评价、50K+ 下载、含广告与应用内购买、2026-12-23 更新",
+      "level": "confirmed"
+    },
+    {
+      "claim": "Google Play 官方描述：点击赚币、21 级点击器、16 种企业、合并为巨头、股票 / 加密货币 / 房地产、奢侈品与 14 种银行卡收集、200 名富豪榜、离线收益、15 种语言、深浅主题",
+      "level": "confirmed"
+    },
+    {
+      "claim": "AppBrain 检索摘要：包体 85.17MB、版本 1.02.01，最高进入美区 Simulation Top New Free 第 41 名",
+      "level": "confirmed"
+    },
+    {
+      "claim": "引擎为 Unity、2D 界面驱动，数值与本地化数据量最大",
+      "level": "inferred"
+    },
+    {
+      "claim": "2026-12-31 Dot实际复读Google Play官方详情，包名 com.chgames.businessrevolution，核心玩法及广告/内购标签与商店相符；未试玩。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.chgames.businessrevolution",
+    "https://www.momorank.com/google-play/rankings",
+    "https://play.google.com/store/apps/details?id=com.chgames.businessrevolution&hl=en_US&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Business_Revolution_196eba"
+}

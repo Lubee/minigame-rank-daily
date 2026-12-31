@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "name": "Block Reveal! - Pixel Puzzle",
+  "updated_at": "2026-12-31",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Rollic Games",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 93
+    },
+    "platform_app_ids": {
+      "android": "com.bbl.fillcolorblocks"
+    },
+    "first_seen": "2026-12-30",
+    "appearances": 1,
+    "best_rank": 93,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "彩色块与隐藏像素画，适合原创像素素材",
+    "dims": {
+      "engine": 2,
+      "art": 2,
+      "anim": 2,
+      "physics": 1,
+      "logic": 3,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "二维网格与托盘",
+      "art": "像素图案可低成本生成但需原创",
+      "anim": "块扩展与显色",
+      "physics": "离散匹配",
+      "logic": "匹配次序与容量",
+      "data": "图案和关卡数据",
+      "server": "单机原型",
+      "audio": "显色与成功音"
+    },
+    "asset_notes": "彩色块与隐藏像素画，适合原创像素素材；包体未核验。",
+    "notes": "除官方文字明示的维度外，技术与分数均为原创最小原型估计，不代表实际引擎或实机测试。",
+    "cost_score": 1.88,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "通过匹配并扩展彩色块，逐步揭开隐藏像素画；不匹配或多余块会填满托盘导致失败，持续选择合适块直到完整画作显现。官方未说明块的具体扩展、选取方向及是否按色号限位。",
+    "highlights": [
+      "每次匹配将隐藏图案变得可见",
+      "托盘有限容量使选块需要计划",
+      "完成像素图形成明确收集反馈"
+    ],
+    "innovations": [
+      "匹配进度直接揭示作品图案，而非仅让格子清空；块扩展的精确算法待试玩。"
+    ],
+    "target_user": "像素画、颜色匹配与解压益智玩家",
+    "monetization": "Google Play 标注含广告及内购；实际展示、插屏与激励次数未知。",
+    "lifecycle": "榜单首次发现 2026-12-30；正式上线和更新日期未核实。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "完成作品有强视觉终点；先核实扩块原规则，不把它当标准三消。",
+    "suggestions": [
+      "自制6×6像素画与3色块",
+      "对照三格和五格托盘容量",
+      "给出错误块占位提示与原创画集收集"
+    ],
+    "risks": [
+      "随机填块可能无解",
+      "扩展规则未实机",
+      "图案版权与色觉无障碍"
+    ],
+    "effort": "12–22人日（核心规则与20画）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "玩家看到隐藏图逐渐揭晓"
+        },
+        {
+          "lens": "用户",
+          "text": "容量压力促使提前判断"
+        },
+        {
+          "lens": "业务",
+          "text": "像素画可与关卡生成解耦"
+        },
+        {
+          "lens": "业务",
+          "text": "低素材成本适合快速创意验证"
+        }
+      ],
+      "how": [
+        "制作20原创像素图，看玩家是否理解扩展目标",
+        "比较3/5托盘容量，测首次满槽比例和有效提示需求"
+      ],
+      "gain": [
+        "获得容量难度基线",
+        "沉淀像素揭图组件",
+        "可复用原创画作素材",
+        "得到奖励广告与完成反馈位置"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Rollic Games 为本次商店/榜单主体；未取得代理、合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "像素邮票工坊",
+          "how": "每关显现一枚原创邮票，保留有限托盘策略"
+        }
+      ]
+    },
+    "summary": "揭图目标和有限托盘适合快验证"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "官方商店 ID com.bbl.fillcolorblocks，商店名 Block Reveal! - Pixel Puzzle，主体 Rollic Games；2026-12-31 实际读取官方详情。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方详情核心机制转述：通过匹配并扩展彩色块，逐步揭开隐藏像素画；不匹配或多余块会填满托盘导致失败，持续选择合适块直到完整画作显现。官方未说明块的具体扩展、选取方向及是否按色号限位。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "Google Play 标注含广告及内购；实际展示、插屏与激励次数未知。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、美术呈现（除明确官方描述）、人日、广告点位及业务效果为独立原型建议；未试玩，未看视频，未下载截图。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.bbl.fillcolorblocks&hl=en_US&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Block_Reveal_Pixel_Puzzle_3b7cfe"
+}

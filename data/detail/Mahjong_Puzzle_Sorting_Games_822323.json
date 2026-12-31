@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "name": "Mahjong Puzzle - Sorting Games",
+  "updated_at": "2026-12-31",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Guru Puzzle Game",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 98
+    },
+    "platform_app_ids": {
+      "android": "com.gurupuzzle.mahjong.sorting.games"
+    },
+    "first_seen": "2026-12-30",
+    "appearances": 1,
+    "best_rank": 98,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "木托盘、麻将及花卉动物等牌面，拟分层2D",
+    "dims": {
+      "engine": 2,
+      "art": 3,
+      "anim": 2,
+      "physics": 1,
+      "logic": 4,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "托盘与拖放逻辑",
+      "art": "多主题牌面",
+      "anim": "吸附与消除反馈",
+      "physics": "格子离散移动",
+      "logic": "跨盘可解性、隐藏层和道具",
+      "data": "难度表和牌样",
+      "server": "单机原型",
+      "audio": "麻将碰撞及消除音"
+    },
+    "asset_notes": "木托盘、麻将及花卉动物等牌面，拟分层2D；包体未核验。",
+    "notes": "除官方文字明示的维度外，技术与分数均为原创最小原型估计，不代表实际引擎或实机测试。",
+    "cost_score": 2.12,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "将麻将牌在不同木托盘之间移动整理；同一托盘集齐三张完全相同的牌即消除，清前排后露出后排隐藏牌。利用有限格位反复规划，直到清空盘面，复杂局可用清组、洗牌和冻结计时道具。",
+    "highlights": [
+      "移动而非单纯点选，需规划目标托盘",
+      "清前排暴露隐藏牌，形成层次进度",
+      "连续三同牌消除与道具解围"
+    ],
+    "innovations": [
+      "传统麻将牌图案叠加跨托盘整理、三同消除和前后排可见性；属于成熟品类组合升级。"
+    ],
+    "target_user": "麻将图案、货柜整理和三同消除用户",
+    "monetization": "Google Play 标注含广告及内购；实际展示、插屏与激励次数未知。",
+    "lifecycle": "榜单首次发现 2026-12-30；正式上线和更新日期未核实。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "核心整理规则与隐藏层可重用，玩法成熟竞争强，优先做新主题而非照搬麻将牌面。",
+    "suggestions": [
+      "原创茶具货架牌面",
+      "验证前后排可见性和托盘上限",
+      "清组、洗牌、冻结分别测使用率"
+    ],
+    "risks": [
+      "隐藏牌与槽位导致无解",
+      "麻将题材同质化及区域审核",
+      "道具冻结计时若无压力价值低"
+    ],
+    "effort": "18–30人日（关卡生成与三道具）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "熟悉三同消除减少学习负担"
+        },
+        {
+          "lens": "用户",
+          "text": "隐藏层揭开提供逐步进度"
+        },
+        {
+          "lens": "业务",
+          "text": "托盘与前后排关系可配置复用"
+        },
+        {
+          "lens": "业务",
+          "text": "道具触发可用局部可解性检查约束"
+        }
+      ],
+      "how": [
+        "制作两托盘与三托盘共20关，检查自动解和人工误操作",
+        "对照无提示与主动求助，测洗牌救回率及视频使用率"
+      ],
+      "gain": [
+        "沉淀跨盘移动验证器",
+        "得到隐藏层关卡参数",
+        "得到道具触发量化依据",
+        "复用托盘资产到其他整理游戏"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Guru Puzzle Game 为本次商店/榜单主体；未取得代理、合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "茶具货架整理",
+          "how": "牌面替换杯具图标，用三同托盘清除前层"
+        }
+      ]
+    },
+    "summary": "优先复用托盘整理与隐藏层"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "官方商店 ID com.gurupuzzle.mahjong.sorting.games，商店名 Mahjong Puzzle - Sorting Games，主体 Guru Puzzle Game；2026-12-31 实际读取官方详情。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方详情核心机制转述：将麻将牌在不同木托盘之间移动整理；同一托盘集齐三张完全相同的牌即消除，清前排后露出后排隐藏牌。利用有限格位反复规划，直到清空盘面，复杂局可用清组、洗牌和冻结计时道具。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "Google Play 标注含广告及内购；实际展示、插屏与激励次数未知。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、美术呈现（除明确官方描述）、人日、广告点位及业务效果为独立原型建议；未试玩，未看视频，未下载截图。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.gurupuzzle.mahjong.sorting.games&hl=en_US&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Mahjong_Puzzle_Sorting_Games_822323"
+}

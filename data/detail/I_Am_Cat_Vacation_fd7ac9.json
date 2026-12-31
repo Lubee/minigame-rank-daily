@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "name": "I Am Cat: Vacation",
+  "updated_at": "2026-12-31",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Estoty",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜",
+      "android/美区免费榜",
+      "ios/美区免费榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 2,
+      "android/美区免费榜": 16,
+      "ios/美区免费榜": 75
+    },
+    "platform_app_ids": {
+      "android": "com.NewFolderGames.IAmCatVacation",
+      "ios": "6838753465"
+    },
+    "first_seen": "2026-12-24",
+    "appearances": 7,
+    "best_rank": 2,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity（推断）",
+    "engine_evidence": "inferred",
+    "dimension": "3D 开放沙盒（移动端移植，推断）",
+    "art_style": "写实卡通 3D 猫咪与热带海滨度假村场景",
+    "dims": {
+      "engine": 5,
+      "art": 5,
+      "anim": 4,
+      "physics": 4,
+      "logic": 4,
+      "data": 4,
+      "server": 1,
+      "audio": 4
+    },
+    "dim_notes": {
+      "engine": "3D开放场景及大量互动对象的渲染与性能优化，iOS官方包体约1094MiB，不能据此判定具体引擎。",
+      "art": "度假村、海滩、海底三套大场景与大量可互动物品，是成本最重的部分",
+      "anim": "猫咪四足移动、跳跃、抓挠、表情与 NPC 动画，需专业动画与状态机",
+      "physics": "推倒物品、抓取、碰撞与布娃娃等物理互动，是「恶作剧」体验的基础",
+      "logic": "任务制目标、NPC 行为、物品互动与场景切换，系统复杂度中高",
+      "data": "任务表、物品与图鉴、存档，体量中等偏大",
+      "server": "是否联机、云存档未获官方确认；原型先按离线单场景。",
+      "audio": "场景环境音、猫叫与互动音效，完整 3D 游戏规格"
+    },
+    "asset_notes": "2026-12-31 iTunes lookup 返回 1094.4 MiB 安装包代理指标；异平台和聚合站包体口径不可混用。",
+    "notes": "任务榜单快照：android/美区免费新游榜第 2 名、android 美区免费榜第 16 名、ios 美区免费榜第 75 名，最高第 2 名、连续 7 天在榜，首次出现 2026-12-24；发行商 Estoty，安卓包名 com.NewFolderGames.IAmCatVacation、iOS ID 6838753465。Google Play 页面显示 4.7 分 / 约 5800 条评价、100 万+ 安装、美区热门免费模拟第 1 名、2026-12-30 更新；App Store 显示 4.77 分 / 2493 条评价、免费、1.0.1 版、2026-12-22 上架、9+。第三方攻略站（doyo、k73、手游网）描述玩法：任务制、抓螃蟹、鲨鱼危险、秘密基地安全屋、宝物探测仪、沙滩小游戏、海底探索，并提及可联机（待确认）",
+    "cost_score": 3.88,
+    "cost_level": "高"
+  },
+  "play": {
+    "core_loop": "官方描述操控猫咪在海滨度假，自由探索、与物品互动和恶作剧，观察奶奶、孙子及其他角色反应，可探索海底、堆沙堡、寻宝和挑战沙滩小游戏；具体任务、联机、存档及危险事件按第三方线索待核。",
+    "highlights": [
+      "宠物角色与场景物品互动，观察NPC反应",
+      "海滨和海底探索的空间变化",
+      "沙堡、寻宝和多种小游戏构成多样体验"
+    ],
+    "innovations": [
+      "把 Meta Quest 上的 VR 沙盒 IP 迁移为移动端任务制度假村，扩展海底探索与沙滩小游戏，属 IP 续作式内容扩展（推断）"
+    ],
+    "target_user": "模拟沙盒与宠物题材爱好者，青少年及年轻用户，美区为主（推断）",
+    "monetization": "Google Play 标注广告及内购；iTunes免费下载安装，具体广告、内购内容和频率未知。",
+    "lifecycle": "iOS官方上架2026-12-22，榜单首次发现12-24；安卓新游榜#2、免费榜#16、iOS#75仅为榜单记录，不推断买量或真实收入。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "有实际猫咪、恶作剧、度假探索和多个沙滩活动，体量与互动美术成本重，不建议完整移动沙盒复刻；先测单场景原创宠物互动。",
+    "suggestions": [
+      "不做 3D 全量复刻，抽「猫咪视角恶作剧 + 找奶奶线索」的轻量骨架，用 2D/2.5D 或低模呈现",
+      "把「秘密基地 / 宝物探测仪」做成可重复的收集循环，替代一次性任务，延长留存",
+      "把「猫推杯子、抓沙发、钻箱子」这类物理恶作剧做成素材核心，适合短视频传播"
+    ],
+    "risks": [
+      "官方iOS安装包约1094MiB，小游戏化需大幅减资源；Android包体尚未核准。",
+      "IP 属 Estoty，且「猫模拟」赛道竞品密集、素材与关键词竞争激烈",
+      "第三方攻略提及的联机功能未见官方确认，若为误传会影响对留存逻辑的判断"
+    ],
+    "effort": "不做完整复刻；轻量灵感版 20–35 人日"
+  },
+  "biz": {
+    "internal": {
+      "fit": "不建议搬",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "「猫 + 度假 + 恶作剧」的组合情绪价值极高，安卓新游榜冲到第 2 名说明题材在美区有广泛吸引力"
+        },
+        {
+          "lens": "用户",
+          "text": "国内用户对 3D 沙盒接受度集中在 App，小游戏承载不了；轻量版若变成 2D，原有沉浸感会大幅折损"
+        },
+        {
+          "lens": "业务",
+          "text": "重资产 3D 沙盒与自有点击 / 放置类小游戏的技术栈与成本结构完全不同，搬不了"
+        },
+        {
+          "lens": "业务",
+          "text": "可借的是「猫视角恶作剧」的题材与短视频素材逻辑，而非系统"
+        }
+      ],
+      "how": [
+        "先用原创2D宠物互动素材验证猫咪恶作剧主题吸引力，再评估单场景玩法。",
+        "若能跑通 CTR，再评估 2.5D 轻量版（单场景 + 收集任务）的可行性"
+      ],
+      "gain": [
+        "以极低成本验证「猫咪恶作剧」题材在国内的接受度，再决定是否投入美术",
+        "沉淀宠物题材的短视频素材库与拍摄脚本",
+        "明确 3D 沙盒不适合小游戏化，避免错误立项造成大额投入",
+        "若未来做 App 或云游戏产品，可将其任务结构与场景规划作为参照"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Estoty LLC为App Store发行商，IP权属和授权渠道尚无直接证明。",
+        "当前更适合作为「猫模拟」品类的标杆观察留存与变现数据，暂无需商务接触"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "宠物品牌「云吸猫」互动",
+          "how": "把猫咪恶作剧做成 2D 小游戏或 H5：用户帮猫「拆家」得分，积分换猫粮试用装或猫玩具券"
+        },
+        {
+          "scene": "文旅景区虚拟度假村寻宝",
+          "how": "复用「度假村 + 寻宝」设定做景区小程序：虚拟猫咪带路寻宝，找到线索兑换门票或民宿折扣"
+        }
+      ]
+    },
+    "summary": "VR 猫沙盒IP移动续作，爆发力强但难搬"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "任务榜单快照：android/美区免费新游榜第 2 名、android 美区免费榜第 16 名、ios 美区免费榜第 75 名，最高第 2 名、连续 7 天在榜，首次出现 2026-12-24；发行商 Estoty",
+      "level": "confirmed"
+    },
+    {
+      "claim": "Google Play：4.7 分 / 约 5800 条评价、100 万+ 安装、美区热门免费模拟第 1 名、2026-12-30 更新，包名 com.NewFolderGames.IAmCatVacation",
+      "level": "confirmed"
+    },
+    {
+      "claim": "App Store（ID 6838753465）：4.77 分 / 2493 条评价、免费、1.0.1 版、2026-12-22 上架、年龄分级 9+",
+      "level": "confirmed"
+    },
+    {
+      "claim": "「可联机」一说未见官方确认，暂按待确认处理；引擎推断 Unity，3D 沙盒",
+      "level": "inferred"
+    },
+    {
+      "claim": "2026-12-31 Dot实际复读Google Play官方详情，包名 com.NewFolderGames.IAmCatVacation，核心玩法及广告/内购标签与商店相符；未试玩。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "iTunes lookup同ID6838753465返回Estoty LLC、12-22上架、安装包1147579392字节，实际阅读官方说明；Android正式包体、联机和IP权属未确认。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.NewFolderGames.IAmCatVacation",
+    "https://apps.apple.com/us/app/id6838753465",
+    "https://iamcat.com/",
+    "https://www.momorank.com/google-play/rankings",
+    "https://play.google.com/store/apps/details?id=com.NewFolderGames.IAmCatVacation&hl=en_US&gl=US",
+    "https://itunes.apple.com/lookup?id=6838753465&country=us"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "I_Am_Cat_Vacation_fd7ac9"
+}

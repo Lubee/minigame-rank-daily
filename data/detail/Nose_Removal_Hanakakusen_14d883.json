@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "name": "Nose Removal Hanakakusen",
+  "updated_at": "2026-12-31",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Nguyen Khanh Dat",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 90
+    },
+    "platform_app_ids": {
+      "android": "com.nose.removal.hanakakusen2026"
+    },
+    "first_seen": "2026-12-30",
+    "appearances": 1,
+    "best_rank": 90,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "2D+3D混合",
+    "art_style": "风格化皮肤与工具台；拟2D贴片/局部形变混合方案，原作渲染未知",
+    "dims": {
+      "engine": 2,
+      "art": 3,
+      "anim": 3,
+      "physics": 2,
+      "logic": 2,
+      "data": 1,
+      "server": 1,
+      "audio": 3
+    },
+    "dim_notes": {
+      "engine": "局部操作工具与表现",
+      "art": "皮肤状态、工具贴图",
+      "anim": "蒸汽、弹出、擦拭",
+      "physics": "轻量形变手感",
+      "logic": "三步骤顺序与状态",
+      "data": "无长线养成原型",
+      "server": "官方可离线",
+      "audio": "ASMR音与震动"
+    },
+    "asset_notes": "风格化皮肤与工具台；拟2D贴片/局部形变混合方案，原作渲染未知；包体未核验。",
+    "notes": "除官方文字明示的维度外，技术与分数均为原创最小原型估计，不代表实际引擎或实机测试。",
+    "cost_score": 2.12,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "横屏虚拟水疗台，先用热毛巾处理皮肤，再通过点击、按压与精细工具拔出黑头/油脂栓，最后湿巾清洁；按自己的速度反复处理新区域。官方明确无计时、无失败、可离线。",
+    "highlights": [
+      "三步处理的前后状态变化",
+      "拔出/弹出时的ASMR和震动",
+      "无计时、无失败的舒缓节奏"
+    ],
+    "innovations": [
+      "将去黑头流程设计成工具台三步操作，横屏增加可见操作区域；不是竞技关卡。"
+    ],
+    "target_user": "解压、护肤模拟和ASMR用户",
+    "monetization": "Google Play 标注含广告，未见内购标签；实际展示、插屏与激励次数未知。",
+    "lifecycle": "榜单首次发现 2026-12-30；正式上线和更新日期未核实。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "反馈链明确但题材存在审核和生理不适风险，可测试非人体清洁题材。",
+    "suggestions": [
+      "换成清理水果斑点或清洁软胶玩具",
+      "保留预处理、取出、擦拭三步",
+      "广告只在完成后或自愿更换工具"
+    ],
+    "risks": [
+      "人体细节可能不适或触发平台审核",
+      "触感不好会使体验失去价值",
+      "无失败意味着复活广告不适配"
+    ],
+    "effort": "12–22人日（原创2主题）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "逐个清除使进度看得见"
+        },
+        {
+          "lens": "用户",
+          "text": "弹出声和轻震满足即时反馈"
+        },
+        {
+          "lens": "业务",
+          "text": "三阶段工具槽可复用于其他清洁玩法"
+        },
+        {
+          "lens": "业务",
+          "text": "无失败应采用关后广告而非伪造压力"
+        }
+      ],
+      "how": [
+        "做两种非人体清洁题材、三步对照，测素材点击和单局完成",
+        "比较有无ASMR反馈，记录关后退出与自愿工具奖励"
+      ],
+      "gain": [
+        "明确声触反馈价值",
+        "复用清洁状态机",
+        "减少审核不确定性",
+        "验证非强制广告节点"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Nguyen Khanh Dat 为本次商店/榜单主体；未取得代理、合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "软胶玩具清洁",
+          "how": "使用热气、夹取小杂物和擦拭表现替换人体皮肤"
+        }
+      ]
+    },
+    "summary": "三步清洁ASMR，建议非人体题材"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "官方商店 ID com.nose.removal.hanakakusen2026，商店名 Nose Removal Hanakakusen，主体 Nguyen Khanh Dat；2026-12-31 实际读取官方详情。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方详情核心机制转述：横屏虚拟水疗台，先用热毛巾处理皮肤，再通过点击、按压与精细工具拔出黑头/油脂栓，最后湿巾清洁；按自己的速度反复处理新区域。官方明确无计时、无失败、可离线。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "Google Play 标注含广告，未见内购标签；实际展示、插屏与激励次数未知。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、美术呈现（除明确官方描述）、人日、广告点位及业务效果为独立原型建议；未试玩，未看视频，未下载截图。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.nose.removal.hanakakusen2026&hl=en_US&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Nose_Removal_Hanakakusen_14d883"
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "name": "マイキーキャップ — 癒しのクリッカーゲーム",
+  "updated_at": "2026-12-31",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "SayGames LTD",
+    "category_l1": "ゲーム",
+    "category_l2": "",
+    "boards": [
+      "ios/日区免费榜"
+    ],
+    "ranks": {
+      "ios/日区免费榜": 93
+    },
+    "platform_app_ids": {
+      "ios": "6818141625"
+    },
+    "first_seen": "2026-12-28",
+    "appearances": 3,
+    "best_rank": 73,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "键盘、零件与桌面主题；拟3D可替换部件方案，实际渲染待核",
+    "dims": {
+      "engine": 3,
+      "art": 4,
+      "anim": 3,
+      "physics": 1,
+      "logic": 4,
+      "data": 4,
+      "server": 1,
+      "audio": 4
+    },
+    "dim_notes": {
+      "engine": "可替换3D部件与UI",
+      "art": "大量独立键帽和配色",
+      "anim": "打印装配、按压反馈",
+      "physics": "点击无复杂物理",
+      "logic": "订单、合成和迷你游戏",
+      "data": "离线生产、5星和金币",
+      "server": "单机时间校验原型",
+      "audio": "键轴声和震动是核心"
+    },
+    "asset_notes": "键盘、零件与桌面主题；拟3D可替换部件方案，实际渲染待核；官方包体 348.6 MiB，仅供成本判断。",
+    "notes": "除官方文字明示的维度外，技术与分数均为原创最小原型估计，不代表实际引擎或实机测试。",
+    "cost_score": 3.0,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "选择键盘外壳、装配开关和键帽；反复点击产生打键音、震动和金币，利用连击提升倍率。离线3D打印新键帽、合成重复件升星，并完成顾客订单和打键测试，解锁更多部件；另有Tap Rush和Key Boss。",
+    "highlights": [
+      "真实键轴录音与触感反馈",
+      "键帽自由装配、组合展示",
+      "离线打印与重复件合成连成长闭环"
+    ],
+    "innovations": [
+      "把机械键盘定制、ASMR点击及放置收集合成连接，顾客订单提供目标。"
+    ],
+    "target_user": "ASMR、键盘收藏和放置点击爱好者",
+    "monetization": "App Store 免费下载；实际广告、内购、点位和频率未核验。",
+    "lifecycle": "官方商店上架日 2026-12-21；本榜单首次发现 2026-12-28，不等同首次上线。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "真实声音和可视装配比单一点击更值得研究，完整收藏链成本偏高；先验证一套键盘。",
+    "suggestions": [
+      "原创九键桌面小岛，三种音色可切换",
+      "先做三种部件和打印等待，再加订单",
+      "对照短点击与节奏连击反馈"
+    ],
+    "risks": [
+      "音效授权与录音一致性",
+      "收藏经济过重挤压IAA节奏",
+      "3D部件过多扩大包体"
+    ],
+    "effort": "24–40人日（单桌原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "重复按压有即时声触反馈"
+        },
+        {
+          "lens": "用户",
+          "text": "个性化摆放形成个人表达"
+        },
+        {
+          "lens": "业务",
+          "text": "部件换装可复用现有模块"
+        },
+        {
+          "lens": "业务",
+          "text": "离线奖励的真实留存贡献需单独测"
+        }
+      ],
+      "how": [
+        "制作9键与3音型，对照是否有震动，测90秒停留",
+        "加入离线产出上限和可选加速，测次日返回与广告意愿"
+      ],
+      "gain": [
+        "得到声触反馈优先级",
+        "沉淀可换部件装配系统",
+        "验证离线回访理由",
+        "获得可选奖励广告转化数据"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "SayGames LTD 为本次商店/榜单主体；未取得代理、合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "虚拟文具台",
+          "how": "把键帽打印换成收集印章，仍保留点击声和部件陈列"
+        }
+      ]
+    },
+    "summary": "先做键帽装配与声触反馈闭环"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "官方商店 ID 6818141625，商店名 マイキーキャップ — 癒しのクリッカーゲーム，主体 SayGames LTD；2026-12-31 实际读取官方详情。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方详情核心机制转述：选择键盘外壳、装配开关和键帽；反复点击产生打键音、震动和金币，利用连击提升倍率。离线3D打印新键帽、合成重复件升星，并完成顾客订单和打键测试，解锁更多部件；另有Tap Rush和Key Boss。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "App Store 免费下载；实际广告、内购、点位和频率未核验。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、美术呈现（除明确官方描述）、人日、广告点位及业务效果为独立原型建议；未试玩，未看视频，未下载截图。",
+      "level": "inferred"
+    },
+    {
+      "claim": "iTunes lookup 返回安装包 348.6 MiB；包体仅作素材/系统复杂度代理，不推导真实引擎。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=6818141625&country=jp",
+    "https://apps.apple.com/jp/app/%E3%83%9E%E3%82%A4%E3%82%AD%E3%83%BC%E3%82%AD%E3%83%A3%E3%83%83%E3%83%97-%E7%99%92%E3%81%97%E3%81%AE%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B2%E3%83%BC%E3%83%A0/id6818141625?uo=4"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "マイキーキャップ_癒しのクリッカーゲーム_dd787b"
+}

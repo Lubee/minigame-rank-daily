@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "name": "捞火锅啊 - 闯了一关 美食消除匹配大师",
+  "updated_at": "2026-12-31",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "AkerSun Technology Co.,Ltd.",
+    "category_l1": "游戏",
+    "category_l2": "",
+    "boards": [
+      "ios/国区免费榜"
+    ],
+    "ranks": {
+      "ios/国区免费榜": 54
+    },
+    "platform_app_ids": {
+      "ios": "6841350240"
+    },
+    "first_seen": "2026-12-26",
+    "appearances": 5,
+    "best_rank": 54,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "2.5D",
+    "art_style": "锅底、肉卷蔬菜等食材与餐盘；拟分层2.5D",
+    "dims": {
+      "engine": 2,
+      "art": 4,
+      "anim": 2,
+      "physics": 1,
+      "logic": 4,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "订单、食材与盘UI",
+      "art": "食材分类图标多",
+      "anim": "送入火锅及订单完成反馈",
+      "physics": "离散槽位",
+      "logic": "锁盘、计时、可解性",
+      "data": "关卡及道具表",
+      "server": "离线原型",
+      "audio": "烹煮与捞取反馈"
+    },
+    "asset_notes": "锅底、肉卷蔬菜等食材与餐盘；拟分层2.5D；官方包体 277.5 MiB，仅供成本判断。",
+    "notes": "除官方文字明示的维度外，技术与分数均为原创最小原型估计，不代表实际引擎或实机测试。",
+    "cost_score": 2.25,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "观察各口火锅订单，点选桌面合适食材盘送进对应锅中；管理可用盘位，避开满位，组合食材直至所有订单完成。锁定盘和倒计时增加局面压力，可借加盘、清理、刷新和捞取道具解围。",
+    "highlights": [
+      "订单和食材图形快速对应",
+      "盘位压力推动精准规划",
+      "锁定盘、倒计时与多种解围道具"
+    ],
+    "innovations": [
+      "将多目标订单收集与盘位压力结合，火锅题材使食材目标直观。"
+    ],
+    "target_user": "食物整理和轻度消除用户",
+    "monetization": "App Store 免费下载；实际广告、内购、点位和频率未核验。",
+    "lifecycle": "官方商店上架日 2026-12-19；本榜单首次发现 2026-12-26，不等同首次上线。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "有明确容量死局与道具节点，适合纯IAA原型；勿复用原作美术。",
+    "suggestions": [
+      "用原创午餐托盘替换火锅题材",
+      "比较固定两单与三单",
+      "设计一次性加位和清盘，验证救援而非强迫"
+    ],
+    "risks": [
+      "盘位规则不清容易误解",
+      "定时元素影响休闲体验",
+      "素材同质化"
+    ],
+    "effort": "18–32人日（两道具20关）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "菜品与订单对应易懂"
+        },
+        {
+          "lens": "用户",
+          "text": "有限盘位制造可理解的危机"
+        },
+        {
+          "lens": "业务",
+          "text": "关卡规则和商业化救援点易分离"
+        },
+        {
+          "lens": "业务",
+          "text": "能用少量食材构建首关素材测试"
+        }
+      ],
+      "how": [
+        "制作15个原创关卡，记录槽满与锁盘错误",
+        "只在确实可解救时显示可选视频加位，测恢复率"
+      ],
+      "gain": [
+        "获得槽位压力参数",
+        "沉淀订单匹配器",
+        "得到道具购买时机反馈",
+        "形成可复用短视频布局"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "AkerSun  Technology Co.,Ltd. 为本次商店/榜单主体；未取得代理、合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "便当配餐",
+          "how": "将各锅订单改成不同便当盒，按配菜要求完成组合"
+        }
+      ]
+    },
+    "summary": "订单收集加盘位解围值得原型验证"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "官方商店 ID 6841350240，商店名 捞火锅啊 - 闯了一关 美食消除匹配大师，主体 AkerSun  Technology Co.,Ltd.；2026-12-31 实际读取官方详情。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方详情核心机制转述：观察各口火锅订单，点选桌面合适食材盘送进对应锅中；管理可用盘位，避开满位，组合食材直至所有订单完成。锁定盘和倒计时增加局面压力，可借加盘、清理、刷新和捞取道具解围。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "App Store 免费下载；实际广告、内购、点位和频率未核验。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、美术呈现（除明确官方描述）、人日、广告点位及业务效果为独立原型建议；未试玩，未看视频，未下载截图。",
+      "level": "inferred"
+    },
+    {
+      "claim": "iTunes lookup 返回安装包 277.5 MiB；包体仅作素材/系统复杂度代理，不推导真实引擎。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=6841350240&country=cn",
+    "https://apps.apple.com/cn/app/%E6%8D%9E%E7%81%AB%E9%94%85%E5%95%8A-%E9%97%AF%E4%BA%86%E4%B8%80%E5%85%B3-%E7%BE%8E%E9%A3%9F%E6%B6%88%E9%99%A4%E5%8C%B9%E9%85%8D%E5%A4%A7%E5%B8%88/id6841350240?uo=4"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "捞火锅啊_闯了一关_美食消除匹配大师_f79ef3"
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "name": "滑雪大冒险2",
+  "updated_at": "2026-12-31",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Yodo1, LTD",
+    "category_l1": "游戏",
+    "category_l2": "",
+    "boards": [
+      "ios/国区免费榜"
+    ],
+    "ranks": {
+      "ios/国区免费榜": 100
+    },
+    "platform_app_ids": {
+      "ios": "1006605215"
+    },
+    "first_seen": "2026-12-17",
+    "appearances": 1,
+    "best_rank": 100,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "3D",
+    "art_style": "官方明确3D雪山、侏罗纪和月球场景，有角色装备",
+    "dims": {
+      "engine": 3,
+      "art": 4,
+      "anim": 4,
+      "physics": 4,
+      "logic": 3,
+      "data": 3,
+      "server": 3,
+      "audio": 3
+    },
+    "dim_notes": {
+      "engine": "3D跑酷框架与摄像机",
+      "art": "场景、动物、装备",
+      "anim": "翻滚、骑乘转态及特效",
+      "physics": "坡道、碰撞与运动手感",
+      "logic": "无限赛道与道具事件",
+      "data": "装备及进度",
+      "server": "局域网2–4人是原作成本",
+      "audio": "滑行和动作音"
+    },
+    "asset_notes": "官方明确3D雪山、侏罗纪和月球场景，有角色装备；官方包体 426.7 MiB，仅供成本判断。",
+    "notes": "除官方文字明示的维度外，技术与分数均为原创最小原型估计，不代表实际引擎或实机测试。",
+    "cost_score": 3.38,
+    "cost_level": "中"
+  },
+  "play": {
+    "core_loop": "在3D坡道场景中连续滑行，通过上下左右手势做翻滚、滑行等动作，换乘动物并利用装备应对赛道挑战，持续提高花式表现；局域网2–4人可对战并互扔雪球。商店未说明具体追赶、撞击与结算公式。",
+    "highlights": [
+      "速度下的手势翻滚与花式动作",
+      "多场景和动物骑乘变化",
+      "同Wi-Fi或蓝牙多人互相干扰"
+    ],
+    "innovations": [
+      "相对传统单人滑雪跑酷加入3D手势操作及局域网现场对战；老产品再进榜并非新游。"
+    ],
+    "target_user": "跑酷技巧与轻竞技爱好者",
+    "monetization": "App Store 免费下载，官方介绍明确部分内容需要内购；实际广告与频率未核验。",
+    "lifecycle": "官方商店上架日 2015-08-27；本榜单首次发现 2026-12-17，不等同首次上线。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "成熟知名产品，完整美术和联网成本高；只取骑乘和手势反馈作为内部实验。",
+    "suggestions": [
+      "自制低模滑坡和单手翻滚动作",
+      "先做单机生成赛道，不引入多人",
+      "验证不同地形的反馈与障碍预警"
+    ],
+    "risks": [
+      "原品牌和角色风险",
+      "物理与3D性能投入",
+      "局域网联机难以直接迁移"
+    ],
+    "effort": "25–45人日（单机低模原型，不含联机）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "滑行速度和腾空提供连续爽感"
+        },
+        {
+          "lens": "用户",
+          "text": "动物换乘提供短时变化"
+        },
+        {
+          "lens": "业务",
+          "text": "手势与场景生成可跨跑酷使用"
+        },
+        {
+          "lens": "业务",
+          "text": "局域网不宜作为初版投入"
+        }
+      ],
+      "how": [
+        "做一坡道两手势两动物，测翻滚成功率和首局结束时长",
+        "比较简单障碍预警与无预警素材留存，按错误率选方案"
+      ],
+      "gain": [
+        "沉淀跑酷转态组件",
+        "得到手势触发误判数据",
+        "规避多人开发投入",
+        "估计低端机3D性能成本"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Yodo1, LTD 为本次商店/榜单主体；未取得代理、合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "沙丘滑板挑战",
+          "how": "换成原创滑板和沙丘，保留坡面运动及换乘节奏"
+        }
+      ]
+    },
+    "summary": "仅研究骑乘与手势跑酷反馈"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "官方商店 ID 1006605215，商店名 滑雪大冒险2，主体 Yodo1, LTD；2026-12-31 实际读取官方详情。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方详情核心机制转述：在3D坡道场景中连续滑行，通过上下左右手势做翻滚、滑行等动作，换乘动物并利用装备应对赛道挑战，持续提高花式表现；局域网2–4人可对战并互扔雪球。商店未说明具体追赶、撞击与结算公式。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "App Store 免费下载，官方介绍明确部分内容需要内购；实际广告与频率未核验。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、美术呈现（除明确官方描述）、人日、广告点位及业务效果为独立原型建议；未试玩，未看视频，未下载截图。",
+      "level": "inferred"
+    },
+    {
+      "claim": "iTunes lookup 返回安装包 426.7 MiB；包体仅作素材/系统复杂度代理，不推导真实引擎。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=1006605215&country=cn",
+    "https://apps.apple.com/cn/app/%E6%BB%91%E9%9B%AA%E5%A4%A7%E5%86%92%E9%99%A92/id1006605215?uo=4"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "滑雪大冒险2_336b4e"
+}

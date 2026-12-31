@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "name": "Cinema Seats: Animal Puzzle",
+  "updated_at": "2026-12-31",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Pocket Spark Games",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 81
+    },
+    "platform_app_ids": {
+      "android": "com.pocketspark.cinemaseats"
+    },
+    "first_seen": "2026-12-30",
+    "appearances": 1,
+    "best_rank": 81,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "可爱动物、影院座位与需求图标，拟2D格子原型",
+    "dims": {
+      "engine": 2,
+      "art": 3,
+      "anim": 2,
+      "physics": 1,
+      "logic": 4,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "二维座位矩阵",
+      "art": "动物图标与需求气泡",
+      "anim": "入座和错误反馈",
+      "physics": "格子吸附",
+      "logic": "邻接、席位和多重约束生成验证",
+      "data": "关卡和收集表",
+      "server": "离线逻辑可解性",
+      "audio": "点选与正确反馈"
+    },
+    "asset_notes": "可爱动物、影院座位与需求图标，拟2D格子原型；包体未核验。",
+    "notes": "除官方文字明示的维度外，技术与分数均为原创最小原型估计，不代表实际引擎或实机测试。",
+    "cost_score": 2.12,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "观察排队动物的气泡和座位卡，拖拽或点选安排座位；同时满足前后排、靠走道、个人空间、好友及宿敌邻座等约束，处理高帽、爆米花等要求，在胶片计时结束前坐满并让观众满意。解锁更大影院和新动物。",
+    "highlights": [
+      "每只动物有可读的独立需求",
+      "邻接关系冲突造成可推理约束",
+      "全场坐满又满足要求的收束反馈"
+    ],
+    "innovations": [
+      "把座位排序由单标签变成多条件约束满足，带计时压力且可逐步增加关系规则。"
+    ],
+    "target_user": "逻辑解谜及动物题材用户",
+    "monetization": "Google Play 标注含广告及内购；实际展示、插屏与激励次数未知。",
+    "lifecycle": "榜单首次发现 2026-12-30；正式上线和更新日期未核实。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "约束组合有差异化，适合短关卡IAA测试；难点是题目必须有解且需求图标直观。",
+    "suggestions": [
+      "原创校车或剧院6–12座",
+      "先只加入排号和朋友邻接，再增加宿敌",
+      "提供一次重排或提示，确保不改变解的可用性"
+    ],
+    "risks": [
+      "随机生成无解",
+      "约束图标理解门槛",
+      "计时会掩盖逻辑体验"
+    ],
+    "effort": "18–30人日（关卡工具与20关）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "气泡需求让用户知道为什么要移动"
+        },
+        {
+          "lens": "用户",
+          "text": "解决相邻冲突有清晰推理成就"
+        },
+        {
+          "lens": "业务",
+          "text": "约束验证器可复用到多种座位玩法"
+        },
+        {
+          "lens": "业务",
+          "text": "20关灰度前可先自动校验有解性"
+        }
+      ],
+      "how": [
+        "用6、9、12座三档和3类约束做20关，测首解正确率",
+        "对比无计时和短计时版，只有有效提示时验证视频意愿"
+      ],
+      "gain": [
+        "沉淀约束求解与校验工具",
+        "取得首关需求图标理解率",
+        "得到座位规模难度阈值",
+        "判断计时与提示广告是否冲突"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Pocket Spark Games 为本次商店/榜单主体；未取得代理、合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "校车座位安排",
+          "how": "把影院气泡改成靠窗、朋友同行和先下车需求"
+        }
+      ]
+    },
+    "summary": "多条件座位约束优先做原型"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "官方商店 ID com.pocketspark.cinemaseats，商店名 Cinema Seats: Animal Puzzle，主体 Pocket Spark Games；2026-12-31 实际读取官方详情。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方详情核心机制转述：观察排队动物的气泡和座位卡，拖拽或点选安排座位；同时满足前后排、靠走道、个人空间、好友及宿敌邻座等约束，处理高帽、爆米花等要求，在胶片计时结束前坐满并让观众满意。解锁更大影院和新动物。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "Google Play 标注含广告及内购；实际展示、插屏与激励次数未知。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、美术呈现（除明确官方描述）、人日、广告点位及业务效果为独立原型建议；未试玩，未看视频，未下载截图。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.pocketspark.cinemaseats&hl=en_US&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Cinema_Seats_Animal_Puzzle_985401"
+}

@@ -1686,5 +1686,113 @@
     "acceptance_stopped": true,
     "acceptance_stop_reason": "同名主体及精确名称独立检索只找到新游榜等索引，未查到实际机制，不能套用其他毛线游戏。",
     "acceptance_task_id": "workbuddy-2026-12-30-20"
+  },
+  "解压钓鱼": {
+    "name": "解压钓鱼",
+    "rounds": {
+      "acceptance:2026-12-31:review1": {
+        "type": "acceptance_rejection",
+        "reason": "交接列为资料不足，实际操作、目标、胜负无直接依据。",
+        "recorded_at": "2026-12-31"
+      },
+      "acceptance:2026-12-31:review2": {
+        "type": "acceptance_rejection",
+        "reason": "独立按精确名称与北京玩伴同乐检索，MomoRank榜单仅确认新游榜与名称，没有可归属该作的抛竿、收线、收益或胜负机制。",
+        "recorded_at": "2026-12-31"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "独立按精确名称与北京玩伴同乐检索，MomoRank榜单仅确认新游榜与名称，没有可归属该作的抛竿、收线、收益或胜负机制。",
+    "acceptance_task_id": "workbuddy-2026-12-31-20"
+  },
+  "机敏突围重重卡": {
+    "name": "机敏突围重重卡",
+    "rounds": {
+      "acceptance:2026-12-31:review1": {
+        "type": "acceptance_rejection",
+        "reason": "本作核心循环仅由同厂其他产品推测，缺少本作证据。",
+        "recorded_at": "2026-12-31"
+      },
+      "acceptance:2026-12-31:review2": {
+        "type": "acceptance_rejection",
+        "reason": "独立打开MomoRank详情100817，仅确认抖音超休闲分类、AppID与榜单；未披露操作或目标，不能用同厂其他游戏替代。",
+        "recorded_at": "2026-12-31"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "独立打开MomoRank详情100817，仅确认抖音超休闲分类、AppID与榜单；未披露操作或目标，不能用同厂其他游戏替代。",
+    "acceptance_task_id": "workbuddy-2026-12-31-20"
+  },
+  "巴掌大师": {
+    "name": "巴掌大师",
+    "rounds": {
+      "acceptance:2026-12-31:review1": {
+        "type": "acceptance_rejection",
+        "reason": "同名安卓描述与抖音产品对应未确认，交接注明待核。",
+        "recorded_at": "2026-12-31"
+      },
+      "acceptance:2026-12-31:review2": {
+        "type": "acceptance_rejection",
+        "reason": "独立读取非凡安卓同名页仅说明扇巴掌，未有可对应深圳欢鱼的主体/包名；MomoRank抖音详情32963偏放置挂机，不能确认两者一致。",
+        "recorded_at": "2026-12-31"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "独立读取非凡安卓同名页仅说明扇巴掌，未有可对应深圳欢鱼的主体/包名；MomoRank抖音详情32963偏放置挂机，不能确认两者一致。",
+    "acceptance_task_id": "workbuddy-2026-12-31-20"
+  },
+  "我看我能过": {
+    "name": "我看我能过",
+    "rounds": {
+      "acceptance:2026-12-31:review1": {
+        "type": "acceptance_rejection",
+        "reason": "交接明确无本作具体规则证据。",
+        "recorded_at": "2026-12-31"
+      },
+      "acceptance:2026-12-31:review2": {
+        "type": "acceptance_rejection",
+        "reason": "独立检索精确题名、主体及MomoRank升榜，均无本作具体机制，不能把名称推断当作档案核心。",
+        "recorded_at": "2026-12-31"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "独立检索精确题名、主体及MomoRank升榜，均无本作具体机制，不能把名称推断当作档案核心。",
+    "acceptance_task_id": "workbuddy-2026-12-31-20"
+  },
+  "萌豆拼拼乐": {
+    "name": "萌豆拼拼乐",
+    "rounds": {
+      "acceptance:2026-12-31:review1": {
+        "type": "acceptance_rejection",
+        "reason": "交接明确未找到本作玩法，按公司其他产品推断。",
+        "recorded_at": "2026-12-31"
+      },
+      "acceptance:2026-12-31:review2": {
+        "type": "acceptance_rejection",
+        "reason": "独立检索仅精确榜单及近名彩豆拼拼乐等异作，没有本作的可证实操作、目标。",
+        "recorded_at": "2026-12-31"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "独立检索仅精确榜单及近名彩豆拼拼乐等异作，没有本作的可证实操作、目标。",
+    "acceptance_task_id": "workbuddy-2026-12-31-20"
+  },
+  "清洁小达人": {
+    "name": "清洁小达人",
+    "rounds": {
+      "acceptance:2026-12-31:review1": {
+        "type": "acceptance_rejection",
+        "reason": "引用同厂不同名称产品，未确定本作玩法。",
+        "recorded_at": "2026-12-31"
+      },
+      "acceptance:2026-12-31:review2": {
+        "type": "acceptance_rejection",
+        "reason": "独立实际读取天尚《清洁达人》确为同主体面部护理安卓游戏，但名称不同；精确抖音题名仅有榜单，不能认定为同款。",
+        "recorded_at": "2026-12-31"
+      }
+    },
+    "acceptance_stopped": true,
+    "acceptance_stop_reason": "独立实际读取天尚《清洁达人》确为同主体面部护理安卓游戏，但名称不同；精确抖音题名仅有榜单，不能认定为同款。",
+    "acceptance_task_id": "workbuddy-2026-12-31-20"
   }
 }

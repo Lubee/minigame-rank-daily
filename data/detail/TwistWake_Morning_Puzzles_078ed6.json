@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "name": "TwistWake: Morning Puzzles",
+  "updated_at": "2026-12-31",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "CRUISEYS COMPUTERS LLC",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 92
+    },
+    "platform_app_ids": {
+      "android": "com.morningpuzzles.twistwake"
+    },
+    "first_seen": "2026-12-26",
+    "appearances": 1,
+    "best_rank": 92,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity（推断）",
+    "engine_evidence": "inferred",
+    "dimension": "2.5D / 3D 圆环解谜（推断）",
+    "art_style": "写实材质圆环与闹钟界面（推断）",
+    "dims": {
+      "engine": 2,
+      "art": 3,
+      "anim": 3,
+      "physics": 3,
+      "logic": 3,
+      "data": 2,
+      "server": 1,
+      "audio": 3
+    },
+    "dim_notes": {
+      "engine": "3D 圆环旋转与对齐需 3D 渲染与触摸拖拽，且闹钟需系统级提醒能力（Android 原生 / Unity 插件）",
+      "art": "圆环材质、光照与闹钟界面，美术量中等；194MB 级包体说明有 3D 资产与多语言 / 音频",
+      "anim": "圆环旋转、卡扣拆解的过渡动画与镜头，手感与节奏调优成本高",
+      "physics": "圆环层间遮挡与拆解顺序判定，推断为自行编写逻辑而非刚体物理",
+      "logic": "多层环缺口对齐的组合规则 + 闹钟设置逻辑，中等复杂度",
+      "data": "关卡 / 每日谜题表与闹钟设置，数据量小",
+      "server": "推断纯单机，无需服务器",
+      "audio": "闹钟铃声与金属「咔嗒」声是产品体验核心，需专门制作"
+    },
+    "asset_notes": "AppBrain / apkapi 显示 5K+ 安装、包体约 193.7MB（后续版本至 230MB），2026-11-25/26 上线；资源主要消耗在 3D 圆环材质与音频",
+    "notes": "官方Google Play独立复核确认闹钟可选三个模式，且谜题模式有跳过按钮，原稿强制关闭描述不准确。另有独立圆环游戏。",
+    "cost_score": 2.5,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "设置起床时间、铃声、振动与重复日，闹钟响后可直接关闭（No Twist）或选轻度/标准圆环谜题，通过旋转使缺口对齐并逐层分离，完成后确认关闭；也可以跳过，或在不使用闹钟时单独玩圆环谜题。",
+    "highlights": [
+      "自选解谜止闹与直接关闭两种方式保留安全退出",
+      "旋转缺口对齐后拆环有逐步完成反馈",
+      "可独立玩圆环关卡，工具与谜题互为入口"
+    ],
+    "innovations": [
+      "把可选圆环解谜接入日常闹钟仪式，提供无谜题、轻度、标准和跳过选项；不是强制锁定。"
+    ],
+    "target_user": "早起困难的上班族 / 学生与解谜爱好者，美区英语用户（推断）",
+    "monetization": "Google Play 标注含广告，未见内购标签；实际广告位未知。",
+    "lifecycle": "2026-11-25 上线，12-26 首进美区免费新游榜第 92 名，AppBrain 5K+ 安装，11-25 后评分 4.9 但仅 18 条，体量小且偏口碑传播"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "有实际工具场景和可自主选择的圆环仪式，但系统闹钟需设备能力；小游戏先拆出独立关卡，保留跳过。",
+    "suggestions": [
+      "把可选小谜题用于每日打卡或主题解锁，必须保留直接跳过，不强制用户完成。",
+      "保留圆环拆解作为纯解谜模式，做 60 关 + 每日一题，难度用「轻度 / 标准」档位适配不同人群",
+      "用材质与音效做差异：木环、金属环、玻璃环各配一套拆解声，强化 ASMR 属性"
+    ],
+    "risks": [
+      "闹钟需要后台常驻、通知与唤醒权限，微信小游戏无法承载，只能做 App 或降级为纯解谜",
+      "194–230MB 包体对买量转化不利，小游戏化必须砍 3D 资产",
+      "4.9 分但仅 18 条评价、5K+ 安装，样本太小，商业化成色未经验证"
+    ],
+    "effort": "20–30 人日（App 形态）/ 10–14 人日（纯圆环解谜小游戏）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "自选短圆环挑战增添起床仪式感，保留跳过避免困住用户。"
+        },
+        {
+          "lens": "用户",
+          "text": "早晨刚醒的用户耐心极低，难度档位与小关卡时长设计是体验生死线，做不好会被直接卸载"
+        },
+        {
+          "lens": "业务",
+          "text": "圆环拆解逻辑可复用网格 / 谜题组件，但闹钟壳依赖 App 权限，小游戏只能取其玩法内核"
+        },
+        {
+          "lens": "业务",
+          "text": "轻量可跳过的仪式解锁可适配签到或奖励活动。"
+        }
+      ],
+      "how": [
+        "做 20 关纯圆环解谜原型（不做闹钟）测单关时长与通关率，判断谜题本身是否成立",
+        "对照可跳过圆环签到与直接签到，验证完成率和次日复访。"
+      ],
+      "gain": [
+        "用 20 关原型低成本判断圆环谜题是否值得做成产品",
+        "沉淀「仪式型解锁」设计经验，可用于活动与签到提升完成率",
+        "明确闹钟类产品在小游戏平台不可落地的边界，避免错误立项",
+        "若决定做 App，可直接参考其难度档位与音效设计，缩短调优周期"
+      ]
+    },
+    "opportunity": {
+      "fit": "不建议接触",
+      "points": [
+        "CRUISEYS COMPUTERS LLC 为美国印第安纳州小型公司，产品仅 5K+ 安装、18 条评价，无对外授权或国内发行信息",
+        "产品形态依赖闹钟权限，国内小游戏渠道无法直接复刻，合作价值低"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "品牌早安打卡互动",
+          "how": "把圆环拆解做成「解锁早安礼」：清晨限时完成拆环即得早餐券或咖啡券，连续 7 天解锁大奖"
+        },
+        {
+          "scene": "助眠 / 白噪音 App 联动",
+          "how": "把圆环拆解作为睡前解锁助眠音轨的仪式，拆完一环解锁一段音效，绑定订阅权益"
+        }
+      ]
+    },
+    "summary": "闹钟加圆环拆解，形态有趣但难搬小游戏"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "直接读取Google Play包名com.morningpuzzles.twistwake：三个闹钟模式 No Twist/Light Twist/Standard Twist，谜题模式亦可skip，并提供独立圆环游戏。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "Google Play 标注含广告、未见内购标签，实际点位未经试玩。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "榜单12-26首次发现第92，数据来自派单快照；旋转手感、引擎为原型估算。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.morningpuzzles.twistwake&hl=en_US&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "TwistWake_Morning_Puzzles_078ed6"
+}

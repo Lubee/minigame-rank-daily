@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "name": "Fidget Toys: Dumpling Trade",
+  "updated_at": "2026-12-31",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "CAT Studio",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 27
+    },
+    "platform_app_ids": {
+      "android": "com.fidget.dumpling.trade.master.squishy.toys"
+    },
+    "first_seen": "2026-12-24",
+    "appearances": 6,
+    "best_rank": 27,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity（推断）",
+    "engine_evidence": "inferred",
+    "dimension": "2D / 2.5D 软体玩具拟真（推断）",
+    "art_style": "软萌 3D 渲染玩具、饺子 / 水果 / 动物 / Pop It 系列（推断）",
+    "dims": {
+      "engine": 2,
+      "art": 3,
+      "anim": 3,
+      "physics": 2,
+      "logic": 2,
+      "data": 2,
+      "server": 2,
+      "audio": 3
+    },
+    "dim_notes": {
+      "engine": "捏压形变与交易界面，通用引擎或 2D 物理骨架即可",
+      "art": "大量软萌玩具造型与材质是主要资产，89.14MB 包体印证资源以模型 / 图集为主",
+      "anim": "挤压变形、回弹与 ASMR 音效联动的短动效，是体验核心",
+      "physics": "软体 / 弹簧形变模拟，推断为简化动画而非真实软体物理",
+      "logic": "点击交易、收集、稀有度与好友展示，逻辑轻",
+      "data": "玩具图鉴、掉落 / 交易表，轻量数据",
+      "server": "推断有好友展示与交易需轻联网（待确认）",
+      "audio": "捏压、挤压、沙沙 ASMR 音效是核心卖点"
+    },
+    "asset_notes": "AppBrain 显示包体 89.14MB、版本 0.0.2、2026-12-10 更新，累计 1.7 万安装、近 30 天约 1 万；同类竞品 Fidget & Dumpling Trading（包名 com.kidskitchenfun.fidget，主体 Kid Kitchen Fun Media / 重庆诚扬懿嘉）已达 1M+ 下载，说明赛道成熟且资产可复用",
+    "notes": "任务榜单快照显示 2026-12-24 首次进入美区免费新游榜，12-30 第 27 名、连续 6 天在榜；主体 CAT Studio，包名 com.fidget.dumpling.trade.master.squishy.toys。Google Play 页面显示 100K+ 下载、含广告、无公开评分，2026-12-10 更新；AppBrain 显示 1.7 万安装、89.14MB、v0.0.2；AppInsider 显示 Publisher 为 HAU ANH TUAN（越南）。CAT Studio 开发商页为解压 / ASMR 矩阵（Mukbang ASMR Livestream Party、Capybara Jump、Animal Makeover 等）",
+    "cost_score": 2.38,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "官方Google Play介绍点选探索、交换不同造型的饺子解压玩具；通过选择交易取得稀有款，收藏水果、动物及Pop It样式，向好友展示或挑战。捏压回弹、音效、交易对手类型及具体规则仍未独立确认。",
+    "highlights": [
+      "不同造型和稀有玩具收藏",
+      "选择交易更换收藏组合",
+      "解压玩具主题和展示收藏，具体形变音效待试玩"
+    ],
+    "innovations": [
+      "把 Pop It / 捏捏乐与「交易收集」组合属题材与玩法的拼装式变种，机制上未见新东西（推断）"
+    ],
+    "target_user": "儿童与青少年、ASMR / 解压爱好者，美区用户为主（推断）",
+    "monetization": "Google Play标注含广告、未见内购；具体广告位未确认。",
+    "lifecycle": "2026-12-10 更新、12-24 首见美区免费新游榜，连续 6 天在榜最高第 27 名，100K+ 下载，仍处买量上升期；版本号 0.0.2 显示产品尚早"
+  },
+  "clone": {
+    "verdict": "换肤",
+    "rationale": "「捏捏乐 / 饺子玩具交易收集」在美区已被同类（Fidget & Dumpling Trading，1M+ 下载）验证，核心就是点击交易、收集展示与 ASMR 音效，逻辑极轻、资产可复制。CAT Studio 自身就是 ASMR 解压矩阵工厂，多款同类并行，属批量投产的换皮模式。可借的是「捏压手感 + 收集稀有度」的反馈设计，题材直接照搬没有意义。",
+    "suggestions": [
+      "换成国内熟悉且低敏的题材：包子 / 奶茶 / 糯米团 / 捏捏乐，做中式萌系收集",
+      "把海外原版的「交易」改为「抽取 + 合成」收集线，配稀有度与图鉴，避开玩家间交易带来的运营成本",
+      "把挤压形变与 ASMR 音效做成素材主角：3 秒内只表现「捏下去慢慢回弹」的手感"
+    ],
+    "risks": [
+      "该品类高度同质、靠广告变现，LTV 低且买量依赖素材批量产出",
+      "版本 0.0.2、89MB 包体、无公开评分，产品成熟度低，买量数据可能不稳",
+      "主体标注混乱（CAT Studio / HAU ANH TUAN），且有越南主体参与，版权与素材来源不明"
+    ],
+    "effort": "8–12 人日（1 前端 + 1 美术 + 音效）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "捏压回弹 + ASMR 是低龄与解压人群的稳定需求，抖音「捏捏乐」话题热度长期存在（推断）"
+        },
+        {
+          "lens": "用户",
+          "text": "点选和交易的官方说明低门槛，稀有款收集提供目标；具体捏压反馈待核。"
+        },
+        {
+          "lens": "业务",
+          "text": "点击 → 解锁 → 图鉴收集可完全复用现有收集框架，新增只有形变动画与 ASMR 音效"
+        },
+        {
+          "lens": "业务",
+          "text": "题材可换成中式萌系（包子 / 奶茶），与主流竞品形成差异，且素材成本低、迭代快"
+        }
+      ],
+      "how": [
+        "复用收集框架做 12 款中式萌系捏捏乐原型，投 3 条「捏下去回弹」素材，测 CTR 与图鉴打开率",
+        "测「抽到稀有款」的激励视频位与插屏频次对次日留存的影响"
+      ],
+      "gain": [
+        "低成本试水「捏捏乐 + 收集」题材在抖音的获客能力",
+        "沉淀形变动画与 ASMR 音频组件，可复用于解压类产品线",
+        "收集与合成框架可复用现有系统，几乎不增加技术债",
+        "题材安全、素材易产，适合作为常态化小额投放的试验品"
+      ]
+    },
+    "opportunity": {
+      "fit": "不建议接触",
+      "points": [
+        "CAT Studio 以 ASMR / 解压矩阵方式量产（开发商页有大量同类产品），AppInsider 另标 Publisher 为 HAU ANH TUAN（越南），主体与版权链条不清",
+        "该品类为公模换皮，可借的是形变手感与素材创意，无需商务接触"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "新茶饮品牌捏捏乐抽奖",
+          "how": "把饺子换成品牌奶茶杯捏捏乐，扫码进入后捏压解锁第二杯半价券，集齐 6 款抽周边"
+        },
+        {
+          "scene": "玩具电商盲盒互动",
+          "how": "线上抽盒机玩法：点击捏压开盒、合成兑换实物盲盒，稀有款直接对应折扣码"
+        }
+      ]
+    },
+    "summary": "饺子捏捏乐交易收集，ASMR 公模可换题材"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "任务榜单快照显示：2026-12-24 首次进入 android/美区免费新游榜，12-30 第 27 名，连续 6 天在榜；主体 CAT Studio，包名 com.fidget.dumpling.trade.master.squishy.toys",
+      "level": "confirmed"
+    },
+    {
+      "claim": "Google Play 页面：100K+ 下载、含广告、无公开评分、2026-12-10 更新；官方描述为点击交易收集饺子 fidget 玩具，含水果 / 动物 / Pop It 风格，可与好友挑战展示收藏",
+      "level": "confirmed"
+    },
+    {
+      "claim": "AppBrain：包体 89.14MB、版本 0.0.2，累计 1.7 万安装、近 30 天约 1 万；AppInsider 显示 Publisher 为 HAU ANH TUAN",
+      "level": "confirmed"
+    },
+    {
+      "claim": "同类竞品 Fidget & Dumpling Trading（包名 com.kidskitchenfun.fidget，主体 Kid Kitchen Fun Media / 重庆诚扬懿嘉）1M+ 下载、2.6 分，证明该品类已成熟且同质化",
+      "level": "confirmed"
+    },
+    {
+      "claim": "CAT Studio 开发商页为 ASMR / 解压矩阵（Mukbang ASMR Livestream Party、Capybara Jump、Animal Makeover 等），属量产换皮模式",
+      "level": "confirmed"
+    },
+    {
+      "claim": "引擎推断为 Unity、以形变动画与 ASMR 音效为核心，变现以广告为主",
+      "level": "inferred"
+    },
+    {
+      "claim": "2026-12-31 Dot实际复读Google Play官方详情，包名 com.fidget.dumpling.trade.master.squishy.toys，核心玩法及广告/内购标签与商店相符；未试玩。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.fidget.dumpling.trade.master.squishy.toys",
+    "https://www.momorank.com/google-play/rankings",
+    "https://play.google.com/store/apps/details?id=com.fidget.dumpling.trade.master.squishy.toys&hl=en_US&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Fidget_Toys_Dumpling_Trade_c40504"
+}

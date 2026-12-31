@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "name": "寻物消不停 - 超级整理师游戏,指尖快消消消",
+  "updated_at": "2026-12-31",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Gloryway Puzzle",
+    "category_l1": "游戏",
+    "category_l2": "",
+    "boards": [
+      "ios/国区免费榜"
+    ],
+    "ranks": {
+      "ios/国区免费榜": 93
+    },
+    "platform_app_ids": {
+      "ios": "6830945454"
+    },
+    "first_seen": "2026-12-30",
+    "appearances": 1,
+    "best_rank": 93,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "2.5D",
+    "art_style": "叠放的房间物品与订单面板，2.5D分层原型估计",
+    "dims": {
+      "engine": 2,
+      "art": 4,
+      "anim": 2,
+      "physics": 1,
+      "logic": 3,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "物品图层与订单UI",
+      "art": "跨房间物件较多",
+      "anim": "搬移和归位反馈",
+      "physics": "离散遮挡可用图结构，不需刚体",
+      "logic": "遮挡依赖、四订单与可解性",
+      "data": "物品与订单配置",
+      "server": "单机原型",
+      "audio": "搬移和完成音"
+    },
+    "asset_notes": "叠放的房间物品与订单面板，2.5D分层原型估计；官方包体 262.0 MiB，仅供成本判断。",
+    "notes": "除官方文字明示的维度外，技术与分数均为原创最小原型估计，不代表实际引擎或实机测试。",
+    "cost_score": 2.12,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "观察四个并行订单，从堆叠房间中挪走遮住目标的上层物件，找到下方所需物品并按订单归类放置；完成订单获反馈，继续整理下一轮。官方未给出临时存放容量或判负条件。",
+    "highlights": [
+      "四单并行产生不同收集优先级",
+      "遮挡关系让移动顺序成为谜题",
+      "订单完成与房间变整洁形成可见反馈"
+    ],
+    "innovations": [
+      "订单目标与遮挡依赖结合，而非只找可见物品；挪动规则有待试玩。"
+    ],
+    "target_user": "喜欢找物、收纳及短局益智的用户",
+    "monetization": "App Store 免费下载；实际广告、内购、点位和频率未核验。",
+    "lifecycle": "官方商店上架日 2026-11-25；本榜单首次发现 2026-12-30，不等同首次上线。"
+  },
+  "clone": {
+    "verdict": "变种创意",
+    "rationale": "四单与遮挡的组合值得拆解，素材量和可解性比普通找物更贵。",
+    "suggestions": [
+      "原创工具台，仅12类物品和两层遮挡",
+      "对照两单与四单，测误操作和解题时长",
+      "明确拒绝不可取物品的反馈"
+    ],
+    "risks": [
+      "遮挡过强导致误触",
+      "多订单可能加重认知负担",
+      "原作的卡死条件尚未实测"
+    ],
+    "effort": "20–34人日（两主题原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "不同订单让找物目的更明确"
+        },
+        {
+          "lens": "用户",
+          "text": "清理后出现新目标带来阶段成就"
+        },
+        {
+          "lens": "业务",
+          "text": "遮挡图和订单组件可用于其他整理题材"
+        },
+        {
+          "lens": "业务",
+          "text": "跨主题素材量需早期控制"
+        }
+      ],
+      "how": [
+        "做12物件两层遮挡、2/4单A/B，看首关完成率",
+        "测试移除遮挡与订单奖励的短素材点击率"
+      ],
+      "gain": [
+        "获得目标数量难度曲线",
+        "沉淀遮挡依赖组件",
+        "估算每新增房间美术成本",
+        "定位求助提示的触发时机"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "GLORYWAY PTE. LTD. 为本次商店/榜单主体；未取得代理、合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "仓库配货",
+          "how": "将杂物堆替换为货架，订单变成多张配送单"
+        }
+      ]
+    },
+    "summary": "优先验证多订单与遮挡组合"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "官方商店 ID 6830945454，商店名 寻物消不停 - 超级整理师游戏，指尖快消消消，主体 GLORYWAY PTE. LTD.；2026-12-31 实际读取官方详情。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方详情核心机制转述：观察四个并行订单，从堆叠房间中挪走遮住目标的上层物件，找到下方所需物品并按订单归类放置；完成订单获反馈，继续整理下一轮。官方未给出临时存放容量或判负条件。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "App Store 免费下载；实际广告、内购、点位和频率未核验。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、美术呈现（除明确官方描述）、人日、广告点位及业务效果为独立原型建议；未试玩，未看视频，未下载截图。",
+      "level": "inferred"
+    },
+    {
+      "claim": "iTunes lookup 返回安装包 262.0 MiB；包体仅作素材/系统复杂度代理，不推导真实引擎。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=6830945454&country=cn",
+    "https://apps.apple.com/cn/app/%E5%AF%BB%E7%89%A9%E6%B6%88%E4%B8%8D%E5%81%9C-%E8%B6%85%E7%BA%A7%E6%95%B4%E7%90%86%E5%B8%88%E6%B8%B8%E6%88%8F-%E6%8C%87%E5%B0%96%E5%BF%AB%E6%B6%88%E6%B6%88%E6%B6%88/id6830945454?uo=4"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "寻物消不停_超级整理师游戏_指尖快消消消_ef8ead"
+}

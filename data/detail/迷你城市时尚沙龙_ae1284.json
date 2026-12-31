@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "name": "迷你城市时尚沙龙",
+  "updated_at": "2026-12-31",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "Farrukh Ahmad",
+    "category_l1": "游戏",
+    "category_l2": "",
+    "boards": [
+      "ios/国区免费榜"
+    ],
+    "ranks": {
+      "ios/国区免费榜": 91
+    },
+    "platform_app_ids": {
+      "ios": "1609593022"
+    },
+    "first_seen": "2026-12-09",
+    "appearances": 2,
+    "best_rank": 78,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "角色发型、妆容与服饰组合；2D分层原型估计",
+    "dims": {
+      "engine": 2,
+      "art": 4,
+      "anim": 3,
+      "physics": 1,
+      "logic": 2,
+      "data": 2,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "装扮层叠UI",
+      "art": "衣服、头发、妆容资产组合多",
+      "anim": "发型与化妆动作",
+      "physics": "点选状态切换",
+      "logic": "造型步骤排序",
+      "data": "服装解锁待核，原型轻",
+      "server": "离线原型",
+      "audio": "水疗和完成音"
+    },
+    "asset_notes": "角色发型、妆容与服饰组合；2D分层原型估计；官方包体 271.9 MiB，仅供成本判断。",
+    "notes": "除官方文字明示的维度外，技术与分数均为原创最小原型估计，不代表实际引擎或实机测试。",
+    "cost_score": 2.12,
+    "cost_level": "低"
+  },
+  "play": {
+    "core_loop": "选用水疗、发型与化妆工具为角色制作造型，再搭配服装完成改造；继续为不同角色设计新发型与穿搭。官方未明确关卡评分、失败条件或经济解锁机制。",
+    "highlights": [
+      "编织发型、装扮与化妆阶段性反馈",
+      "可以选择工具和服饰组合",
+      "角色最终造型作为视觉结果"
+    ],
+    "innovations": [
+      "成熟时尚沙龙题材的多环节组合，暂无明确规则突破。"
+    ],
+    "target_user": "轻度装扮、DIY和角色设计用户",
+    "monetization": "App Store 免费下载；实际广告、内购、点位和频率未核验。",
+    "lifecycle": "官方商店上架日 2022-02-13；本榜单首次发现 2026-12-09，不等同首次上线。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "低门槛但成熟同质化，依赖原创美术和操作反馈，不建议复刻完整原版。",
+    "suggestions": [
+      "做原创宠物发饰整理而非真人美妆",
+      "只验证三个改造步骤可见变化",
+      "设置自由试装和目标卡两种模式"
+    ],
+    "risks": [
+      "素材组合量增加成本",
+      "受众较窄",
+      "官方未确认评分与获利方式"
+    ],
+    "effort": "14–26人日（3步骤两角色原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "需改造",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "改造前后对比直接表达成就"
+        },
+        {
+          "lens": "用户",
+          "text": "开放搭配保留个性选择"
+        },
+        {
+          "lens": "业务",
+          "text": "图层换装可接现有皮肤模块"
+        },
+        {
+          "lens": "业务",
+          "text": "美术投入应先用两角色验证"
+        }
+      ],
+      "how": [
+        "制作三步原创宠物造型，对照固定目标与自由搭配完成率",
+        "测试改造前后素材可理解性及完结后回访意愿"
+      ],
+      "gain": [
+        "取得每步流失点",
+        "沉淀装扮组合管理",
+        "得到图层素材成本",
+        "明确是否需要目标评分"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "Farrukh Ahmad 为本次商店/榜单主体；未取得代理、合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "宠物美容工作台",
+          "how": "把发妆服饰改为梳毛与饰品组合"
+        }
+      ]
+    },
+    "summary": "只验证低成本三步装扮反馈"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "官方商店 ID 1609593022，商店名 迷你城市时尚沙龙，主体 Farrukh Ahmad；2026-12-31 实际读取官方详情。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方详情核心机制转述：选用水疗、发型与化妆工具为角色制作造型，再搭配服装完成改造；继续为不同角色设计新发型与穿搭。官方未明确关卡评分、失败条件或经济解锁机制。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "App Store 免费下载；实际广告、内购、点位和频率未核验。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、美术呈现（除明确官方描述）、人日、广告点位及业务效果为独立原型建议；未试玩，未看视频，未下载截图。",
+      "level": "inferred"
+    },
+    {
+      "claim": "iTunes lookup 返回安装包 271.9 MiB；包体仅作素材/系统复杂度代理，不推导真实引擎。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://itunes.apple.com/lookup?id=1609593022&country=cn",
+    "https://apps.apple.com/cn/app/%E8%BF%B7%E4%BD%A0%E5%9F%8E%E5%B8%82%E6%97%B6%E5%B0%9A%E6%B2%99%E9%BE%99/id1609593022?uo=4"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "迷你城市时尚沙龙_ae1284"
+}

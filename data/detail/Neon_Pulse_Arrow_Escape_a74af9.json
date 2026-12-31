@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "name": "Neon Pulse: Arrow Escape",
+  "updated_at": "2026-12-31",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "DENYS CREPIN NATHALIE",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 43
+    },
+    "platform_app_ids": {
+      "android": "com.neonpulse.arrowescape"
+    },
+    "first_seen": "2026-12-26",
+    "appearances": 4,
+    "best_rank": 41,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "Unity（推断）",
+    "engine_evidence": "inferred",
+    "dimension": "2D 俯视棋盘（推断）",
+    "art_style": "霓虹发光箭头与深色盘面（推断）",
+    "dims": {
+      "engine": 1,
+      "art": 3,
+      "anim": 2,
+      "physics": 1,
+      "logic": 3,
+      "data": 1,
+      "server": 1,
+      "audio": 2
+    },
+    "dim_notes": {
+      "engine": "棋盘网格与箭头判定，通用 2D 渲染即可，无复杂系统",
+      "art": "霓虹配色 + 发光描边是唯一视觉卖点，成本在发光材质与关卡配色套系",
+      "anim": "箭头滑出与消除动效、奖励图解锁动画，属短动效",
+      "logic": "箭头方向与阻挡判定、关卡自动生成或手工编排，逻辑中等偏轻",
+      "data": "关卡表与奖励图库，数据量很小（10K+ 下载、2.8 分说明产品极轻）",
+      "server": "推断纯单机",
+      "audio": "通用电子音效，无音频卖点证据"
+    },
+    "asset_notes": "无内购、含广告、10K+ 下载、17 条评价（2.8 分），版本 2026-12-11 更新；推断有程序化关卡与少量奖励图片 / 视频资源",
+    "notes": "任务榜单快照显示 2026-12-26 起进入美区免费新游榜，12-30 第 43 名、最高第 41 名，连续 4 天在榜；主体（开发者）DENYS CREPIN NATHALIE（个人开发者）。Google Play 页面显示包名 com.neonpulse.arrowescape、10K+ 下载、2.8 分 / 17 条评价、含广告无内购、2026-12-11 更新，页面标注 PEGI 16 与 Mature 17+（含 Sexual Content 18+ 标记）。玩法据官方描述：按箭头方向找到可自由移出的顺序清空棋盘，解锁奖励图片与视频",
+    "cost_score": 1.75,
+    "cost_level": "极低"
+  },
+  "play": {
+    "core_loop": "据 Google Play 描述：棋盘上排布带方向箭头的方块，玩家需观察各箭头指向，找到当前不被其他方块阻挡、可自由移出的箭头依次点出，全部清空即过关；清关后解锁奖励图片与短视频，整体为霓虹发光风格。",
+    "highlights": [
+      "「看清方向、找对顺序、一气清盘」的解谜确定感与扫清全盘的爽感（推断）",
+      "霓虹发光配色辨识度高，截图中一眼能看出是什么游戏（推断）",
+      "过关即解锁图片 / 视频的奖励驱动，是拉动看广告的核心钩子（官方描述）"
+    ],
+    "innovations": [
+      "玩法是已有的「箭头清屏」谜题，本作把奖励解锁换成图片与短视频，属变现包装上的变种而非机制创新（推断）"
+    ],
+    "target_user": "益智解谜爱好者与广告激励用户，美区英语用户为主（推断）",
+    "monetization": "纯广告变现（Google Play 标注含广告、未见内购）：插屏 + 解锁奖励图 / 视频的激励视频",
+    "lifecycle": "2026-12-11 更新、12-26 首见美区免费新游榜，连续 4 天在榜最高第 41 名；但仅 10K+ 下载、17 条评价、2.8 分，属小体量低口碑买量款"
+  },
+  "clone": {
+    "verdict": "换肤",
+    "rationale": "「按方向移除箭头清盘」是成熟益智谜题，本作把美术换成霓虹，再把通关奖励换成图片与视频解锁来拉激励视频，属于换皮加擦边奖励壳。玩法逻辑本身干净且可复用，2.8 分的口碑说明广告频次或体验有明显问题。值得学的是「解谜过关 + 奖励解锁」的广告位设计，绝不能学它的奖励内容。",
+    "suggestions": [
+      "保留箭头清屏谜题，奖励改成图鉴 / 皮肤 / 主题而不是擦边图片视频，可安全过审",
+      "加「每日一题」与「无广告模式」的口碑点，避免重蹈 2.8 分差评",
+      "把箭头换成更生活化的符号（插头、管道、盆栽），便于做国内题材和品牌素材"
+    ],
+    "risks": [
+      "Play 页面带 PEGI 16 与 Sexual Content 18+ 标记，奖励图视频疑为擦边内容，国内完全不可复用",
+      "2.8 分 / 17 条评价说明广告频次或体验问题严重，照搬变现节奏会掉评分",
+      "个人开发者主体、10K+ 下载，体量小，无授权与合作价值"
+    ],
+    "effort": "5–8 人日（1 前端 + 0.5 美术）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "箭头清屏规则一句话讲得清、无时间压力，解谜用户接受度高；但纯解谜缺成长线，需靠每日关卡续命"
+        },
+        {
+          "lens": "用户",
+          "text": "霓虹风视觉辨识度强但审美窄，国内泛用户更吃卡通题材，需重做美术"
+        },
+        {
+          "lens": "业务",
+          "text": "棋盘方向判定与关卡生成逻辑可复用现有益智框架的网格组件，开发量极小"
+        },
+        {
+          "lens": "业务",
+          "text": "「过关解锁奖励」的激励视频位可平移到此前的解谜类原型上，作为广告位设计的参照（内容必须换成合规奖励）"
+        }
+      ],
+      "how": [
+        "复用网格组件做 30 关箭头清屏原型，测「解锁图鉴」与「失败提示」两类激励视频位的观看率",
+        "对比带每日一题与无每日一题的 3 日留存，判断是否值得上线"
+      ],
+      "gain": [
+        "以 5 人日量级验证箭头清屏谜题在自有用益智盘里的留存潜力",
+        "沉淀「方向依赖链」关卡生成算法，可复用到管道、堵车、排序类谜题",
+        "明确「奖励内容必须合规」的红线，避免照抄擦边设计踩审核",
+        "开发量最小，可作为益智产品线的新关卡模式接入"
+      ]
+    },
+    "opportunity": {
+      "fit": "不建议接触",
+      "points": [
+        "开发者为个人主体 DENYS CREPIN NATHALIE，产品 10K+ 下载、2.8 分，无可接触的商务价值",
+        "玩法为公模谜题，且奖励内容涉 18+ 标记，无授权与合作意义"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "品牌「点亮路线」互动",
+          "how": "把箭头清屏改成疏通物流 / 点亮门店路线，清盘即解锁该门店优惠券或新品信息"
+        },
+        {
+          "scene": "私域每日解谜打卡",
+          "how": "每日发布一道箭头谜题，答对得积分与抽奖机会，连续打卡七天上榜领权益"
+        }
+      ]
+    },
+    "summary": "霓虹箭头解谜加擦边奖励解锁，机制可拆勿学"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "任务榜单快照显示：2026-12-26 起进入 android/美区免费新游榜，12-30 第 43 名、最高第 41 名，连续 4 天在榜；开发者 DENYS CREPIN NATHALIE，包名 com.neonpulse.arrowescape",
+      "level": "confirmed"
+    },
+    {
+      "claim": "Google Play 页面：10K+ 下载、2.8 分 / 17 条评价、含广告且无内购、2026-12-11 更新，页面标注 PEGI 16 与 Mature 17+（含 Sexual Content 18+ 标记）",
+      "level": "confirmed"
+    },
+    {
+      "claim": "Google Play 官方描述：观察箭头方向找可自由移出的顺序清空棋盘，霓虹画面，过关解锁奖励图片与视频",
+      "level": "confirmed"
+    },
+    {
+      "claim": "玩法为成熟箭头清屏谜题 + 奖励解锁变现壳，引擎推断为 Unity 2D",
+      "level": "inferred"
+    },
+    {
+      "claim": "2026-12-31 Dot实际复读Google Play官方详情，包名 com.neonpulse.arrowescape，核心玩法及广告/内购标签与商店相符；未试玩。",
+      "level": "confirmed"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.neonpulse.arrowescape",
+    "https://www.momorank.com/google-play/rankings",
+    "https://play.google.com/store/apps/details?id=com.neonpulse.arrowescape&hl=en_US&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Neon_Pulse_Arrow_Escape_a74af9"
+}

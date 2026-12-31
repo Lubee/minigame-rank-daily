@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "name": "Word Tiles",
+  "updated_at": "2026-12-31",
+  "collected": true,
+  "generated_by": "agent",
+  "identity": {
+    "publisher": "DREAM PROPERTY 200",
+    "category_l1": "Games",
+    "category_l2": "",
+    "boards": [
+      "android/美区免费新游榜"
+    ],
+    "ranks": {
+      "android/美区免费新游榜": 82
+    },
+    "platform_app_ids": {
+      "android": "com.gauravjasoliya200.word"
+    },
+    "first_seen": "2026-12-30",
+    "appearances": 1,
+    "best_rank": 82,
+    "profile_value": "",
+    "profile_abandoned": false,
+    "profile_abandon_reason": "",
+    "seed": {
+      "gameplay_desc": "",
+      "tags": [],
+      "notes": "",
+      "developer": ""
+    }
+  },
+  "tech": {
+    "engine": "未知（未取得原作引擎披露）",
+    "engine_evidence": "inferred",
+    "dimension": "2D",
+    "art_style": "清晰字母与填字格面板，文字主导",
+    "dims": {
+      "engine": 2,
+      "art": 1,
+      "anim": 2,
+      "physics": 1,
+      "logic": 3,
+      "data": 2,
+      "server": 1,
+      "audio": 1
+    },
+    "dim_notes": {
+      "engine": "连线输入与词格",
+      "art": "UI文字和背景",
+      "anim": "连线与填格反馈",
+      "physics": "无需刚体",
+      "logic": "词库、词格生成和合法词判断",
+      "data": "关卡词表",
+      "server": "可离线词库",
+      "audio": "轻量点击音"
+    },
+    "asset_notes": "清晰字母与填字格面板，文字主导；包体未核验。",
+    "notes": "除官方文字明示的维度外，技术与分数均为原创最小原型估计，不代表实际引擎或实机测试。",
+    "cost_score": 1.62,
+    "cost_level": "极低"
+  },
+  "play": {
+    "core_loop": "滑动连接提供的字母，组成有效单词并填入空格；从同一组字母尝试不同排列，找到全部目标词进入下一关。遇到困难可提示或洗牌，官方未描述倒计时和判负方式。",
+    "highlights": [
+      "滑动串联字母的连续反馈",
+      "同组字母产生多个可能答案",
+      "提示与洗牌缓解卡词"
+    ],
+    "innovations": [
+      "成熟字母连线填字形式，未见独特规则；组合词表和接受非目标词细节待试玩。"
+    ],
+    "target_user": "英语词汇、字谜与碎片时间用户",
+    "monetization": "Google Play 标注含广告及内购；实际展示、插屏与激励次数未知。",
+    "lifecycle": "榜单首次发现 2026-12-30；正式上线和更新日期未核实。"
+  },
+  "clone": {
+    "verdict": "微创新",
+    "rationale": "技术成本低但语言内容门槛和竞品多，适合作为轻量填充或语言培训组件。",
+    "suggestions": [
+      "原创短词组，先测英语难度",
+      "有效非目标词给轻反馈而非强惩罚",
+      "提示可按缺字或首字母区分"
+    ],
+    "risks": [
+      "词库版权与本地化",
+      "词义难度分层",
+      "国内汉字机制不可直接套英语"
+    ],
+    "effort": "9–18人日（英语词库原型）"
+  },
+  "biz": {
+    "internal": {
+      "fit": "可复用",
+      "why": [
+        {
+          "lens": "用户",
+          "text": "连接字母低门槛且可反复尝试"
+        },
+        {
+          "lens": "用户",
+          "text": "找到生词提供知识反馈"
+        },
+        {
+          "lens": "业务",
+          "text": "词库与输入UI可模块化"
+        },
+        {
+          "lens": "业务",
+          "text": "轻量包体有利于快速测试"
+        }
+      ],
+      "how": [
+        "用合法开放词库做30题，测错误拒绝及提示需求",
+        "对照洗牌与首字母提示，测继续解词及完成率"
+      ],
+      "gain": [
+        "沉淀词格生成/校验",
+        "得到单词难度标尺",
+        "估算本地化工作量",
+        "验证提示型广告是否适配"
+      ]
+    },
+    "opportunity": {
+      "fit": "可观望",
+      "points": [
+        "DREAM PROPERTY 200 为本次商店/榜单主体；未取得代理、合作意愿或授权证据。"
+      ]
+    },
+    "extension": {
+      "scenes": [
+        {
+          "scene": "英语单词每日挑战",
+          "how": "使用日常词汇主题与可选提示，保留滑动拼词"
+        }
+      ]
+    },
+    "summary": "低成本词汇模块，主立项价值有限"
+  },
+  "shots": [],
+  "evidence": [
+    {
+      "claim": "官方商店 ID com.gauravjasoliya200.word，商店名 Word Tiles，主体 DREAM PROPERTY 200；2026-12-31 实际读取官方详情。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "官方详情核心机制转述：滑动连接提供的字母，组成有效单词并填入空格；从同一组字母尝试不同排列，找到全部目标词进入下一关。遇到困难可提示或洗牌，官方未描述倒计时和判负方式。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "Google Play 标注含广告及内购；实际展示、插屏与激励次数未知。",
+      "level": "confirmed"
+    },
+    {
+      "claim": "技术维度、美术呈现（除明确官方描述）、人日、广告点位及业务效果为独立原型建议；未试玩，未看视频，未下载截图。",
+      "level": "inferred"
+    }
+  ],
+  "sources": [
+    "https://play.google.com/store/apps/details?id=com.gauravjasoliya200.word&hl=en_US&gl=US"
+  ],
+  "notes": "",
+  "issues": [],
+  "media": {
+    "matched": false
+  },
+  "slug": "Word_Tiles_bd636a"
+}
